@@ -356,6 +356,8 @@ export const TOOLS = [
     text: 'Support and resistance zones from swing points for MetaTrader 4, with the number of touches as each zone\'s strength; also horizontal levels and Reclaim / Retest / Rejection setups, with alerts. Closed bars only, no repaint.' },
   { name: 'Touch Strength Zones Pro', id: 212353, price: 'Paid', kind: 'Indicator', logo: 'touch-strength-zones-pro.png',
     text: 'Touch Strength Zones plus tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Closed bars only, no repaint.' },
+  { name: 'Touch Strength Zones Pro MT4', id: 212356, price: 'Paid', kind: 'MT4 indicator', logo: 'touch-strength-zones-pro.png',
+    text: 'Touch Strength Zones Pro for MetaTrader 4: touch-counted support and resistance zones plus tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Closed bars only, no repaint.' },
   { name: 'Vitals', id: 194597, price: 'Free', kind: 'MT4 utility', logo: 'vitals.png',
     text: 'An account panel for MetaTrader 4: balance and margin, live risk, open positions and prop-firm-style statistics.' },
 ];
