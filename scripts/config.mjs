@@ -281,7 +281,7 @@ export const TOOLS = [
   { name: 'Session Levels', id: 201881, price: 'Free', kind: 'Indicator', logo: 'session-levels.png',
     text: 'Asia, London and New York session ranges, London and New York killzones in each city\'s own time, a 50% midline, previous day and week highs and lows and a time panel, with break alerts. Version 1.3.' },
   { name: 'Session Levels MT4', id: 202384, price: 'Free', kind: 'MT4 indicator', logo: 'session-levels.png',
-    text: 'The Asia, London and New York session ranges and the previous day and week highs and lows for MetaTrader 4, with alerts on the first close beyond a level.' },
+    text: 'The Asia, London and New York session ranges, the London and New York killzones (each in its own city\'s time, daylight saving included), today\'s open and the previous day and week highs and lows for MetaTrader 4, with a 50% midline in every box, "Fakeout up" and "Fakeout down" labels and alerts on the first close beyond a level. A time panel shows your local time and the next killzone. Closed bars only; it places no trades. Version 1.3.' },
   { name: 'SuperTrend Signal Alerts', id: 201882, price: 'Free', kind: 'Indicator', logo: 'supertrend-signal-alerts.png',
     text: 'SuperTrend line with buy and sell arrows on each flip, optional EMA and RSI filters, and alerts.' },
   { name: 'SuperTrend Signal Alerts MT4', id: 202324, price: 'Free', kind: 'MT4 indicator', logo: 'supertrend-signal-alerts.png',
