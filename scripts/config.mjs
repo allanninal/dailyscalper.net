@@ -245,7 +245,7 @@ export const TOOLS = [
   { name: 'Prop Rules Guard MT5', id: 201823, price: 'Paid', kind: 'Utility', logo: 'prop-rules-guard-mt5.png',
     text: 'Prop-firm rules enforced: daily and max loss on equity, 22 firm presets, and a lock before a limit.' },
   { name: 'Prop Rules Guard MT4', id: 202436, price: 'Paid', kind: 'MT4 utility', logo: 'prop-rules-guard-mt5.png',
-    text: 'Keeps a prop-firm account inside its rules on MetaTrader 4: it measures the daily and max loss on equity like the firm, and at a safety buffer it closes trades and keeps the account flat until the reset. 22 dated firm presets; news alerts from a built-in USD list. Never opens a trade.' },
+    text: 'Keeps a prop-firm account inside its rules on MetaTrader 4: it measures the daily and max loss on equity like the firm, and at a safety buffer it closes trades and keeps the account flat until the reset. 22 dated firm presets; news alerts from a built-in USD list. A Next trade panel section shows the room left before the lock, the room after your open stops, and the largest lot a new trade can take; it only shows a number and never places or blocks an order. Never opens a trade. Version 1.3.' },
   { name: 'Risk Position Tool', id: 201865, price: 'Free', kind: 'Utility', logo: 'risk-position-tool.png',
     text: 'Drag entry, stop and target lines to get the lot for your risk, reward:risk and margin. Never trades.' },
   { name: 'Risk Position Tool MT4', id: 211717, price: 'Free', kind: 'MT4 utility', logo: 'risk-position-tool.png',
