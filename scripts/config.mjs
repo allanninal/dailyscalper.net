@@ -346,6 +346,10 @@ export const TOOLS = [
     text: 'Checks another indicator\'s signals on MetaTrader 4 for repainting and scores them on history in ATR units, plus your own spread and commission off every result, a first-half versus second-half comparison, other symbols and timeframes in one table, and CSV export. Places no trades; history is not a forecast.' },
   { name: 'Repaint and Signal Scorecard MT4', id: 212314, price: 'Free', kind: 'MT4 indicator', logo: 'repaint-and-signal-scorecard.png',
     text: 'Checks another indicator\'s buy and sell signals on MetaTrader 4: whether they repaint (signals that appear, vanish or flip after the bar closed) and how they scored on the last 2000 closed bars in ATR units after the spread. Places no trades; a good score on history is not a forecast.' },
+  { name: 'Character Band', id: 208722, price: 'Free', kind: 'Indicator', logo: 'character-band.png',
+    text: 'Free MT5 indicator: market structure (swings, breaks of structure, changes of character) with a volatility trend band, a buy or sell arrow on every change of character and marked pullbacks, with alerts. Places no orders.' },
+  { name: 'Character Band Pro', id: 208725, price: 'Paid', kind: 'Indicator', logo: 'character-band-pro.png',
+    text: 'Paid MT5 edition of Character Band: signals filtered by higher timeframes, trend strength and volatility, a 0-10 score, stop and three targets on the chart, and a multi-timeframe panel. Places no orders.' },
   { name: 'Vitals', id: 194597, price: 'Free', kind: 'MT4 utility', logo: 'vitals.png',
     text: 'An account panel for MetaTrader 4: balance and margin, live risk, open positions and prop-firm-style statistics.' },
 ];
