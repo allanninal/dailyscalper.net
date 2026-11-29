@@ -338,6 +338,8 @@ export const TOOLS = [
     text: 'Paid MT5 EA that trades the closed-bar signals of up to three indicators you name when they agree, with risk-based lot sizing, break-even and a trailing stop. Not a strategy: test your indicators in the Strategy Tester first.' },
   { name: 'Indicator Arrow Trader Pro MT4', id: 212220, price: 'Paid', kind: 'MT4 expert advisor', logo: 'indicator-arrow-trader-pro.png',
     text: 'Paid MT4 Expert Advisor that trades the closed-bar signals of up to three indicators you name when they agree, with risk-based lot sizing, break-even, a trailing stop and a trading-hours filter, and margin and volume checks before every order. Not a strategy: test your indicators in the Strategy Tester first.' },
+  { name: 'Repaint and Signal Scorecard', id: 212312, price: 'Free', kind: 'Indicator', logo: 'repaint-and-signal-scorecard.png',
+    text: 'Free MT5 indicator that checks another indicator\'s signals: does it repaint (signals that appear, vanish or flip after the bar closed), and how did its signals score on history in ATR units after the spread. Places no trades.' },
   { name: 'Vitals', id: 194597, price: 'Free', kind: 'MT4 utility', logo: 'vitals.png',
     text: 'An account panel for MetaTrader 4: balance and margin, live risk, open positions and prop-firm-style statistics.' },
 ];
