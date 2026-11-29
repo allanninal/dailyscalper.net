@@ -350,6 +350,8 @@ export const TOOLS = [
     text: 'Free MT5 indicator: market structure (swings, breaks of structure, changes of character) with a volatility trend band, a buy or sell arrow on every change of character and marked pullbacks, with alerts. Places no orders.' },
   { name: 'Character Band Pro', id: 208725, price: 'Paid', kind: 'Indicator', logo: 'character-band-pro.png',
     text: 'Paid MT5 edition of Character Band: signals filtered by higher timeframes, trend strength and volatility, a 0-10 score, stop and three targets on the chart, and a multi-timeframe panel. Places no orders.' },
+  { name: 'Touch Strength Zones', id: 212352, price: 'Free', kind: 'Indicator', logo: 'touch-strength-zones.png',
+    text: 'Free MT5 indicator: support and resistance zones from swing points with the number of touches as each zone\'s strength, plus horizontal levels and Reclaim / Retest / Rejection setups, with alerts. Closed bars only, no repaint.' },
   { name: 'Vitals', id: 194597, price: 'Free', kind: 'MT4 utility', logo: 'vitals.png',
     text: 'An account panel for MetaTrader 4: balance and margin, live risk, open positions and prop-firm-style statistics.' },
 ];
