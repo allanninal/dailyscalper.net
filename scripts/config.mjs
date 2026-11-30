@@ -358,6 +358,8 @@ export const TOOLS = [
     text: 'Touch Strength Zones plus tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Closed bars only, no repaint.' },
   { name: 'Touch Strength Zones Pro MT4', id: 212356, price: 'Paid', kind: 'MT4 indicator', logo: 'touch-strength-zones-pro.png',
     text: 'Touch Strength Zones Pro for MetaTrader 4: touch-counted support and resistance zones plus tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Closed bars only, no repaint.' },
+  { name: 'HTF Candle Sweep Signals', id: 212733, price: 'Free', kind: 'Indicator', logo: 'htf-candle-sweep-signals.png',
+    text: 'Free MT5 indicator: higher-timeframe candles on your chart, the previous candle\'s high and low, and sweep arrows when price goes beyond them and closes back inside, once the higher-timeframe candle is complete. No repaint, no orders.' },
   { name: 'Vitals', id: 194597, price: 'Free', kind: 'MT4 utility', logo: 'vitals.png',
     text: 'An account panel for MetaTrader 4: balance and margin, live risk, open positions and prop-firm-style statistics.' },
 ];
