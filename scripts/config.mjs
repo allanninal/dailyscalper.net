@@ -366,6 +366,8 @@ export const TOOLS = [
     text: 'HTF Candle Sweep Signals Pro for MetaTrader 4: higher-timeframe candles and sweeps on up to three timeframes, a change-of-delivery mark, a candle statistics panel and a scanner for sweeps on other symbols, with alerts. No repaint; places no orders.' },
   { name: 'HTF Candle Sweep Signals MT4', id: 212737, price: 'Free', kind: 'MT4 indicator', logo: 'htf-candle-sweep-signals.png',
     text: 'Higher-timeframe candles on your MetaTrader 4 chart, the previous candle\'s high and low, and sweep arrows when price goes beyond them and closes back inside, once the higher-timeframe candle is complete, with alerts. Arrows do not move afterwards; places no orders.' },
+  { name: 'Session Value Area Profile', id: 212743, price: 'Free', kind: 'Indicator', logo: 'session-value-area-profile.png',
+    text: 'Free MT5 indicator: a volume profile for each trading session with the point of control and the value area high and low, with alerts. Final when the session ends; places no trades.' },
   { name: 'Vitals', id: 194597, price: 'Free', kind: 'MT4 utility', logo: 'vitals.png',
     text: 'An account panel for MetaTrader 4: balance and margin, live risk, open positions and prop-firm-style statistics.' },
 ];
