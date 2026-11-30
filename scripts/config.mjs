@@ -368,6 +368,8 @@ export const TOOLS = [
     text: 'Higher-timeframe candles on your MetaTrader 4 chart, the previous candle\'s high and low, and sweep arrows when price goes beyond them and closes back inside, once the higher-timeframe candle is complete, with alerts. Arrows do not move afterwards; places no orders.' },
   { name: 'Session Value Area Profile', id: 212743, price: 'Free', kind: 'Indicator', logo: 'session-value-area-profile.png',
     text: 'Free MT5 indicator: a volume profile for each trading session with the point of control and the value area high and low, with alerts. Final when the session ends; places no trades.' },
+  { name: 'Session Value Area Profile Pro', id: 212746, price: 'Paid', kind: 'Indicator', logo: 'session-value-area-profile-pro.png',
+    text: 'Paid MT5 edition: profiles for a session, a fixed range, a rolling window or several sessions, the developing POC, untouched POCs, session statistics and a scanner of other symbols against their previous value area. Places no trades.' },
   { name: 'Session Value Area Profile MT4', id: 212744, price: 'Free', kind: 'MT4 indicator', logo: 'session-value-area-profile.png',
     text: 'A volume profile for each trading session on MetaTrader 4, with the point of control and the value area high and low, and alerts. Final when the session ends; the session in progress is labelled forming. Not a signal system; places no trades.' },
   { name: 'Vitals', id: 194597, price: 'Free', kind: 'MT4 utility', logo: 'vitals.png',
