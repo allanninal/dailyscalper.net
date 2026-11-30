@@ -362,6 +362,8 @@ export const TOOLS = [
     text: 'Free MT5 indicator: higher-timeframe candles on your chart, the previous candle\'s high and low, and sweep arrows when price goes beyond them and closes back inside, once the higher-timeframe candle is complete. No repaint, no orders.' },
   { name: 'HTF Candle Sweep Signals Pro', id: 212739, price: 'Paid', kind: 'Indicator', logo: 'htf-candle-sweep-signals-pro.png',
     text: 'Paid MT5 edition: candles and sweeps on up to three higher timeframes, a change-of-delivery mark, a candle statistics panel and a scanner for sweeps on other symbols. No repaint, no orders.' },
+  { name: 'HTF Candle Sweep Signals Pro MT4', id: 212742, price: 'Paid', kind: 'MT4 indicator', logo: 'htf-candle-sweep-signals-pro.png',
+    text: 'HTF Candle Sweep Signals Pro for MetaTrader 4: higher-timeframe candles and sweeps on up to three timeframes, a change-of-delivery mark, a candle statistics panel and a scanner for sweeps on other symbols, with alerts. No repaint; places no orders.' },
   { name: 'HTF Candle Sweep Signals MT4', id: 212737, price: 'Free', kind: 'MT4 indicator', logo: 'htf-candle-sweep-signals.png',
     text: 'Higher-timeframe candles on your MetaTrader 4 chart, the previous candle\'s high and low, and sweep arrows when price goes beyond them and closes back inside, once the higher-timeframe candle is complete, with alerts. Arrows do not move afterwards; places no orders.' },
   { name: 'Vitals', id: 194597, price: 'Free', kind: 'MT4 utility', logo: 'vitals.png',
