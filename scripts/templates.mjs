@@ -2,7 +2,7 @@
  * Shared HTML partials. Everything user-visible is generated from these so the
  * head (consent mode, CSP, analytics) can never drift between pages.
  */
-import { LINKS } from './config.mjs';
+import { LINKS, SOCIAL } from './config.mjs';
 
 export const esc = (s) =>
   String(s ?? '')
@@ -58,7 +58,7 @@ export function head({ title, description, canonical, jsonLd = [] }) {
         style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
         font-src 'self' https://fonts.gstatic.com;
         img-src 'self' data: https: blob:;
-        frame-src https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
         connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
     ">
 
@@ -88,13 +88,14 @@ export function head({ title, description, canonical, jsonLd = [] }) {
 <body>`;
 }
 
+// 7 Dec 2026: the site is about the trade setups now; rankings, journal, learn and partners stay as secondary pages.
 const NAV = [
-  ['/rankings/', 'Rankings', 'rankings'],
-  ['/journal/', 'Journal', 'journal'],
-  ['/methodology/', 'Methodology', 'methodology'],
+  ['/', 'Setups', 'home'],
+  ['/setups/', 'Results', 'setups'],
+  ['/tools/', 'EAs &amp; Indicators', 'tools'],
+  ['https://www.allanninal.dev/hire/', 'Hire a developer', 'hire'],
+  ['/rankings/', 'Copy trading', 'rankings'],
   ['/blog/', 'Learn', 'blog'],
-  ['/tools/', 'Tools', 'tools'],
-  ['/partners/', 'Earn as a Partner', 'partners'],
 ];
 
 export function masthead(active = '') {
@@ -152,7 +153,15 @@ export function footer(generatedAt) {
   <div class="wrap">
     <div class="footer__cols">
       <div>
-        <h4>Rankings</h4>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
         <ul>
           <li><a href="/rankings/">This week's top 10</a></li>
           <li><a href="/methodology/">How we screen</a></li>
@@ -180,6 +189,14 @@ export function footer(generatedAt) {
         <ul>
           <li><a href="/tools/">MetaTrader tools</a></li>
           <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="${LINKS.fxvm()}" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          ${SOCIAL.map(([name, href]) => `<li><a href="${href}" target="_blank" rel="noopener">${name}</a></li>`).join('\n          ')}
         </ul>
       </div>
       <div>
@@ -197,7 +214,8 @@ export function footer(generatedAt) {
     <p class="risk-note">
       <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
       result in the loss of all of your capital. Past performance is not indicative of future results:
-      every figure on this site describes what a strategy has already done, not what it will do. The
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
       rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
       investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
       money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.

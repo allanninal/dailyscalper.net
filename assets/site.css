@@ -715,3 +715,82 @@ p { margin: 0 0 1rem; }
 /* Text comparison tables wrap their cells instead of growing past the page. */
 .table-text td { white-space: normal; vertical-align: top; }
 .table-text td:first-child { white-space: nowrap; color: var(--text-dim); }
+
+/* ============================================================================
+   Trade setups (7 Dec 2026): cards with the step-by-step YouTube Short
+   ========================================================================== */
+.setup-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+.setup-card {
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.setup-card__body { padding: 1rem 1.1rem 1.2rem; }
+.setup-card__body h3 { margin: 0.25rem 0 0.75rem; font-family: var(--serif); font-weight: 400; font-size: 1.6rem; }
+.setup-card__body h3 a { color: var(--text); text-decoration: none; }
+.setup-card__status { margin: 0.75rem 0 0.25rem; font-size: 0.92rem; }
+.short {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  background: var(--ink);
+}
+.short iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.levels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem 1rem;
+  margin: 0;
+}
+.levels div:first-child { grid-column: 1 / -1; }
+.levels dt { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); }
+.levels dd { margin: 0; font-family: var(--mono); font-size: 0.98rem; }
+.side {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+  margin-right: 0.35rem;
+}
+.side--buy { background: var(--green-deep); color: #d6f5e3; }
+.side--sell { background: #5c1d20; color: #ffd9da; }
+.setup-page {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+.setup-page .short { border-radius: 12px; overflow: hidden; border: 1px solid var(--rule); }
+.setup-page h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.4rem); margin: 0.25rem 0 0.5rem; }
+.setup-page .levels { max-width: 420px; margin: 1.25rem 0; }
+.offers { margin-top: 1.5rem; }
+.offers .panel h3 { margin-top: 0; }
+@media (max-width: 800px) {
+  .setup-page { grid-template-columns: 1fr; }
+  .setup-page .short { max-width: 360px; margin: 0 auto; width: 100%; }
+}
+.setups-table .ledger th, .setups-table .ledger td { padding-left: 0.5rem; padding-right: 0.5rem; white-space: nowrap; }
+.setups-table .ledger { font-size: 0.9rem; }
+.follow {
+  list-style: none; padding: 0; margin: 1.5rem 0 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.75rem;
+}
+.follow a {
+  display: flex; flex-direction: column; gap: 0.15rem; padding: 0.9rem 1rem;
+  background: var(--panel); border: 1px solid var(--rule); border-radius: 8px;
+  color: var(--text); text-decoration: none;
+}
+.follow a:hover { border-color: var(--gold); }
+.follow .num { font-size: 0.85rem; color: var(--gold); }
+.follow .dim { font-size: 0.85rem; }

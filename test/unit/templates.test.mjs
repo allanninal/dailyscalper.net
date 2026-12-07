@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { stackTables, masthead, esc } from '../../scripts/templates.mjs';
+import { stackTables, masthead, footer, esc } from '../../scripts/templates.mjs';
 import { LINKS, AFFILIATE } from '../../scripts/config.mjs';
 
 test('stackTables labels every cell with its column header', () => {
@@ -18,11 +18,18 @@ test('stackTables leaves header-less and journal tables alone', () => {
   assert.equal(stackTables(journal), journal);
 });
 
-test('masthead has the inline nav and the small-screen menu, both with Journal', () => {
-  const html = masthead('journal');
-  assert.equal((html.match(/href="\/journal\/"/g) ?? []).length, 2);
+// 7 Dec 2026: the setups lead the nav; Journal moved to the footer with the other secondary pages.
+test('masthead has the inline nav and the small-screen menu, both with Setups and Results', () => {
+  const html = masthead('setups');
+  assert.equal((html.match(/href="\/"/g) ?? []).length, 3); // wordmark + both navs
+  assert.equal((html.match(/href="\/setups\/"/g) ?? []).length, 2);
   assert.match(html, /<details class="menu">/);
   assert.match(html, /aria-current="page"/);
+});
+
+test('the footer still links the secondary pages', () => {
+  const html = footer();
+  for (const path of ['/rankings/', '/journal/', '/blog/', '/tools/', '/partners/', '/setups/']) assert.match(html, new RegExp(`href="${path}"`));
 });
 
 test('every RoboForex link builder carries the partner code', () => {

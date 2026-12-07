@@ -14,6 +14,17 @@ export const AFFILIATE = {
   fxvm: '30702',
 };
 
+// Where to follow the setups (7 Dec 2026). Every post goes to all of them.
+export const SOCIAL = [
+  ['YouTube', 'https://www.youtube.com/@dailyscalperfx', '@dailyscalperfx', 'Step-by-step setup videos'],
+  ['Facebook', 'https://www.facebook.com/61582503606992', 'Daily Scalper', 'Setups first, live status in the comments'],
+  ['Facebook group', 'https://www.facebook.com/groups/1856560345417571/', 'Daily Scalper group', 'Ask questions, share charts'],
+  ['Instagram', 'https://www.instagram.com/dailyscalper.fx/', '@dailyscalper.fx', 'Setups and Reels'],
+  ['Threads', 'https://www.threads.com/@dailyscalper.fx', '@dailyscalper.fx', 'Setups and updates'],
+  ['TikTok', 'https://www.tiktok.com/@dailyscalper.fx', '@dailyscalper.fx', 'Short setup videos'],
+  ['X', 'https://x.com/dailyscalperfx', '@dailyscalperfx', 'Setups and trade updates'],
+];
+
 export const LINKS = {
   roboforexStrategy: (sourceId, login) =>
     `https://roboforex.com/ph/copy-trading/rating/${sourceId}/${login}/?a=${AFFILIATE.roboforex}`,

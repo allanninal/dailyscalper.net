@@ -12,6 +12,8 @@ import { GATES, LINKS, AFFILIATE, MARTINGALE, BOARDS, TOOLS, AUTHOR_STRATEGY, PA
 
 const SITE = 'https://www.dailyscalper.net';
 const data = JSON.parse(await readFile('data/rankings.json', 'utf8'));
+// Since 7 Dec 2026 the home page is the trade setups (scripts/setups.mjs); the rankings live on /rankings/.
+const setups = await (await import('./setups.mjs')).setupsSite();
 const readJson = async (path, fallback) => {
   try {
     return JSON.parse(await readFile(path, 'utf8'));
@@ -1187,7 +1189,8 @@ async function emit(path, html) {
   console.log(`  wrote ${path} (${(out.length / 1024).toFixed(1)} KB)`);
 }
 
-await emit('index.html', indexPage);
+for (const p of setups.pages) await emit(p.path, p.html); // index.html, /setups/, /setups/<slug>/
+void indexPage; // the old rankings home, kept in the source for reference
 await emit('rankings/index.html', rankingsPage);
 await emit('methodology/index.html', methodologyPage);
 await emit('partners/index.html', partnersPage);
@@ -1218,7 +1221,7 @@ const blogMeta = await Promise.all(
 );
 
 const generated = [
-  { url: '/', freq: 'weekly', priority: '1.0' },
+  ...setups.sitemap,
   { url: '/rankings/', freq: 'weekly', priority: '0.9' },
   ...(journal ? [{ url: '/journal/', freq: 'hourly', priority: '0.8', lastmod: journal.syncedAt }] : []),
   { url: '/methodology/', freq: 'monthly', priority: '0.7' },
