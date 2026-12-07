@@ -29,7 +29,7 @@ test('masthead has the inline nav and the small-screen menu, both with Setups an
 
 test('the footer still links the secondary pages', () => {
   const html = footer();
-  for (const path of ['/rankings/', '/journal/', '/blog/', '/tools/', '/partners/', '/setups/']) assert.match(html, new RegExp(`href="${path}"`));
+  for (const path of ['/rankings/', '/blog/', '/tools/', '/partners/', '/setups/']) assert.match(html, new RegExp(`href="${path}"`));
 });
 
 test('every RoboForex link builder carries the partner code', () => {

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { journalStats, overnight, journalPage, journalTeaser } from '../../scripts/build-journal.mjs';
 
 const trade = (closeTime, profit, o = {}) => ({
@@ -101,8 +101,10 @@ test('overnight counts trades held through server midnight', () => {
   assert.equal(overnight(t, 0).length, 1); // only the third crosses UTC midnight
 });
 
-test('the live data reconciles: deposits + net profit = reported balance', () => {
-  const j = JSON.parse(readFileSync(new URL('../../data/journal.json', import.meta.url)));
+// The journal page was retired on 7 Dec 2026; this only runs if data/journal.json comes back.
+const LIVE = new URL('../../data/journal.json', import.meta.url);
+test('the live data reconciles: deposits + net profit = reported balance', { skip: !existsSync(LIVE) && 'journal retired' }, () => {
+  const j = JSON.parse(readFileSync(LIVE));
   const s = journalStats(j);
   close(s.balance, j.account.balance, 0.005);
   // costs the terminal does not itemise must stay small, or the trade list is missing something
