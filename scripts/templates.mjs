@@ -89,46 +89,62 @@ export function head({ title, description, canonical, jsonLd = [] }) {
       gtag('config', '${GA_ID}');
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#f7f5f0">
     <link rel="stylesheet" href="/assets/site.css">${ld}
 </head>
 <body>`;
 }
 
 // 7 Dec 2026: the site is about the trade setups now; rankings, journal, learn and partners stay as secondary pages.
+// Light redesign, 7 Dec 2026: phone/tablet get a bottom tab bar (Allan chose it), desktop a top menu.
+const HIRE = 'https://www.allanninal.dev/hire/';
 const NAV = [
   ['/', 'Setups', 'home'],
   ['/setups/', 'Results', 'setups'],
+  // ['/guides/', 'Guides', 'guides'],  // back when the first guides are published
   ['/tools/', 'EAs &amp; Indicators', 'tools'],
-  ['https://www.allanninal.dev/hire/', 'Hire a developer', 'hire'],
+  [HIRE, 'Hire a developer', 'hire'],
   ['/rankings/', 'Copy trading', 'rankings'],
   ['/blog/', 'Learn', 'blog'],
 ];
+const ICON = {
+  home: '<path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/>',
+  setups: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  tools: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/>',
+  guides: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7M8 11h7"/>',
+  hire: '<path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/>',
+  more: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
+};
+const svg = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
 
 export function masthead(active = '') {
-  const links = NAV.map(
-    ([href, label, key]) =>
-      `<a href="${href}"${active === key ? ' aria-current="page" style="color:var(--text)"' : ''}>${label}</a>`
-  ).join('\n      ');
-  // Below 800px the inline nav is hidden and the same links open from a
-  // <details> menu: works without JavaScript, which the CSP keeps minimal.
+  const cur = (key) => (active === key ? ' aria-current="page"' : '');
+  const top = NAV.map(([href, label, key]) => `<a href="${href}"${cur(key)}>${label}</a>`).join('\n      ');
+  const tab = (href, label, key) => `<a href="${href}"${cur(key)}>${svg(key)}<span>${label}</span></a>`;
+  const more = NAV.filter(([, , k]) => !['home', 'setups', 'tools', 'hire'].includes(k))
+    .map(([href, label, key]) => `<a href="${href}"${cur(key)}>${label}</a>`).join('\n        ');
   return `
 <header class="masthead">
   <div class="wrap masthead__inner">
     <a class="wordmark" href="/">Daily<span>Scalper</span></a>
-    <nav aria-label="Main">
-      ${links}
+    <nav class="masthead__nav" aria-label="Main">
+      ${top}
     </nav>
-    <details class="menu">
-      <summary aria-label="Open menu">Menu</summary>
-      <nav class="menu__panel" aria-label="Main">
-      ${links}
-      </nav>
-    </details>
   </div>
-</header>`;
+</header>
+<nav class="tabbar" aria-label="Main">
+  ${tab('/', 'Setups', 'home')}
+  ${tab('/setups/', 'Results', 'setups')}
+  ${tab('/tools/', 'EAs', 'tools')}
+  ${tab(HIRE, 'Hire', 'hire')}
+  <details>
+    <summary>${svg('more')}<span>More</span></summary>
+    <div class="sheet">
+        ${more}
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>`;
 }
 
 /**
@@ -240,6 +256,7 @@ export function footer(generatedAt) {
   </div>
 </footer>
 <script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
 <script src="/js/analytics.js" defer></script>
 </body>
 </html>`;

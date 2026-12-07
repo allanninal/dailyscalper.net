@@ -55,7 +55,10 @@ function status(s, short = false) {
   }[s.state] ?? `<span class="dim">${esc(s.state)}</span>`;
 }
 
-const sideTag = (s) => `<span class="side side--${s.side}">${s.side === 'buy' ? 'BUY' : 'SELL'}</span>`;
+// Shape + word, never colour alone (colour-blind safe): solid ▲ BUY, outlined ▼ SELL.
+// Session folder codes to words: tokyo/london/ny/crypto by name, the numbered extra slots (s2…, x2…) are daily setups.
+const sessionName = (c) => ({ tokyo: 'Tokyo', london: 'London', ny: 'New York', crypto: 'crypto' })[c] ?? 'daily';
+const sideTag = (s) => `<span class="side side--${s.side}">${s.side === 'buy' ? '▲ BUY' : '▼ SELL'}</span>`;
 const label = (s) => `${marketName(s.sym)} ${s.kind === 'weekly' ? 'weekly' : 'daily'} ${s.side} setup`;
 
 const levels = (s) => `
@@ -66,16 +69,17 @@ const levels = (s) => `
         <div><dt>TP2</dt><dd class="num pos">${price(s, s.tp2)}</dd></div>
       </dl>`;
 
-// A Short is 9:16. youtube-nocookie keeps the embed from setting cookies until the visitor presses play.
+// A Short is 9:16. Click-to-play (7 Dec 2026 redesign): a poster button until tapped, then js/shorts.js swaps in the
+// youtube-nocookie player, so no YouTube code loads with the page (phones on mobile data). The poster is YouTube's
+// hqdefault frame, cropped to 9:16 by CSS. Without JavaScript the button is a plain link to the Short.
 const player = (s, eager = false) =>
   s.video
-    ? `<div class="short"><iframe src="https://www.youtube-nocookie.com/embed/${esc(s.video.id)}?rel=0&amp;modestbranding=1" title="${esc(s.video.title || label(s))}" ${eager ? '' : 'loading="lazy" '}allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`
+    ? `<div class="short"><a class="short__btn" href="https://www.youtube.com/shorts/${esc(s.video.id)}" data-yt="${esc(s.video.id)}" aria-label="Play video: ${esc(s.video.title || label(s))}"><img src="https://i.ytimg.com/vi/${esc(s.video.id)}/hqdefault.jpg" alt="" width="480" height="360" ${eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}><span class="short__play"></span><span class="short__label">▶ Step by step, ${esc(marketName(s.sym))}</span></a></div>`
     : '';
 
 function card(s) {
   return `
     <article class="setup-card${s.video ? '' : ' setup-card--plain'}">
-      ${player(s)}
       <div class="setup-card__body">
         <p class="eyebrow">${sideTag(s)} ${s.kind === 'weekly' ? 'Weekly' : 'Daily'} · ${esc(s.tf ?? '')} · ${esc(day(s.posted_utc))}</p>
         <h3><a href="${url(s)}">${esc(marketName(s.sym))} <span class="dim">${esc(s.sym)}</span></a></h3>
@@ -83,26 +87,27 @@ function card(s) {
         <p class="setup-card__status">${status(s)}</p>
         <p><a href="${url(s)}">${s.video ? 'Why this setup, step by step →' : 'Setup details →'}</a></p>
       </div>
+      ${player(s)}
     </article>`;
 }
 
 function table(list) {
   return `
     <div class="table-scroll setups-table">
-    <table class="ledger">
+    <table class="ledger ledger--setups">
       <thead><tr><th>Posted</th><th>Market</th><th>Zone</th><th>Stop</th><th>TP1</th><th>TP2</th><th>Status</th><th>Demo result</th></tr></thead>
       <tbody>
 ${list
   .map(
     (s) => `        <tr>
-          <td class="num">${esc(day(s.posted_utc))}</td>
-          <td>${sideTag(s)}<a href="${url(s)}">${esc(marketName(s.sym))}</a> <span class="dim">${s.kind === 'weekly' ? 'weekly' : esc(s.session)}</span>${s.video ? ' <span class="dim" title="Step-by-step video">▶</span>' : ''}</td>
-          <td class="num">${price(s, s.entry[0])} – ${price(s, s.entry[1])}</td>
-          <td class="num">${price(s, s.sl)}</td>
-          <td class="num">${price(s, s.tp1)}</td>
-          <td class="num">${price(s, s.tp2)}</td>
-          <td>${status(s, true)}</td>
-          <td class="num ${s.usd > 0 ? 'pos' : s.usd < 0 ? 'neg' : ''}">${isClosed(s) ? usd(s.usd) : '—'}</td>
+          <td class="num" data-col="posted">${esc(day(s.posted_utc))}</td>
+          <td data-col="market">${sideTag(s)} <a href="${url(s)}">${esc(marketName(s.sym))}</a> <span class="dim">${s.kind === 'weekly' ? 'weekly' : esc(sessionName(s.session))}</span>${s.video ? ' <span class="dim" title="Step-by-step video">▶</span>' : ''}</td>
+          <td class="num" data-col="lvl">${price(s, s.entry[0])} – ${price(s, s.entry[1])}</td>
+          <td class="num" data-col="lvl">${price(s, s.sl)}</td>
+          <td class="num" data-col="lvl">${price(s, s.tp1)}</td>
+          <td class="num" data-col="lvl">${price(s, s.tp2)}</td>
+          <td data-col="status">${status(s, true)}</td>
+          <td data-col="result" class="num ${s.usd > 0 ? 'pos' : s.usd < 0 ? 'neg' : ''}">${isClosed(s) ? usd(s.usd) : '—'}</td>
         </tr>`
   )
   .join('\n')}
@@ -315,7 +320,7 @@ ${masthead('setups')}
   <div class="wrap setup-page">
     ${player(s, true)}
     <div>
-      <p class="eyebrow">${sideTag(s)} ${s.kind === 'weekly' ? 'Weekly idea' : `Daily setup · ${esc(s.session)} session`} · ${esc(s.tf ?? '')}</p>
+      <p class="eyebrow">${sideTag(s)} ${s.kind === 'weekly' ? 'Weekly idea' : (sessionName(s.session) === 'daily' ? 'Daily setup' : `Daily setup · ${esc(sessionName(s.session))} session`)} · ${esc(s.tf ?? '')}</p>
       <h1>${esc(name)} <span class="dim">${esc(s.sym)}</span></h1>
       <p class="lede">${s.side === 'buy' ? 'Buy' : 'Sell'} setup posted ${esc(when(s.posted_utc))}${s.to_utc ? `, valid until ${esc(when(s.to_utc))}` : ''}.</p>
       ${levels(s)}

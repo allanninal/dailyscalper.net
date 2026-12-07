@@ -47,9 +47,7 @@
       gtag('config', 'G-M52H10GCH6');
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#f7f5f0">
     <link rel="stylesheet" href="/assets/site.css">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://www.dailyscalper.net/blog/day-029-demo-vs-live/#post","headline":"Why demo trading can't teach you to trade","description":"Demo accounts are for learning buttons and order types. They are not for learning trading. When it's fake money, fear disappears — and fear is half the job. Your first live trade, even ₱100, will teac","image":"https://www.dailyscalper.net/blog/images/day-029.png","datePublished":"2026-06-04","dateModified":"2026-06-04","author":{"@type":"Organization","name":"DailyScalper"},"publisher":{"@type":"Organization","name":"DailyScalper","logo":{"@type":"ImageObject","url":"https://www.dailyscalper.net/og-image.png"}},"mainEntityOfPage":"https://www.dailyscalper.net/blog/day-029-demo-vs-live/","articleSection":"Forex Foundations","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Learn","item":"https://www.dailyscalper.net/blog/"},{"@type":"ListItem","position":3,"name":"Why demo trading can't teach you to trade","item":"https://www.dailyscalper.net/blog/day-029-demo-vs-live/"}]}]}</script>
 </head>
@@ -58,27 +56,30 @@
 <header class="masthead">
   <div class="wrap masthead__inner">
     <a class="wordmark" href="/">Daily<span>Scalper</span></a>
-    <nav aria-label="Main">
+    <nav class="masthead__nav" aria-label="Main">
       <a href="/">Setups</a>
       <a href="/setups/">Results</a>
       <a href="/tools/">EAs &amp; Indicators</a>
       <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
       <a href="/rankings/">Copy trading</a>
-      <a href="/blog/" aria-current="page" style="color:var(--text)">Learn</a>
+      <a href="/blog/" aria-current="page">Learn</a>
     </nav>
-    <details class="menu">
-      <summary aria-label="Open menu">Menu</summary>
-      <nav class="menu__panel" aria-label="Main">
-      <a href="/">Setups</a>
-      <a href="/setups/">Results</a>
-      <a href="/tools/">EAs &amp; Indicators</a>
-      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
-      <a href="/rankings/">Copy trading</a>
-      <a href="/blog/" aria-current="page" style="color:var(--text)">Learn</a>
-      </nav>
-    </details>
   </div>
 </header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/blog/" aria-current="page">Learn</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
 
 <article class="post">
   <header class="post__head">
@@ -285,6 +286,7 @@
   </div>
 </footer>
 <script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
 <script src="/js/analytics.js" defer></script>
 </body>
 </html>

@@ -19,12 +19,14 @@ test('stackTables leaves header-less and journal tables alone', () => {
 });
 
 // 7 Dec 2026: the setups lead the nav; Journal moved to the footer with the other secondary pages.
-test('masthead has the inline nav and the small-screen menu, both with Setups and Results', () => {
+test('masthead has the desktop nav and the phone tab bar, both with Setups and Results', () => {
   const html = masthead('setups');
-  assert.equal((html.match(/href="\/"/g) ?? []).length, 3); // wordmark + both navs
+  assert.equal((html.match(/href="\/"/g) ?? []).length, 3); // wordmark + top nav + tab bar
   assert.equal((html.match(/href="\/setups\/"/g) ?? []).length, 2);
-  assert.match(html, /<details class="menu">/);
-  assert.match(html, /aria-current="page"/);
+  assert.doesNotMatch(html, /href="\/guides\/"/); // no Guides link until the guides exist
+  assert.match(html, /<nav class="tabbar"/);
+  assert.match(html, /<details>\s*<summary>/); // More sheet works without JavaScript
+  assert.equal((html.match(/aria-current="page"/g) ?? []).length, 2);
 });
 
 test('the footer still links the secondary pages', () => {
