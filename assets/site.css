@@ -794,3 +794,14 @@ p { margin: 0 0 1rem; }
 .follow a:hover { border-color: var(--gold); }
 .follow .num { font-size: 0.85rem; color: var(--gold); }
 .follow .dim { font-size: 0.85rem; }
+/* cookie banner (js/consent.js) */
+#cookie-banner {
+  position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 50; max-width: 560px; margin: 0 auto;
+  background: var(--panel-2); border: 1px solid var(--rule); border-radius: 10px; padding: 1rem 1.1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); font-size: 0.92rem;
+}
+#cookie-banner p { margin: 0 0 0.75rem; }
+.cookie-banner__btns { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.cookie-banner__btns .btn { padding: 0.55rem 1rem; }
+.linkish { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+#cookie-banner .btn--ghost { background: transparent; color: var(--text); border: 1px solid var(--text-dim); }

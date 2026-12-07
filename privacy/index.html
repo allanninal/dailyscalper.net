@@ -4,25 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Google Consent Mode v2 - defaults before gtag loads -->
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('consent', 'default', {
-        'ad_storage': 'denied',
-        'ad_user_data': 'denied',
-        'ad_personalization': 'denied',
-        'analytics_storage': 'denied',
-        'wait_for_update': 500
-      });
-      if (localStorage.getItem('cookie_consent') === 'granted') {
-        gtag('consent', 'update', {
-          'ad_storage': 'granted',
-          'ad_user_data': 'granted',
-          'ad_personalization': 'granted',
-          'analytics_storage': 'granted'
-        });
-      }
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
     </script>
 
     <meta http-equiv="Content-Security-Policy" content="
@@ -98,7 +92,8 @@
   <div class="wrap" style="max-width:46rem">
     <h3>This website</h3>
     <p style="margin-top:.9rem">The site has no accounts, no sign-up forms and no comments. It stores your cookie choice in your browser (localStorage).</p>
-    <p style="margin-top:.9rem">If you accept cookies, Google Analytics measures visits and Google AdSense may show ads. Until you accept, Google Consent Mode keeps both in the denied state. Google's own policy applies to that data: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+    <p style="margin-top:.9rem">Google Analytics measures visits and Google AdSense may show ads. If you visit from the European Economic Area, the United Kingdom or Switzerland, Google Consent Mode keeps both in the denied state until you press Accept on the cookie banner. Everywhere else they are on by default, and you can press Decline on the banner to switch them off. You can change your choice at any time with "Cookie choices" at the bottom of every page. Google's own policy applies to that data: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+    <p style="margin-top:.9rem">Setup pages embed the step-by-step videos from YouTube through youtube-nocookie.com, which does not set cookies until you press play.</p>
     <p style="margin-top:.9rem">Links to brokers and other services are affiliate links. When you follow one, that company's privacy policy applies to anything you give it.</p>
   </div>
 </section>
