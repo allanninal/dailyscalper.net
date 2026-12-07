@@ -69,6 +69,7 @@ a { color: var(--link); text-underline-offset: 0.18em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 4px; }
 img { max-width: 100%; height: auto; }
+a:has(> img:only-child) { display: block; }  /* image links are tappable blocks, not 20px inline boxes */
 
 /* ------------------------------------------------------------------ layout */
 .wrap { max-width: var(--maxw); margin-inline: auto; padding-inline: var(--gutter); }
@@ -83,6 +84,7 @@ h2 { font-size: clamp(1.5rem, 4.5vw, 2rem); font-weight: 700; }
 h3 { font-size: 1.25rem; font-weight: 650; }
 p { margin: 0 0 1rem; }
 .lede { font-size: 1.0625rem; color: var(--text-dim); max-width: 62ch; }
+h1 + p, h2 + p, h2 + .lede, h3 + p { margin-top: 0.6rem; }
 
 .eyebrow {
   font-size: 0.8125rem; font-weight: 650; letter-spacing: 0.06em; text-transform: uppercase;
@@ -116,7 +118,7 @@ p { margin: 0 0 1rem; }
 }
 .tabbar > a, .tabbar summary {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  min-height: 48px; font-size: 0.72rem; font-weight: 600; color: var(--text-dim); text-decoration: none;
+  min-height: 48px; font-size: 0.75rem; font-weight: 600; color: var(--text-dim); text-decoration: none;
   list-style: none; cursor: pointer;
 }
 .tabbar summary::-webkit-details-marker { display: none; }

@@ -66,4 +66,3 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 - [Tools](https://www.dailyscalper.net/tools/): the author's own MetaTrader Expert Advisors and indicators on the MQL5 Market
   (111, 57 free; details at https://www.allanninal.dev/mql5/) and forex VPS options.
   The page also shows the author's own RoboForex strategy, screened with the same gates; it is never ranked by hand.
-- [Blog](https://www.dailyscalper.net/blog/): 30 explainers on forex and copy-trading fundamentals.

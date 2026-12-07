@@ -90,6 +90,9 @@ export function head({ title, description, canonical, jsonLd = [] }) {
     </script>
 
     <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="stylesheet" href="/assets/site.css">${ld}
 </head>
 <body>`;
@@ -105,7 +108,6 @@ const NAV = [
   ['/tools/', 'EAs &amp; Indicators', 'tools'],
   [HIRE, 'Hire a developer', 'hire'],
   ['/rankings/', 'Copy trading', 'rankings'],
-  ['/blog/', 'Learn', 'blog'],
 ];
 const ICON = {
   home: '<path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/>',
@@ -197,15 +199,6 @@ export function footer(generatedAt) {
         <ul>
           <li><a href="${LINKS.roboforexSignup()}" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
           <li><a href="${LINKS.litefinanceSignup()}" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Learn</h4>
-        <ul>
-          <li><a href="/blog/">Forex &amp; copy trading basics</a></li>
-          <li><a href="/blog/day-001-what-is-forex/">What is forex?</a></li>
-          <li><a href="/blog/day-022-leverage-explained/">Leverage explained</a></li>
-          <li><a href="/blog/day-026-drawdown/">Understanding drawdown</a></li>
         </ul>
       </div>
       <div>

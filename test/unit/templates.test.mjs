@@ -31,7 +31,7 @@ test('masthead has the desktop nav and the phone tab bar, both with Setups and R
 
 test('the footer still links the secondary pages', () => {
   const html = footer();
-  for (const path of ['/rankings/', '/blog/', '/tools/', '/partners/', '/setups/']) assert.match(html, new RegExp(`href="${path}"`));
+  for (const path of ['/rankings/', '/tools/', '/partners/', '/setups/']) assert.match(html, new RegExp(`href="${path}"`));
 });
 
 test('every RoboForex link builder carries the partner code', () => {

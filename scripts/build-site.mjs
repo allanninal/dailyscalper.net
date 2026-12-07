@@ -1204,21 +1204,7 @@ for (const board of BOARDS) {
 
 /* --------------------------------------------------- sitemap + llms.txt */
 
-// The blog is static HTML that predates this build script, so it is discovered
-// from disk rather than generated. Absent from the sitemap it is simply lost:
-// the posts are already public and already carry correct canonicals.
-const blogPosts = (await readdir('blog', { withFileTypes: true }))
-  .filter((d) => d.isDirectory() && d.name.startsWith('day-'))
-  .map((d) => d.name)
-  .sort();
-
-const blogMeta = await Promise.all(
-  blogPosts.map(async (slug) => {
-    const html = await readFile(`blog/${slug}/index.html`, 'utf8');
-    const title = (html.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? slug;
-    return { slug, url: `/blog/${slug}/`, title: title.split('|')[0].trim() };
-  })
-);
+// The blog was removed on 7 Dec 2026 (Allan: "let us remove the /blog"); blog/ holds redirect stubs only.
 
 const generated = [
   ...setups.sitemap,
@@ -1228,8 +1214,6 @@ const generated = [
   { url: '/partners/', freq: 'monthly', priority: '0.6' },
   { url: '/tools/', freq: 'monthly', priority: '0.6' },
   ...BOARDS.map((b) => ({ url: b.slug, freq: b.key === 'daily' ? 'daily' : 'weekly', priority: '0.8' })),
-  { url: '/blog/', freq: 'monthly', priority: '0.6' },
-  ...blogMeta.map((b) => ({ url: b.url, freq: 'yearly', priority: '0.4' })),
 ];
 
 await emit(
@@ -1323,12 +1307,8 @@ ${lf.ranked
   The page also shows the author's own RoboForex strategy, screened with the same gates; it is never ranked by hand${
     data.author ? (data.author.eligible ? ' (it currently passes every gate)' : ` and currently fails: ${data.author.rejections.join(', ')}`) : ''
   }.
-- [Blog](${SITE}/blog/): ${blogMeta.length} explainers on forex and copy-trading fundamentals.
 `;
 await emit('llms.txt', llms);
 
-// The blog renders from data/blog.json through the same partials as everything
-// else; keep it in this build so a template change can never leave it behind.
-await import('./build-blog.mjs');
 
 console.log('Build complete.');
