@@ -50,7 +50,7 @@ log "START $(node --version)"
 
 # Refuse to build on top of unrelated local edits: this script commits whatever
 # it finds in the paths below, and should only ever commit its own output.
-if ! git diff --quiet -- data index.html 404.html rankings methodology partners tools journal blog sitemap.xml llms.txt; then
+if ! git diff --quiet -- data index.html 404.html rankings methodology partners tools journal blog setups sitemap.xml llms.txt ':!data/setups.json' ':!index.html' ':!setups' ':!sitemap.xml'; then
   log "FAIL uncommitted changes in generated paths — resolve by hand first"
   exit 1
 fi
@@ -73,7 +73,7 @@ if ! node --test test/unit/ >/dev/null 2>>"$LOG"; then
   exit 1
 fi
 
-git add data index.html 404.html rankings methodology partners tools journal blog sitemap.xml llms.txt
+git add data index.html 404.html rankings methodology partners tools journal blog setups sitemap.xml llms.txt
 
 if git diff --staged --quiet; then
   log "OK no changes this run"

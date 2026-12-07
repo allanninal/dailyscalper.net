@@ -38,9 +38,15 @@ trap 'rm -f "$LOG_DIR/journal.pid"' EXIT
 export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 
 # Same list as update.sh: build-site.mjs regenerates all of these.
-GENERATED=(data index.html 404.html rankings methodology partners tools journal blog sitemap.xml llms.txt)
+GENERATED=(data index.html 404.html rankings methodology partners tools journal blog setups sitemap.xml llms.txt)
+# The setups autopost (setups-update.sh, 7 Dec 2026) may hold these uncommitted for up to 15 min; they are rebuilt and
+# committed here too, so they must not block this job.
+SETUPS_OUT=(':!data/setups.json' ':!index.html' ':!setups' ':!sitemap.xml')
+# A failed build or test puts the generated files back (7 Dec 2026): one bad sync left journal.json dirty on 25 Nov
+# and every later run refused to start for 12 days.
+restore() { git checkout -- data/journal.json journal 2>/dev/null; git checkout -- "${GENERATED[@]}" "${SETUPS_OUT[@]}" 2>/dev/null; }
 
-if ! git diff --quiet -- "${GENERATED[@]}"; then
+if ! git diff --quiet -- "${GENERATED[@]}" "${SETUPS_OUT[@]}"; then
   log "FAIL uncommitted changes in generated paths — resolve by hand first"
   exit 1
 fi
@@ -62,13 +68,16 @@ if [ "$fetched" -ne 1 ]; then
 fi
 
 if ! node scripts/build-site.mjs >/dev/null 2>>"$LOG"; then
-  log "FAIL build-site"
+  log "FAIL build-site — generated files restored"
+  restore
   exit 1
 fi
 
 # Unit tests check the stats and the generated pages; never publish a build that fails them.
 if ! node --test test/unit/ >/dev/null 2>>"$LOG"; then
-  log "FAIL unit tests — nothing committed (run: npm test)"
+  log "FAIL unit tests — nothing committed, generated files restored; next hour fetches again"
+  node --test test/unit/ 2>&1 | grep -m3 -A1 "^✖\|AssertionError" >>"$LOG" || true
+  restore
   exit 1
 fi
 
