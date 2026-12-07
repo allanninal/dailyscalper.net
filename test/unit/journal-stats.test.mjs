@@ -105,6 +105,8 @@ test('the live data reconciles: deposits + net profit = reported balance', () =>
   const j = JSON.parse(readFileSync(new URL('../../data/journal.json', import.meta.url)));
   const s = journalStats(j);
   close(s.balance, j.account.balance, 0.005);
+  // costs the terminal does not itemise must stay small, or the trade list is missing something
+  assert.ok(Math.abs(j.account.unitemisedCosts ?? 0) <= Math.abs(j.account.balance) * 0.005, `unitemised ${j.account.unitemisedCosts}`);
 });
 
 test('the page is a pure function of its data', () => {
@@ -112,9 +114,10 @@ test('the page is a pure function of its data', () => {
   assert.equal(journalTeaser(sample), journalTeaser(sample));
 });
 
-test('the page states the $100 rule and names no third-party analytics brand', () => {
+test('the page says demo account, drops the old challenge and names no third-party analytics brand', () => {
   const html = journalPage(sample);
-  assert.match(html, /at least \$100/);
+  assert.match(html, /demo account/);
+  assert.doesNotMatch(html, /\$16 to \$100|copy trading opens|cent account|ProCent/i);
   assert.doesNotMatch(html, /myfxbook/i);
   assert.doesNotMatch(html, /MQL5 Signals|MQL5 would/);
 });
@@ -128,8 +131,8 @@ test('every phone day lists every trade of that day', () => {
   assert.match(html, /Not a screenshot/);
 });
 
-test('challenge progress runs from the first deposit to the goal', () => {
+test('the teaser shows the balance in dollars and no goal', () => {
   const j = journal([trade('2026-11-03T10:00:00Z', 4200)], [{ time: '2026-11-02T00:00:00Z', kind: 'balance', amount: 1600 }]);
-  // (5800 - 1600) / (10000 - 1600) = 50%
-  assert.match(journalTeaser(j), /50\.0% · \$58 now/);
+  assert.match(journalTeaser(j), /\$5,800\.00/);
+  assert.doesNotMatch(journalTeaser(j), /Goal|challenge/i);
 });

@@ -22,8 +22,9 @@ import { homedir } from 'node:os';
 import { reconstruct, serverOffset, iso, round, num } from './journal-data.mjs';
 
 const OUT = 'data/journal.json';
-const MCP_URL = 'http://127.0.0.1:22346/mcp';
-const HEADERS_HELPER = `${homedir()}/.claude/bin/mt5-mcp-headers`;
+// Allan, 7 Dec 2026: the journal shows the DEMO account (68534303, port 22347), never the real one (port 22346).
+const MCP_URL = 'http://127.0.0.1:22347/mcp';
+const HEADERS_HELPER = `${homedir()}/.claude/bin/mt5-mcp-headers-demo`;
 const HISTORY_FROM = '2020-01-01T00:00:00';
 
 /* ------------------------------------------------------------- MCP client */
@@ -86,6 +87,11 @@ try {
   );
   await rpc('notifications/initialized', {});
   account = (await tool('get_trading_account_info')).account;
+  // Never publish the real account (7 Dec 2026: it went public for one hourly run when the main terminal held it).
+  if (account?.type !== 'demo' || String(account?.login) === '52046773') {
+    console.error(`refused: terminal reports a ${account?.type ?? 'unknown'} account, the journal shows the demo only`);
+    process.exit(1);
+  }
   history = await tool('get_trading_history_orders', {
     datetime_from: HISTORY_FROM,
     datetime_to: new Date(Date.now() + 86_400_000).toISOString().slice(0, 19),
@@ -151,11 +157,14 @@ const journal = {
     platform: 'MetaTrader 5',
     type: account.type, // real / demo, as the terminal reports it
     margin: account.margin_mode,
-    // Cent account: the terminal labels the currency USD, but every amount is US cents.
-    unit: 'USC',
+    // The demo account is in US dollars (the old cent account, before 7 Dec 2026, was in US cents).
+    unit: 'USD',
     balance: round(account.balance),
     equity: round(account.equity),
     floating: round(account.profit),
+    // The demo terminal's history has no swap/commission per deal (7 Dec 2026): what the balance holds beyond
+    // deposits + listed trade profits is shown as its own line, never spread over trades.
+    unitemisedCosts: round(account.balance - cashflow.reduce((a, c) => a + c.amount, 0) - trades.reduce((a, t) => a + t.profit, 0)),
     // Broker server clock vs UTC; the daily swap rollover is server midnight.
     serverUtcOffsetMinutes: serverOffset(clock),
   },

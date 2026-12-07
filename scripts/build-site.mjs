@@ -250,7 +250,7 @@ ${masthead('home')}
     <div class="btn-row">
       <a class="btn btn--primary" href="/rankings/">See this week's top 10 →</a>
       <a class="btn btn--ghost" href="/methodology/">How the screening works</a>${
-        journal ? '\n      <a class="btn btn--ghost" href="/journal/">Follow the $16 → $100 challenge</a>' : ''
+        journal ? '\n      <a class="btn btn--ghost" href="/journal/">See the live demo journal</a>' : ''
       }
     </div>
     <dl class="hero__meta">
@@ -1313,9 +1313,8 @@ ${lf.ranked
 - [Methodology](${SITE}/methodology/): every gate, threshold and known limitation.${
   journal
     ? `
-- [Journal](${SITE}/journal/): the author's own real RoboForex MT5 cent account (amounts in US cents),
-  synced hourly from the terminal: daily P&L calendar, performance and risk statistics and every trade.
-  Not yet copyable; the author plans to open it to copy trading when the balance reaches 10,000 cents ($100).`
+- [Journal](${SITE}/journal/): the author's RoboForex MT5 demo account (amounts in US dollars),
+  synced hourly from the terminal: daily P&L calendar, performance and risk statistics and every trade.`
     : ''
 }
 - [Partners](${SITE}/partners/): RoboForex and LiteFinance affiliate programmes compared.

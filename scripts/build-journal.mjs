@@ -24,13 +24,11 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 const dim = '<span class="dim">—</span>';
 const group = (n, dp) =>
   Number(n).toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp });
-/** Cents with sign and the dollar equivalent: "+106.56¢". */
+/** Dollars with sign: "+$106.56". The journal account is a USD demo (7 Dec 2026; it was a cent account before). */
 const cents = (n, { sign = false, dp = 2 } = {}) =>
   n === null || n === undefined || !Number.isFinite(n)
     ? dim
-    : `${sign && n > 0 ? '+' : ''}${n < 0 ? '−' : ''}${group(Math.abs(n), dp)}¢`;
-/** Dollars for a cent amount; whole dollars drop the .00 ($100, not $100.00). */
-const usd = (c) => `$${Number.isInteger(c / 100) ? group(c / 100, 0) : group(c / 100, 2)}`;
+    : `${sign && n > 0 ? '+' : ''}${n < 0 ? '−' : ''}$${group(Math.abs(n), dp)}`;
 const pct = (n, dp = 2, sign = true) =>
   n === null || n === undefined || !Number.isFinite(n)
     ? dim
@@ -140,7 +138,9 @@ export function journalStats(j) {
     trades: enriched,
     curve,
     deposits,
-    balance,
+    // the reported balance also holds swap/commission the terminal does not list per trade
+    unitemised: j.account?.unitemisedCosts ?? 0,
+    balance: balance + (j.account?.unitemisedCosts ?? 0),
     net,
     gainPct: (index - 1) * 100,
     absGainPct: deposits > 0 ? (net / deposits) * 100 : null,
@@ -196,48 +196,6 @@ function bucket(trades, keyOf) {
 
 /* -------------------------------------------------------------- sections */
 
-/**
- * The $16 → $100 challenge: progress is measured from the starting deposit, not
- * from zero, so the bar shows only what trading has added.
- */
-function goalPanel(s, j) {
-  const goal = JOURNAL.goalCents;
-  const start = s.deposits;
-  const progress = Math.min(100, Math.max(0, ((s.balance - start) / (goal - start || 1)) * 100));
-  const reached = s.balance >= goal;
-  return `
-  <div class="panel journal-goal">
-    <div class="journal-goal__head">
-      <div>
-        <p class="eyebrow">The ${usd(start).replace(/\.\d+$/, '')} → ${usd(goal).replace(/\.\d+$/, '')} challenge</p>
-        <h3>${reached ? 'Challenge complete' : `${usd(s.balance)} today · ${usd(goal - s.balance)} to go`}</h3>
-      </div>
-      <p class="num journal-goal__figure">${progress.toFixed(1)}% <span class="dim">of the way</span></p>
-    </div>
-    <div class="journal-goal__bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${progress.toFixed(0)}" aria-label="Progress from the starting deposit to the $100 goal">
-      <span style="width:${progress.toFixed(2)}%"></span>
-    </div>
-    <div class="journal-goal__ends num"><span>Start ${cents(start)} (${usd(start)})</span><span>Goal ${cents(goal, { dp: 0 })} (${usd(goal)})</span></div>
-    <p class="lede" style="margin:1rem 0 0">
-      ${
-        reached
-          ? `The balance has reached ${usd(goal)}. The author is preparing to open this account to copy trading on RoboForex — this page will link to it the day it opens.`
-          : `The author started this account with ${usd(start)} and is trading it to ${usd(goal)} in public. <strong>RoboForex only lets an account be copied once it holds at least ${usd(goal).replace(/\.00$/, "")}</strong>. That is why this is a challenge from ${usd(start).replace(/\.\d+$/, '')} to ${usd(goal).replace(/\.00$/, '')}: the day the balance reaches it, the author opens the account to copy trading for anyone following along. Until then there is nothing to copy — just this page, updated every hour, losses included. It is a <strong>cent account</strong>, so every figure here is in US cents (¢): 100¢ is $1.`
-      }
-    </p>
-    <p class="tag tag--warn" style="margin-top:1.25rem">RoboForex requires at least $${JOURNAL.procent.providerMinUsd} (${cents(JOURNAL.procent.providerMinUsd * 100, { dp: 0 })}) to share a strategy</p>
-    <p class="trader-sub" style="margin-top:.75rem">
-      A strategy account on RoboForex's <a href="${esc(LINKS.roboforexPage(JOURNAL.procent.shareUrl))}" rel="sponsored nofollow" target="_blank">Copy Trading Service</a>
-      (formerly CopyFX) must hold <strong>at least $${JOURNAL.procent.providerMinUsd}</strong> before it can be opened to copiers, and it
-      must be a real MT5 account with hedging. ${
-        j.account.margin === 'hedging'
-          ? `This account already is one, so the $${JOURNAL.procent.providerMinUsd} balance is the only requirement left.`
-          : ''
-      }
-    </p>
-  </div>`;
-}
-
 function headline(s, j) {
   const item = (label, value, cls = '') =>
     `<div><dt>${label}</dt><dd class="${cls}">${value}</dd></div>`;
@@ -291,7 +249,7 @@ function monthCalendar(ym, days, notes, today, maxAbs) {
              <span class="cal__meta num">${b.count} trade${b.count === 1 ? '' : 's'} · ${pct(b.pct, 1)}</span>`
         : '';
       const title = b
-        ? `${key}: ${b.net >= 0 ? '+' : ''}${b.net.toFixed(2)}¢, ${b.count} trades, ${b.won} won${note ? ` — ${note}` : ''}`
+        ? `${key}: ${b.net >= 0 ? '+' : '−'}$${Math.abs(b.net).toFixed(2)}, ${b.count} trades, ${b.won} won${note ? ` — ${note}` : ''}`
         : note
           ? `${key} — ${note}`
           : key;
@@ -380,8 +338,9 @@ function statsTable(s) {
         ${row('Absolute gain', pct(s.absGainPct), 'net profit ÷ net deposits')}
         ${row('Average daily', pct(s.dailyPct, 3))}
         ${row('Average monthly', pct(s.monthlyPct), 'extrapolated from a short record')}
-        ${row('Net profit', `<span class="${tone(s.net)}">${cents(s.net, { sign: true })}</span> <span class="dim">(${usd(s.net)})</span>`)}
+        ${row('Net profit', `<span class="${tone(s.net)}">${cents(s.net, { sign: true })}</span>`)}
         ${row('Deposits', cents(s.deposits))}
+        ${s.unitemised ? row('Swap and commission not listed per trade', `<span class="${tone(s.unitemised)}">${cents(s.unitemised, { sign: true })}</span>`, 'in the balance; the terminal does not split it by trade') : ''}
         ${row('Profit factor', ratio(s.profitFactor), 'gross profit ÷ gross loss')}
         ${row('Recovery factor', ratio(s.recovery), 'net profit ÷ max drawdown')}
         ${row('Sharpe ratio', ratio(s.sharpe), 'average trade return ÷ its standard deviation')}
@@ -392,7 +351,7 @@ function statsTable(s) {
       <h3>Risk</h3>
       <table class="ledger journal-kv"><tbody>
         ${row('Max drawdown', `<span class="neg">${pct(-s.maxDdPct, 2, false)}</span>`, 'closed-trade balance, peak to trough')}
-        ${row('Max drawdown, cents', `<span class="neg">${cents(-s.maxDdAbs)}</span>`)}
+        ${row('Max drawdown, $', `<span class="neg">${cents(-s.maxDdAbs)}</span>`)}
         ${row('Worst trade', `<span class="${tone(s.worst)}">${cents(s.worst, { sign: true })}</span>`)}
         ${row('Best trade', `<span class="${tone(s.best)}">${cents(s.best, { sign: true })}</span>`)}
         ${row('Max consecutive wins', s.count ? `${s.maxWinRun} <span class="dim">(${cents(s.maxWinRunSum, { sign: true })})</span>` : dim)}
@@ -452,8 +411,8 @@ function balanceChart(s) {
   return `
   <figure class="panel journal-chart">
     <div class="journal-chart__plot">
-      <div class="journal-chart__axis num"><span>${group(hi, 0)}¢</span><span>${group((lo + hi) / 2, 0)}¢</span><span>${group(lo, 0)}¢</span></div>
-      <svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="Balance in cents after each closed trade, from ${cents(lo)} to ${cents(hi)}">
+      <div class="journal-chart__axis num"><span>$${group(hi, 0)}</span><span>$${group((lo + hi) / 2, 0)}</span><span>$${group(lo, 0)}</span></div>
+      <svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="Balance in dollars after each closed trade, from ${cents(lo)} to ${cents(hi)}">
         ${[8, h / 2, h - 8].map((gy) => `<line x1="0" x2="${w}" y1="${gy}" y2="${gy}" class="journal-chart__grid"/>`).join('')}
         <path d="${d}" class="journal-chart__line"/>
       </svg>
@@ -472,7 +431,7 @@ function activity(s) {
     const b = byHour.get(hr);
     const hgt = b ? Math.max(4, (Math.abs(b.net) / maxAbs) * 100) : 0;
     return `<div class="hours__col" title="${String(hr).padStart(2, '0')}:00 UTC: ${
-      b ? `${b.count} trades, ${b.net >= 0 ? '+' : ''}${b.net.toFixed(2)}¢` : 'no trades'
+      b ? `${b.count} trades, ${b.net >= 0 ? '+' : '−'}$${Math.abs(b.net).toFixed(2)}` : 'no trades'
     }">
         <span class="hours__bar ${b ? tone(b.net) : ''}" style="height:${hgt.toFixed(0)}%"></span>
         <span class="hours__label">${hr % 3 === 0 ? String(hr).padStart(2, '0') : ''}</span>
@@ -632,7 +591,6 @@ function phoneDays(s, j) {
 }
 
 
-/* ------------------------------------------------------- why ProCent */
 
 /** Trades held through at least one daily rollover (broker server midnight). */
 export function overnight(trades, offsetMin) {
@@ -644,74 +602,21 @@ export function overnight(trades, offsetMin) {
   });
 }
 
-function whyProCent(s, j) {
-  const P = JOURNAL.procent;
-  const held = overnight(s.trades, j.account.serverUtcOffsetMinutes);
-  const swap = s.trades.reduce((a, t) => a + (t.swap ?? 0), 0);
-  const commission = s.trades.reduce((a, t) => a + (t.commission ?? 0), 0);
-  const fact = (title, value, body) => `
-      <div class="panel">
-        <p class="eyebrow">${title}</p>
-        <h3 class="num">${value}</h3>
-        <p style="margin:.75rem 0 0;color:var(--text-dim)">${body}</p>
-      </div>`;
-  return `
-<section class="block rule-top" id="why-procent">
-  <div class="wrap">
-    <p class="eyebrow">Why this account</p>
-    <h2>Why RoboForex ProCent</h2>
-    <p class="lede" style="margin:1rem 0 2rem">
-      A small balance only grows if costs do not eat it. ProCent is RoboForex's cent account: it trades the same
-      gold price in cents, with no commission, and with RoboForex's Swap-Free option it pays no overnight fee
-      either. The two figures below come from this account's own trades, not from the broker's brochure.
-    </p>
-    <div class="grid-3">
-      ${fact('Commission paid', cents(commission), `Across all ${s.count} closed trades. ProCent charges no per-lot commission; the cost of a trade is the spread.`)}
-      ${fact('Swap paid', cents(swap), `Including ${held.length} trade${held.length === 1 ? '' : 's'} held through the daily rollover. On a standard ProCent account gold carries a swap of ${P.goldSwapLong} points long and +${P.goldSwapShort} short; this account was opened with Swap-Free.`)}
-      ${fact('Cent units', '1,600¢ = $16', 'Balances and profits are in US cents, so a $16 account can run proper position sizing: a 0.01 lot gold trade moves about 1¢ per $1 move in gold.')}
-    </div>
-    <p class="lede" style="margin:2rem 0 0">
-      What it still costs: the spread. RoboForex's specifications list an average ProCent gold spread of
-      ${P.goldAvgSpreadPoints} points, paid on every entry, so a scalper has to beat that on each trade. Swap-Free is
-      an option chosen when the account is opened, is subject to RoboForex's terms and may not be offered in every
-      region.
-    </p>
-    <p class="trader-sub" style="margin-top:1rem">
-      Broker terms checked ${esc(P.checked)}:
-      <a href="${esc(LINKS.roboforexPage(P.specsUrl))}" target="_blank" rel="sponsored nofollow">ProCent specifications</a> ·
-      <a href="${esc(LINKS.roboforexPage(P.swapFreeUrl))}" target="_blank" rel="sponsored nofollow">Swap-Free terms</a>.
-      Live figures are this account's own deals, synced hourly.
-    </p>
-    <div class="btn-row">
-      <a class="btn btn--primary" href="${esc(LINKS.roboforexSignup())}" rel="sponsored nofollow" target="_blank">Open a RoboForex ProCent account</a>
-    </div>
-    <p class="risk-note" style="margin-top:1.5rem">Affiliate link: if you open an account through it, the site may earn a commission at no cost to you.</p>
-  </div>
-</section>`;
-}
-
 /* -------------------------------------------------------- homepage card */
 
-/** The challenge in one block, for the homepage. Same figures as /journal/. */
+/** The journal in one block, for pages that link to it. Same figures as /journal/. */
 export function journalTeaser(j) {
   const s = journalStats(j);
-  const goal = JOURNAL.goalCents;
-  const progress = Math.min(100, Math.max(0, ((s.balance - s.deposits) / (goal - s.deposits || 1)) * 100));
   const item = (label, value, cls = '') => `<div><dt>${label}</dt><dd class="${cls}">${value}</dd></div>`;
-  return `<section class="block rule-top" id="challenge">
+  return `<section class="block rule-top" id="journal-teaser">
   <div class="wrap">
-    <p class="eyebrow">Live journal · the author's own account</p>
-    <h2>From $16 to $100, in public</h2>
+    <p class="eyebrow">Live journal · demo account</p>
+    <h2>Every trade, synced every hour</h2>
     <p class="lede" style="margin:1rem 0 1.5rem">
-      The author is trading a real RoboForex MT5 cent account from ${usd(s.deposits).replace(/\.\d+$/, '')} to
-      ${usd(goal).replace(/\.00$/, '')}, the minimum RoboForex requires before an account can be copied. Every trade,
-      winning or losing, is synced from the terminal every hour.
+      A RoboForex MT5 demo account, read straight from the terminal every hour: wins, losses and open trades.
     </p>
-    <div class="journal-goal__bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${progress.toFixed(0)}" aria-label="Progress from the starting deposit to the $100 goal">
-      <span style="width:${progress.toFixed(2)}%"></span>
-    </div>
-    <div class="journal-goal__ends num"><span>Start ${usd(s.deposits)}</span><span>${progress.toFixed(1)}% · ${usd(s.balance)} now</span><span>Goal ${usd(goal)}</span></div>
     <dl class="hero__meta">
+      ${item('Balance', cents(s.balance))}
       ${item('Gain', pct(s.gainPct), tone(s.gainPct))}
       ${item('Max drawdown', pct(-s.maxDdPct, 2, false), 'neg')}
       ${item('Trades', String(s.count))}
@@ -731,8 +636,8 @@ export function journalPage(j, notes = {}) {
   const synced = j.syncedAt.slice(0, 16).replace('T', ' ');
 
   return `${head({
-    title: '$16 to $100 challenge: live MT5 trading journal | DailyScalper',
-    description: `The author's real RoboForex MT5 cent account, synced hourly: ${s.count} trades, ${pct(s.gainPct).replace(/<[^>]+>/g, '')} gain, ${s.maxDdPct.toFixed(2)}% max drawdown. Daily P&L calendar, full statistics and every trade. RoboForex requires at least $100 to share a strategy; copy trading opens when it gets there.`,
+    title: 'Live MT5 demo trading journal | DailyScalper',
+    description: `The author's RoboForex MT5 demo account, synced hourly: ${s.count} trades, ${pct(s.gainPct).replace(/<[^>]+>/g, '')} gain, ${s.maxDdPct.toFixed(2)}% max drawdown. Daily P&L calendar, full statistics and every trade.`,
     canonical: `${SITE}/journal/`,
     jsonLd: [
       {
@@ -749,7 +654,7 @@ export function journalPage(j, notes = {}) {
             '@type': 'Dataset',
             '@id': `${SITE}/journal/#dataset`,
             name: 'DailyScalper live MT5 trading journal',
-            description: 'Closed trades and daily results of the author’s real RoboForex MetaTrader 5 cent account, in US cents.',
+            description: 'Closed trades and daily results of the author’s RoboForex MetaTrader 5 demo account, in US dollars.',
             dateModified: j.syncedAt,
             temporalCoverage: `${s.firstTime.slice(0, 10)}/${j.syncedAt.slice(0, 10)}`,
             creator: { '@id': `${SITE}/#org` },
@@ -762,20 +667,14 @@ ${masthead('journal')}
 
 <section class="hero" style="padding-block:clamp(3rem,7vw,5rem) 2rem">
   <div class="wrap hero__inner">
-    <p class="eyebrow">Live journal · ${esc(j.account.broker)} ${esc(j.account.platform)} · ${esc(j.account.type)} cent account</p>
-    <h1>From $16 to $100, <em>in public</em></h1>
+    <p class="eyebrow">Live journal · ${esc(j.account.broker)} ${esc(j.account.platform)} · demo account</p>
+    <h1>Every trade, <em>in public</em></h1>
     <p class="lede">
-      The author's own real account, read straight from the MetaTrader 5 terminal every hour. Nothing is typed in by hand and
+      The author's demo account, read straight from the MetaTrader 5 terminal every hour. Nothing is typed in by hand and
       nothing is left out: winning days, losing days and manual trades all count. Synced
       <span class="num">${esc(synced)} UTC</span>.
     </p>
     ${headline(s, j)}
-  </div>
-</section>
-
-<section class="block rule-top" style="padding-top:2.5rem">
-  <div class="wrap">
-    ${goalPanel(s, j)}
   </div>
 </section>
 
@@ -784,7 +683,7 @@ ${masthead('journal')}
     <p class="eyebrow">Daily results</p>
     <h2>Calendar</h2>
     <p class="lede" style="margin:1rem 0 2rem">
-      Each day shows net profit in cents, the number of trades closed and that day's gain. Days run midnight to
+      Each day shows net profit in dollars, the number of trades closed and that day's gain. Days run midnight to
       midnight UTC and a trade counts on the day it closed. Darker shading means a bigger day.
     </p>
     ${calendars(s, j, notes)}
@@ -797,7 +696,7 @@ ${masthead('journal')}
     <h2>Each day, as the phone shows it</h2>
     <p class="lede" style="margin:1rem 0 2rem">
       Every trade of the day, profits and losses alike, in the layout of the MetaTrader 5 History screen on an
-      iPhone. Times are UTC; amounts are cents, as the terminal reports them. Newest day first.
+      iPhone. Times are UTC; amounts are US dollars, as the terminal reports them. Newest day first.
     </p>
     <div class="phones">${phoneDays(s, j)}</div>
   </div>
@@ -847,19 +746,16 @@ ${masthead('journal')}
   </div>
 </section>
 
-${whyProCent(s, j)}
-
 ${notesList(notes)}
 
 <section class="block rule-top">
   <div class="wrap">
     <p class="risk-note">
-      <strong>About these figures.</strong> This is a RoboForex <strong>cent account</strong>: amounts are US cents and
-      lot sizes are cent lots, so the money at risk is a hundredth of what the same numbers would mean on a standard
-      account. Data is read from the author's MetaTrader 5 terminal through a read-only connection and published as
+      <strong>About these figures.</strong> This is a RoboForex <strong>demo account</strong>: no real money is at
+      risk, and demo fills can differ from a live account's. Data is read from the author's MetaTrader 5 terminal through a read-only connection and published as
       reported; it has not been audited. Past results do not predict future ones, and a few weeks of trades are far
-      too few to judge a strategy. This page is a journal, not an offer: nothing here can be copied until the
-      account reaches its goal, and copying it then could still lose the whole amount.
+      too few to judge a strategy. This page is a journal, not an offer or advice, and nothing here can be
+      copied.
     </p>
     <div class="btn-row">
       <a class="btn btn--primary" href="/rankings/">See screened strategies you can copy today</a>
