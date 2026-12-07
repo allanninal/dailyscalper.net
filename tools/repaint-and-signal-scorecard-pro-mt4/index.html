@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Repaint and Signal Scorecard Pro MT4: MT4 indicator for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Repaint and Signal Scorecard Pro MT4 is an indicator for MetaTrader 4 that checks another indicator's buy and sell signals. You name the indicator and the buf">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/repaint-and-signal-scorecard-pro-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Repaint and Signal Scorecard Pro MT4: MT4 indicator for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Repaint and Signal Scorecard Pro MT4 is an indicator for MetaTrader 4 that checks another indicator's buy and sell signals. You name the indicator and the buf">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/repaint-and-signal-scorecard-pro-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Repaint and Signal Scorecard Pro MT4","item":"https://www.dailyscalper.net/tools/repaint-and-signal-scorecard-pro-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/repaint-and-signal-scorecard-pro-mt4/#app","name":"Repaint and Signal Scorecard Pro MT4","description":"Repaint and Signal Scorecard Pro MT4 is an indicator for MetaTrader 4 that checks another indicator's buy and sell signals. You name the indicator and the buffers that hold its signals. It tells you…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/repaint-and-signal-scorecard-pro.png","url":"https://www.dailyscalper.net/tools/repaint-and-signal-scorecard-pro-mt4/","sameAs":"https://www.mql5.com/en/market/product/212317"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/repaint-and-signal-scorecard-pro.png" alt="Repaint and Signal Scorecard Pro MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Repaint and Signal Scorecard Pro MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">Checks another indicator's signals on MetaTrader 4 for repainting and scores them on history in ATR units, plus your own spread and commission off every result, a first-half versus second-half comparison, other symbols and timeframes in one table, and CSV export. Places no trades; history is not a forecast.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212317" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/repaint-and-signal-scorecard-pro/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Repaint and Signal Scorecard Pro MT4</b> is an indicator for MetaTrader 4 that checks another indicator's buy and sell signals. You name the indicator and the buffers that hold its signals. It tells you whether they repaint and how they did on the chart's history, after your own costs.</p>
+
+<p>It places no trades. It only reads the other indicator. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It places no trades and promises nothing.</b> It measures an indicator. A good score on history is not a forecast.</p></div>
+
+<p><b>MetaTrader 4 edition:</b> the same checks, panel and inputs as the MetaTrader 5 version. MetaTrader 4 passes an indicator's inputs as numbers and true/false only, so text inputs of the checked indicator keep their own defaults.</p>
+
+<h2>In plain words</h2>
+<p>Some indicators draw a buy arrow, and later move it or delete it. This is called <b>repainting</b>. On past bars the chart looks perfect, but the arrows you saw live were not those arrows.</p>
+<p>This tool watches another indicator for you. When a bar closes, it writes down the signal as it was at that moment. On later bars it reads the signal again. If it changed, the indicator repainted.</p>
+<p>It also scores the indicator's signals on the chart's history. Each signal is entered at the next bar's open and left after a set time or at a stop or target. Results are in <b>ATR</b> units, the average size of a bar's range, so symbols can be compared.</p>
+<p>The two answers belong together. An indicator that repaints looks better on history than it was live.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>A <b>panel</b> in the top left corner shows the indicator you named and how it is read. Its colours follow a dark or light chart.</li>
+<li>The <b>repaint check</b> fills as new bars close. It lists the bars watched, the signals at close, and how many appeared later, vanished or flipped side.</li>
+<li>A <b>verdict</b> box reads "No repaint seen in N bars" or "Repaints: N changes in M bars". An <b>amber cross</b> marks each bar whose signal changed after it closed.</li>
+<li>The <b>scorecard</b> covers the last 2,000 closed bars: the number of signals, the win rate, the average win and loss, and the expectancy per signal. A green arrow marks each buy signal that was scored, and a red arrow each sell signal.</li>
+<li>With Pro, a table of other symbols, and a row that compares the first half of the signals with the second.</li>
+</ol>
+<p>The arrows show the checked indicator's signals as they are now. If it repaints, its arrows move with it, and the amber cross shows where.</p>
+<h3>Worked example</h3>
+<p>The numbers come from the MetaTrader 4 tester, which runs the same engine in a test Expert Advisor.</p>
+<p>ZigZag on EURUSD H1 was flagged: <b>Repaints: 426 changes in 2,111 bars</b>. 422 signals vanished and 4 appeared later. On XAUUSD H4 it showed 310 changes in 1,537 bars.</p>
+<p>The built-in MACD cross (175 signals) and the MACD indicator as a line cross (156) showed 0 changes.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator for MetaTrader 4. A panel and marks on the price chart of the symbol you attach it to.</td></tr>
+<tr><td><b>Reads</b></td><td>The buffers of one indicator you name, from MQL4\Indicators. It loads its own copy and leaves the one on your chart alone.</td></tr>
+<tr><td><b>Repaint check</b></td><td>On each new bar it records the signal on the bar that just closed, as it was then. It reads the last 300 recorded bars again on each new bar. A change is counted and marked.</td></tr>
+<tr><td><b>Scorecard</b></td><td>The last 2,000 closed bars. Entry at the next bar's open, exit after 10 bars or at an ATR stop or target. Results in ATR units after your costs.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The repaint record lives in memory and starts again from zero, then fills as bars close. The scorecard is calculated again from history, with today's values of the indicator.</td></tr>
+<tr><td><b>Alerts</b></td><td>None.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. With no indicator named, it checks the built-in MACD 12/26/9 as an example.</td></tr>
+<tr><td><b>Tested on</b></td><td>EURUSD, GBPJPY and XAUUSD at H1 and H4 (scorecard); ZigZag and MACD (repaint check).</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Put the indicator you want to check in MQL4\Indicators, and note its file name. A subfolder is written Folder\Name.</li>
+<li>Find its signal buffers: add it to a chart, open the Data Window (Ctrl+D) and move the mouse over a bar with an arrow. The rows that show a value only on signal bars are the signal buffers, numbered from 0.</li>
+<li>Attach this indicator to a chart. Type the file name in the first input, then pick the signal mode and the buffer numbers.</li>
+<li>Read the panel. The repaint verdict fills as new bars close. The scorecard is calculated from the last 2,000 closed bars.</li>
+<li>To watch months of bars in minutes, run it in the Strategy Tester in visual mode. At the end of a test the Journal gets the full count.</li>
+</ol>
+<p>With no file name, it checks the built-in MACD 12/26/9 as an example. The first input to change is the file name.</p>
+
+<h2>Who it is for</h2>
+<p>For traders and developers who use or plan to buy indicators that draw buy and sell arrows. It tells you whether those arrows repaint and how they did on history.</p>
+<p>Not a trading system: it places no trades and gives no signals of its own. Pro adds your own costs, the older half against the newer half, other symbols and a CSV export.</p>
+
+<h2>How it works under the hood</h2>
+<h3>The repaint check</h3>
+<p>On every new bar, it writes down the signal of the bar that just closed (the bar set in "Bar the signal is read on"). On each later bar it reads the last 300 recorded bars again. At the end of a test it reads all of them once more.</p>
+<p>A bar counts as a change in three cases. A signal <b>appeared later</b> (none at the close, one now). A signal <b>vanished</b> (one at the close, none now). A signal <b>flipped</b> side. The panel also shows how many bars after the close the latest change came.</p>
+<p>It watches the bars that close while it runs. The bars before you attached it are not part of the repaint check.</p>
+<h3>The scorecard</h3>
+<ul>
+<li>A signal is scored on its own. Overlapping signals are each counted. There is no position sizing and no compounding.</li>
+<li><b>Entry:</b> the open of the bar after the signal bar.</li>
+<li><b>Exit:</b> after N bars at the close (10 by default). With the ATR rule: at a stop of 1.5 x ATR or a target of 2.0 x ATR, else after N bars. When one bar touches both, the stop counts.</li>
+<li><b>ATR:</b> the simple mean of the true range over 14 bars, on the signal bar.</li>
+<li><b>Result:</b> (price gained or lost - spread and commission) / ATR. A result above zero is a win.</li>
+<li>Spread and commission come from your inputs. With the spread at -1 it takes the current spread of the symbol.</li>
+<li>A signal too new for its exit bar to have closed is not scored.</li>
+</ul>
+<h3>What Pro adds</h3>
+<ul>
+<li><b>Costs:</b> your own spread in points and a commission per lot (round turn), both taken off every result. The free edition uses the current spread only.</li>
+<li><b>First half and second half:</b> the win rate and expectancy of the older half of the signals next to the newer half. A score that only holds in one half is a warning sign.</li>
+<li><b>Other symbols:</b> the same scorecard for a list of symbols and timeframes, in a table on the panel. It works on a live chart, with up to 12 cells, each refreshed on its own new bars.</li>
+<li><b>CSV export:</b> every scored signal (time, side, entry, exit, ATR, exit rule, result) and every changed signal, written to MQL4\Files\SignalScorecard.</li>
+</ul>
+<h3>Signal modes</h3>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Signal mode</th><th>A buy is</th><th>A sell is</th></tr>
+<tr><td>Arrows</td><td>a value in the buy buffer (0 and empty mean none)</td><td>a value in the sell buffer (-1 = no sell buffer)</td></tr>
+<tr><td>Line cross</td><td>buffer A crosses above buffer B</td><td>buffer A crosses below buffer B</td></tr>
+<tr><td>Level cross</td><td>buffer A crosses above the level</td><td>buffer A crosses below the level</td></tr>
+<tr><td>Value</td><td>buffer A turns to the buy value (a colour index)</td><td>buffer A turns to the sell value</td></tr>
+</table></div>
+<p>It reads buffers. Arrows that an indicator draws as chart objects, with no buffer behind them, cannot be read.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Indicator file name</td><td>empty</td><td>The indicator in MQL4\Indicators. Empty = the built-in MACD 12/26/9 cross, an example.</td></tr>
+<tr><td>Its inputs</td><td>empty</td><td>Comma separated, in its own order. Empty = its defaults (numbers and true/false).</td></tr>
+<tr><td>Signal mode</td><td>Arrows</td><td>Arrows, Line cross, Level cross or Value.</td></tr>
+<tr><td>Buy buffer / buffer A</td><td>0</td><td>Where the buy mark, or the first line, is.</td></tr>
+<tr><td>Sell buffer / buffer B</td><td>1</td><td>-1 = no sell buffer (Arrows).</td></tr>
+<tr><td>Level, Buy value, Sell value</td><td>0, 0, 1</td><td>For Level cross and Value.</td></tr>
+<tr><td>Bar the signal is read on</td><td>1</td><td>1 = the last closed bar. Use 2 or 3 for indicators that confirm late.</td></tr>
+<tr><td>Recorded bars re-read</td><td>300</td><td>On every new bar. Older bars keep their verdict.</td></tr>
+<tr><td>Closed bars to score</td><td>2000</td><td>How far back the scorecard looks.</td></tr>
+<tr><td>Exit rule</td><td>after N bars</td><td>Or ATR stop / target (else after N bars).</td></tr>
+<tr><td>Exit after N bars</td><td>10</td><td>Also the longest hold with a stop / target.</td></tr>
+<tr><td>Stop, Target</td><td>1.5, 2.0 x ATR(14)</td><td>Used with the ATR exit rule.</td></tr>
+<tr><td>Spread, points</td><td>-1</td><td>-1 = the current spread.</td></tr>
+<tr><td>Commission per lot</td><td>0</td><td>Round turn, account currency.</td></tr>
+<tr><td>Other symbols, timeframes</td><td>empty, H1,H4</td><td>Comma separated. Empty = off.</td></tr>
+<tr><td>Write CSV files</td><td>off</td><td>MQL4\Files\SignalScorecard.</td></tr>
+<tr><td>Marks on the chart, Panel</td><td>on, on</td><td>Arrows and crosses; the panel.</td></tr>
+<tr><td>Panel theme, colour-blind colours</td><td>auto, off</td><td>Follows a dark or light chart.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Good first indicators to check</h2>
+<p>Two of my free indicators put their signals in buffers and state that they do not repaint, so they make an easy first test. You do not need either of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>File name and settings</th></tr>
+<tr><td><b><i><a href="/tools/ut-bot-signal-alerts-mt4/">UT Bot Signal Alerts MT4</a></i></b></td><td>UTBotAlerts\UTBotAlerts, Arrows, buffers 2 and 3</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/212131" target="_blank" rel="noopener">MACD Multi Timeframe Signal Alerts MT4</a></i></b></td><td>MacdMtf\MacdMtfSignals, Arrows, buffers 7 and 8</td></tr>
+</table></div>
+
+<h2>How it was checked</h2>
+<p><b>Repaint check</b> in the MetaTrader 4 tester (the same engine in a test Expert Advisor):</p>
+<ul>
+<li>ZigZag on EURUSD H1 was flagged with 426 changes in 2,111 bars (422 vanished, 4 appeared later).</li>
+<li>ZigZag on XAUUSD H4 was flagged with 310 changes in 1,537 bars.</li>
+<li>0 changes: the built-in MACD cross (175 signals) and the MACD indicator as a line cross (156).</li>
+</ul>
+
+<p><b>Scorecard maths:</b> an independent Python version rebuilt every signal's outcome from the bars. It covered EURUSD, GBPJPY and XAUUSD at H1 and H4, with both exit rules. All 12 files matched, with 1,398 signals per rule and 0 differences.</p>
+
+<p><b>Validator-style runs</b> of the indicator through iCustom with the default inputs on EURUSD H1, XAUUSD D1, GBPJPY H1 and EURUSD M15: 0 error lines. A missing indicator file gives one message and no values.</p>
+
+<p><b>Not run in the tester:</b> the Pro CSV export and the other-symbols table on MetaTrader 4.</p>
+<p><b>Not measured:</b> the result of any real trade. The scorecard is a measurement of signals with a simple, fixed exit.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>"No repaint seen" shows what happened on the bars it watched. It does not prove the indicator never repaints. One change is enough to show that it does.</li>
+<li>The scorecard uses the indicator's values as they are today. If the indicator repaints, the history looks better than live trading would have been.</li>
+<li>It is a measurement of signals with a simple, fixed exit. It is not a backtest of a strategy.</li>
+<li>It reads buffers only. Arrows drawn as chart objects cannot be read.</li>
+<li>Costs are the spread you set and the commission you enter.</li>
+<li>It sends no alerts.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does "No repaint seen" prove the indicator never repaints?</b> No. It shows what happened on the bars it watched. Watch more bars, on more than one symbol, or run it in the Strategy Tester.</p>
+<p><b>Why does Fractals show as repainting?</b> A fractal needs two more bars to the right, so it appears two bars after its bar closed. That is a late signal. On history it sits on a bar where nobody could see it.</p>
+<p><b>Are the scorecard numbers a backtest of a strategy?</b> No. They are a measurement of signals with a simple, fixed exit. Overlapping signals are each counted.</p>
+<p><b>Does it work in the Strategy Tester?</b> Yes, in visual mode. A file name that cannot be loaded shows a message on the panel.</p>
+<p><b>Can it read an indicator that is on the chart already?</b> It loads its own copy by file name, with the inputs you give it. The copy on the chart is not touched.</p>
+<p><b>Which indicator should I check first?</b> One that keeps its signals in buffers and says it does not repaint. See Good first indicators to check.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/repaint-and-signal-scorecard-pro/">Repaint and Signal Scorecard Pro</a></i></b>.</p>
+
+<h2>Try it first</h2>
+<p>Download the free demo from this page and run it in the Strategy Tester in visual mode on your own symbol. Name an indicator you know and compare the panel with what you see.</p>
+<p>The free <b><i><a href="/tools/repaint-and-signal-scorecard-mt4/">Repaint and Signal Scorecard MT4</a></i></b> gives the same repaint check and signal counts, without the Pro extras. It is a good way to learn the panel first. You do not need it to use Pro.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/indicator-arrow-trader-pro-mt4/">Indicator Arrow Trader Pro MT4</a></i></b></td><td>Put the same indicator and buffers in the EA after you have checked them here.</td><td>The EA trades the buy and sell buffers of an indicator you name, on the closed bar, with a stop loss. Test it on a demo account first.</td></tr>
+<tr><td><b><i><a href="/tools/ut-bot-signal-alerts-mt4/">UT Bot Signal Alerts MT4</a></i></b></td><td>Name its file in the scorecard (UTBotAlerts\UTBotAlerts, Arrows, buffers 2 and 3).</td><td>It keeps its signals in buffers and states that it does not repaint, so it is an easy first check.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Pick a trade you like, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/repaint-and-signal-scorecard-pro/">Repaint and Signal Scorecard Pro</a></i></b>: the same indicator for MetaTrader 5.</li>
+<li><b><i><a href="/tools/repaint-and-signal-scorecard-mt4/">Repaint and Signal Scorecard MT4</a></i></b> (free): the same repaint check and signal counts, without the Pro extras.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab of the Terminal window. Copy the lines that start with "DBG" and paste them in a comment on this page. Add the symbol, the timeframe and the indicator you checked.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>A measurement of past signals does not predict future ones, and trading carries a risk of loss.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Repaint and Signal Scorecard Pro MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212317" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/repaint-and-signal-scorecard-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/repaint-and-signal-scorecard-pro/">Repaint and Signal Scorecard Pro</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Paid MT5 edition of the repaint check and signal scorecard: your own spread and commission off every result, first versus second half, other symbols and timeframes in one table, and CSV export. Places no trades.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/repaint-and-signal-scorecard-pro/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212316" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

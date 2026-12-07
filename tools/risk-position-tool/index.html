@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Risk Position Tool: Utility, free for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Risk Position Tool is a free position size calculator (indicator) for MetaTrader 5. You drag an entry, a stop-loss and a take-profit line on the chart. It sho">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/risk-position-tool/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Risk Position Tool: Utility, free for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Risk Position Tool is a free position size calculator (indicator) for MetaTrader 5. You drag an entry, a stop-loss and a take-profit line on the chart. It sho">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/risk-position-tool/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Risk Position Tool","item":"https://www.dailyscalper.net/tools/risk-position-tool/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/risk-position-tool/#app","name":"Risk Position Tool","description":"Risk Position Tool is a free position size calculator (indicator) for MetaTrader 5. You drag an entry, a stop-loss and a take-profit line on the chart. It shows the lot for your risk, the money at…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","image":"https://www.dailyscalper.net/assets/tools/risk-position-tool.png","url":"https://www.dailyscalper.net/tools/risk-position-tool/","sameAs":"https://www.mql5.com/en/market/product/201865"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Utility</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/risk-position-tool.png" alt="Risk Position Tool logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Risk Position Tool</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag tag--buy">Free</span></div>
+    <p class="lede" style="margin-top:1rem">Drag entry, stop and target lines to get the lot for your risk, reward:risk and margin. Never trades.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201865" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/risk-position-tool-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Risk Position Tool</b> is a free position size calculator (indicator) for MetaTrader 5. You drag an entry, a stop-loss and a take-profit line on the chart. It shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin.</p>
+<p>It only calculates. It never places, changes or closes an order, so it is safe on any account.</p>
+<p>Attach it to a chart, press BUY or SELL, and drag the lines.</p>
+
+<div class="callout"><p><b>It only calculates.</b> It never places, changes or closes an order, so it is safe on any account.</p></div>
+
+<p><b>Standalone:</b> Everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>Before you open a trade, you decide how much money you accept to lose. That is your <b>risk</b>. The lot size must fit that amount and the distance to your stop-loss.</p>
+<p>Working this out by hand is slow and easy to get wrong, because every symbol has its own tick value. The tool does it for you while you move the lines.</p>
+<p>The <b>stop-loss</b> is the price where the trade closes at a loss. The <b>take-profit</b> is the price where it closes at a gain. <b>Reward:risk</b> (R) compares the two distances.</p>
+<p>The tool shows numbers only. It does not tell you where to enter, and it does not trade.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>Press <b>BUY</b> or <b>SELL</b> in the panel. Three lines appear: entry, stop-loss and take-profit. The stop is 1.5 x ATR(14) from the entry and the target is 2 x the stop.</li>
+<li>Drag the stop and target lines to the prices you want. The entry line follows the price until you drag it.</li>
+<li>A box is drawn behind the candles: a loss zone from entry to stop and a profit zone from entry to target. Each line has a tag with its price, money and R.</li>
+<li>The panel shows the lot, the money at the stop and target, the reward:risk ratio, the margin and the commission. <b>CLEAR</b> removes the lines.</li>
+</ol>
+<h3>How the lot is found</h3>
+<p>The tool divides the money you accept to lose by the loss per lot at your stop. It then rounds the lot down to the broker's lot step.</p>
+<p>So the money at the stop is never above your risk. When even the minimum lot would risk more, the panel says so and shows what the minimum lot would risk. It does not round up.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator with a panel and chart lines, for MetaTrader 5. Free.</td></tr>
+<tr><td><b>What it reads</b></td><td>The chart's prices and ATR, the symbol's tick value and lot rules, and your balance, equity and free margin. For commission, your deals on the symbol from the last 90 days.</td></tr>
+<tr><td><b>What it changes</b></td><td>Only chart objects: the three lines, the box, the tags and the panel.</td></tr>
+<tr><td><b>What it never does</b></td><td>It places, modifies or closes no order, and it makes no trading calls.</td></tr>
+<tr><td><b>Signals</b></td><td>None. It gives no buy or sell signals, so there is nothing to repaint.</td></tr>
+<tr><td><b>Alerts</b></td><td>None.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The lines keep their place after a timeframe change. They are removed when you remove the tool or press CLEAR.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Symbols</b></td><td>Forex, gold, indices and crypto, in any account currency. Tested on XAUUSD and EURUSD.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to the chart of the symbol you trade.</li>
+<li>In the inputs, set "Risk measured as" and "Risk per trade". The default is 1.0% of the balance.</li>
+<li>Press BUY or SELL. Drag the stop and target lines to your prices.</li>
+<li>Read the lot in the panel and enter it in your own order window.</li>
+</ol>
+<p>The defaults work without tuning. The first inputs to change are the risk mode and the risk amount.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who open trades by hand. They want the lot for a chosen risk, and the money at the stop and target, before they trade.</p>
+<p>Not for you if you want signals or an order sent for you. It only calculates.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Risk and lot</h3>
+<ul>
+<li><b>Risk:</b> a % of the balance, a % of the equity, or a fixed amount of money.</li>
+<li><b>Prices:</b> the size is calculated on prices rounded to the symbol's tick size.</li>
+<li><b>Loss per lot:</b> from the symbol's tick value and the terminal's profit calculation. It works on forex, gold, indices and crypto in any account currency.</li>
+<li><b>Lot:</b> floor(risk / (loss per lot + commission) / lot step) x lot step.</li>
+<li><b>Spread:</b> needs no extra step. A buy opens at the ask and its stop fills at the bid, so the stop distance already contains it.</li>
+</ul>
+<h3>Commission</h3>
+<p>On accounts that charge commission, it is added to the money at the stop and taken off the money at the target. The lot is sized so the total stays within your risk.</p>
+<p>The figure comes from your own recent deals on the symbol, or you type it in. Or you can ignore it.</p>
+<h3>Stop and target when placed</h3>
+<p>The stop is 1.5 x ATR(14) from the entry. The target is 2 x the stop distance. Both can be changed in the inputs.</p>
+<h3>Margin</h3>
+<p>The panel shows the margin the lot needs and warns when the free margin is short.</p>
+<h3>Colours</h3>
+<p>Colours follow the chart background (dark or light) or are set by hand. A colour-blind friendly option uses blue and orange. Every tag also says SL, TP, BUY or SELL in words.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th></tr>
+<tr><td>Risk measured as</td><td>% of balance - or % of equity, or fixed money</td></tr>
+<tr><td>Risk per trade</td><td>1.0</td></tr>
+<tr><td>Commission (added to the risk)</td><td>from my recent deals on this symbol - or fixed per lot, or ignore</td></tr>
+<tr><td>Commission per lot, open + close (when Fixed)</td><td>0.0</td></tr>
+<tr><td>Stop distance when placed</td><td>1.5 x ATR(14); target - 2 x the stop</td></tr>
+<tr><td>Risk/reward box on the chart</td><td>on</td></tr>
+<tr><td>Colours</td><td>auto, from the chart background (or dark, light)</td></tr>
+<tr><td>Colour-blind friendly (blue/orange)</td><td>off</td></tr>
+<tr><td>Line colours, panel corner, margins, font size</td><td>-</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td></tr>
+</table></div>
+
+<h2>How it was checked</h2>
+<ul>
+<li>Compiled with 0 errors and 0 warnings.</li>
+<li>The tool's sizing code is shared with an Expert Advisor of mine. That code was run in the MetaTrader 5 Strategy Tester through its demo trades (XAUUSD and EURUSD, September 2026). 159 sized trades matched lots = floor(risk / (loss per lot + commission) / lot step) x lot step: 0 wrong. The money at the stop was never above the risk.</li>
+</ul>
+<p><b>Not covered:</b> the indicator on its own was not run as a separate tester test. An account that really charges commission was not available, so automatic commission was only seen returning 0.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>It places no orders and gives no signals. You enter the lot yourself.</li>
+<li>The lot is rounded down to the lot step, so the risk is at or slightly below your amount. Slippage and gaps can make a stop fill further away.</li>
+<li>Commission from "my recent deals" needs deals on that symbol. A new account has none, and the figure stays 0.</li>
+<li>It works on one symbol per chart.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it place trades?</b> No. It never places, changes or closes an order.</p>
+<p><b>Does it repaint?</b> It has no signals. The numbers change only when you move a line, the price moves the entry line, or the account changes.</p>
+<p><b>What happens if I change the timeframe?</b> The lines stay where they were.</p>
+<p><b>Does it work on gold, indices and crypto?</b> Yes, on forex, gold, indices and crypto in any account currency.</p>
+<p><b>Does it count the spread?</b> Yes. The stop distance already contains it, because a buy opens at the ask and its stop fills at the bid.</p>
+<p><b>Does it count commission?</b> Yes, on accounts that charge it. Choose recent deals, a fixed amount per lot, or ignore.</p>
+<p><b>Can I run it on a VPS?</b> It is a chart tool for your own sizing. A VPS gives no benefit.</p>
+
+<h2>Try it first</h2>
+<p>It is free. Attach it to a chart, press BUY or SELL and drag the lines. Compare the lot with your own calculation.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/ut-bot-signal-alerts/">UT Bot Signal Alerts</a></i></b>, <b><i><a href="/tools/supertrend-signal-alerts/">SuperTrend Signal Alerts</a></i></b> or <b><i><a href="/tools/range-filter-signals/">Range Filter Signals</a></i></b></td><td>Put the indicator on the chart for the idea. Drag the entry and stop lines of the tool.</td><td>The indicator shows where. The tool gives the lot for your risk.</td></tr>
+<tr><td><b><i><a href="/tools/prop-rules-monitor/">Prop Rules Monitor</a></i></b></td><td>Attach it to a chart of a prop account.</td><td>It shows your distance to the firm's limits while you size trades.</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/201881" target="_blank" rel="noopener">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>It draws session boxes and previous day and week levels as context. It is not a signal.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b>: the same tool for MetaTrader 4.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want a custom version of this tool, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. This tool calculates a position size; it does not predict the market.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Risk Position Tool</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201865" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/risk-position-tool.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Free position size calculator for MetaTrader 4: drag the entry, stop-loss and take-profit lines to read the lot for your risk, the money at the stop and target, reward:risk and margin. It only calculates and never places an order.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/risk-position-tool-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/211717" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

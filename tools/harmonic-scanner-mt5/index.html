@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Harmonic Scanner MT5: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Harmonic Scanner MT5 is an indicator for MetaTrader 5 that watches many symbols and timeframes at once for eight harmonic patterns. One panel shows where a pa">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/harmonic-scanner-mt5/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Harmonic Scanner MT5: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Harmonic Scanner MT5 is an indicator for MetaTrader 5 that watches many symbols and timeframes at once for eight harmonic patterns. One panel shows where a pa">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/harmonic-scanner-mt5/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Harmonic Scanner MT5","item":"https://www.dailyscalper.net/tools/harmonic-scanner-mt5/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/harmonic-scanner-mt5/#app","name":"Harmonic Scanner MT5","description":"Harmonic Scanner MT5 is an indicator for MetaTrader 5 that watches many symbols and timeframes at once for eight harmonic patterns. One panel shows where a pattern has just reached its reversal zone,…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","image":"https://www.dailyscalper.net/assets/tools/harmonic-scanner-mt5.png","url":"https://www.dailyscalper.net/tools/harmonic-scanner-mt5/","sameAs":"https://www.mql5.com/en/market/product/201814"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/harmonic-scanner-mt5.png" alt="Harmonic Scanner MT5 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Harmonic Scanner MT5</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">Eight harmonic patterns across many symbols and timeframes, with zone alerts and an outcome table.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201814" target="_blank" rel="noopener">Buy on MQL5</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Harmonic Scanner MT5</b> is an indicator for MetaTrader 5 that watches many symbols and timeframes at once for eight harmonic patterns. One panel shows where a pattern has just reached its reversal zone, and where one is forming close to it. Completed patterns come from confirmed swings and closed bars and never change afterwards. Run the free <b><i><a href="/tools/harmonic-signal-alerts/">Harmonic Signal Alerts</a></i></b> in the Strategy Tester first to see the same engine on one chart.</p>
+
+<div class="callout"><p><b>It uses only confirmed swings and closed bars.</b> A completed pattern in a cell never changes afterwards. It scans and alerts; it does not trade.</p></div>
+
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>A <b>harmonic pattern</b> is a chart shape made of five turning points: X, A, B, C and D. The distances between the points follow set Fibonacci ratios, such as 0.618 or 0.786. Traders watch for the shape because price often reaches point D when a leg of the move is stretched.</p>
+<p>Point D is not one price. It is a small band called the <b>potential reversal zone</b>. The indicator marks the first closed bar that reaches this zone.</p>
+<p>To avoid false shapes, the indicator only uses swings that are confirmed. A swing high is a bar higher than the 10 bars before it and not lower than the 5 bars after it. So a pattern appears a few bars after its turning points, never earlier.</p>
+<p>Checking eight patterns on many symbols and timeframes by eye takes hours. The scanner does it in one panel. It tells you where a pattern has just completed, and where one is forming near its zone.</p>
+<p>The pattern is a chart shape, not a prediction. A zone can hold, and price can also run through it.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>A panel lists symbols (Market Watch or your list) in rows and timeframes in columns. The default timeframes are M15, H1, H4 and D1.</li>
+<li>X, A, B and C are confirmed, and price comes within 20% of the XA leg of the zone. The cell shows a <b>forming</b> pattern. The tooltip gives the zone prices. A forming pattern is not complete.</li>
+<li>A closed bar reaches the zone. The cell now shows the <b>completed</b> pattern, its direction and the bars since it completed. Fresh ones (3 bars or less) are highlighted.</li>
+<li>Alerts are sent when a forming pattern comes near its zone and when a pattern reaches it.</li>
+<li>Click a cell to open that symbol and timeframe, with your template if you set one.</li>
+<li>The <b>outcome table</b> counts what price did after each pattern in the loaded bars. It is past behaviour, not a forecast.</li>
+</ol>
+<h3>Worked example</h3>
+<p>This example uses the Gartley ratios in made-up units, to show the arithmetic. It is not a market quote. Take a bullish Gartley with the XA leg of 100 units, going up from X to A.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Step</th><th>Rule</th><th>Value for XA = 100</th></tr>
+<tr><td>Point B</td><td>AB is 0.618 of XA (5% tolerance)</td><td>AB about 61.8 units, so B is 61.8 below A</td></tr>
+<tr><td>Point C</td><td>BC is 0.382 to 0.886 of AB</td><td>BC about 23.6 to 54.7 units</td></tr>
+<tr><td>Point D (key level)</td><td>0.786 of XA, measured back from A</td><td>78.6 below A</td></tr>
+<tr><td>Reversal zone</td><td>D plus and minus 3% of XA</td><td>75.6 to 81.6 below A</td></tr>
+</table></div>
+<p>The pattern completes on the first closed bar after C whose price reaches the near edge of the zone. If a close has already gone beyond the far edge, or price went past C, there is no pattern. A bearish pattern is the mirror image.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator with a panel on the chart, for MetaTrader 5. It reads other symbols and timeframes.</td></tr>
+<tr><td><b>Shows</b></td><td>Completed patterns, forming patterns near their zone, the bars since the last completion, an outcome table and an optional Exhaustion column.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>A completed pattern is final when a closed bar reaches the zone. It is never moved or removed. A forming pattern is not final, and the panel labels it as forming.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>Each cell loads its bars again (2000 by default) and shows "loading" until history arrives. With the same inputs and history, completed patterns come out the same.</td></tr>
+<tr><td><b>Alerts</b></td><td>Near the zone and at the zone, both on. Pop-up and push are on by default; sound and e-mail are off. Alerts of the same second come as one message.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders and does not tell you to buy or sell.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Patterns</b></td><td>ABCD, Gartley, Bat, Alternate Bat, Butterfly, Crab, Deep Crab and Cypher.</td></tr>
+<tr><td><b>Symbols and timeframes tested</b></td><td>EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to any chart. The panel appears in the corner you choose.</li>
+<li>Choose the symbols (Market Watch or your list) and the timeframes. The default is M15,H1,H4,D1.</li>
+<li>Keep "near the zone" at 20% of XA and both alerts on, or change them.</li>
+<li>Click a cell to open that symbol and timeframe. Set the outcome table's stop to the one you would use.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who watch many symbols and timeframes for harmonic patterns and want one panel instead of many charts. It does not trade and does not tell you to buy or sell, and the outcome table is past behaviour, not a forecast.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Swings</h3>
+<p>A swing high at bar p is higher than each of the 10 bars before it. It is also not lower than each of the 5 bars after it. A swing low mirrors it. Both counts are adjustable. A swing is known at p + 5, the confirmation bar.</p>
+<p>The swing list alternates high and low. A swing of the same type as the last one replaces it only when it is more extreme. A swing on the wrong side of the last one is ignored.</p>
+<h3>Ratios</h3>
+<p>The ratios are the commonly published Fibonacci values. B is AB / XA, C is BC / AB, and D is the key level. The tolerance (5%) widens single values and range ends.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Pattern</th><th>B</th><th>C</th><th>D (key level)</th><th>CD / BC</th></tr>
+<tr><td>ABCD</td><td>-</td><td>0.382-0.886</td><td>CD = AB</td><td>-</td></tr>
+<tr><td>Gartley</td><td>0.618</td><td>0.382-0.886</td><td>0.786 XA</td><td>1.13-1.618</td></tr>
+<tr><td>Bat</td><td>0.382-0.50</td><td>0.382-0.886</td><td>0.886 XA</td><td>1.618-2.618</td></tr>
+<tr><td>Alternate Bat</td><td>0.30-0.382</td><td>0.382-0.886</td><td>1.13 XA</td><td>2.0-3.618</td></tr>
+<tr><td>Butterfly</td><td>0.786</td><td>0.382-0.886</td><td>1.27 XA</td><td>1.618-2.618</td></tr>
+<tr><td>Crab</td><td>0.382-0.618</td><td>0.382-0.886</td><td>1.618 XA</td><td>2.24-3.618</td></tr>
+<tr><td>Deep Crab</td><td>0.886</td><td>0.382-0.886</td><td>1.618 XA</td><td>2.0-3.618</td></tr>
+<tr><td>Cypher</td><td>0.382-0.618</td><td>XC 1.272-1.414</td><td>0.786 XC</td><td>-</td></tr>
+</table></div>
+<p>For Cypher, C lies beyond A at 1.272 to 1.414 of XA, and D is at 0.786 of XC.</p>
+<h3>Reversal zone and completion</h3>
+<p>The zone is the key level plus and minus 3% of XA (of AB for ABCD). A candidate lives while its C is the last swing. A bar beyond C ends it.</p>
+<p>The pattern completes on the first closed bar whose price reaches the near edge of the zone. If any close since C is beyond the far edge by then, the pattern is void. The event is placed on that bar and never back-dated.</p>
+<h3>When a signal is final</h3>
+<p>Everything is decided on closed bars. A pattern exists only after its swings are confirmed, so it shows a few bars after the turning points. It is drawn on the bar that completed it and does not move afterwards.</p>
+<h3>Reload, restart and timeframe change</h3>
+<p>After a reload, a restart or a timeframe change, the indicator reads the closed bars again. With the same inputs and history, it finds the same patterns on the same bars. If your broker corrects old bars, patterns on those bars can change.</p>
+<h3>Optional exhaustion marker</h3>
+<p>This is a second, separate signal. It is off by default, so everything above looks exactly as before. An impulse from A to B and a pullback to C project three Fibonacci extension levels from C: 100%, 161.8% and 261.8% of A-B.</p>
+<p>Price touches the 261.8% level. The signal is the first closed bar within 10 bars of the touch that closes beyond the previous 3 bars. After a top it closes below their lowest low. After a bottom it closes above their highest high.</p>
+<p>The panel shows it as an Exhaustion column: TOP or BOT, the timeframe and the closed bars since. The tooltip gives the 261.8% level and the time.</p>
+<div class="callout"><p><b>An analysis marker, not a trading system.</b> I tested the signal as a trade rule on 37 symbols (H1, H4, D1, 2020-2026, judged out of sample from 2023-07). It passed on 0 of 69 tested units. It marks where price stretched and turned. It does not say the turn will pay.</p></div>
+<h3>Outcome table</h3>
+<p>For each pattern, the table counts how often price moved back 38.2% and 61.8% of the A-D leg after the zone. It counts only moves that came before a stop beyond the D level was hit. The stop is 2 zone half-widths by default. It is counted in the bars loaded in every cell.</p>
+<p>A stop and a target on the same bar count as a stop. A wider stop changes the numbers a lot, so set it to the stop you would use. This is past behaviour, shown as it is.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th></tr>
+<tr><td>Symbols</td><td>Market Watch - or your list; broker suffix found automatically</td></tr>
+<tr><td>Timeframes</td><td>M15,H1,H4,D1</td></tr>
+<tr><td>Patterns</td><td>all eight on</td></tr>
+<tr><td>Swing bars left / right</td><td>10 / 5; ratio tolerance 5%; zone 3% of XA</td></tr>
+<tr><td>Near the zone</td><td>within 20% of XA; show forming patterns - on</td></tr>
+<tr><td>Bars each cell loads</td><td>2000; fresh - 3 bars</td></tr>
+<tr><td>Alerts near the zone / at the zone</td><td>on / on</td></tr>
+<tr><td>Outcome table</td><td>on; its stop - 2 zone half-widths</td></tr>
+<tr><td>Panel corners, font size, colours</td><td>-</td></tr>
+<tr><td>Add an Exhaustion column</td><td>off; swing bars 5; alert on a signal - on</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td></tr>
+</table></div>
+
+<h2>Alerts, buffers and clicks</h2>
+<p><b>Alerts.</b> Pop-up, sound, push and e-mail are available. Pop-up and push are on by default. Push needs your MetaQuotes ID in the terminal options. Alerts of the same second come as one message.</p>
+<p><b>Buffers for Expert Advisors.</b> Buffers 0 and 1 give the count of cells with a fresh bullish and a fresh bearish pattern. Buffers 2 and 3 give the same for exhaustion signals (up for a bottom, down for a top).</p>
+<p><b>Click.</b> A click on a cell opens that symbol and timeframe, with your template if you set one.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li>Compiled with 0 errors and 0 warnings.</li>
+<li><b>Same result as an independent calculation:</b> the swing and ratio engine and the panel's loader matched a separate Python calculation. It used 32 test files (EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1, two settings) and 1,063 patterns. There were 0 mismatches on completed patterns, forming patterns, the latest completion and the outcome counters.</li>
+<li><b>Exhaustion column:</b> its engine and loader matched on 24 files, 1,345 signals, with 0 mismatches. Signals computed on data cut at a bar equal the full-data signals up to that bar, with 0 failures.</li>
+<li><b>Outcome table:</b> the numbers change with the stop. With stops of 2, 4, 6 and 10 zone half-widths, the first target came before the stop in 34%, 40%, 45% and 53% of cases. That covered 15 symbol-timeframes and 2,847 patterns. This describes history only. It is not an edge.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts). No profit or accuracy test of the patterns was made. This is a drawing and alert tool, not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>A pattern is a chart shape, not a prediction. Price can run through a zone.</li>
+<li>A pattern appears only after its swings are confirmed, a few bars after the turning points.</li>
+<li>Ratios and tolerances differ between authors. These are the commonly published values.</li>
+<li>It gives no stop loss, target or lot size. The outcome of a pattern depends strongly on the stop.</li>
+<li>Patterns depend on your broker's bars. Another broker's history can give different patterns.</li>
+<li>Forming patterns are not final. Only a completed pattern is final.</li>
+<li>The exhaustion signal marks where price stretched and turned. As a trade rule it passed on 0 of 69 tested units.</li>
+<li>Alerts need the terminal running with the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<p><b>Does it repaint?</b> Completed patterns do not. They are found on closed bars from confirmed swings and never removed. Forming patterns are, by nature, not final, and the panel labels them as forming.</p>
+<p><b>Why does a pattern show a few bars after point C?</b> A swing is confirmed only after the bars on its right have closed.</p>
+<p><b>Does the outcome table mean the patterns work?</b> It shows what happened in your history with one fixed rule. Results differ by symbol, timeframe and period. The past does not predict the future.</p>
+
+<p><b>Which symbols and timeframes?</b> Market Watch or your own list, and any timeframes you list. Checks covered EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1.</p>
+<p><b>Can it trade?</b> No. It places no orders.</p>
+<p><b>Can I run it on a VPS?</b> Yes, like any indicator. It needs a running terminal with the chart open.</p>
+
+<h2>Try it first</h2>
+<p>The free <b><i><a href="/tools/harmonic-signal-alerts/">Harmonic Signal Alerts</a></i></b> uses the same swing and ratio engine for ABCD, Gartley and Bat on one chart. Run it in the Strategy Tester in visual mode to see how patterns look. Run the Market demo of the scanner in the Strategy Tester on your own symbol. History shows when each pattern completed, not what price did next.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Draw the stop you choose with the tool. It gives the lot for your risk.</td><td>The outcome table changes strongly with the stop, so choose it on purpose.</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/201881" target="_blank" rel="noopener">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>It draws the Asia, London and New York sessions and killzones, the previous day and week levels and a time panel as context. It is not a signal.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/harmonic-scanner-pro-mt4/">Harmonic Scanner Pro MT4</a></i></b>: the same scanner for MetaTrader 4.</li>
+<li><b><i><a href="/tools/harmonic-signal-alerts/">Harmonic Signal Alerts</a></i></b> — free; the same swing and ratio engine for ABCD, Gartley and Bat on one chart, with alerts.</li>
+<li><b><i><a href="/tools/candlestick-scanner-mt5/">Candlestick Scanner MT5</a></i></b> - another scanner panel for many symbols and timeframes, for candlestick patterns.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The scanner finds chart shapes; it does not tell you to buy or sell.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Harmonic Scanner MT5</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201814" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/harmonic-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/harmonic-scanner-pro-mt4/">Harmonic Scanner Pro MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Eight harmonic patterns (ABCD, Gartley, Bat, Alternate Bat, Butterfly, Crab, Deep Crab, Cypher) on a symbols x timeframes panel for MetaTrader 4: completed and forming patterns near their reversal zone, with alerts.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/harmonic-scanner-pro-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202421" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

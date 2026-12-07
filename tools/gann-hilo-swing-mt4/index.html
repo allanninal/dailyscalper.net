@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Gann HiLo Swing MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Gann HiLo Swing MT4 is a free indicator for MetaTrader 4 that draws two of W.D. Gann's tools: the HiLo Activator line and the 2-bar swing chart. It marks each">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/gann-hilo-swing-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gann HiLo Swing MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Gann HiLo Swing MT4 is a free indicator for MetaTrader 4 that draws two of W.D. Gann's tools: the HiLo Activator line and the 2-bar swing chart. It marks each">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/gann-hilo-swing-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Gann HiLo Swing MT4","item":"https://www.dailyscalper.net/tools/gann-hilo-swing-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/gann-hilo-swing-mt4/#app","name":"Gann HiLo Swing MT4","description":"Gann HiLo Swing MT4 is a free indicator for MetaTrader 4 that draws two of W.D. Gann's tools: the HiLo Activator line and the 2-bar swing chart. It marks each new trend with an arrow and an alert.…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/gann-hilo-swing.png","url":"https://www.dailyscalper.net/tools/gann-hilo-swing-mt4/","sameAs":"https://www.mql5.com/en/market/product/202367"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/gann-hilo-swing.png" alt="Gann HiLo Swing MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Gann HiLo Swing MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag tag--buy">Free</span></div>
+    <p class="lede" style="margin-top:1rem">W.D. Gann's HiLo Activator line and 2-bar swing chart for MetaTrader 4: a swing line through confirmed swing highs and lows, and an arrow and alert on the closed bar where a new trend starts.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202367" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/gann-hilo-swing/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Gann HiLo Swing MT4</b> is a free indicator for MetaTrader 4 that draws two of W.D. Gann's tools: the HiLo Activator line and the 2-bar swing chart. It marks each new trend with an arrow and an alert. Everything comes from closed bars, so nothing moves after its bar has closed. Attach it to a chart, or watch it on history in the Strategy Tester's visual mode.</p>
+
+<div class="callout"><p><b>Everything comes from closed bars</b>, so nothing on the chart changes after its bar has closed. It draws and alerts; it does not trade.</p></div>
+
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>Most traders want a quick answer to one question: is price trending up or down right now? W.D. Gann, a trader of the early 1900s, used two simple tools for this. Both read only highs, lows and closes.</p>
+<p>The <b>HiLo Activator</b> is a line that follows price. It is blue in an uptrend and red in a downtrend. When price closes beyond the line's opposite side, the colour flips.</p>
+<p>The <b>2-bar swing chart</b> links the turning points of price. A swing goes up after two higher highs in a row. It goes down after two lower lows in a row.</p>
+<p>A new trend is marked only when the line and the swing chart agree. That filters some false flips. The marks show the trend side. They do not say how far price will go.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>The <b>HiLo line</b> follows price. It is blue under price in an uptrend and red over price in a downtrend.</li>
+<li>A dotted grey <b>swing line</b> joins the confirmed swing highs and lows.</li>
+<li>Price closes beyond the line and the swing turns the same way. The trend flips.</li>
+<li>An <b>arrow</b> marks that bar once it has closed. An arrow sits under the low for a new uptrend and over the high for a new downtrend. It is 0.3 x ATR(14) from the candle.</li>
+<li>The alert is sent when the next bar opens.</li>
+</ol>
+<h3>Worked example</h3>
+<p>XAUUSD H4, default inputs, from the MetaTrader 5 parity test of the same engine (terminal history, bar open times in server time).</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Bar opens</th><th>High</th><th>Low</th><th>Close</th><th>HiLo line</th><th>State</th></tr>
+<tr><td>12 Oct 2026 16:00</td><td>4175.33</td><td>4158.54</td><td>4164.65</td><td>4183.81</td><td>downtrend (red)</td></tr>
+<tr><td>12 Oct 2026 20:00</td><td>4172.71</td><td>4163.07</td><td>4170.57</td><td>4176.01</td><td>downtrend</td></tr>
+<tr><td>13 Oct 2026 00:00</td><td>4175.77</td><td>4152.97</td><td>4157.58</td><td>4174.60</td><td>downtrend</td></tr>
+<tr><td>13 Oct 2026 04:00</td><td>4196.40</td><td>4150.73</td><td>4195.52</td><td>4155.59</td><td>new uptrend (blue)</td></tr>
+</table></div>
+<p>The three bars before the last one had highs of 4175.33, 4172.71 and 4175.77. Their average is 4174.60. The 04:00 bar closed at 4195.52, above that average, so the activator turned up.</p>
+<p>The same bar made a higher high than the bar before it, which had a higher high than the one before that. The swing turned up too. Its lowest low, 4150.73, became a swing low. Activator and swing agreed, so the bar got the arrow.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator on the price chart, for MetaTrader 4.</td></tr>
+<tr><td><b>Draws</b></td><td>The HiLo Activator line in two colours, a dotted swing line and arrows for a new uptrend or downtrend.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. An arrow, line value or pivot never moves afterwards. The forming bar is never marked.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The indicator recalculates the last 3000 closed bars (the Closed bars input) and draws the marks again. It sends no alerts for old signals.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One alert per new trend. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>MetaTrader 4 edition</b></td><td>The same calculation, lines and arrows as the MetaTrader 5 version. Only the arrow distance differs: it is a fraction of ATR, because MetaTrader 4 cannot shift arrows by pixels.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders and gives no stop loss or target.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any symbol and any chart timeframe. Tested on EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1 and H4.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to any chart. It draws on the price chart.</li>
+<li>Keep the HiLo period at 3 (Gann's own), or raise it for fewer trend changes.</li>
+<li>Read the line. Blue is an uptrend and red a downtrend. An arrow marks the bar where a new trend starts.</li>
+<li>The pop-up and push notification are on by default. Switch on sound or e-mail in the inputs. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who read the trend with Gann's simple tools and want it marked on every chart, with an alert.</p>
+<p>Not for you if you want entries with stop loss and target. It gives the trend side only.</p>
+
+<h2>How it works under the hood</h2>
+<h3>HiLo Activator</h3>
+<p>The period N is 3 by default, Gann's own. For each closed bar the indicator keeps the average of the last N highs and the average of the last N lows.</p>
+<ul>
+<li>The trend turns up when a bar closes above the average of the last N highs, taken as of the bar before.</li>
+<li>The trend turns down when a bar closes below the average of the last N lows, taken as of the bar before.</li>
+<li>A close equal to the average changes nothing.</li>
+<li>The line is the average of the lows in an uptrend and the average of the highs in a downtrend.</li>
+</ul>
+<h3>2-bar swing chart</h3>
+<ul>
+<li>A swing goes up when a bar makes a higher high than the bar before it, and that bar did the same.</li>
+<li>A swing goes down after two lower lows in a row. If both happen on one bar, its close against the previous close decides.</li>
+<li>When the swing turns up, the lowest low of the finished downswing becomes a swing low. When it turns down, the highest high of the upswing becomes a swing high.</li>
+<li>The pivot is drawn on the bar of its extreme and stays there.</li>
+</ul>
+<h3>New trend</h3>
+<p>The side is the activator trend. With the swing condition on (the default), the side changes only when the activator and the swing agree. A change of side is a new trend, and it gets an arrow.</p>
+<h3>When a signal is final</h3>
+<p>Every step uses closed bars. The arrow belongs to the bar that closed, and it appears when the next bar opens. The forming bar is never marked.</p>
+<h3>Reload, restart and timeframe change</h3>
+<p>After a reload, a restart or a timeframe change, the indicator reads the closed bars again and redraws every mark. It starts at the oldest of the last 3000 closed bars, so the oldest marks have little history behind them. Alerts are sent only for a bar that closes while the indicator runs.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>Description</th></tr>
+<tr><td>HiLo activator period</td><td>3</td><td>Gann's own. A longer period gives fewer changes (1 to 50).</td></tr>
+<tr><td>A new trend needs the swing chart to agree</td><td>on</td><td>Off: the activator alone sets the side.</td></tr>
+<tr><td>Draw the swing line</td><td>on</td><td>The dotted line through the pivots.</td></tr>
+<tr><td>Closed bars to calculate</td><td>3000</td><td>From 200 to 50000.</td></tr>
+<tr><td>Arrow distance from the candle</td><td>0.3 x ATR(14)</td><td>MetaTrader 4 cannot shift arrows by pixels, so the distance is a fraction of ATR.</td></tr>
+<tr><td>Colours</td><td>blue / red</td><td>Uptrend and downtrend.</td></tr>
+<tr><td>Pop-up, push, sound, e-mail</td><td>on, on, off, off</td><td>Push needs your MetaQuotes ID. Sound plays a file from the Sounds folder.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisors</h2>
+<p>You get one alert per new trend, sent when the bar that started it has closed. Pop-up, sound, push notification and e-mail are switched separately. Nothing is sent while history loads or in the Strategy Tester. A bar never alerts twice.</p>
+<p>Buffers: 0 new uptrend, 1 new downtrend, 2 HiLo line, 3 its colour (0 up, 1 down), 4 swing line. Buffers 7 and 8 hold the uptrend and downtrend parts of the line. Read them from the last closed bar (shift 1).</p>
+
+<h2>How often</h2>
+<p>Period 3 reacts fast, so read it as the trend state, not as a stream of entries. The table counts new trends per month per symbol. It covers EURUSD, GBPUSD, USDJPY and XAUUSD, October 2023 to October 2026, closed bars. It is a code count, not a trading result.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td>Timeframe</td><td>New trends per month</td></tr>
+<tr><td>M15</td><td>about 233 to 254</td></tr>
+<tr><td>H1</td><td>about 56 to 63</td></tr>
+<tr><td>H4</td><td>about 14 to 16</td></tr>
+<tr><td>D1</td><td>about 2 to 3</td></tr>
+</table></div>
+<p>A longer period gives fewer changes.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Non-repainting:</b> in the MetaTrader 4 Strategy Tester on EURUSD H1, every tick, 2026 (8,417,316 ticks, 4,812 closed bars), 573 arrows appeared. None changed after its bar closed or was drawn on the forming bar.</li>
+<li><b>Code check:</b> an independent Python calculation was compared bar by bar with the HiLo line, the trend, every arrow and every swing pivot. It covered EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4, with two settings. The results were identical.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts). No profit or accuracy test was made. This is a drawing and alert tool, not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>An arrow shows that the trend side changed. It is not a call that price will keep moving that way.</li>
+<li>The activator follows price, so it flips often in a sideways market, most of all on low timeframes.</li>
+<li>The arrow comes after the bar has closed, so it is never on the bar's open.</li>
+<li>It gives no stop loss, target or lot size.</li>
+<li>The marks depend on your broker's bars. Another broker's history can give slightly different marks.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. It uses closed bars only. A swing pivot is drawn on its own bar once the swing has turned. It never moves afterwards.</p>
+<p><b>What happens if I change the timeframe or reload the chart?</b> The indicator reads the closed bars again and draws the marks again. It sends no alerts for old signals.</p>
+<p><b>Why so many trend changes on low timeframes?</b> Gann's period of 3 follows price closely. Use a higher timeframe or a longer period for fewer changes.</p>
+<p><b>Does it work on gold and crypto?</b> Yes. It works on any symbol with history.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers listed under Alerts and Expert Advisors, from shift 1.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/gann-hilo-swing/">Gann HiLo Swing</a></i></b>. It is listed under Related products.</p>
+
+<h2>Try it first</h2>
+<p>It is free. Attach it to a chart on a demo account, or run it in the Strategy Tester in visual mode on history. Check each arrow against its bar. The history shows when each trend started, not what price did next.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/202384" target="_blank" rel="noopener">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws the Asia, London and New York sessions and killzones, the previous day and week levels and a time panel as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+<tr><td><b><i><a href="/tools/repaint-and-signal-scorecard-mt4/">Repaint and Signal Scorecard MT4</a></i></b></td><td>Name this indicator and its buy and sell buffers. The scorecard checks whether its signals repaint and how they did on the chart history.</td><td>It measures the signals and places no trades. A good score on history is not a forecast.</td></tr>
+<tr><td><b><i><a href="/tools/indicator-arrow-trader-mt4/">Indicator Arrow Trader MT4</a></i></b></td><td>Name this indicator and its arrow buffers. The EA reads the arrow of each closed bar and sends the order with a stop loss and a fixed 0.01 lot.</td><td>It turns the arrows into orders for you. It promises no profit; test it on a demo account first.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/gann-hilo-swing/">Gann HiLo Swing</a></i></b>: the same indicator for MetaTrader 5.</li>
+<li><b><i><a href="/tools/range-filter-signals-mt4/">Range Filter Signals MT4</a></i></b> - a free indicator with a filter line and buy and sell arrows on closed bars, with alerts.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The indicator shows the trend by Gann's rules; it does not predict the market, and past signals do not show how future signals will perform.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Gann HiLo Swing MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202367" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/gann-hilo-swing.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/gann-hilo-swing/">Gann HiLo Swing</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Gann HiLo Activator and 2-bar swings on one chart, with an arrow and alert when a new trend starts.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/gann-hilo-swing/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201806" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

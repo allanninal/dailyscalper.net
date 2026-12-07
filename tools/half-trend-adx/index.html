@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Half Trend ADX: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Half Trend ADX is a trend indicator for MetaTrader 5 that draws a trend line with buy and sell arrows where the trend turns. It adds an ATR channel and alerts">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/half-trend-adx/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Half Trend ADX: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Half Trend ADX is a trend indicator for MetaTrader 5 that draws a trend line with buy and sell arrows where the trend turns. It adds an ATR channel and alerts">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/half-trend-adx/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Half Trend ADX","item":"https://www.dailyscalper.net/tools/half-trend-adx/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/half-trend-adx/#app","name":"Half Trend ADX","description":"Half Trend ADX is a trend indicator for MetaTrader 5 that draws a trend line with buy and sell arrows where the trend turns. It adds an ATR channel and alerts. Arrows appear when a bar closes and…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","image":"https://www.dailyscalper.net/assets/tools/half-trend-adx.png","url":"https://www.dailyscalper.net/tools/half-trend-adx/","sameAs":"https://www.mql5.com/en/market/product/201564"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/half-trend-adx.png" alt="Half Trend ADX logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Half Trend ADX</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">A Half Trend line with arrows where the trend turns and an ADX filter that skips weak trends.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201564" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/half-trend-adx-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Half Trend ADX</b> is a trend indicator for MetaTrader 5 that draws a trend line with buy and sell arrows where the trend turns. It adds an ATR channel and alerts. Arrows appear when a bar closes and never move afterwards. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It is an indicator, not a trading system: it places no orders and manages no trades.</b> Arrows and alerts come from closed bars and do not repaint.</p></div>
+
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>Price moves up and down all the time. A <b>trend line</b> tries to show which way the market has really turned, so small pullbacks do not distract you.</p>
+<p>Half Trend ADX draws one line that is blue in an up trend and red in a down trend. In an up trend the line sits under recent lows and can only rise. In a down trend it sits over recent highs and can only fall.</p>
+<p>When the market turns, the line flips colour and one arrow marks that bar. A buy arrow means the trend turned up. A sell arrow means it turned down.</p>
+<p>Not every turn is worth your attention. Turns in a flat market are often weak. The <b>ADX</b> is a number that measures how strong a trend is. With the ADX filter on, the indicator hides turns where ADX is below 25.</p>
+<p>The arrow marks where the trend turned. It does not say how far price will go.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>The <b>Half Trend line</b> follows the market. It is blue while the trend is up and red while it is down.</li>
+<li>Price breaks the other way. A bar closes beyond the previous bar's extreme, and the recent bars confirm the turn. The line flips colour.</li>
+<li>The indicator checks ADX on that bar. If ADX is at least 25, the bar gets a <b>buy arrow</b> under its low or a <b>sell arrow</b> over its high.</li>
+<li>Pop-up and push alerts are sent once for that closed bar.</li>
+<li>Two optional dotted lines draw the <b>ATR channel</b> around the trend line. The ADX value shows in the Data Window.</li>
+</ol>
+<h3>Worked example</h3>
+<p>XAUUSD H4, default inputs, from the parity test dump of this indicator (bar open times in server time). Amplitude is 2, so the window is the last two bars.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Bar opens</th><th>High</th><th>Low</th><th>Close</th><th>Line</th><th>State</th></tr>
+<tr><td>29 Sep 2026 16:00</td><td>4175.20</td><td>4144.44</td><td>4145.60</td><td>4140.29</td><td>down trend, no signal</td></tr>
+<tr><td>29 Sep 2026 20:00</td><td>4185.21</td><td>4142.10</td><td>4180.11</td><td>4140.29</td><td>turns up: buy arrow at 4142.10</td></tr>
+<tr><td>30 Sep 2026 00:00</td><td>4187.60</td><td>4176.67</td><td>4176.67</td><td>4142.10</td><td>up trend, line at the arrow low</td></tr>
+</table></div>
+<p>On the 20:00 bar the average of the last two lows is (4144.44 + 4142.10) / 2 = 4143.27. That is above the lowest recent high, 4140.29, which the down-trend line followed. The close, 4180.11, is above the previous bar's high of 4175.20. So the trend turns up.</p>
+<p>ADX on that bar is 42.3, above the minimum of 25, so the arrow shows. The arrow and its alert appear when the 20:00 bar has closed.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator drawn on the price chart, for MetaTrader 5.</td></tr>
+<tr><td><b>Draws</b></td><td>The Half Trend line in two colours, buy and sell arrows, an optional ATR channel. ADX is in the Data Window.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. The forming bar never carries an arrow, and a closed bar's arrow never changes. The line and channel can move on the forming bar.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>All arrows are calculated again from closed bars and come out the same with the same inputs and history. No alerts are sent for those old signals.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One alert per signal, sent once per closed bar. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any symbol and timeframe. Checked on EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1 and H4.</td></tr>
+<tr><td><b>History needed</b></td><td>The channel and arrows start at the 100th bar of history, when ATR(100) exists. With the ADX filter on, an arrow also needs ADX, which starts at the 28th bar with the default period.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart. The defaults are Amplitude 2 and the ADX filter on with Minimum ADX for a signal 25.</li>
+<li>Raise Amplitude or Minimum ADX for fewer arrows, lower them for more.</li>
+<li>Pop-up and push alerts are on. Switch on Play a sound or E-mail if you want them. Push needs your MetaQuotes ID in the terminal options.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who read trend turns on the chart, or build their own rules or Expert Advisor on an indicator. Not for anyone looking for an automatic trading robot.</p>
+
+<h2>How it works under the hood</h2>
+<h3>The Half Trend rule</h3>
+<p>The rule follows the HalfTrend indicator by everget on TradingView and is rewritten in MQL5. Let A be the Amplitude (default 2). For each bar the indicator takes the highest high and lowest low of the last A bars. It also takes the average high and average low of those bars.</p>
+<ul>
+<li>The trend turns <b>up</b> when the average low is above the lowest recent high and the close is above the previous bar's high.</li>
+<li>The trend turns <b>down</b> when the average high is below the highest recent low and the close is below the previous bar's low.</li>
+<li>In an up trend the line follows the lowest low of the last A bars, and only ever rises. In a down trend it follows the highest high of the last A bars, and only ever falls.</li>
+<li>On the turn bar the line takes the value of the old line, then follows the new trend.</li>
+</ul>
+<h3>ATR channel</h3>
+<p>The channel is the line plus and minus Channel deviation x ATR(100) / 2. ATR is Wilder's average true range, seeded with the simple average of the first 100 true ranges, as on TradingView.</p>
+<h3>ADX filter</h3>
+<p>ADX is Wilder's. The +DM, -DM and true range are smoothed with a 1/N weight. DX is the gap between +DI and -DI over their sum, and ADX is the smoothed DX. The default period is 14. Exact ties between an up move and a down move count as no move.</p>
+<p>The filter checks ADX on the signal bar. If it is below the minimum, the arrow and its alert are hidden. The line itself always follows the trend. Switch the filter off for an arrow on every turn.</p>
+<h3>When a signal is final</h3>
+<p>Signals are decided on closed bars only. The newest closed bar is checked for a turn. The mark and the alert appear when the next bar opens, and they do not move afterwards.</p>
+<p>This differs from TradingView in two ways. Arrows sit at the bar's low or high, not at the line minus or plus half an ATR. And the ADX filter is on by default.</p>
+<h3>Reload, restart and timeframe change</h3>
+<p>After a reload, a terminal restart or a timeframe change, the indicator reads the closed bars again and redraws every arrow. The arrows land on the same bars with the same inputs and history. If your broker corrects old bars, arrows on those bars can change.</p>
+
+<h2>Inputs</h2>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Amplitude</td><td>2</td><td>Bars in the high/low window. Larger values give fewer, slower turns.</td></tr>
+<tr><td>Channel deviation</td><td>2.0</td><td>Channel width as a multiple of ATR(100) / 2.</td></tr>
+<tr><td>Only show signals when ADX is strong</td><td>on</td><td>Turns the ADX filter on or off.</td></tr>
+<tr><td>ADX period</td><td>14</td><td>Period of the ADX calculation.</td></tr>
+<tr><td>Minimum ADX for a signal</td><td>25</td><td>Turns below this ADX are skipped.</td></tr>
+<tr><td>Draw the Half Trend line</td><td>on</td><td>Shows or hides the line.</td></tr>
+<tr><td>Draw the ATR channel</td><td>on</td><td>Shows or hides the channel.</td></tr>
+<tr><td>Arrow distance from the candle</td><td>12</td><td>Gap in pixels.</td></tr>
+<tr><td>Pop-up alert</td><td>on</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>off</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>on</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>off</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>Found a problem?</td></tr>
+</table></div>
+
+<h2>Starting settings</h2>
+
+<p>The starting settings screenshot shows four presets, one per timeframe. They are M15 (Amplitude 3, Minimum ADX 30), H1 (2, 25), H4 (2, 20) and D1 (1, 20). They differ in how many arrows they give, not in how well they trade. None is optimised. Arrows per month, counted from October 2023 to October 2026 on EURUSD, GBPUSD, USDJPY and XAUUSD.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Timeframe</th><th>Arrows per month</th></tr>
+<tr><td>M15</td><td>13 to 15</td></tr>
+<tr><td>H1</td><td>about 10</td></tr>
+<tr><td>H4</td><td>about 4</td></tr>
+<tr><td>D1</td><td>about 1</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> One alert per signal, sent when the bar closes. The text gives BUY or SELL, the close, the line value and the ADX value. None is sent twice for the same bar, while the history loads or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors.</b> Read buffers 2 and 3 from bar 1, the last closed bar, backwards. Empty values are EMPTY_VALUE.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0 and 1</td><td>Half Trend line and its colour (0 up, 1 down)</td></tr>
+<tr><td>2</td><td>Buy arrow (the bar's low)</td></tr>
+<tr><td>3</td><td>Sell arrow (the bar's high)</td></tr>
+<tr><td>4 and 5</td><td>Channel upper and lower line</td></tr>
+<tr><td>6</td><td>ADX</td></tr>
+</table></div>
+
+<h2>How it was checked</h2>
+<ul>
+<li>Code check: an every-tick run on EURUSD H1, January to October 2026, 4,644 bars and 102 signals. No signal changed after its bar closed and none appeared on the live bar.</li>
+<li>Code check: line, channel, ADX and every arrow matched an independent reference calculation on EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4.</li>
+<li>These checks show the indicator behaves as described. They do not show that the arrows are profitable.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts). No profit or accuracy test was made. This is a drawing and alert tool, not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>An arrow marks a trend turn. It is not a bottom or top call, and price can turn back.</li>
+<li>The turn is confirmed on a closed bar, so the arrow comes after the extreme, never on it.</li>
+<li>It gives no stop loss, target or lot size.</li>
+<li>The ADX filter hides weak turns, and a hidden turn can still become a strong trend.</li>
+<li>Arrows depend on your broker's bars. Another broker's history can give different arrows.</li>
+<li>The first 100 bars of history carry no channel or arrows.</li>
+<li>Alerts need the terminal running with the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<p><b>Does it repaint?</b> Arrows and alerts are decided at bar close and do not change afterwards. The line and channel can move on the forming bar.</p>
+<p><b>Can I try it first?</b> The Market demo runs in the Strategy Tester, in visual mode, only.</p>
+<p><b>Does it work on gold and crypto?</b> It runs on any symbol and timeframe. XAUUSD and BTCUSD were part of the checks above.</p>
+<p><b>Can I get alerts on my phone?</b> Yes, switch on Push notification and set your MetaQuotes ID in the terminal.</p>
+<p><b>Do I need the ADX filter?</b> No. Switch it off for an arrow on every turn.</p>
+
+<p><b>What happens if I change the timeframe or reload the chart?</b> The indicator reads the closed bars again and draws the same arrows. It sends no alerts for old signals.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read buffers 2 and 3 from bar 1.</p>
+<p><b>Can I run it on a VPS?</b> Yes, like any indicator. It needs a running terminal with the chart open and it places no orders.</p>
+
+<h2>Try it first</h2>
+<p>The Market demo runs in the Strategy Tester, in visual mode. Pick your own symbol and timeframe, then check each arrow against its bar. The history shows when each arrow appeared, not what price did next.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/201881" target="_blank" rel="noopener">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>It draws session boxes and previous day and week levels as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="/tools/signal-trader-pro/">Signal Trader Pro</a></i></b></td><td>Choose Half Trend as the source and put this indicator on the same chart.</td><td>You see the arrows the EA reads. No preset is validated for this source.</td></tr>
+</table></div>
+
+<p>Stacking more indicators was not found to improve results in my gold tests, so I do not suggest it.</p>
+
+<h2>Related products</h2>
+
+<ul>
+<li><b><i><a href="/tools/half-trend-adx-mt4/">Half Trend ADX MT4</a></i></b>: the same indicator for MetaTrader 4.</li>
+<li><b><i><a href="/tools/supertrend-signal-alerts/">SuperTrend Signal Alerts</a></i></b>: free trend-flip arrows on closed bars, with optional EMA and RSI filters and the same alert channels.</li>
+<li><b><i><a href="/tools/ut-bot-signal-alerts/">UT Bot Signal Alerts</a></i></b>: free buy and sell arrows from a trailing line, on closed bars, with the same alert channels.</li>
+<li><b><i><a href="/tools/signal-trader/">Signal Trader</a></i></b>: an Expert Advisor that trades the UT Bot, SuperTrend, Range Filter or Half Trend signal. The calculation is built in.</li>
+<li><b><i><a href="/tools/confluence-dashboard/">Confluence Dashboard</a></i></b>: a dashboard of eight checks across many symbols; Half Trend is one of them (off by default).</li>
+<li><b><i><a href="/tools/confluence-signal-alerts/">Confluence Signal Alerts</a></i></b>: the same eight checks on one chart, as a free card with arrows.</li>
+<li><b><i><a href="/tools/repaint-and-signal-scorecard/">Repaint and Signal Scorecard</a></i></b>: a free indicator that checks whether another indicator's signals repaint and how they did on history.</li>
+<li><b><i><a href="/tools/indicator-arrow-trader/">Indicator Arrow Trader</a></i></b>: a free EA that trades the buy and sell buffers of an indicator you name.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading carries risk of loss, and past behaviour of an indicator says nothing about the future.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Half Trend ADX</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201564" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/half-trend-adx.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/half-trend-adx-mt4/">Half Trend ADX MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The Half Trend line for MetaTrader 4 with buy and sell arrows where the trend turns, an optional ATR channel, an ADX filter for weak trends and alerts on closed bars.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/half-trend-adx-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202401" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

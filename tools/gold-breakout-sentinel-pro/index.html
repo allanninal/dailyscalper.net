@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Gold Breakout Sentinel Pro: Expert Advisor for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Gold Breakout Sentinel Pro is an Expert Advisor for MetaTrader 5 that trades XAUUSD on H1 around a daily breakout entry. It sizes each trade by risk and adds ">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gold Breakout Sentinel Pro: Expert Advisor for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Gold Breakout Sentinel Pro is an Expert Advisor for MetaTrader 5 that trades XAUUSD on H1 around a daily breakout entry. It sizes each trade by risk and adds ">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Gold Breakout Sentinel Pro","item":"https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro/#app","name":"Gold Breakout Sentinel Pro","description":"Gold Breakout Sentinel Pro is an Expert Advisor for MetaTrader 5 that trades XAUUSD on H1 around a daily breakout entry. It sizes each trade by risk and adds account protection, news, time and spread…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","image":"https://www.dailyscalper.net/assets/tools/gold-breakout-sentinel-pro.png","url":"https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro/","sameAs":"https://www.mql5.com/en/market/product/200903"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Expert Advisor</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/gold-breakout-sentinel-pro.png" alt="Gold Breakout Sentinel Pro logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Gold Breakout Sentinel Pro</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">The same strategy and defaults, plus risk-based lot sizing, daily loss and drawdown limits, news and time filters and alerts.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/200903" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/gold-breakout-sentinel-pro-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Gold Breakout Sentinel Pro</b> is an Expert Advisor for MetaTrader 5 that trades XAUUSD on H1 around a daily breakout entry. It sizes each trade by risk and adds account protection, news, time and spread filters. Every decision uses closed H1 bars, and a waiting order never changes once placed. Run the free edition in the Strategy Tester on your own symbol first, then check the Lot and Risk rows on the panel.</p>
+
+<div class="callout"><p><b>Rules-based, not a profit promise.</b> My own tests found no proven edge. The entry rule is that of the free edition. This page covers what Pro adds around it.</p></div>
+
+<div class="callout"><p><b>Built for gold.</b> It was designed and tested on XAUUSD H1 with the default inputs. It will also trade other symbols, but in my tests the rules were not profitable on 36 others.</p></div>
+
+<h2>In plain words</h2>
+<p>Many traders watch the high and the low of the previous day. A <b>breakout</b> happens when price moves beyond one of them. This EA does not trade every breakout. It waits for two filters to agree first.</p>
+<p>The first filter is a turn in a <b>stochastic</b> line, a momentum measure built from recent closing prices. The second is a <b>Bollinger Band</b> check, which compares the open price with a volatility band. When both agree, the EA leaves a <b>stop order</b> at yesterday's level.</p>
+<p>A stop order is a pending order. It fills only if price reaches its level. If price does not get there within 9 bars, the EA deletes the order.</p>
+<p>Each trade has a stop loss and a take profit, both 1.9% of the entry price. There is no grid, no martingale and no averaging. Only one position is open at a time.</p>
+<p>Every rule is listed on this page. The panel on the chart shows what the EA waits for and why it skipped a bar.</p>
+
+<h2>What it does, step by step</h2>
+<ol>
+<li>On the first tick of each new H1 bar, while the symbol's session is open, the EA looks at closed bars only.</li>
+<li>It deletes any waiting order of its own that is 9 bars old or older.</li>
+<li>It updates the stochastic signal line from closing prices and checks the last three values. A <b>peak</b> is a high between two lower values. A <b>trough</b> is the mirror.</li>
+<li>It checks the Bollinger Band filter. A buy needs the open of three bars ago below the upper band. A sell needs it above the lower band.</li>
+<li>On a peak with the buy check true, it sets a <b>buy stop at yesterday's high</b>. On a trough with the sell check true, it sets a <b>sell stop at yesterday's low</b>.</li>
+<li>If price is already beyond that level, it places nothing. A new signal on the same side replaces the waiting order.</li>
+<li>Before sending, it checks that trading is allowed, the lot is valid and the account can carry the order. If a check fails, it skips the order and the panel shows the reason.</li>
+<li>If price reaches the level, the order fills with its stop loss and take profit already attached. No new order is placed while a position is open.</li>
+</ol>
+<h3>On the chart</h3>
+<ul>
+<li><b>An info panel:</b> Lot and Risk rows, protection status, active filters and next high-impact news.</li>
+<li><b>Buttons:</b> cancel waiting orders, close the trade, pause or resume, export trades to CSV.</li>
+<li>Yesterday's high and low, and an arrow at each signal with its outcome in the tooltip.</li>
+</ul>
+<h3>Worked example</h3>
+<p>This example is arithmetic from the rule's test vector, not a market quote or a past trade. Take a tick size of 0.01 and yesterday's high at 2650.37.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>Buy stop (yesterday's high)</td><td>2650.37</td></tr>
+<tr><td>Distance, 1.9% of 2650.37</td><td>50.36</td></tr>
+<tr><td>Stop loss</td><td>2600.01</td></tr>
+<tr><td>Take profit</td><td>2700.73</td></tr>
+</table></div>
+<p>If the ask is already at 2651.00 when the signal comes, the market is beyond the level and the EA places no order. At a gold price near 4,200 the 1.9% stop on 0.01 lot loses about 80 USD.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Expert Advisor for MetaTrader 5. It trades by itself unless dry run is on.</td></tr>
+<tr><td><b>Symbol and timeframe</b></td><td>XAUUSD on H1 (XAUUSDm and XAUUSD.pro work). Tested on XAUUSD H1 with the default inputs only.</td></tr>
+<tr><td><b>Lot size</b></td><td>Risk level mode is the default: Safe, 1% of balance lost at the stop. A fixed lot is available. The lot is never below the broker's minimum, so a small balance risks more than the chosen percent.</td></tr>
+<tr><td><b>Stop loss and take profit</b></td><td>Each 1.9% of the entry price, attached to the order when it is placed. Break-even, trailing stop and partial close are optional and off by default.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>It is decided once per bar from closed bars. An order that has been placed is never moved by later ticks. A new signal on the same side replaces it.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>Waiting orders stay at the broker and keep their bar count from the order time. After a reload the EA evaluates the current bar once. A same-side order is replaced, not doubled. Use H1: other timeframes were not tested, and the EA warns in the log.</td></tr>
+<tr><td><b>Trades</b></td><td>Yes, by default. It never uses a grid, martingale or averaging. Dry run sends alerts instead and opens no trade.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Tested on</b></td><td>XAUUSD H1: a Python reproduction of the rules, 2021 to 2026, and validation-style runs on four symbols. Tester and backtest results are not live results.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Enable Algo Trading and attach the EA to an XAUUSD H1 chart.</li>
+<li>Choose the Lot size mode and the Risk level, then check the Lot and Risk rows on the panel.</li>
+<li>Review the protection. The daily loss limit (3%) and the maximum drawdown stop (20%) are on by default.</li>
+<li>For push alerts, enter your MetaQuotes ID in the terminal options. Test on a demo account first.</li>
+</ol>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who want to size gold breakout trades by risk with guard rails, and will test on demo first. Not for anyone expecting a proven result, other symbols, or a signal indicator.</p>
+
+<h2>How it works under the hood</h2>
+<h3>The stochastic turn</h3>
+<p>The EA uses closing prices only. For each bar it takes the highest and lowest close of the last 23 bars. The raw value is 100 x (close - lowest) / (highest - lowest).</p>
+<p>It smooths that value with a weight of 1/7 (slowing). It smooths the result again with a weight of 1/3 to get the signal line. This differs from the platform's built-in stochastic, which uses highs and lows.</p>
+<p>With the signal values g3, g2 and g1 of the last three closed bars, a peak is g3 &lt; g2 and g2 &gt; g1. A trough is g3 &gt; g2 and g2 &lt; g1. Equal values give no turn.</p>
+<h3>The Bollinger Band check</h3>
+<p>For each bar the weighted price is (high + low + 2 x close) / 4. The EA takes the 9 bars from bar 4 back, their average m, and their standard deviation sd (divided by 9).</p>
+<p>The upper band is m + 2 x sd and the lower band is m - 2 x sd. A buy needs the open of bar 3 below the upper band. A sell needs it above the lower band. The offset between bar 4 and bar 3 is part of the tested rule.</p>
+<h3>Yesterday's levels</h3>
+<p>Yesterday is the last complete New York-close trading day, so Monday uses Friday. The EA detects the broker clock itself. If the history is not loaded yet, it skips the bar and does not guess.</p>
+<h3>Orders and expiry</h3>
+<p>Stop loss and take profit are each 1.9% of the order price, rounded to the tick size. An order closer to the market than the broker's minimum stop distance is not placed. No market order replaces it.</p>
+<p>An unfilled order is deleted when 9 bars have passed since it was set.</p>
+<h3>Closed bars and timing</h3>
+<p>Bar 1 is the last closed bar. The forming bar never enters the stochastic, the band or the turn test. A bar with fewer than 30 closed bars of history is skipped. If the session is closed on the first tick, the next tick inside the session evaluates the bar.</p>
+<h3>Lot size and safety checks</h3>
+<p>In Risk level mode the lot is the balance (or equity) x risk percent / the money lost per lot at the stop. It is rounded down to the lot step and never below the broker's minimum.</p>
+<p>Before each order the EA checks margin, the stop and freeze levels and the stop-out level. If the account cannot carry the order, it skips it and shows the reason on the panel.</p>
+<h3>Position sizing</h3>
+
+<ul>
+<li><b>Risk level:</b> Safe 1%, Medium 2%, High 3%, Very high 5% lost if the stop is hit, or a custom percent. It is based on balance (default) or equity.</li>
+<li>The lot is worked out per order from the stop distance, never below the broker's minimum. A fixed lot is also available.</li>
+</ul>
+
+<h3>Protection, filters and management</h3>
+
+<ul>
+<li>Daily loss limit (3% of the day's starting balance) and maximum drawdown stop (20% from peak equity, optionally closing open trades). A daily profit target and trade limit are optional.</li>
+<li><b>News filter, off by default:</b> pauses new orders around high-impact USD events. It can cancel waiting orders and close trades before the release. It uses the MetaTrader calendar, and a built-in 2020 to 2026 calendar in the Strategy Tester.</li>
+<li>Time filter (days, hours, Friday cut-off) and optional spread guard (off by default).</li>
+<li>Optional break-even, trailing stop, partial close and cancel-other-order (off by default). Push and e-mail alerts (push on, e-mail off).</li>
+</ul>
+
+
+
+<h2>Inputs</h2>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th></tr>
+<tr><td>Lot size mode / fixed lot</td><td>Risk level / 0.01 - risk level or fixed lot</td></tr>
+<tr><td>Risk level / custom risk % / risk based on</td><td>Safe (1%) / 1.0 / Balance - percent lost at the stop</td></tr>
+<tr><td>Daily loss limit % / daily profit target % / max drawdown %</td><td>3 / 0 / 20 - 0 is off</td></tr>
+<tr><td>Close trades at max drawdown / resume after stop / cancel other stop order</td><td>false each</td></tr>
+<tr><td>Max new trades a day</td><td>0 - 0 is no limit</td></tr>
+<tr><td>Break-even / trailing / partial close at x times the stop distance</td><td>0 / 0 / 0 - 0 is off; partial close is 50% of the volume</td></tr>
+<tr><td>News filter</td><td>false; minutes before / after - 30 / 30; close trades minutes before - -1 (off)</td></tr>
+<tr><td>Trading days Monday to Friday</td><td>true; orders from hour / until hour - 0 / 24; Friday stop hour - 0 (off); max spread, % of price - 0 (off)</td></tr>
+<tr><td>Allow live trading on symbols other than XAUUSD</td><td>true</td></tr>
+<tr><td>Strategy: magic 260931, Bollinger 9, stochastic 23 / 3 / 7, stop and target 1.9, expiry 9 bars; broker clock Auto</td><td>-</td></tr>
+<tr><td>Dry run: alert each signal, open no trades</td><td>false – when on, no trade is opened; each signal is sent as an alert</td></tr>
+<tr><td>Dry run: pop-up alert with sound</td><td>true – pop-up with sound; used only when dry run is on</td></tr>
+<tr><td>Dry run: push to phone</td><td>true – needs your MetaQuotes ID; used only when dry run is on</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td></tr>
+</table></div>
+
+<p>Push alerts need your MetaQuotes ID in the terminal options. The defaults are the settings used for the checks below.</p>
+
+<h2>How to test in the Strategy Tester</h2>
+
+<ol>
+<li>Open the Strategy Tester (Ctrl+R, or View &gt; Strategy Tester).</li>
+<li>Choose Gold Breakout Sentinel Pro as the Expert Advisor.</li>
+<li>Set Symbol and Timeframe to those of the preset you want to test.</li>
+<li>Set the model to "1 minute OHLC", the model my tests used.</li>
+<li>Choose a date range, for example 2023.07.01 to 2026.10.01.</li>
+<li>Use a deposit and leverage close to your own account.</li>
+<li>Open the Inputs tab, make the changes below, and start the test.</li>
+</ol>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Preset</th><th>Inputs to change from the defaults</th></tr>
+<tr><td>XAUUSD H1</td><td>None</td></tr>
+</table></div>
+
+<p>The default inputs already are the XAUUSD H1 preset, so that one needs no changes.</p>
+
+<p>You can try other settings the same way. The tester ignores any live-only option, and a test of other settings is not a validated preset. A backtest describes the past only.</p>
+
+<h2>Automatic trading or signals only</h2>
+
+<p>By default the EA trades by itself: it opens each trade when its rule fires and manages the stop. If you prefer to decide each entry yourself, set <b>"Dry run: alert each signal, open no trades"</b> to true.</p>
+
+<ul>
+<li>With dry run on, the EA opens no trade and changes no stop. Each signal arrives as one alert. It gives the direction, symbol, timeframe, price, stop-loss, take-profit and the lot size the EA would have used.</li>
+<li>The alert is a pop-up with sound in the terminal and/or a push notification to your phone. Both are on when dry run is on; switch either one off in the inputs. Each signal is also written to the Experts log.</li>
+<li>You review the signal on your side and decide whether to enter by hand.</li>
+<li>For push on your phone, install the MetaTrader mobile app. Find your MetaQuotes ID in its settings and enter it in the terminal under Tools &gt; Options &gt; Notifications.</li>
+<li>In dry run the EA does not manage trades, including trades you open by hand.</li>
+<li>Dry run is off by default. In the Strategy Tester it only writes to the log.</li>
+</ul>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Pre-trade checks (1.21):</b> before every order the EA checks three things. Trading must be allowed, the lot must fit the symbol's volume step and limits, and the account must have the margin. A refused order is skipped with one log line. Validation-style runs with and without the checks gave identical trades and no error lines.</li>
+<li><b>Code checks (release check, 1.15 and 1.16 builds):</b> validation-style runs, no error lines. Non-repainting check: 400 identical signals between every-tick and 1-minute OHLC models.</li>
+<li>News options (1.17), Python and MetaTrader tests, 2020 to 2026: the result with the filter off was higher than with pauses or closing before news. This is why it is off by default.</li>
+<li>Backtest (Python reproduction). Data: XAUUSD H1 broker history, January 2021 to October 2026, 10,000 USD, spread, commission and swap included. Worst balance drawdown 5% at Safe, 13% at Medium, 19% at High, 32% at Very high. Over 2009 to 2026: 19%, 39%, 56%, 79%. The settings lost money over 2009 to 2020 (profit factor 0.94).</li>
+</ul>
+<p><b>Not tested:</b> live trading results, and any symbol or timeframe other than XAUUSD H1. A backtest describes the past only.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>My own tests found no proven edge. Over 2009 to 2020 the same settings lost money (profit factor 0.94).</li>
+<li>The rules were not profitable on 36 other symbols, so use gold only.</li>
+<li>Most days have no signal, and a signal does not fill unless price reaches yesterday's level.</li>
+<li>On a hedging account both stop orders can fill on a day that breaks both levels.</li>
+<li>Fills depend on your broker's spread and execution, so results differ between brokers.</li>
+<li>Higher risk levels multiply losing streaks as well as wins.</li>
+<li>The EA needs the terminal running, with Algo Trading on and the chart open. A VPS suits it.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No, it acts only on closed H1 bars.</p>
+
+<p><b>Can I test it first?</b> Yes, in the tester and on demo.</p>
+
+<p><b>Can I use it on other symbols?</b> It will trade them by default, but the rules were not profitable on 36 other symbols.</p>
+
+<p><b>Do higher risk levels help?</b> They multiply losing streaks too. Start with Safe.</p>
+
+<p><b>Can two trades be open at once?</b> On a hedging account, yes, unless the cancel-other option is on.</p>
+
+<p><b>How do I report a problem?</b> Turn on the debug log and send me the DBG lines from the Experts tab with your inputs.</p>
+
+<p><b>What is the free edition?</b> <b><i><a href="/tools/gold-breakout-sentinel/">Gold Breakout Sentinel</a></i></b> uses the same entry with a fixed 0.01 lot and none of this.</p>
+<p><b>Which timeframe?</b> H1 only. The levels and the 9-bar expiry are built for it.</p>
+<p><b>Will it work with a broker suffix?</b> Yes. XAUUSDm and XAUUSD.pro work.</p>
+
+<h2>Try it first</h2>
+<p>The free edition uses the same entry with a fixed 0.01 lot. Run it in the Strategy Tester on your own broker before you decide. Then run this EA on a demo account and read the Lot and Risk rows. A test describes the past only.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="callout"><p><b>Do not combine this EA with</b> <b><i><a href="/tools/prop-rules-guard-mt5/">Prop Rules Guard MT5</a></i></b><b>.</b> The EA does not read the Guard's lock. After the Guard closes its trades, the EA can enter again and be closed again until the daily reset. Rely on the EA's own daily loss and drawdown limits. If you use both anyway, set the EA's limit below the Guard's buffer.</p></div>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/prop-rules-monitor/">Prop Rules Monitor</a></i></b></td><td>Attach it to one chart of the account while the EA runs.</td><td>It shows your distance to a prop firm's limits. It only watches and never closes anything.</td></tr>
+<tr><td><b><i><a href="/tools/ea-health-monitor/">EA Health Monitor</a></i></b></td><td>Give the EA its own magic number in its inputs. Attach the monitor to one chart of the account.</td><td>It shows one row per magic number, so you can read this EA's trades on their own.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Put the signal on the chart. Drag the entry and stop lines of the tool. It gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+<tr><td><b><i><a href="/tools/ea-health-monitor-pro/">EA Health Monitor Pro</a></i></b></td><td>Same set-up as the free monitor.</td><td>It adds alarms for floating loss, a silent EA and Algo Trading off.</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/201881" target="_blank" rel="noopener">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>It draws the previous-day high and low that the EA trades. The EA also draws its own yesterday lines, so the indicator is optional.</td></tr>
+</table></div>
+
+<p><b>Free and Pro:</b> <b><i><a href="/tools/gold-breakout-sentinel/">Gold Breakout Sentinel</a></i></b> and this EA share the default magic number 260931. Do not run both on the same symbol and timeframe.</p>
+<p>Several gold Expert Advisors follow the same market. Running them together adds to one exposure; this is not a tested diversification.</p>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/gold-breakout-sentinel/">Gold Breakout Sentinel</a></i></b>: the free edition, with the same entry and a fixed 0.01 lot.</li>
+<li><b><i><a href="/tools/prior-day-breakout-pro/">Prior Day Breakout Pro</a></i></b>: an EA that trades the break of the previous-day high or low on XAUEUR. It computes the levels itself.</li>
+<li><b><i><a href="/tools/gold-breakout-sentinel-pro-mt4/">Gold Breakout Sentinel Pro MT4</a></i></b>: the same Expert Advisor for MetaTrader 4.</li>
+<li><b><i><a href="/tools/gold-trend-sentinel-pro/">Gold Trend Sentinel PRO</a></i></b>: a gold H4 trend-following EA with a trailing stop.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an indicator for this EA, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Leave the EA running until the problem happens.</li>
+<li>Open the Experts tab in the Toolbox, right-click in the log and choose Copy (or open the log folder from the same menu).</li>
+<li>Send it as a comment on this product page, with the symbol, timeframe, EA version and what you expected to happen.</li>
+</ol>
+<p>The debug log never contains your login, name, server, balance or equity. Set it back to false afterwards.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading gold with leveraged products carries a high risk of loss, and past results do not predict future ones.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Gold Breakout Sentinel Pro</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/200903" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/gold-breakout-sentinel-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/gold-breakout-sentinel-pro-mt4/">Gold Breakout Sentinel Pro MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Trades XAUUSD on the H1 chart around the free edition's daily breakout entry, adding risk-based position sizing, account protection, news, time and spread filters, trade management, panel buttons and push alerts. Rules-based, no proven edge claimed.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/gold-breakout-sentinel-pro-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/211631" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

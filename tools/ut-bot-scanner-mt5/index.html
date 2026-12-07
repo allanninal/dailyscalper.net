@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>UT Bot Scanner MT5: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="UT Bot Scanner MT5 is an indicator for MetaTrader 5 that shows the UT Bot side of many symbols and timeframes in one panel. Each cell also shows how many clos">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/ut-bot-scanner-mt5/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="UT Bot Scanner MT5: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="UT Bot Scanner MT5 is an indicator for MetaTrader 5 that shows the UT Bot side of many symbols and timeframes in one panel. Each cell also shows how many clos">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/ut-bot-scanner-mt5/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"UT Bot Scanner MT5","item":"https://www.dailyscalper.net/tools/ut-bot-scanner-mt5/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/ut-bot-scanner-mt5/#app","name":"UT Bot Scanner MT5","description":"UT Bot Scanner MT5 is an indicator for MetaTrader 5 that shows the UT Bot side of many symbols and timeframes in one panel. Each cell also shows how many closed bars ago the last signal came. The…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","image":"https://www.dailyscalper.net/assets/tools/ut-bot-scanner-mt5.png","url":"https://www.dailyscalper.net/tools/ut-bot-scanner-mt5/","sameAs":"https://www.mql5.com/en/market/product/201600"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/ut-bot-scanner-mt5.png" alt="UT Bot Scanner MT5 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">UT Bot Scanner MT5</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">The same UT Bot calculation across many symbols and timeframes in one panel, with one alert for new signals.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201600" target="_blank" rel="noopener">Buy on MQL5</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>UT Bot Scanner MT5</b> is an indicator for MetaTrader 5 that shows the UT Bot side of many symbols and timeframes in one panel. Each cell also shows how many closed bars ago the last signal came. The scanner sends an alert when a new signal appears.</p>
+
+<p>Cells use closed bars only, so a cell never changes after its bar has closed. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It shows signals and sends alerts. It places no orders.</b></p></div>
+
+<h2>In plain words</h2>
+<p>UT Bot is a popular rule that follows price with a trailing stop line. When the close crosses to the other side of that line, the rule gives a signal. Above the line is the buy side. Below it is the sell side.</p>
+<p>The line sits a set multiple of ATR from price. <b>ATR</b> is the average size of a bar's range, so the line adapts to how much the symbol moves.</p>
+<p>On one chart this is easy to read. On 30 symbols and four timeframes it is not. The scanner runs the same rule for the whole list and puts the result in one panel.</p>
+<p>A cell shows the side and the age of the last signal. A fresh signal stands out. The panel tells you which chart to open. It does not tell you what price will do next.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>A panel with symbols as rows and timeframes as columns.</li>
+<li>Each cell shows <b>BUY</b> or <b>SELL</b> and a number, for example "BUY 3". The word is the side. The number is how many closed bars ago the last signal came.</li>
+<li>A <b>brighter, bold cell</b> means the signal is fresh. You set how many bars count as fresh (2 by default).</li>
+<li>A <b>"+"</b> after the text means the next timeframe to the right is on the same side. It is a quick check that two timeframes agree.</li>
+<li>Hover over a cell for the stop line and the last signal. Click a cell to open that symbol and timeframe.</li>
+</ol>
+<p>A cell can also read "loading" (its history has not arrived yet), "n/a" (too few bars) or "warming up" (not enough bars for the ATR).</p>
+<h3>Worked example</h3>
+<p>Take XAUUSD in the H4 column, default settings (key value 1, ATR 10), with the bars of the parity test (terminal history, server time).</p>
+<p>The H4 bar that opened on 17 November 2026 at 20:00 closed at 3,850.12, above its stop line at 3,849.01. The cell was on the buy side.</p>
+<p>The next bar opened at 00:00 on 18 November and closed at 3,809.63. The stop line was now 3,842.96, above the close. That is a <b>SELL</b> signal, and the cell read <b>SELL 0</b>.</p>
+<p>After the next three H4 bars closed, the cell read SELL 1, SELL 2 and SELL 3. It was brighter and bold while the age was 2 or less. It stayed on the sell side until the close came back above the stop line.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Scanner indicator on one chart for MetaTrader 5: a panel of symbols x timeframes.</td></tr>
+<tr><td><b>Shows</b></td><td>Per cell: the UT Bot side, the age of the last signal in closed bars and a mark for the next timeframe.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. A cell uses closed bars only and never changes after its bar has closed. The forming bar is never used.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The panel is built again and each cell reloads its closed bars (1,000 by default). The values come out the same, with the same history. No alerts are sent for signals found while loading.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One message per closed-bar signal and cell, never twice. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. The calculation is built in.</td></tr>
+<tr><td><b>Symbols</b></td><td>Market Watch (up to 30 by default, at most 60) or your own list. A broker suffix is found automatically.</td></tr>
+<tr><td><b>Timeframes</b></td><td>Up to 8 columns. Any timeframe from M1 to MN1 that the terminal offers.</td></tr>
+<tr><td><b>Tested on</b></td><td>EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to any chart. The panel opens in the top left corner.</li>
+<li>Choose Which symbols (Market Watch, or My list) and Timeframes (M15,H1,H4,D1 by default).</li>
+<li>Keep Key value 1.0 and ATR period 10, or match the values you use on your chart.</li>
+<li>Pop-up and push alerts are on by default. Turn on sound or e-mail if you want them.</li>
+<li>Click a cell to open that symbol and timeframe.</li>
+</ol>
+<p>The defaults work without tuning. Key value is the first input to change.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who use the UT Bot rule on several symbols and want to see where a signal just came without flipping through charts.</p>
+<p>If you watch one chart, the free <b><i><a href="/tools/ut-bot-signal-alerts/">UT Bot Signal Alerts</a></i></b> is enough. Not for you if you want automatic trading.</p>
+
+<h2>How it works under the hood</h2>
+<h3>How a signal is built</h3>
+<ul>
+<li>The ATR is Wilder's (the same smoothing as on TradingView). The step size is key value x ATR.</li>
+<li>Source = the close. With the Heikin Ashi option it is (open + high + low + close) / 4.</li>
+<li>The stop line trails the source. Below price it rises with the trend and never falls. Above price it falls and never rises. When the source crosses it, the line jumps to the other side.</li>
+<li><b>Signal:</b> a BUY when the source crosses above the stop line on a closed bar. A SELL when it crosses below.</li>
+<li><b>Side:</b> BUY while the source is above the stop line, SELL while it is below.</li>
+<li><b>EMA filter</b> (off by default): a BUY only when the close is above the EMA (200), a SELL only when it is below.</li>
+</ul>
+<h3>Closed bars and loading</h3>
+<p>A cell starts from the newest closed bars of its history (1,000 by default), then adds one closed bar at a time. The forming bar is never used. If the history changes under a cell, the cell starts again.</p>
+<p>The panel refreshes every second and starts at most 12 cells per refresh while live. A long list fills in over a few seconds.</p>
+<h3>The "+" mark</h3>
+<p>The "+" compares each cell with the cell to its right. It shows when both cells are on the same side. You can also set alerts to fire only when the next timeframe agrees.</p>
+<h3>Starting settings</h3>
+<p>Four starting points. They differ in how many signals they give, not in profit. None is optimised. The table shows UT Bot signals per month on EURUSD, GBPUSD, USDJPY and XAUUSD, October 2023 to October 2026, on closed bars. It is a code calculation, not a trading result.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Timeframe</th><th>Key value</th><th>ATR period</th><th>Signals per month</th></tr>
+<tr><td>M15</td><td>2.0</td><td>10</td><td>about 95 to 115</td></tr>
+<tr><td>H1</td><td>1.0 (default)</td><td>10</td><td>about 57 to 62</td></tr>
+<tr><td>H4</td><td>1.0</td><td>10</td><td>about 15</td></tr>
+<tr><td>D1</td><td>1.0</td><td>10</td><td>about 2 to 3</td></tr>
+</table></div>
+<p>A higher key value gives fewer signals. The ATR period changes little. For different values on different timeframes, attach one scanner per timeframe.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Which symbols</td><td>Market Watch</td><td>Market Watch, or your own list.</td></tr>
+<tr><td>My list</td><td>EURUSD,GBPUSD,USDJPY,XAUUSD,BTCUSD</td><td>Used when My list is chosen.</td></tr>
+<tr><td>Broker suffix to try first</td><td>empty</td><td>For example .m. Found automatically if empty.</td></tr>
+<tr><td>Most symbols shown</td><td>30</td><td>From 1 to 60.</td></tr>
+<tr><td>Timeframes</td><td>M15,H1,H4,D1</td><td>The columns of the panel, comma separated, up to 8.</td></tr>
+<tr><td>Key value</td><td>1.0</td><td>ATR multiple. Higher gives fewer signals.</td></tr>
+<tr><td>ATR period</td><td>10</td><td>Length of the ATR.</td></tr>
+<tr><td>Heikin Ashi source</td><td>off</td><td>Use the Heikin Ashi close.</td></tr>
+<tr><td>EMA filter / EMA period</td><td>off / 200</td><td>Only signals on the side of the EMA.</td></tr>
+<tr><td>Closed bars each cell starts from</td><td>1000</td><td>History read once, then updated. 200 to 5000.</td></tr>
+<tr><td>Highlight a signal up to this many bars old</td><td>2</td><td>Brighter cell.</td></tr>
+<tr><td>Mark "+" when the next timeframe to the right agrees</td><td>on</td><td>Agreement mark.</td></tr>
+<tr><td>Alert only when the next timeframe agrees</td><td>off</td><td>Limits alerts to cells with a "+".</td></tr>
+<tr><td>Panel corner, distances, font size, colours</td><td>top left, 10, 20, 9</td><td>Look and place of the panel.</td></tr>
+<tr><td>Clicking a cell opens that symbol and timeframe</td><td>on</td><td>Opens the chart.</td></tr>
+<tr><td>Template for charts opened by a click</td><td>empty</td><td>Optional template name.</td></tr>
+<tr><td>Pop-up alert / sound / push / e-mail</td><td>on / off / on / off</td><td>Each switched separately.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisors</h2>
+<p><b>Alerts.</b> Pop-up, sound, push notification and e-mail, each switched separately. Nothing is sent while history loads, twice for the same cell and bar, or in the Strategy Tester.</p>
+<p><b>Buffers.</b> Buffer 0 holds the number of cells on the buy side and buffer 1 the number on the sell side, on the newest bar.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Code check:</b> every cell value was compared bar by bar with an independent Python calculation. It covered EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1, with 7 settings. All 224 files matched (4,542,176 values, together with the <b><i><a href="/tools/confluence-dashboard/">Confluence Dashboard</a></i></b>). </li>
+<li><b>Repaint check:</b> a tick-by-tick run on EURUSD H1 (10.4 million ticks, 4,644 closed bars) found 0 cells that changed after their bar closed.</li>
+<li>The code compiles with 0 errors and 0 warnings.</li>
+<li>The frequency table comes from the same calculation on broker history. It counts signals. It is not a trading result.</li>
+</ul>
+<p><b>Not covered:</b> alerts, because the tester is silent for alerts. No trading results are claimed.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>A signal is not a call to buy or sell. A crossing can reverse. A fresh signal is not a better signal.</li>
+<li>It places no orders and gives no stop loss, target or lot size.</li>
+<li>A cell needs history for its symbol and timeframe. It reads "loading" until the terminal has it.</li>
+<li>A cell shows the last signal within the bars it loaded (1,000 by default). An older signal reads "-".</li>
+<li>The bars come from your broker. Another broker's history can give slightly different signals.</li>
+<li>Alerts need the terminal running and the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Cells use closed bars only.</p>
+<p><b>Can I try it first?</b> Yes. The Strategy Tester demo shows the panel in visual mode.</p>
+<p><b>Does it work on gold and crypto?</b> Yes, on any symbol with history.</p>
+<p><b>Can I get alerts on my phone?</b> Yes, with push set up in the terminal. The terminal must be running.</p>
+<p><b>What does the number in a cell mean?</b> The number of closed bars since the last signal. 0 means the bar that just closed.</p>
+<p><b>How is it different from the free indicator?</b> The calculation is the same. <b><i><a href="/tools/ut-bot-signal-alerts/">UT Bot Signal Alerts</a></i></b> draws arrows on one chart. The scanner covers many symbols and timeframes in one panel.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i><a href="/tools/ut-bot-scanner-pro-mt4/">UT Bot Scanner Pro MT4</a></i></b>, with the same inputs.</p>
+
+<h2>Try it first</h2>
+<p>Download the free demo from this page and run it in the Strategy Tester on your own symbol. Check the cells against the bars on the charts.</p>
+<p>The free <b><i><a href="/tools/ut-bot-signal-alerts/">UT Bot Signal Alerts</a></i></b> shows the same signals on one chart. It is a good way to learn how a crossing looks before you use the scanner. You do not need it to use the scanner.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/confluence-dashboard/">Confluence Dashboard</a></i></b></td><td>Use the dashboard for how many checks agree now. Use the scanner for when the last signal came.</td><td>One is a state and the other is timing. Agreement between checks is information; it has not been tested for better results.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/ut-bot-scanner-pro-mt4/">UT Bot Scanner Pro MT4</a></i></b>: the same scanner for MetaTrader 4.</li>
+<li><b><i><a href="/tools/ut-bot-signal-alerts/">UT Bot Signal Alerts</a></i></b>: the free indicator with the same calculation, drawn as arrows on one chart.</li>
+<li><b><i><a href="/tools/gold-trend-sentinel/">Gold Trend Sentinel</a></i></b>: a gold Expert Advisor whose entry uses the UT Bot line (key value 1.5, ATR period 10).</li>
+<li><b><i><a href="/tools/signal-trader/">Signal Trader</a></i></b>: an Expert Advisor that trades the UT Bot, SuperTrend, Range Filter or Half Trend signal. The calculation is built in.</li>
+<li><b><i><a href="/tools/confluence-signal-alerts/">Confluence Signal Alerts</a></i></b>: the free card for one chart that counts eight checks, UT Bot among them.</li>
+<li>More scanners: <b><i><a href="https://www.mql5.com/en/market/product/211789" target="_blank" rel="noopener">WaveTrend Scanner MT5</a></i></b>, <b><i><a href="https://www.mql5.com/en/market/product/212132" target="_blank" rel="noopener">MACD Multi Timeframe Scanner MT5</a></i></b>, <b><i><a href="https://www.mql5.com/en/market/product/212136" target="_blank" rel="noopener">Vix Fix Scanner MT5</a></i></b> and <b><i><a href="https://www.mql5.com/en/market/product/211684" target="_blank" rel="noopener">Squeeze Momentum Scanner MT5</a></i></b>.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The scanner shows the state of a technical rule; it does not predict the market, and past signals are no indication of future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get UT Bot Scanner MT5</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201600" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/ut-bot-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/ut-bot-scanner-pro-mt4/">UT Bot Scanner Pro MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The UT Bot calculation across many symbols and timeframes in one panel for MetaTrader 4: buy or sell side, closed bars since the last signal, alerts, and a click on a cell opens that chart.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/ut-bot-scanner-pro-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202391" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

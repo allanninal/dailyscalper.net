@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Signal Trader Pro: Expert Advisor for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Signal Trader Pro is an Expert Advisor for MetaTrader 5. It trades five signal sources: UT Bot, SuperTrend, Range Filter, Half Trend and Price Action Levels. ">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/signal-trader-pro/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Signal Trader Pro: Expert Advisor for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Signal Trader Pro is an Expert Advisor for MetaTrader 5. It trades five signal sources: UT Bot, SuperTrend, Range Filter, Half Trend and Price Action Levels. ">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/signal-trader-pro/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Signal Trader Pro","item":"https://www.dailyscalper.net/tools/signal-trader-pro/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/signal-trader-pro/#app","name":"Signal Trader Pro","description":"Signal Trader Pro is an Expert Advisor for MetaTrader 5. It trades five signal sources: UT Bot, SuperTrend, Range Filter, Half Trend and Price Action Levels. It sizes each trade by risk and can…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","softwareVersion":"2.0","image":"https://www.dailyscalper.net/assets/tools/signal-trader-pro.png","screenshot":"https://www.dailyscalper.net/assets/products/201969/01-trades-xauusd-h4.webp","url":"https://www.dailyscalper.net/tools/signal-trader-pro/","sameAs":"https://www.mql5.com/en/market/product/201969"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Expert Advisor</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/signal-trader-pro.png" alt="Signal Trader Pro logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Signal Trader Pro</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span><span class="tag">Version 2.0</span></div>
+    <p class="lede" style="margin-top:1rem">The same signals and validated preset, plus risk sizing, a confirmation source, break-even, partial close and trailing, news, spread and time filters and the Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing third trade), off by default; it needs a hedging account.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201969" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/signal-trader-pro-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/201969/01-trades-xauusd-h4.webp"><img src="/assets/products/201969/01-trades-xauusd-h4.webp" alt="Trades xauusd h4" width="1200" height="675" loading="eager"></a><figcaption>Trades xauusd h4</figcaption></figure>
+      <figure><a href="/assets/products/201969/02-chart-panel.webp"><img src="/assets/products/201969/02-chart-panel.webp" alt="Chart panel" width="1200" height="675" loading="lazy"></a><figcaption>Chart panel</figcaption></figure>
+      <figure><a href="/assets/products/201969/03-backtest-equity-in-r.webp"><img src="/assets/products/201969/03-backtest-equity-in-r.webp" alt="Backtest equity in r" width="1200" height="675" loading="lazy"></a><figcaption>Backtest equity in r</figcaption></figure>
+      <figure><a href="/assets/products/201969/04-validated-pairs-rule.webp"><img src="/assets/products/201969/04-validated-pairs-rule.webp" alt="Validated pairs rule" width="1200" height="675" loading="lazy"></a><figcaption>Validated pairs rule</figcaption></figure>
+      <figure><a href="/assets/products/201969/05-how-it-works.webp"><img src="/assets/products/201969/05-how-it-works.webp" alt="How it works" width="1200" height="675" loading="lazy"></a><figcaption>How it works</figcaption></figure>
+      <figure><a href="/assets/products/201969/06-free-vs-pro.webp"><img src="/assets/products/201969/06-free-vs-pro.webp" alt="Free vs pro" width="1200" height="675" loading="lazy"></a><figcaption>Free vs pro</figcaption></figure>
+      <figure><a href="/assets/products/201969/07-pro-inputs.webp"><img src="/assets/products/201969/07-pro-inputs.webp" alt="Pro inputs" width="1200" height="675" loading="lazy"></a><figcaption>Pro inputs</figcaption></figure>
+      <figure><a href="/assets/products/201969/08-preset-supertrend-xauusd-h4.webp"><img src="/assets/products/201969/08-preset-supertrend-xauusd-h4.webp" alt="Preset supertrend xauusd h4" width="1200" height="675" loading="lazy"></a><figcaption>Preset supertrend xauusd h4</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Signal Trader Pro</b> is an Expert Advisor for MetaTrader 5. It trades five signal sources: UT Bot, SuperTrend, Range Filter, Half Trend and Price Action Levels. It sizes each trade by risk and can manage it with break-even, partial close and trailing. It reads closed bars only, so a signal never changes after its bar has closed. Run the free <b><i><a href="/tools/signal-trader/">Signal Trader</a></i></b> in the Strategy Tester on your own symbol before you decide. Each signal can also be managed as three trades. That is a choice of trade-management style, and it is off by default.</p>
+
+<div class="callout"><p><b>It automates signals and promises no profit.</b> Only two settings passed my tests, and every result is a backtest.</p></div>
+
+<h2>What's new in 2.0</h2>
+<ul>
+<li>The confirmation (second) source can run on its own timeframe and settings, for example SuperTrend H4 10/2 confirming Range Filter entries on M15. Only its last closed bar is read. With the new inputs at their defaults the trades are the same as in 1.9.</li>
+</ul>
+
+<h2>In plain words</h2>
+<p>Indicators such as SuperTrend draw an arrow when a trend turns. Acting on every arrow by hand takes time and discipline.</p>
+<p>Signal Trader Pro does the acting. You choose one of five <b>signal sources</b>. When a bar closes, the EA checks whether that bar gave a BUY or a SELL. If it did, the EA opens a trade at the next bar's open.</p>
+<p>Every trade has a <b>stop loss</b>, an exit that limits the loss. Its distance is a multiple of the <b>ATR</b> (average true range, the typical size of one bar's move). The lot can be sized so that a stop costs a set percent of your balance.</p>
+<p>An opposite signal closes the trade and opens the other way. The EA never adds, uses a grid or averages down.</p>
+<p>I tested 444 combinations of symbol, timeframe and indicator source, and 222 more for Price Action Levels. Two passed. About 6 would pass by chance alone. So this automates signals. It is not a strategy with a proven edge.</p>
+
+<h2>What it does, step by step</h2>
+<ol>
+<li>A bar closes. The EA feeds that closed bar into the signal source you chose.</li>
+<li>If the source gave a BUY or SELL on that bar, the EA checks that a new trade is allowed. Trading must be on, the market open, and no trade of the same side already open.</li>
+<li>At the open of the new bar, it sends a market order with a stop loss of stop loss x ATR(14) of the signal bar. The lot is fixed or set by your risk percent.</li>
+<li>An opposite signal closes the trade and opens the other way. You can instead choose close only, or ignore it. A same-side signal is ignored.</li>
+<li>The panel shows the source, preset state, last signal, position, stop loss and lot.</li>
+</ol>
+<h3>Worked example</h3>
+<p>XAUUSD H4, default inputs (SuperTrend 10 / 2.0, stop 3.0 x ATR), from the MetaTrader 5 Strategy Tester run of the preset. Times are server time. Lot 0.01.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Time</th><th>Event</th><th>Price</th><th>Result in USD</th></tr>
+<tr><td>2023.07.07 20:00</td><td>Opposite signal: the open SELL (entry 1916.29) closes, BUY opens, stop 1902.24</td><td>1927.01</td><td>-10.72 (swap 0.19)</td></tr>
+</table></div>
+<p>The BUY stop is 24.77 below the entry, 3.0 x an ATR(14) of about 8.26. This is one example, not a result.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Expert Advisor for MetaTrader 5. It trades automatically.</td></tr>
+<tr><td><b>Trades</b></td><td>Yes. One position per symbol and magic number, in the direction of the signal. No grid, martingale or averaging.</td></tr>
+<tr><td><b>Three trades (optional)</b></td><td>Off by default. When on, one signal opens up to three trades at once with the same stop: TP1, TP2 and a trailing trade 3. No trade is closed in part. It needs a hedging account. On a netting account the EA opens its normal single trade, and the panel says "Three trades need a hedging account". Three trades need 0.03 lot in total at a 0.01 minimum lot. A fixed fee per order is charged three times. The total risk equals one trade's risk.</td></tr>
+<tr><td><b>Lot size</b></td><td>Fixed lot (default 0.01) or risk percent of balance at the stop (default 1.0). Below the broker's minimum lot it sends no order live. The tester trades the minimum.</td></tr>
+<tr><td><b>Stop and target</b></td><td>Stop loss x ATR(14) of the signal bar (default 3.0). An optional target is a multiple of the stop distance, off by default. The Price Action Levels source has its own exits.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. The EA reads closed bars only and enters at the next bar's open. A signal never changes afterwards.</td></tr>
+<tr><td><b>Restart and timeframe change</b></td><td>The EA rebuilds its source from the last 3000 closed bars and opens no trade for a signal found there. An open position stays and is managed as before.</td></tr>
+<tr><td><b>Signal sources</b></td><td>UT Bot, SuperTrend, Range Filter, Half Trend and Price Action Levels, one at a time. All are built in.</td></tr>
+<tr><td><b>Tested presets</b></td><td>XAUUSD H4 with SuperTrend, and SOLUSD D1 with Price Action Levels. They passed my MetaTrader 5 tests. Other settings trade, but have no testing behind them.</td></tr>
+<tr><td><b>Alerts</b></td><td>None, unless Dry run is on. Dry run sends each signal as a pop-up with sound and a push message, and opens no trade.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Account</b></td><td>Hedging or netting. Leverage 1:100 or higher. See the account sizes under Limits.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Open an XAUUSD H4 or a SOLUSD D1 chart. A prefixed or suffixed name is fine. Attach the EA from the Navigator and keep Algo Trading enabled.</li>
+<li>XAUUSD H4 is the default preset. For SOLUSD D1, set Signal source to Price Action Levels.</li>
+<li>Read the Preset row on the panel: "validated" is a tested preset, "not validated" trades with no testing behind it.</li>
+<li>Choose the sizing (Fixed lot or Risk %). Test on a demo account first. To see signals without trades, turn on Dry run.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who want the signals of five known sources executed by rule. It adds risk-based lot size, filters and a news filter.</p>
+<p>Not for you if you expect a strategy with a proven edge. It is not advice.</p>
+
+<h2>How it works under the hood</h2>
+<h3>The rule</h3>
+<ul>
+<li><b>Signal:</b> read once per bar, from the last closed bar. It is never revised, so nothing repaints.</li>
+<li><b>Entry:</b> at the open of the next bar, or on the first tradable tick if the market is closed. If the market stays closed, the signal is dropped at the bar after.</li>
+<li><b>Stop:</b> stop loss x ATR(14) of the signal bar, from the entry price. If that is closer than the broker allows (stop level, freeze level and spread), the stop is widened to the broker's minimum.</li>
+<li><b>Skipped orders:</b> a trade whose stop would lose more than 50% of equity is not opened.</li>
+<li><b>Opposite signal:</b> close and reverse, close only, or ignore. A same-side signal is ignored.</li>
+</ul>
+<h3>Closed bars, restart and timeframe change</h3>
+<p>On start, the EA feeds its source the last 3000 closed bars. A signal found in that history opens no trade. If the EA misses more than 40 bars, it rebuilds and skips that bar.</p>
+<p>After a restart, a new timeframe or changed inputs, it does not enter on the bar that is already open. An open position of the same magic number is kept.</p>
+<h3>Signal sources</h3>
+<p>One source is active at a time, all built in. Each follows the rules of my indicator of that name. UT Bot and SuperTrend have an optional EMA(200) filter that keeps only signals on the trend side.</p>
+<ul>
+<li><b><i><a href="/tools/ut-bot-signal-alerts/">UT Bot Signal Alerts</a></i></b>: a trailing stop line at key value x ATR. A BUY is a close that crosses above the line, a SELL one that crosses below.</li>
+<li><b><i><a href="/tools/supertrend-signal-alerts/">SuperTrend Signal Alerts</a></i></b>: bands around (high + low) / 2, at multiplier x ATR. A signal is the bar where the trend flips.</li>
+<li><b><i><a href="/tools/range-filter-signals/">Range Filter Signals</a></i></b>: a filter line that moves in steps of the range multiplier. A signal is the first BUY setup (a close above a rising line) after a SELL setup, and the reverse.</li>
+<li><b><i><a href="/tools/half-trend-adx/">Half Trend ADX</a></i></b>: a Half Trend flip, accepted only when ADX(14) is at least the minimum (default 25).</li>
+<li><b>Price Action Levels</b>: support and resistance levels with three setups, described next.</li>
+</ul>
+<h3>Price Action Levels</h3>
+<ul>
+<li><b>Levels:</b> swing highs and lows of the last 250 bars that sit within a quarter of the ATR form one level, if touched often enough.</li>
+<li><b>Setups:</b> Reclaim is a close back over a level broken in the last 5 bars. Retest is the first touch of a level broken in the last 10 bars. Rejection is a long wick into a level and a close back.</li>
+<li><b>Own exits:</b> the stop sits beyond the level by 1 x ATR(14). The target is the next level, or a multiple of the stop. The trade closes when a bar closes back through the level, or after 20 bars. New setups are ignored while a trade is open.</li>
+</ul>
+<h3>What Pro adds</h3>
+<ul>
+<li><b>Risk sizing:</b> the lot is the percent of balance lost at the stop, rounded down to the lot step. Below the broker's minimum lot, it sends no order live. The tester trades the minimum.</li>
+<li><b>Trend filter on any timeframe:</b> trade only with the trend of an EMA on a timeframe you choose, such as the EMA 200 of H4. It reads the last closed bar of that timeframe. No preset was tested with it, so a chart with it on shows "not validated". Off by default.</li>
+<li><b>Management and filters:</b> break-even, partial close, trailing stop, maximum spread, trading hours, Friday cut-off and daily trade limit. All are off by default.</li>
+<li><b>Confirmation and presets only:</b> trade only when a second source agrees, on this chart's timeframe or its own (for example SuperTrend H4 10/2 confirming Range Filter entries on M15; only its last closed bar is read). Turn off "Allow live trading on pairs that are not validated presets" to send orders only on the validated presets.</li>
+<li><b>Prop lock:</b> refuses new trades while the lock of <b><i><a href="/tools/prop-rules-guard-mt5/">Prop Rules Guard MT5</a></i></b> is set. On by default.</li>
+<li><b>News filter:</b> off, alerts only, block new entries, or close positions before the window and block entries. The window is 30 minutes before and 15 after a high-impact release. Live, the list comes from the MetaTrader economic calendar. The tester has no calendar and uses a built-in list of high-impact USD releases from 2020 to 2026.</li>
+</ul>
+<h3>Trading without a stop loss</h3>
+<p>"No stop loss" is off by default. When it is on, the EA sends no stop, and an opposite signal closes the trade. It needs a fixed lot and Close and reverse or Close only. It refuses to start with Price Action Levels, break-even, partial close, trailing or three trades. With no stop, one trade can lose far more than usual. The validated presets were tested with a stop.</p>
+
+<h3>Three trades per signal (optional)</h3>
+<p>Switch it on and each signal opens up to three trades at once, in the order TP1, TP2, TP3, all with the same stop loss. Trade 1 takes profit at TP1 and trade 2 at TP2. Trade 3 has no target and trails. No trade is closed in part. Your sizing gives the total lot. It is split by the shares you set (33, 33 and 34 percent) and rounded to the volume step. A part under the minimum lot merges into the next trade, and the panel says so.</p>
+<p>Distances are in R (the stop distance) by default, or in ATR(14) or pips (1 pip = 10 points). The single take-profit of the EA is replaced by TP1 and TP2. Trade 3 trails with the Trailing stop option if you switched it on. Otherwise it trails with ATR(14) x 3 from the entry. Break-even and Trailing stop, if on, apply to every trade of the signal. Partial close is ignored while this mode is on. A trail or break-even only moves a stop toward the price.</p>
+<p>An opposite signal, or any other exit of the EA, closes all three trades, oldest first. If the broker refuses one order, the others stay, with one log line and no retry. Each trade has the magic number and a TP1, TP2 or TP3 comment with the signal id, so a restart finds them.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Signal source</td><td>SuperTrend</td><td>Which of the five sources trades.</td></tr>
+<tr><td>UT Bot: key value, ATR period, EMA(200) trend. SuperTrend: ATR period, multiplier, EMA(200) trend. Range Filter: sampling period, range multiplier. Half Trend: amplitude, minimum ADX. Levels: setup, swing pivot, minimum touches, SMA(200) side filter</td><td>2.0, 10, off. 10, 2.0, off. 100, 3.0. 2, 25. Reclaim, 5, 2, false</td><td>The settings of each source. Only the chosen source is used.</td></tr>
+<tr><td>Levels: stop beyond the level x ATR(14); target; target x stop; exit on a close back through the level; time exit, bars; draw</td><td>1.0; Next level; 2.0; true; 20; true</td><td>Stop, target, exits and drawing of the Levels source.</td></tr>
+<tr><td>Sizing; fixed lot; risk, % of balance. Confirmation; second source; its timeframe; its two settings</td><td>Fixed lot; 0.01; 1.0. false; SuperTrend; current; 0; 0</td><td>How the lot is set. Trade only when the second source agrees, on its own timeframe if set; settings 0 = its defaults (SuperTrend 10/3).</td></tr>
+<tr><td>Trend filter; timeframe; EMA period</td><td>false; H4; 200</td><td>EMA trend filter on a timeframe you choose.</td></tr>
+<tr><td>On an opposite signal; stop loss, x ATR(14); take profit, x the stop distance</td><td>Close and reverse; 3.0; 0 (none)</td><td>Or close only, or ignore. Stop distance and optional target.</td></tr>
+<tr><td>Break-even at x R; points beyond the entry</td><td>0 (off); 0</td><td>Moves the stop to the entry at x R in profit.</td></tr>
+<tr><td>Partial close at x R; % of the volume</td><td>0 (off); 50</td><td>Closes part of the trade at x R.</td></tr>
+<tr><td>Trailing stop; starts at x R; distance, x ATR(14); distance, points</td><td>Off; 1.0; 2.0; 300</td><td>Trails the stop by ATR or by points.</td></tr>
+<tr><td>Maximum spread, points; trade only in the hours below (from, to); no new trades on Friday from hour; maximum new trades per day</td><td>0 (off); false (8, 20); 0 (off); 0 (off)</td><td>Entry filters. Hours are server time.</td></tr>
+<tr><td>Refuse new trades while Prop Rules Guard is locked; allow live trading on pairs that are not validated presets</td><td>true; true</td><td>Reads the Guard's lock. Turn the second off to trade only the validated presets.</td></tr>
+<tr><td>News filter; minutes before; minutes after</td><td>Off; 30; 15</td><td>High-impact release window.</td></tr>
+<tr><td>Magic number; maximum slippage, points</td><td>26101701; 30</td><td>Tags this EA's trades; slippage allowed on the order.</td></tr>
+<tr><td>Dry run: alert each signal, open no trades; pop-up with sound; push to phone</td><td>false; true; true</td><td>Alerts only. The pop-up and push work only while Dry run is on.</td></tr>
+<tr><td>No stop loss; show the panel; debug log for bug reports</td><td>false; true; false</td><td>No stop sends no stop (see above). The debug log is described under Found a problem?</td></tr>
+<tr><td>Three trades per signal</td><td>false</td><td>Master switch. False keeps one trade and the current exits.</td></tr>
+<tr><td>TP1: on; distance; share. TP2: on; distance; share</td><td>true; 1.0; 33. true; 2.0; 33</td><td>Trades 1 and 2 take profit at these distances.</td></tr>
+<tr><td>TP3: on; share</td><td>true; 34</td><td>Trade 3 has no target and trails. A trade you switch off gives its share to the others.</td></tr>
+<tr><td>Distances are in; break-even after TP1</td><td>R; false</td><td>R, ATR(14) or pips. After TP1 the stop of the others moves to the entry.</td></tr>
+<tr><td>Trade 3 trail: method; multiple; starts at x R</td><td>The EA's own trail (ATR(14) x 3 if none); 3.0; 0</td><td>0 means from the entry.</td></tr>
+</table></div>
+
+<h2>The validated presets</h2>
+<p>I tested 444 indicator combinations and 222 for Price Action Levels, on 37 symbols. Settings were fixed on 2020-01 to 2023-06 data, then judged on later data, in Python and in the MetaTrader 5 Strategy Tester. Two passed both.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>XAUUSD H4</th><th>SOLUSD D1</th></tr>
+<tr><td>Source</td><td>SuperTrend, ATR period 10, multiplier 2.0</td><td>Price Action Levels, Reclaim, swing pivot 5, minimum touches 2</td></tr>
+<tr><td>MetaTrader 5 Strategy Tester</td><td>2023-07 to 2026-09: 211 trades, profit factor 1.52 (backtest)</td><td>2023-07 to 2026-10: 75 trades, profit factor 2.42 (backtest)</td></tr>
+</table></div>
+<p>A combination passes only if all five checks hold on the later data (2023-07 onward). It needs at least 40 trades. The average trade must be positive, with t-statistic 2.0 or higher. Profit factor must be 1.2 or higher. Each half of the period must be profitable. It must stay profitable when trading pauses around high-impact news.</p>
+<p>Read this with care. In the settings period the same rule was weak (profit factor 1.11). On XAUUSD H4 the gain came from buys in a rising gold market. On SOLUSD D1 the broker's crypto history has a zero spread on many bars, so the tester spread is optimistic. A run with 1.5 times the spread stayed positive. Spread and swap are included, commission is not. The news filter changed nothing, because no H4 bar opens inside a window.</p>
+
+<h2>How to test in the Strategy Tester</h2>
+<p>Open the Strategy Tester (Ctrl+R) and choose Signal Trader Pro. Set Symbol and Timeframe to the preset. Set the model to "1 minute OHLC", the model my tests used, and a date range such as 2023.07.01 to 2026.10.01. Use a deposit and leverage close to your own account. XAUUSD H4 needs no input change. For SOLUSD D1 set Signal source to Price Action Levels.</p>
+<p>You can try other settings the same way. A test of other settings is not a validated preset. A backtest describes the past only.</p>
+
+<h2>Automatic trading or signals only</h2>
+<p>By default the EA trades automatically. To decide yourself, set "Dry run: alert each signal, open no trades" to true. The EA then opens nothing. Each signal arrives as a pop-up alert, a push message, or both, with direction, price, stop loss, take profit and lot.</p>
+<ul>
+<li>Dry run works on any chart, validated or not. The pop-up and push inputs are on by default and only work while Dry run is on. Push needs your MetaQuotes ID in the terminal options.</li>
+<li>In dry run the EA opens, closes and changes no trade, including trades you open by hand. The Strategy Tester only writes the signals to the log.</li>
+</ul>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Compile:</b> 0 errors, 0 warnings. The release check (memory, optimised code, non-repainting, validation-style run) passed.</li>
+<li><b>Python against the EA:</b> the signals matched 100%, and the exits matched 97.8% to 100% depending on the source.</li>
+<li><b>Strategy Tester:</b> XAUUSD H4 gave 211 trades (profit factor 1.52). SOLUSD D1 gave 75 trades (profit factor 2.42), and these 75 trades match the Python research.</li>
+<li><b>Price Action Levels:</b> validator-style runs, 0 errors.</li>
+<li><b>Passed in Python:</b> XAUUSD H4 SuperTrend had 212 trades, t-statistic 2.05 and profit factor 1.52. Both halves were profitable, also with the news pause. SOLUSD D1 Price Action Levels had t-statistic 2.10 and profit factor 2.37.</li>
+<li><b>Failed, 443 of the 444 indicator combinations:</b> 141 had no profitable setting in 2020-2023. Of the other 302, 44 made fewer than 40 trades and 258 had no clear positive average. Range Filter passed 0 of 111.</li>
+<li><b>Failed, Price Action Levels:</b> USDCHF H4 Rejection passed in Python (t-statistic 2.04) but not in the Strategy Tester (1.76). There, three entries were skipped for a wide spread. The other 220 failed in Python. On XAUUSD M15 none passed; UT Bot and SuperTrend reached t-statistic 1.80 and 1.75.</li>
+<li><b>Pro options:</b> risk sizing, trend filter, news filter, break-even, partial close, trailing and three trades are off by default. They are not part of the preset tests, and no preset was tested with them.</li>
+<li><b>Second source on its own timeframe (2.0):</b> Strategy Tester, 1 minute OHLC: with the new inputs at their defaults, 508, 174 and 296 trades (three setups) are identical to 1.9. XAUUSD M15, Range Filter 10/7 confirmed by SuperTrend H4 10/2, 2025-01 to 2026-10: 101 of 101 entries matched a Python simulation of the same rules. Release check: passed.</li>
+<li><b>Three trades:</b> Research first: 246 exit variants per preset, and none beat the current exit on 2023-07 to 2026-09, so the mode is off. Strategy Tester, XAUUSD H4, 2020-01 to 2026-09, 1 minute OHLC, spread in the fills: with the mode off, 447 trades are identical to version 1.7. With it on, 1323 trades were compared with a Python simulation of the same entries. 96.7% closed within 5 minutes and 0.05 R of it. The six TP1, TP2, TP3 subsets: all six ran with 0 error lines. Validator-style runs (EURUSD H1, EURUSD M15, GBPUSD M30 and XAUUSD H1 with 0.03 lot, and risk-% sizing on EURUSD H1, GBPUSD M30, XAUUSD H1 and XAUUSD D1, deposits 1,000 and 10,000): 0 error lines. Release check: passed.</li>
+</ul>
+<p><b>Not tested:</b> live results, and UT Bot, Range Filter and Half Trend on any validated chart.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>It is not a strategy with a proven edge. About 2.5 of 444 and 3.5 of 222 combinations would pass by chance alone.</li>
+<li>UT Bot, Range Filter and Half Trend are not validated on any chart. They trade, but with no testing behind them.</li>
+<li>Every result is a backtest. Commission is not included in it.</li>
+<li>On a small balance the minimum lot can risk more than the percent you set. Live, the EA then skips the trade.</li>
+<li>It needs the terminal running with Algo Trading on. New signals are missed while the terminal is off.</li>
+<li>Three trades (optional) need a hedging account and at least 0.03 lot, so the default 0.01 lot cannot be split. A fixed fee per order is charged three times. A FIFO broker gets the closes oldest first.</li>
+</ul>
+<h3>Account size</h3>
+<ul>
+<li><b>Balance at 0.01 lot:</b> minimum 1,500 USD (XAUUSD H4) or 2,000 USD (SOLUSD D1); recommended 3,000 or 4,000 USD. With 1% risk sizing, use 5,000 USD or more.</li>
+<li><b>Why:</b> in the out-of-sample backtest at 0.01 lot, the largest drawdown was 638 USD on XAUUSD H4 and 986 USD on SOLUSD D1. The largest single losses were 272 USD and 173 USD, and the widest stops about 450 USD and 393 USD. These are backtest figures, not a loss limit.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Decisions use closed bars only. A signal does not change after its bar has closed.</p>
+<p><b>Why does the panel say "not validated"?</b> The symbol, timeframe, source and settings are not one of the validated presets. The EA still trades, but that setting has no testing behind it.</p>
+<p><b>Why is the three-trade mode off by default?</b> My research found no gain. I tried 246 exit variants on the entries of the tested preset, chosen on 2020-01 to 2023-06 and judged on 2023-07 to 2026-09. None beat the current exit. In Python on XAUUSD H4, 212 signals, spread included and swap-free, 45% ended positive with a mean of 0.20 R. R is one stop distance. The defaults of this mode gave 46% and 0.14 R. The variant picked in-sample (TP1 0.5 R, TP2 2 R, 33/67, break-even) gave 57% and 0.06 R. Scaling out changes the shape of the results, not the average. It is a choice of style, so it stays off.</p>
+
+<h2>Try it first</h2>
+<p>Run the free <b><i><a href="/tools/signal-trader/">Signal Trader</a></i></b> in the Strategy Tester on your own symbol. It has the same signals and presets, a fixed 0.01 lot and none of the Pro options. Dry run in this EA shows each signal as an alert and opens no trade.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions, not tested pairs. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/prop-rules-guard-mt5/">Prop Rules Guard MT5</a></i></b></td><td>Put the Guard on one chart of the prop account and set the firm preset. Keep "Prop Rules Guard lock" on.</td><td>The EA reads the Guard's lock and stops opening trades while it is locked. This is read from the code; the two were not run together live.</td></tr>
+<tr><td><b><i><a href="/tools/ea-health-monitor/">EA Health Monitor</a></i></b></td><td>Give the EA its own magic number and attach the monitor to one chart of the account.</td><td>It shows one row per magic number, so this EA's trades read on their own.</td></tr>
+</table></div>
+
+<p><b>Free and Pro:</b> <b><i><a href="/tools/signal-trader/">Signal Trader</a></i></b> and this EA share the default magic number 26101701. Do not run both on the same symbol and timeframe.</p>
+<p>Several gold Expert Advisors follow the same market. Running them together adds to one exposure; this is not a tested diversification.</p>
+
+<h2>Related products</h2>
+
+<ul>
+<li><b><i><a href="/tools/signal-trader-pro-mt4/">Signal Trader Pro MT4</a></i></b>: the MetaTrader 4 edition.</li>
+<li><b><i><a href="/tools/signal-trader/">Signal Trader</a></i></b> is the free EA with the same signals and preset. It trades 0.01 lot and has no filters.</li>
+<li><b><i><a href="/tools/breakout-atlas/">Breakout Atlas</a></i></b>: a separate breakout EA with four tested presets.</li>
+<li><b><i><a href="/tools/indicator-arrow-trader-pro/">Indicator Arrow Trader Pro</a></i></b>: an EA that trades the arrows of up to three indicators you name.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an indicator for this EA, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Leave the EA running until the problem happens.</li>
+<li>Open the Experts tab in the Toolbox, copy the lines that start with "DBG".</li>
+<li>Send them as a comment on this product page, with the symbol, timeframe, EA version and what you expected to happen.</li>
+</ol>
+<p>The debug log never contains your login, name, server, balance or equity. Set it back to false afterwards. I answer only through the comments on this page.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk of loss. Backtest results do not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Signal Trader Pro</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201969" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/signal-trader-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/signal-trader-pro-mt4/">Signal Trader Pro MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Signal Trader's closed-bar signals on MetaTrader 4, plus risk-based lot sizing, a confirmation source, break-even, partial close and trailing, news, spread and time filters and the optional Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing third trade), off by default.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/signal-trader-pro-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/205541" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

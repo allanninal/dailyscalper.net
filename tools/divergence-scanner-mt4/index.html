@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Divergence Scanner MT4: MT4 indicator for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Divergence Scanner MT4 is a MetaTrader 4 indicator that shows the latest divergence of up to ten sources for many symbols and timeframes. One panel holds it a">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/divergence-scanner-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Divergence Scanner MT4: MT4 indicator for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Divergence Scanner MT4 is a MetaTrader 4 indicator that shows the latest divergence of up to ten sources for many symbols and timeframes. One panel holds it a">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/divergence-scanner-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Divergence Scanner MT4","item":"https://www.dailyscalper.net/tools/divergence-scanner-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/divergence-scanner-mt4/#app","name":"Divergence Scanner MT4","description":"Divergence Scanner MT4 is a MetaTrader 4 indicator that shows the latest divergence of up to ten sources for many symbols and timeframes. One panel holds it all. Every cell uses closed bars only, so…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/divergence-scanner-mt5.png","screenshot":"https://www.dailyscalper.net/assets/products/202403/01-scanner-on-chart.webp","url":"https://www.dailyscalper.net/tools/divergence-scanner-mt4/","sameAs":"https://www.mql5.com/en/market/product/202403"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/divergence-scanner-mt5.png" alt="Divergence Scanner MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Divergence Scanner MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">The latest divergence on up to ten sources (RSI, MACD, Stochastic, CCI, OBV, Awesome Oscillator, Momentum, MFI, CMF and a volume-weighted MACD) across many symbols and timeframes in one panel for MetaTrader 4, regular or hidden, from confirmed pivots on closed bars, with alerts.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202403" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/divergence-scanner-mt5/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/202403/01-scanner-on-chart.webp"><img src="/assets/products/202403/01-scanner-on-chart.webp" alt="Scanner on chart" width="1200" height="675" loading="eager"></a><figcaption>Scanner on chart</figcaption></figure>
+      <figure><a href="/assets/products/202403/02-reading-a-cell.webp"><img src="/assets/products/202403/02-reading-a-cell.webp" alt="Reading a cell" width="1200" height="675" loading="lazy"></a><figcaption>Reading a cell</figcaption></figure>
+      <figure><a href="/assets/products/202403/03-five-oscillators.webp"><img src="/assets/products/202403/03-five-oscillators.webp" alt="Five oscillators" width="1200" height="675" loading="lazy"></a><figcaption>Five oscillators</figcaption></figure>
+      <figure><a href="/assets/products/202403/04-regular-and-hidden.webp"><img src="/assets/products/202403/04-regular-and-hidden.webp" alt="Regular and hidden" width="1200" height="675" loading="lazy"></a><figcaption>Regular and hidden</figcaption></figure>
+      <figure><a href="/assets/products/202403/05-starting-settings.webp"><img src="/assets/products/202403/05-starting-settings.webp" alt="Starting settings" width="1200" height="675" loading="lazy"></a><figcaption>Starting settings</figcaption></figure>
+      <figure><a href="/assets/products/202403/06-checks.webp"><img src="/assets/products/202403/06-checks.webp" alt="Checks" width="1200" height="675" loading="lazy"></a><figcaption>Checks</figcaption></figure>
+      <figure><a href="/assets/products/202403/07-alerts.webp"><img src="/assets/products/202403/07-alerts.webp" alt="Alerts" width="1200" height="675" loading="lazy"></a><figcaption>Alerts</figcaption></figure>
+      <figure><a href="/assets/products/202403/08-settings.webp"><img src="/assets/products/202403/08-settings.webp" alt="Settings" width="1200" height="675" loading="lazy"></a><figcaption>Settings</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Divergence Scanner MT4</b> is a MetaTrader 4 indicator that shows the latest divergence of up to ten sources for many symbols and timeframes. One panel holds it all. Every cell uses closed bars only, so it never changes after its bar has closed. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It shows divergences and sends alerts. It places no orders.</b></p></div>
+
+<h2>What's new in 1.3</h2>
+<ul>
+<li>Version number aligned with the free indicator (1.3). The scanner's cells, alerts and calculation are unchanged: the engine gives the same values, divergences and pivots as 1.2 (tests below).</li>
+</ul>
+
+<h2>In plain words</h2>
+<p>A divergence is a disagreement. Price makes a lower low, but a momentum line makes a higher low. Many traders read this as selling pressure that is fading.</p>
+<p>A <b>momentum line</b> turns price changes into one line. RSI is the best known. The scanner calls each such line a <b>source</b>. It can use up to ten.</p>
+<p>Watching one chart for divergence is easy. Watching 30 symbols on four timeframes is not. The scanner does that work and puts the result in one panel.</p>
+<p>Each cell shows the latest divergence of one symbol and timeframe. It says bullish or bearish, how many closed bars ago it was confirmed and how many sources agreed.</p>
+<p>Agreement is the useful part. A divergence on one source is common. The same divergence on four sources at the same two pivots is rarer. It is still not a promise of a turn.</p>
+
+<h2>What you see on the chart</h2>
+<p>A panel with symbols as rows and timeframes as columns. A cell shows one of these:</p>
+<ul>
+<li><b>BULL 3 x3</b> or <b>BEAR 3 x3</b>: the latest divergence was confirmed 3 closed bars ago, and 3 sources agreed. An "h" in front means hidden.</li>
+<li>A brighter cell while the divergence is fresh. You set how many bars count as fresh (3 by default).</li>
+<li>"loading": the history for this cell has not arrived yet. "-": no divergence in the bars loaded. "n/a": not enough bars.</li>
+</ul>
+<p>Hover over a cell for a tooltip with the symbol, timeframe, the names of the sources that agreed and the time. Click a cell to open that chart.</p>
+<h3>Worked example</h3>
+<p>XAUUSD H4, all ten sources on, taken from the engine test (terminal history, bar times in server time). The older swing low was 3852.54 on 12 Nov 2026 at 16:00. The newer one was 3832.36 on 16 Nov at 04:00, a lower low. The bar that opened on 16 Nov at 16:00 confirmed it, so the cell read <b>BULL 0 x5</b> after that bar closed. One bar later it read <b>BULL 1 x5</b>.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Source</th><th>At the older low (12 Nov 16:00)</th><th>At the newer low (16 Nov 04:00)</th><th>Result</th></tr>
+<tr><td>RSI</td><td>25.11</td><td>25.52</td><td>higher low: diverges</td></tr>
+<tr><td>MACD histogram</td><td>-20.30</td><td>-6.03</td><td>higher, but a bar crossed its line: not counted</td></tr>
+<tr><td>Stochastic %K</td><td>6.99</td><td>9.64</td><td>higher low: diverges</td></tr>
+<tr><td>CCI</td><td>-185.55</td><td>-97.33</td><td>higher low: diverges</td></tr>
+<tr><td>OBV</td><td>1,115,979</td><td>913,373</td><td>lower: no divergence</td></tr>
+<tr><td>Awesome Oscillator</td><td>-115.66</td><td>-126.38</td><td>lower: no divergence</td></tr>
+<tr><td>Momentum</td><td>94.78</td><td>96.24</td><td>higher low: diverges</td></tr>
+<tr><td>MFI</td><td>11.01</td><td>17.21</td><td>higher low: diverges</td></tr>
+<tr><td>CMF</td><td>-0.253</td><td>-0.234</td><td>higher, but a bar crossed its line: not counted</td></tr>
+<tr><td>Volume-weighted MACD</td><td>-29.69</td><td>-3.82</td><td>higher, but a bar crossed its line: not counted</td></tr>
+</table></div>
+<p>Five of ten sources diverged: RSI, Stochastic, CCI, Momentum and MFI. The tooltip lists them. With "show when at least" set to 6, this cell would stay empty.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator on one chart with a panel of symbols x timeframes, for MetaTrader 4.</td></tr>
+<tr><td><b>Shows</b></td><td>Per cell: the latest divergence (bullish or bearish, regular or hidden), its age in closed bars and the number of sources that agreed.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. A cell uses closed bars only and never changes after its bar has closed.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The panel is built again and every cell starts from its closed bars. The values come out the same, with the same history. No alerts are sent for divergences found while loading.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One message per cell and bar. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Sources</b></td><td>Ten. RSI, MACD, Stochastic, CCI and OBV are on. Awesome Oscillator, Momentum, MFI, CMF and the volume-weighted MACD are off.</td></tr>
+<tr><td><b>Volume</b></td><td>OBV, MFI, CMF and the volume-weighted MACD use tick volume, the number of price changes in a bar. No real volume is used.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. The calculation is built in.</td></tr>
+<tr><td><b>Symbols</b></td><td>Market Watch (up to 30 by default, at most 60) or your own list. A broker suffix is found automatically.</td></tr>
+<tr><td><b>Timeframes</b></td><td>Up to 8 columns, any of the nine MetaTrader 4 timeframes. Default M15, H1, H4, D1.</td></tr>
+<tr><td><b>Tested on</b></td><td>EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1, H4 and D1.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to one chart. The panel lists your Market Watch symbols (up to 30) by M15, H1, H4 and D1.</li>
+<li>Choose Market Watch or your own list of symbols, the timeframes and the sources. The first five are on by default.</li>
+<li>Set how many sources must agree. A divergence is shown from 1 (default). An alert is sent from 2 (default).</li>
+<li>Pop-up and push alerts are on. Switch on sound or e-mail if you want them. Click a cell to open that chart.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who use divergence on several symbols or timeframes and want one place to see them. If you watch one chart with RSI and MACD, the free indicator is enough.</p>
+<p>Not for you if you want a ready-made trading system. The panel points you to a chart. It does not say what price will do.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Pivots and the divergence rule</h3>
+<p>Pivots are swing lows and highs of price. A swing low has a lower low than each of the 5 bars before it. None of the 3 bars after it is lower. Both numbers are inputs.</p>
+<p>The 3 bars after the pivot are the confirmation delay. The pivot is known only when the third one has closed. That bar gets the mark.</p>
+<p>At a new swing low, the indicator looks at the previous swing lows, newest first, 5 to 60 bars back. It tests up to three of them.</p>
+<ul>
+<li><b>Regular bullish:</b> the new low is lower than the old low, and the source's value is higher.</li>
+<li><b>Hidden bullish</b> (off by default): the new low is higher, and the source's value is lower.</li>
+<li>Bearish mirrors this at swing highs.</li>
+<li><b>Clean lines</b> (on by default): no bar between the two pivots may cross the straight line between them, on price or on the source.</li>
+</ul>
+<h3>The sources</h3>
+<p>Each source is a line calculated from closed bars. A source that is switched off is not calculated. A divergence needs a value at both pivots, so a source says nothing until it has enough bars.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Source</th><th>Formula</th><th>Periods</th></tr>
+<tr><td><b>RSI</b></td><td>Wilder RSI of the close. The average gain and loss start as a simple average of the first n changes. After that, new = (old x (n - 1) + now) / n.</td><td>14</td></tr>
+<tr><td><b>MACD histogram</b></td><td>EMA(fast) of the close minus EMA(slow), minus the EMA(signal) of that difference. Each EMA starts as a simple average of its first values.</td><td>12, 26, 9</td></tr>
+<tr><td><b>Stochastic %K</b></td><td>Raw %K = 100 x (close - lowest low) / (highest high - lowest low) over the period. It is 50 when the range is zero. The source is the simple average of raw %K over the slowing period.</td><td>14, 3</td></tr>
+<tr><td><b>CCI</b></td><td>(typical price - its simple average) / (0.015 x mean deviation from that average). Typical price = (high + low + close) / 3.</td><td>20</td></tr>
+<tr><td><b>OBV</b></td><td>A running total of tick volume. Add the bar's volume when the close is above the previous close, subtract it when below, add nothing when equal.</td><td>-</td></tr>
+<tr><td><b>Awesome Oscillator</b></td><td>Simple average of the median price (high + low) / 2 over the fast period, minus the same over the slow period.</td><td>5, 34</td></tr>
+<tr><td><b>Momentum</b></td><td>100 x close / the close n bars earlier. This is the platform's own Momentum.</td><td>14</td></tr>
+<tr><td><b>MFI</b></td><td>Typical price x tick volume is a bar's money flow. Over the period, add the flows of bars whose typical price rose (positive) and fell (negative). MFI = 100 - 100 / (1 + positive / negative). It is 100 with no negative flow and 50 with no flow. A change under 1e-10 relative counts as no change.</td><td>14</td></tr>
+<tr><td><b>CMF (Chaikin Money Flow)</b></td><td>Per bar: ((close - low) - (high - close)) / (high - low) x tick volume, and 0 when high equals low. CMF = the sum of that over the period / the sum of tick volume (0 when the volume is 0).</td><td>20</td></tr>
+<tr><td><b>Volume-weighted MACD</b></td><td>VWMA = sum of (close x tick volume) / sum of tick volume. Line = VWMA(fast) - VWMA(slow). Signal = EMA of the line. The source is line - signal. With zero volume in a window, the plain average of the close is used.</td><td>12, 26, 9</td></tr>
+</table></div>
+<p><b>Tick volume.</b> On forex and CFD symbols the platform gives the number of price changes in a bar, not traded lots. Brokers record it differently, so the volume-based sources differ from broker to broker.</p>
+<h3>How many sources must agree</h3>
+<p>Each source that is on is tested at the same two pivots. The cell shows how many diverged. "Show when at least" sets the number for a cell. "Alert when at least" sets it for an alert. Both count every source that is on. With ten on, "2 or more" is a looser test than with five.</p>
+<h3>Closed bars and loading</h3>
+<p>A cell reads its history once, then adds only the bars that closed since. Cells start a few at a time, so a long list fills in over some seconds. A gap or a changed bar restarts that cell. The forming bar is never used.</p>
+<h3>Reload, restart and timeframe change</h3>
+<p>After a reload or a restart, every cell loads its closed bars again. With the same inputs and the same history, the cells show the same values. No alerts are sent for divergences found while loading.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>Description</th></tr>
+<tr><td>Which symbols / most symbols shown</td><td>Market Watch / 30</td><td>Market Watch or your own list. 1 to 60 symbols.</td></tr>
+<tr><td>Timeframes</td><td>M15,H1,H4,D1</td><td>Up to 8, comma separated.</td></tr>
+<tr><td>RSI / MACD / Stochastic / CCI / OBV</td><td>on</td><td>RSI 14, MACD 12/26/9, Stochastic 14/3, CCI 20. OBV uses tick volume.</td></tr>
+<tr><td>More sources: Awesome Oscillator, Momentum, MFI, CMF, volume-weighted MACD</td><td>off</td><td>AO 5/34, Momentum 14, MFI 14, CMF 20, volume-weighted MACD 12/26/9.</td></tr>
+<tr><td>Regular / hidden</td><td>on / off</td><td>Reversal type and continuation type.</td></tr>
+<tr><td>Pivot bars left / right; pivots apart</td><td>5 / 3; 5 to 60</td><td>The right side is the confirmation delay.</td></tr>
+<tr><td>Clean lines</td><td>on</td><td>No bar between the pivots crosses the line.</td></tr>
+<tr><td>Show a divergence when at least / alert when at least</td><td>1 / 2</td><td>Number of sources that agree.</td></tr>
+<tr><td>Closed bars each cell starts from</td><td>1000</td><td>200 to 5000.</td></tr>
+<tr><td>Fresh cell</td><td>3 bars or less</td><td>Brighter cell.</td></tr>
+<tr><td>Panel corner, position, font size, colours</td><td>top left</td><td>Panel look.</td></tr>
+<tr><td>Click opens the chart; template</td><td>on / none</td><td>Optional template for the opened chart.</td></tr>
+<tr><td>Pop-up / push / sound / e-mail</td><td>on / on / off / off</td><td>Alerts. Push needs your MetaQuotes ID.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> Pop-up, sound, push and e-mail are switched separately. Cells that confirm a divergence in the same second are sent as one message. Nothing is sent while history loads, twice for the same cell and bar, or in the Strategy Tester.</p>
+<p><b>Buffers.</b> Buffer 0 holds the number of fresh bullish cells and buffer 1 the number of fresh bearish cells, on the newest bar.</p>
+<h3>How often it signals</h3>
+<p>Per symbol per month on EURUSD, GBPUSD, USDJPY and XAUUSD, October 2023 to October 2026, closed bars, the five default sources, regular divergence. It is a code count, not a trading result.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Timeframe</th><th>Any source</th><th>2 or more agree</th><th>3 or more agree</th></tr>
+<tr><td>M15</td><td>about 61 to 67</td><td>about 25 to 28</td><td>about 9 to 12</td></tr>
+<tr><td>H1</td><td>about 14 to 16</td><td>about 6 to 7</td><td>about 2 to 3</td></tr>
+<tr><td>H4</td><td>about 3 to 4</td><td>about 1.4 to 1.8</td><td>about 0.4 to 0.7</td></tr>
+<tr><td>D1</td><td>about 0.4 to 0.6</td><td>up to 0.4</td><td>fewer than 0.2</td></tr>
+</table></div>
+<p>How often each source diverges alone, with the same symbols and rules (regular only):</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Source alone</th><th>H1</th><th>H4</th></tr>
+<tr><td>RSI</td><td>about 3.7 to 5.1</td><td>about 1 to 1.2</td></tr>
+<tr><td>MACD histogram</td><td>about 6.5 to 9.1</td><td>about 1.9 to 2.1</td></tr>
+<tr><td>Stochastic %K</td><td>about 4.4 to 5.4</td><td>about 1 to 1.4</td></tr>
+<tr><td>CCI</td><td>about 5.9 to 7.5</td><td>about 1.4 to 2</td></tr>
+<tr><td>OBV</td><td>about 3.3 to 3.8</td><td>about 0.8 to 1.1</td></tr>
+<tr><td>Awesome Oscillator</td><td>about 3 to 4.1</td><td>about 0.7 to 1</td></tr>
+<tr><td>Momentum</td><td>about 3.4 to 4</td><td>about 0.9 to 1.3</td></tr>
+<tr><td>MFI</td><td>about 4.8 to 6.6</td><td>about 1.4 to 1.7</td></tr>
+<tr><td>CMF</td><td>about 2 to 2.7</td><td>about 0.6 to 0.9</td></tr>
+<tr><td>Volume-weighted MACD</td><td>about 5.4 to 5.7</td><td>about 1.2 to 1.8</td></tr>
+</table></div>
+<p>These counts are for the five default sources. More sources on raise them.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Calculation:</b> in the MetaTrader 4 Strategy Tester, 50,697,760 values matched the same Python calculation. They covered all ten sources, every divergence and the latest one per cell, from the engine, the loader and a run through the test period. There were 300 files on EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1, H4 and D1, with six settings. Four settings used the new sources. Cells used only closed bars.</li>
+<li><b>Panel:</b> its fresh bullish and bearish counts matched the test's own cells on 9,349,092 ticks, with 0 mismatches. An every-tick run on EURUSD H1, 2026 (8,417,316 ticks) had 0 mismatches.</li>
+<li><b>Formulas:</b> the engine is the one tested in MetaTrader 5: 288,000 bars, 12,097 divergences, plus vector formulas on 456,000 values. The volume-weighted MACD periods were tested only at 12/26/9 in MetaTrader 4.</li>
+<li><b>Version 1.2 against 1.3:</b> the MetaTrader 4 engine is an exact copy of the MetaTrader 5 engine, which was compared as described in the MetaTrader 5 listing. The MetaTrader 4 scanner itself was not run through the tester again for 1.3: only the version number changed.</li>
+<li><b>Validator-style runs:</b> ten runs (five symbols and timeframes, deposits of 100 and 1,000) ended with 0 error lines.</li>
+<li><b>Compile:</b> 0 errors and 0 warnings.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts). No profit or accuracy test was made. The scanner reports divergences and is not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>A divergence is not a turn call. Agreement of several sources is not a promise either.</li>
+<li>It places no orders and gives no stop loss, target or lot size.</li>
+<li>A cell needs history for its symbol and timeframe. It reads "loading" until the terminal has it, and "n/a" when there are too few bars.</li>
+<li>OBV, MFI, CMF and the volume-weighted MACD use tick volume. It differs from broker to broker.</li>
+<li>Ten sources on cost more CPU than five. With five sources the engine needs about 0.24 microseconds per closed bar, with ten about 0.64. Starting one cell from 1,000 bars costs 0.64 ms of engine time with ten sources. For 60 symbols and 8 timeframes (480 cells) that is about 0.3 s once. After that the check for a new bar costs about 0.8 microseconds per cell each second. The state per cell is about 22 KB (calculated), so 480 cells take about 10 MB.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Cells use closed bars only and never change after their bar has closed.</p>
+<p><b>Why does a cell say "BULL 3"?</b> The divergence was confirmed 3 closed bars ago. The pivot itself formed 3 bars before that.</p>
+<p><b>What happens if I change the timeframe or reload the chart?</b> The panel is built again and every cell loads its closed bars. The values come out the same. No alerts are sent for old divergences.</p>
+<p><b>Does 1.3 change my cells?</b> No. The same engine gives the same values, divergences and pivots as 1.2 with the five default sources.</p>
+<p><b>Does it work on gold and crypto?</b> Yes, on any symbol with history. OBV, MFI, CMF and the volume-weighted MACD use tick volume.</p>
+<p><b>Does ten sources slow the terminal?</b> With five sources the engine needs about 0.24 microseconds per closed bar, with ten about 0.64. Starting one cell from 1,000 bars costs 0.64 ms of engine time with ten sources. For 60 symbols and 8 timeframes (480 cells) that is about 0.3 s once. After that the check for a new bar costs about 0.8 microseconds per cell each second. The state per cell is about 22 KB (calculated), so 480 cells take about 10 MB.</p>
+<p><b>Alerts on my phone?</b> Yes, with push set up in the terminal. The terminal must be running.</p>
+<p><b>How is it different from the free indicator?</b> It uses the same engine. The free indicator draws divergences of six sources on one chart. The scanner covers many symbols and timeframes with up to ten sources and a count of how many agree.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/divergence-scanner-mt5/">Divergence Scanner MT5</a></i></b>, with the same inputs and the same cells.</p>
+
+<h2>Try it first</h2>
+<p>Download the free demo from this page and run it in the Strategy Tester on your own symbol. Check the cells against the bars on the charts.</p>
+<p>The free <b><i><a href="/tools/divergence-signal-alerts-mt4/">Divergence Signal Alerts MT4</a></i></b> draws the same divergences on one chart. It is a good way to see how a divergence looks before you use the scanner. You do not need it to use the scanner.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/divergence-signal-alerts-mt4/">Divergence Signal Alerts MT4</a></i></b></td><td>Use the scanner for the watchlist. Put the indicator on the chart you open. Use the same inputs on both.</td><td>Both run the same calculation, so the readings match.</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/202384" target="_blank" rel="noopener">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws the Asia, London and New York sessions and killzones, the previous day and week levels and a time panel as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/divergence-scanner-mt5/">Divergence Scanner MT5</a></i></b>: the same scanner for MetaTrader 5.</li>
+<li><b><i><a href="/tools/divergence-signal-alerts-mt4/">Divergence Signal Alerts MT4</a></i></b>: the free indicator with the same engine; it draws RSI and MACD divergences on one MetaTrader 4 chart.</li>
+<li><b><i><a href="/tools/candlestick-scanner-mt4/">Candlestick Scanner MT4</a></i></b> - another scanner panel with symbols by timeframes, closed bars only and click-to-open, for candlestick patterns.</li>
+<li><b><i><a href="https://www.mql5.com/en/market/product/212133" target="_blank" rel="noopener">MACD Multi Timeframe Scanner MT4</a></i></b> - another scanner panel for many symbols and timeframes, for MACD crosses.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>The scanner shows a technical pattern. It does not predict the market, and past signals may not repeat.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Divergence Scanner MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202403" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/divergence-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/divergence-scanner-mt5/">Divergence Scanner MT5</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Divergences on up to ten sources (RSI, MACD, Stochastic, CCI, OBV, Awesome Oscillator, Momentum, MFI, CMF and a volume-weighted MACD) across many symbols and timeframes in one panel, with alerts.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/divergence-scanner-mt5/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201796" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

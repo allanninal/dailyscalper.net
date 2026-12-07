@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Indicator Arrow Trader MT4: MT4 expert advisor, free for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Indicator Arrow Trader MT4 is a free Expert Advisor for MetaTrader 4 that trades the buy and sell signals of an indicator you choose. You name the indicator f">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/indicator-arrow-trader-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Indicator Arrow Trader MT4: MT4 expert advisor, free for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Indicator Arrow Trader MT4 is a free Expert Advisor for MetaTrader 4 that trades the buy and sell signals of an indicator you choose. You name the indicator f">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/indicator-arrow-trader-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Indicator Arrow Trader MT4","item":"https://www.dailyscalper.net/tools/indicator-arrow-trader-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/indicator-arrow-trader-mt4/#app","name":"Indicator Arrow Trader MT4","description":"Indicator Arrow Trader MT4 is a free Expert Advisor for MetaTrader 4 that trades the buy and sell signals of an indicator you choose. You name the indicator file and the buffers it writes its signals…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/indicator-arrow-trader.png","screenshot":"https://www.dailyscalper.net/assets/products/212218/01-dark-eurusd-h1.webp","url":"https://www.dailyscalper.net/tools/indicator-arrow-trader-mt4/","sameAs":"https://www.mql5.com/en/market/product/212218"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 expert advisor</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/indicator-arrow-trader.png" alt="Indicator Arrow Trader MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Indicator Arrow Trader MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag tag--buy">Free</span></div>
+    <p class="lede" style="margin-top:1rem">Free MT4 Expert Advisor that trades the closed-bar buy and sell signals of an indicator you name (arrows, line or level crosses, value changes), with a stop loss and a fixed 0.01 lot, and margin and volume checks before every order. Not a strategy: test your indicator in the Strategy Tester first.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212218" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/indicator-arrow-trader/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/212218/01-dark-eurusd-h1.webp"><img src="/assets/products/212218/01-dark-eurusd-h1.webp" alt="Dark eurusd h1" width="1200" height="675" loading="eager"></a><figcaption>Dark eurusd h1</figcaption></figure>
+      <figure><a href="/assets/products/212218/02-light-gbpjpy-h1.webp"><img src="/assets/products/212218/02-light-gbpjpy-h1.webp" alt="Light gbpjpy h1" width="1200" height="675" loading="lazy"></a><figcaption>Light gbpjpy h1</figcaption></figure>
+      <figure><a href="/assets/products/212218/03-how-it-reads.webp"><img src="/assets/products/212218/03-how-it-reads.webp" alt="How it reads" width="1200" height="675" loading="lazy"></a><figcaption>How it reads</figcaption></figure>
+      <figure><a href="/assets/products/212218/04-setup.webp"><img src="/assets/products/212218/04-setup.webp" alt="Setup" width="1200" height="675" loading="lazy"></a><figcaption>Setup</figcaption></figure>
+      <figure><a href="/assets/products/212218/05-settings.webp"><img src="/assets/products/212218/05-settings.webp" alt="Settings" width="1200" height="675" loading="lazy"></a><figcaption>Settings</figcaption></figure>
+      <figure><a href="/assets/products/212218/06-checks.webp"><img src="/assets/products/212218/06-checks.webp" alt="Checks" width="1200" height="675" loading="lazy"></a><figcaption>Checks</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Indicator Arrow Trader MT4</b> is a free Expert Advisor for MetaTrader 4 that trades the buy and sell signals of an indicator you choose. You name the indicator file and the buffers it writes its signals to. It reads only the last closed bar, and every order has a stop loss and a fixed 0.01 lot. Test it on history in the Strategy Tester first, then on a demo account.</p>
+
+<div class="callout"><p><b>This EA promises no profit.</b> It executes your indicator's signals, so the results depend on that indicator, the symbol and your settings. It is not a strategy with a proven edge. Test your setup in the Strategy Tester and on a demo account first.</p></div>
+
+<h2>What's new in 1.1</h2>
+<ul>
+<li>Fixed: in the MetaTrader 4 Strategy Tester, on some symbols (seen on XAUEUR), the standard price call returned 0 for Ask and Bid. The pre-trade check added in 1.0 then skipped every order on those symbols with "no price yet". The EA now reads Ask and Bid with MarketInfo, the call MetaTrader 4 answers correctly. On symbols that worked before, the trades are the same as in 1.0.</li>
+</ul>
+
+<h2>In plain words</h2>
+<p>Many traders have an indicator they trust that draws arrows, crosses or colours. Watching it all day is tiring, and a late click can miss the entry. This EA watches the indicator for you.</p>
+<p>An indicator keeps its numbers in <b>buffers</b>, lists of one value per bar. A buy arrow is just a value in one buffer. You tell the EA the indicator's file name and which buffers hold the signals.</p>
+<p>On each new bar, the EA looks at the bar that has just closed. If the indicator gave a signal there, the EA opens a trade at the open of the next bar, with a stop loss.</p>
+<p>The EA makes no signals of its own. It is a way to automate an indicator you already chose. Whether the result is good depends on that indicator.</p>
+<p><b>MetaTrader 4 edition:</b> the same signal modes, panel and rules as the MetaTrader 5 version.</p>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>What it does, step by step</h2>
+<ol>
+<li>On the first tick of each new bar, the EA reads bar 1, the last closed bar, from your indicator's buffers.</li>
+<li>It decides whether that bar holds a signal, using the signal mode you chose: Arrows, Line cross, Level cross or Value.</li>
+<li>If the signal is on the opposite side of an open position, the EA acts as you chose. By default it closes the position and opens the new side. It can also only close, or keep the position.</li>
+<li>It checks that trading is allowed, the volume fits, the stop is valid and there is free margin. A risk guard also skips an order that is too large for the account.</li>
+<li>It sends a market order at the open of the next bar, with a stop loss and a 0.01 lot.</li>
+<li>One position per symbol and magic number stays open until the stop, the target, an opposite signal ends it.</li>
+</ol>
+<h3>On the chart</h3>
+<ul>
+<li><b>Panel, source:</b> the indicator's name, what is read and its side now.</li>
+<li><b>Panel, trade:</b> the last signal, signals today, the open position with its stop and profit, and the trading state.</li>
+<li><b>Chart:</b> an arrow for each signal the EA read, a dashed entry line and dotted stop and target lines for the open trade.</li>
+<li><b>Themes:</b> light and dark, follows the chart, with a colour-blind option.</li>
+</ul>
+<h3>Worked example</h3>
+<p>With no indicator named, the EA uses a built-in MACD (12, 26, 9) as an example source. The mode is Line cross: the main line and the signal line.</p>
+<ol>
+<li>On a closed bar, the MACD main line crosses above its signal line. The EA reads this as a BUY.</li>
+<li>At the open of the next bar the EA buys. The stop loss is 2.0 x ATR(14) of the signal bar below the entry.</li>
+<li>If the main line later crosses below the signal line on a closed bar, the EA closes the buy and opens a sell.</li>
+</ol>
+<p>The example is not a recommendation. It shows the sequence.</p>
+<p>A real number from the checks, on a test copy with a 0.10 minimum lot: XAUUSD D1 on a 10,000 account. A 0.10 lot with a daily ATR stop could lose about 2,400, over 10% of the account. So the risk guard skipped the order.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Expert Advisor for MetaTrader 4. It trades by itself unless dry run is on.</td></tr>
+<tr><td><b>Source of signals</b></td><td>One indicator you name. With none named, a built-in MACD (12, 26, 9) cross is used as an example. The EA makes no signals of its own.</td></tr>
+<tr><td><b>Lot size</b></td><td>0.01 lot, or the broker's minimum if that is higher.</td></tr>
+<tr><td><b>Stop loss and target</b></td><td>Stop: 2.0 x ATR(14) of the signal bar by default, or points, or none. Take profit: off by default, or a multiple of the stop distance.</td></tr>
+<tr><td><b>When a signal counts</b></td><td>When its bar has closed. The EA reads the last closed bar, once per new bar. An arrow that appears on the live bar and disappears again is never traded.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>After a reload or a timeframe change, the EA starts again and reads the indicator's side before the last bar. It trades only signals of bars that close after it starts. It does not trade an old arrow.</td></tr>
+<tr><td><b>Trades</b></td><td>Yes, by default: one position per symbol and magic number. No grid, martingale or averaging. It never adds to a position.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None, besides the indicator you name.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any symbol and timeframe where your indicator works. Checked on EURUSD H1, XAUUSD D1, GBPJPY H1 and XAUUSD H1. These checks test the EA, not any indicator's profit.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Put your indicator's .ex4 file in the MQL4\Indicators folder (File &gt; Open Data Folder). Its name is the one in the Navigator, for example <i>MyArrows</i>, or <i>Downloads\MyArrows</i> for one in a subfolder.</li>
+<li>Find its signal buffers: attach the indicator to a chart, open the Data Window (Ctrl+D) and point at a bar with an arrow. The values listed are its buffers, usually numbered from 0 in that order. The indicator's own description often lists them too.</li>
+<li>Attach the EA to the chart. Under Indicator 1 set the file name, the signal mode and the buffer numbers. Leave its inputs empty to use the indicator's own defaults.</li>
+<li>Check the panel: it shows the indicator's name, what is read and the side it shows now. "not loaded" means the name, the inputs or the buffer numbers need a look.</li>
+<li>Keep AutoTrading enabled. Test in the Strategy Tester and on a demo account first.</li>
+</ol>
+<p>With no indicator named, the EA uses a built-in MACD (12, 26, 9) main and signal line cross as an example source. So it trades out of the box. That example is not a recommendation.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who already have an arrow, cross or level indicator they trust. They want an EA to trade its signals with a fixed 0.01 lot and a stop loss. It is not a strategy and not a signal provider: it makes no signals of its own and promises no profit.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Signal modes</h3>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Mode</th><th>A BUY is</th><th>A SELL is</th><th>Typical indicator</th></tr>
+<tr><td>Arrows</td><td>a value in the buy buffer</td><td>a value in the sell buffer</td><td>arrow and dot indicators</td></tr>
+<tr><td>Line cross</td><td>buffer A crosses above buffer B</td><td>buffer A crosses below buffer B</td><td>two moving averages, MACD and signal</td></tr>
+<tr><td>Level cross</td><td>buffer A crosses above the level</td><td>buffer A crosses below the level</td><td>RSI over 50, an oscillator over 0</td></tr>
+<tr><td>Value</td><td>buffer A turns to the buy value</td><td>buffer A turns to the sell value</td><td>colour index buffers (0 up, 1 down)</td></tr>
+</table></div>
+<p>In Arrows mode an empty buffer holds 0 or EMPTY_VALUE. Both count as "no arrow".</p>
+<h3>When a signal counts</h3>
+<ul>
+<li><b>Closed bar only:</b> the EA reads bar 1, the last closed bar, once per new bar. An arrow that appears on the live bar and disappears again is never traded.</li>
+<li><b>Late signals:</b> some indicators confirm a signal bars later. Fractals, for example, needs two bars after the fractal. Set "Bar to read" to 3 for such indicators.</li>
+<li><b>What it cannot fix:</b> an indicator that repaints its history. It will show signals on the chart that the EA never saw. Run it in the visual Strategy Tester first: the EA marks each signal it read with an arrow.</li>
+<li><b>From the start:</b> the EA trades signals of bars that close after it starts. It does not trade an old arrow.</li>
+</ul>
+<h3>The trade</h3>
+<ul>
+<li><b>Entry:</b> at the open of the next bar. If the market is closed then, at the first tick after it opens on that bar.</li>
+<li><b>Stop loss:</b> a multiple of ATR(14) of the signal bar (default 2.0), a number of points, or none.</li>
+<li><b>Take profit:</b> a multiple of the stop distance (off by default), or points when there is no stop.</li>
+<li><b>Opposite signal:</b> close and open the new side (default), close only, or keep the position.</li>
+<li><b>Size:</b> 0.01 lot, or the broker's minimum if that is higher.</li>
+<li><b>One position</b> per symbol and magic number. No grid, martingale or averaging. It never adds to a position.</li>
+<li><b>Orders too large for the account are skipped:</b> a trade that could lose more than 10% of equity at its stop is not sent. Neither is one that would leave the margin level under 200% once its stop is hit. The lot is never raised to fit. This matters on a small account when the broker's minimum lot is above 0.01.</li>
+<li><b>Checks before every order:</b> trading allowed, volume step and limits, stop distance and free margin. An order the broker would refuse is skipped with one line in the Experts log. A risk guard also skips an order whose loss at the stop, or whose margin, is too large for the account. It logs why.</li>
+</ul>
+<h3>Your indicator's inputs</h3>
+<p>"Its inputs" lists the indicator's inputs in their order, separated by commas, for example <i>14, 2.5, true</i>. MetaTrader 4 can pass numbers and true/false only, up to 12 of them. Inputs after the last one you list keep their defaults, and text inputs always keep theirs. Leave it empty to use all defaults.</p>
+<h3>Reading an indicator, step by step</h3>
+<p>In Line cross and Level cross modes, the EA compares bar 1 with bar 2. A cross is a change of side between the two bars. In Value mode, a signal is a buffer that turns to the buy or sell value. In Arrows mode, a signal is a value in exactly one of the two buffers.</p>
+<p>If both buffers hold a value on the same bar, there is no signal. When the EA starts, it looks back up to 50 bars to learn the indicator's current side.</p>
+
+<h2>Inputs</h2>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th></tr>
+<tr><td>Indicator file name</td><td>empty - the built-in MACD (12, 26, 9) cross is used as an example</td></tr>
+<tr><td>Its inputs</td><td>empty - the indicator's own defaults</td></tr>
+<tr><td>Signal mode</td><td>Arrows (or Line cross, Level cross, Value)</td></tr>
+<tr><td>Buy buffer (Arrows) / buffer A (other modes)</td><td>0</td></tr>
+<tr><td>Sell buffer (Arrows) / buffer B (Line cross)</td><td>1</td></tr>
+<tr><td>Level (Level cross)</td><td>0</td></tr>
+<tr><td>Buy value / sell value (Value mode)</td><td>0 / 1</td></tr>
+<tr><td>Bar to read</td><td>1 - the last closed bar; use 2 or 3 for indicators that confirm late</td></tr>
+<tr><td>Stop loss</td><td>x ATR(14) of the signal bar (or points, or none)</td></tr>
+<tr><td>Stop loss, x ATR(14)</td><td>2.0</td></tr>
+<tr><td>Stop loss, points</td><td>300 - used when the stop is in points</td></tr>
+<tr><td>Take profit, x the stop distance</td><td>0 - none</td></tr>
+<tr><td>Take profit, points</td><td>0 - none; used only when there is no stop</td></tr>
+<tr><td>On an opposite signal</td><td>close and open the new side (or close only, or keep the position)</td></tr>
+<tr><td>Magic number</td><td>26112801 - ID of this EA's orders</td></tr>
+<tr><td>Maximum slippage, points</td><td>30</td></tr>
+<tr><td>Show the panel / mark signals and the open trade</td><td>true / true</td></tr>
+<tr><td>Panel theme / colour-blind friendly colours</td><td>follows the chart / false</td></tr>
+<tr><td>Dry run: alert each signal, open no trades</td><td>false - when on, no trade is opened; each signal is sent as an alert</td></tr>
+<tr><td>Dry run: pop-up alert with sound</td><td>true - used only when dry run is on</td></tr>
+<tr><td>Dry run: push to phone</td><td>true - needs your MetaQuotes ID; used only when dry run is on</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td></tr>
+</table></div>
+
+<h2>Automatic trading or signals only</h2>
+
+<p>By default the EA trades. Set "Dry run: alert each signal, open no trades" to true to get each signal as an alert. It can be a pop-up, a push notification on your phone, or both. You decide yourself. Dry run is off by default.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Validator-style runs (MetaTrader 4):</b> EURUSD H1, XAUUSD D1 and GBPJPY H1 with 10,000 and XAUUSD H1 with 100, one year, default inputs. EURUSD and GBPJPY traded; the gold runs were skipped by the risk guard. 0 error lines.</li>
+<li><b>Small accounts:</b> the test copy's minimum lot is 0.10. EURUSD H1, GBPJPY H1, XAUUSD D1 and XAUUSD H1 with 100, 1,000 and 10,000: 0 stop outs and 0 error lines. With 100 every order was skipped. EURUSD and GBPJPY traded with 1,000 and 10,000, XAUUSD H1 with 10,000 only. XAUUSD D1 was skipped at every size: 0.10 lot with a daily ATR stop could lose about 2,400, over 10% of 10,000.</li>
+<li><b>Reading:</b> a test indicator printed its own closed-bar signals. The EA's signals matched them exactly in all four modes. That was 360 arrows with EMPTY_VALUE, 360 with 0.0, 118 crosses, 214 level crosses and 1,057 value changes. Live-bar arrows were painted on every tick.</li>
+<li><b>A wrong indicator name:</b> one clear message, no trades, no repeated errors.</li>
+</ul>
+<p><b>Not tested:</b> every possible third-party indicator, and any trading profit. The checks test how the EA reads signals and handles orders, not whether an indicator is profitable.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>It trades what your indicator says. If the indicator repaints closed bars, the chart shows signals the EA never saw.</li>
+<li>An indicator that only draws chart objects, with no buffers, cannot be read.</li>
+<li>Some indicators confirm a signal bars later. Set Bar to read to 2 or 3 for them.</li>
+<li>It trades only signals of bars that close after it starts.</li>
+<li>The risk guard skips orders that are too large for the account. The lot is never raised to fit.</li>
+<li>A stop loss limits a loss but does not remove it. Gaps and slippage can make a loss larger.</li>
+<li>It reads one indicator. this edition has no combination of indicators.</li>
+<li>Keep AutoTrading enabled and the terminal running, or use a VPS.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it work with any indicator?</b> With any indicator that writes its signals to buffers, which most arrow and line indicators do. An indicator that only draws chart objects (no buffers) cannot be read.</p>
+<p><b>Can it read a Market indicator?</b> It uses the same call as for any other indicator. So it should work, if the indicator is installed in this terminal and writes its signals to buffers. Its name is <i>Market\Name</i>, as in the Navigator. Check it in the Strategy Tester first.</p>
+<p><b>Will my indicator's results in the tester match live?</b> Only if the indicator does not repaint closed bars. The EA reads closed bars the same way in both.</p>
+<p><b>What if the name is wrong?</b> The EA prints one message, the panel shows "not loaded" and nothing is traded.</p>
+<p><b>Can it combine several indicators?</b> This edition reads one. Pick the indicator you trust most, or use its own filters.</p>
+<p><b>Does it repaint?</b> The EA does not. It reads closed bars only. If your indicator repaints closed bars, its chart history can differ from what the EA saw.</p>
+<p><b>What happens if I reload the chart or change the timeframe?</b> The EA starts again. It trades only signals of bars that close after that.</p>
+<p><b>Can I run it on a VPS?</b> Yes. It needs a running terminal with the chart open.</p>
+
+<h2>Try it first</h2>
+<p>It is free. Run it in the Strategy Tester in visual mode with your indicator, and look at the arrows the EA marks for each signal it read. Then try it on a demo account. A test shows the past, not what price does next.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/repaint-and-signal-scorecard-mt4/">Repaint and Signal Scorecard MT4</a></i></b></td><td>Name your indicator and its buy and sell buffers in the scorecard first.</td><td>It checks whether the signals repaint and how they did on history, before you let this EA trade them. It places no trades.</td></tr>
+<tr><td><b><i><a href="/tools/signal-trader-mt4/">Signal Trader MT4</a></i></b></td><td>Use it when you have no indicator of your own.</td><td>It has built-in signal sources, so no indicator file is needed.</td></tr>
+<tr><td><b><i><a href="/tools/ea-health-monitor-mt4/">EA Health Monitor MT4</a></i></b></td><td>Give the EA its own magic number in its inputs. Attach the monitor to one chart of the account.</td><td>It shows one row per magic number, so you can read this EA's trades on their own.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Plan a manual trade with the tool when you use dry run and decide each entry yourself.</td><td>It gives the lot for your risk. The tool places no orders.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+
+<ul>
+<li><b><i><a href="/tools/indicator-arrow-trader/">Indicator Arrow Trader</a></i></b>: the same Expert Advisor for MetaTrader 5.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an indicator for this EA, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+
+<ol>
+
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+
+<li>Leave the EA running until the problem happens.</li>
+
+<li>Open the Experts tab in the Toolbox. Select the lines that start with "DBG", right-click and choose Copy (or choose Open to get the log folder).</li>
+
+<li>Send them as a comment on this product page, with the symbol, timeframe, EA version, your indicator's name and what you expected to happen.</li>
+
+</ol>
+
+<p>The debug log never contains your login, name, server, balance or equity. Set it back to false afterwards. I answer only through the comments on this page.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk of loss. Backtest results do not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Indicator Arrow Trader MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212218" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/indicator-arrow-trader.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/indicator-arrow-trader/">Indicator Arrow Trader</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Free MT5 EA that trades the closed-bar signals of an indicator you name (arrows, line or level crosses, value changes), with a stop loss and a fixed 0.01 lot. Not a strategy: test your indicator in the Strategy Tester first.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/indicator-arrow-trader/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212140" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

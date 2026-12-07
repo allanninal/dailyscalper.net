@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>EA Health Monitor Pro MT4: MT4 utility for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="EA Health Monitor Pro MT4 is an indicator for MetaTrader 4 that watches every Expert Advisor on your account. It shows one row per EA, by magic number, with a">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/ea-health-monitor-pro-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="EA Health Monitor Pro MT4: MT4 utility for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="EA Health Monitor Pro MT4 is an indicator for MetaTrader 4 that watches every Expert Advisor on your account. It shows one row per EA, by magic number, with a">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/ea-health-monitor-pro-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"EA Health Monitor Pro MT4","item":"https://www.dailyscalper.net/tools/ea-health-monitor-pro-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/ea-health-monitor-pro-mt4/#app","name":"EA Health Monitor Pro MT4","description":"EA Health Monitor Pro MT4 is an indicator for MetaTrader 4 that watches every Expert Advisor on your account. It shows one row per EA, by magic number, with a result curve for each. Alarms fire when…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/ea-health-monitor-pro.png","url":"https://www.dailyscalper.net/tools/ea-health-monitor-pro-mt4/","sameAs":"https://www.mql5.com/en/market/product/202431"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 utility</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/ea-health-monitor-pro.png" alt="EA Health Monitor Pro MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">EA Health Monitor Pro MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">The per-EA table for MetaTrader 4 with periods, result curves, alarms for a floating loss or drawdown over your limit or an EA gone silent, and an HTML report.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202431" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/ea-health-monitor-pro/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>EA Health Monitor Pro MT4</b> is an indicator for MetaTrader 4 that watches every Expert Advisor on your account. It shows one row per EA, by magic number, with a result curve for each. Alarms fire when floating loss or drawdown passes your limit, or when an EA goes quiet. Run the free demo in the Strategy Tester before you decide.</p>
+
+<div class="callout"><p><b>It only reads the account history and open positions.</b> It never opens, changes or closes a trade.</p></div>
+
+<p><b>Standalone:</b> Everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>An account that runs several Expert Advisors (EAs) shows one mixed list of trades. It is hard to tell which EA earns money, which one loses it, and which one has stopped.</p>
+<p>Every EA marks its trades with a <b>magic number</b>, a number set in the EA's inputs. The monitor groups the account history by that number. Each EA gets one row with its own results.</p>
+<p>The Pro edition adds three things to that table. You can switch the period, so you see today, this week or this month. Each EA gets a result curve. And alarms tell you when something goes wrong, so you do not have to watch the panel.</p>
+<p>It reports what happened. It does not say whether an EA will keep working.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>A <b>panel</b> with one row per EA, a Manual row for trades with magic number 0 and an All row. Columns: trades, net, win rate, profit factor, max drawdown, today, open, floating and last deal.</li>
+<li>Click <b>All</b> on the panel to change the period: all history, this month, this week or today. The numbers follow.</li>
+<li>Below it, <b>result curves</b>: one strip per EA, each on its own scale, with a zero line and the last value.</li>
+<li>A row in <b>alarm</b> turns red, and an alert is sent.</li>
+<li>The <b>REPORT</b> button writes an HTML report and a CSV of the closed trades.</li>
+</ol>
+<h3>How a trade is counted</h3>
+<p>A trade belongs to the EA that opened it. Say an EA opens a order and closes half of it. You close the rest by hand.</p>
+<p>This is one trade, with the sum of its parts as net result. It counts for the EA, not for Manual, and it counts once it is fully closed.</p>
+<h3>How a period counts</h3>
+<p>Net and max drawdown count the deals in the period. Trades, win rate and profit factor count the trades closed in it, each with its full result. A trade opened last week and closed today counts today, with its whole result.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator with a panel and curves on the chart window, for MetaTrader 4.</td></tr>
+<tr><td><b>What it shows</b></td><td>One row per magic number, a Manual row and an All row, with a period switch and a result curve per EA.</td></tr>
+<tr><td><b>When a trade counts</b></td><td>When it is fully closed. A closed trade never changes afterwards.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The panel reads the history again and shows the same numbers. The worst floating result per EA is kept in the terminal and survives a restart.</td></tr>
+<tr><td><b>Alarms</b></td><td>Floating loss, max drawdown, a silent EA, AutoTrading off, terminal disconnected. Each fires once when its condition starts.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off.</td></tr>
+<tr><td><b>Report</b></td><td>HTML and CSV files in MQL4\Files\EAHealth.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It reads the account only and places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Accounts and charts</b></td><td>Any MetaTrader 4 account, any symbol and timeframe. One copy per terminal is enough.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach EA Health Monitor Pro MT4 to any chart from the Navigator, under Indicators.</li>
+<li>Fill in Names (magic=name, comma separated) so each row shows your EA's name.</li>
+<li>Check the alarms. Floating loss of 5% of the balance per EA and 10% for all trades are on. The drawdown, money and silence limits are off (0) until you set them.</li>
+<li>Pop-up and push alerts are on. Switch on sound or e-mail in the Alerts inputs. Push and e-mail need a setup in the terminal Options.</li>
+<li>To see older trades, right-click the Account History tab of the terminal and choose All History.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who run several Expert Advisors and want a warning when one loses too much, draws down too far or goes quiet. Also for those who want period views, curves and a report.</p>
+<p>Not for you if you need a tool that stops an EA. It only warns; it closes nothing.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Grouping and statistics</h3>
+<p>Every order belongs to the magic number it was opened with. A manual close of an EA's trade stays with that EA. Balance and credit entries are ignored.</p>
+<ul>
+<li><b>Net</b> = profit + swap + commission. MetaTrader 4 books the commission when a trade closes, so the floating result of an open trade includes it.</li>
+<li><b>Win rate</b> = winners / trades. <b>Profit factor</b> = gross profit / gross loss. <b>Expectancy</b> = (gross profit - gross loss) / trades.</li>
+<li><b>Max drawdown</b>: each deal adds its result to a running curve that starts at 0. The drawdown is the largest fall from the curve's highest point so far, in the period.</li>
+<li><b>Floating</b> = the floating result of the EA's open orders. The <b>worst floating</b> is the lowest value seen since the monitor started.</li>
+<li><b>Today</b>: the realized result since the server day start.</li>
+</ul>
+<h3>Alarms</h3>
+<ul>
+<li>Floating loss of one EA above an amount or a % of the balance (5% by default).</li>
+<li>Floating loss of all trades above a % of the balance (10% by default).</li>
+<li>Max drawdown of one EA in the period above an amount or a % of the balance.</li>
+<li>An EA with open trades that has made no deal for a number of hours.</li>
+<li>AutoTrading switched off, or the terminal disconnected for a minute.</li>
+</ul>
+<p>An alarm fires once when its condition starts. It fires again only after the condition has cleared. The alert shows only the last 3 digits of the account number.</p>
+<h3>Result curves</h3>
+<p>The curve of an EA is its realized result for the period. It keeps up to 160 points per EA, and older points are thinned out. The last point is the exact current value.</p>
+<h3>Report</h3>
+<p>The REPORT button writes an HTML report, the table with a curve per EA, and a CSV of the closed trades. Both go to MQL4\Files\EAHealth.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>Description</th></tr>
+<tr><td>Names</td><td>empty</td><td>magic=name pairs, comma separated.</td></tr>
+<tr><td>Show manual trades, hide idle EAs</td><td>on, off</td><td>The row for magic number 0, and EAs with nothing to show.</td></tr>
+<tr><td>Period at start</td><td>all history</td><td>Click "All" on the panel to change it.</td></tr>
+<tr><td>Floating loss of one EA above</td><td>5% of balance</td><td>Or an amount in money (0 = off).</td></tr>
+<tr><td>Floating loss of all trades above</td><td>10% of balance</td><td>0 = off.</td></tr>
+<tr><td>Max drawdown of one EA above</td><td>0 (off)</td><td>An amount or a % of the balance.</td></tr>
+<tr><td>Silent hours</td><td>0 (off)</td><td>An EA with open trades made no deal for this many hours.</td></tr>
+<tr><td>AutoTrading and connection alarms</td><td>on</td><td>Terminal disconnected for a minute.</td></tr>
+<tr><td>REPORT button, result curves</td><td>on</td><td>Panel and curves corners, font size 7 to 14, colours.</td></tr>
+<tr><td>Pop-up, push, sound, e-mail</td><td>on, on, off, off</td><td>Sound file alert.wav. Push needs your MetaQuotes ID.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Code check:</b> a test EA traded in the MetaTrader 4 Strategy Tester. It made 10,402 trading operations: three magic numbers, manual trades, partial closes, close-by and stop-loss closes. At 146 moments, every row was compared with an independent Python calculation from the raw orders. It covered trades, wins, losses, net, profit factor, drawdown, today, open trades and floating. All matched.</li>
+</ul>
+<p><b>Not tested:</b> the alarms, the curves and the report were not part of this check.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>It only warns. It closes no trade and stops no EA.</li>
+<li>It only knows the trades the terminal has loaded. To see older trades, right-click the Account History tab of the terminal and choose All History.</li>
+<li>It cannot tell two EAs apart if they share one magic number.</li>
+<li>Max drawdown is measured on realized results. It does not include floating loss.</li>
+<li>Alarms work only while the terminal runs with the chart open. A VPS keeps it running.</li>
+<li>It does not judge whether an EA will keep working.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it work with any EA?</b> Yes, with any EA that sets a magic number. Trades with magic number 0 are shown as manual.</p>
+<p><b>Does it need the terminal open?</b> Yes. Alarms work while the terminal runs. A VPS keeps it running.</p>
+<p><b>Will an alarm repeat?</b> No. Each alarm fires once when its condition starts, and again only after it has cleared.</p>
+<p><b>Will I get alarms on my phone?</b> Yes, push is on by default. Set your MetaQuotes ID under Tools, Options, Notifications.</p>
+<p><b>Can it stop an EA?</b> No. It reads the account only.</p>
+<p><b>What is different from the free edition?</b> <b><i><a href="/tools/ea-health-monitor-mt4/">EA Health Monitor MT4</a></i></b> shows the per-EA table for all history, without periods, curves, alarms or reports.</p>
+
+<h2>Try it first</h2>
+<p>Run the free demo in the Strategy Tester before you decide. For the plain table, try the free edition, <b><i><a href="/tools/ea-health-monitor-mt4/">EA Health Monitor MT4</a></i></b>, on a demo account. It uses the same statistics.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/gold-breakout-sentinel-pro-mt4/">Gold Breakout Sentinel Pro MT4</a></i></b>, <b><i><a href="/tools/gold-trend-sentinel-pro-mt4/">Gold Trend Sentinel PRO MT4</a></i></b>, <b><i><a href="/tools/prior-day-breakout-pro-mt4/">Prior Day Breakout Pro MT4</a></i></b></td><td>Give each EA its own magic number in its inputs. Attach the monitor to one chart of the account.</td><td>One row per magic number. A manual close of an EA's trade stays with that EA.</td></tr>
+<tr><td><b><i><a href="/tools/signal-trader-pro-mt4/">Signal Trader Pro MT4</a></i></b> or <b><i><a href="/tools/indicator-arrow-trader-pro-mt4/">Indicator Arrow Trader Pro MT4</a></i></b></td><td>Give each EA its own magic number in its inputs. Attach the monitor to one chart of the account.</td><td>One row per magic number. A manual close of an EA's trade stays with that EA.</td></tr>
+<tr><td><b><i><a href="/tools/vitals/">Vitals</a></i></b> (the MetaTrader 4 edition)</td><td>Attach it to a chart of the same account.</td><td>It shows the whole account: margin, floating drawdown and exposure. The monitor shows each EA.</td></tr>
+<tr><td><b><i><a href="/tools/prop-rules-guard-mt4/">Prop Rules Guard MT4</a></i></b></td><td>Attach it to a chart of a prop account.</td><td>The Guard enforces the firm's limits. The monitor shows each EA beside them.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/ea-health-monitor-pro/">EA Health Monitor Pro</a></i></b>: the same panel for MetaTrader 5.</li>
+<li><b><i><a href="/tools/ea-health-monitor-mt4/">EA Health Monitor MT4</a></i></b>: the free MetaTrader 4 panel with the per-EA table for all history.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want a custom version of this tool, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Past results do not predict future results. This indicator reports what your account did. It does not judge whether an EA will work.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get EA Health Monitor Pro MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202431" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/ea-health-monitor-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/ea-health-monitor-pro/">EA Health Monitor Pro</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The per-EA table by period, with result curves, drawdown and silence alarms, and an HTML/CSV report.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/ea-health-monitor-pro/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201799" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

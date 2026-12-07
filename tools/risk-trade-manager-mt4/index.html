@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Risk Trade Manager MT4: MT4 utility for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Risk Trade Manager MT4 is a utility (Expert Advisor) for MetaTrader 4 that turns three chart lines into a sized order and manages the trade. You drag the entr">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/risk-trade-manager-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Risk Trade Manager MT4: MT4 utility for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Risk Trade Manager MT4 is a utility (Expert Advisor) for MetaTrader 4 that turns three chart lines into a sized order and manages the trade. You drag the entr">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/risk-trade-manager-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Risk Trade Manager MT4","item":"https://www.dailyscalper.net/tools/risk-trade-manager-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/risk-trade-manager-mt4/#app","name":"Risk Trade Manager MT4","description":"Risk Trade Manager MT4 is a utility (Expert Advisor) for MetaTrader 4 that turns three chart lines into a sized order and manages the trade. You drag the entry, stop-loss and take-profit lines, read…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/risk-trade-manager-mt4.png","url":"https://www.dailyscalper.net/tools/risk-trade-manager-mt4/","sameAs":"https://www.mql5.com/en/market/product/211719"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 utility</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/risk-trade-manager-mt4.png" alt="Risk Trade Manager MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Risk Trade Manager MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">Utility (Expert Advisor) for MetaTrader 4: drag the entry, stop-loss and take-profit lines, read the lot for your risk and press OPEN for a correctly sized market or pending order, then partial close, break-even and trailing stop manage it. No strategy, no signals.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/211719" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/risk-trade-manager-mt5/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Risk Trade Manager MT4</b> is a utility (Expert Advisor) for MetaTrader 4 that turns three chart lines into a sized order and manages the trade. You drag the entry, stop-loss and take-profit lines, read the lot for your risk and press OPEN to send a market or pending order.</p>
+<p>It opens a trade only when you press OPEN and then CONFIRM. It has no strategy and gives no signals.</p>
+<p>Run the free demo in the Strategy Tester on your own symbol before you decide. In the tester it opens demo trades from its own lines.</p>
+
+<div class="callout"><p><b>It opens a trade only when you press OPEN.</b> It has no strategy and gives no signals.</p></div>
+
+<p><b>Standalone:</b> Everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>What's new in 1.5</h2>
+<ul>
+<li>Fixed: in the MetaTrader 4 Strategy Tester, on some symbols (seen on XAUEUR), the standard price call returned 0 for Ask and Bid. The pre-trade check added in 1.4 then skipped every order on those symbols with "no price yet". The EA now reads Ask and Bid with MarketInfo, the call MetaTrader 4 answers correctly. On symbols that worked before, the trades are the same as in 1.4. The "limit or stop" label in the Setup row reads the price the same way.</li>
+</ul>
+
+<h2>In plain words</h2>
+<p>Most losses of new traders come from the wrong lot size and from stops that are moved or forgotten. This utility fixes both with chart lines.</p>
+<p>You decide how much money you accept to lose on a trade. That is your <b>risk</b>. You drag a stop-loss line to where the idea is wrong. The manager gives the lot that fits.</p>
+<p>After the order is open, it can close part of the trade at profit levels, move the stop to break-even and trail the stop. All three are optional.</p>
+<p><b>R</b> is the distance from entry to stop. A profit of 2 R is twice that distance.</p>
+<p>It does not choose entries. It sizes and manages trades you decide on.</p>
+
+<h2>What it does, step by step</h2>
+<ol>
+<li>You press BUY or SELL. Three lines appear: entry, stop-loss and take-profit. The stop is 1.5 x ATR(14) from the entry and the target is 2 x the stop.</li>
+<li>You drag the lines. The chart shows a loss zone and a profit zone behind the candles, with price, money and R on each line.</li>
+<li>The panel shows the lot, the money at the stop and target, and the reward:risk ratio.</li>
+<li>You press <b>OPEN</b>. The button turns into <b>CONFIRM</b> with the side and lot. You have 5 seconds to press it. A drag or another button cancels it.</li>
+<li>Before it sends, the manager checks the order (see Key facts). If something is wrong, the panel says what and nothing is sent.</li>
+<li>With the entry line following the price, a market order is sent. With a dragged entry line, a limit or stop order is sent, chosen from where the line is.</li>
+<li>Then it manages the trade as you set it: partial closes, break-even and a trailing stop.</li>
+</ol>
+
+<p><b>MetaTrader 4 edition:</b> the same lines, sizing, orders and trade management as the MetaTrader 5 version. MetaTrader 4 has no broker dry run of an order. A partly closed trade goes on as a new order ("from #..."), which keeps its R, its opening lots and the scale-out steps already done.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Utility (Expert Advisor) with a panel and chart lines, for MetaTrader 4. Paid.</td></tr>
+<tr><td><b>Opens trades</b></td><td>Only when you press OPEN and then CONFIRM within 5 seconds. A drag never sends an order. In the Strategy Tester only, it opens demo trades from its own lines every few hours.</td></tr>
+<tr><td><b>Lot size</b></td><td>Calculated from your risk and the stop. Rounded down to the lot step. Below the minimum lot, nothing is rounded up. The panel shows the minimum lot's risk.</td></tr>
+<tr><td><b>Stop and target</b></td><td>Taken from your lines and sent with the order. Management moves only the stop, and only in the trade's favour.</td></tr>
+<tr><td><b>What it changes</b></td><td>The orders it sends, and the stops and volumes of the trades it manages. By default these are its own trades (magic number 771500). You can include every trade on the chart's symbol.</td></tr>
+<tr><td><b>What it never does</b></td><td>It opens no trade by itself on a live or demo account, has no entry rules, and never widens a stop.</td></tr>
+<tr><td><b>Alerts</b></td><td>None.</td></tr>
+<tr><td><b>Reload and restart</b></td><td>R is stored per trade. Moving the stop later does not change the R levels, and a restart keeps them.</td></tr>
+<tr><td><b>Tested on</b></td><td>EURUSD and XAUUSD, July to October 2026, in the MetaTrader 4 Strategy Tester. Tester results are not live results.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. <b><i><a href="/tools/prop-rules-guard-mt4/">Prop Rules Guard MT4</a></i></b> is optional.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to the chart of the symbol you trade and turn AutoTrading on.</li>
+<li>In the inputs, set "Risk measured as" and "Risk per trade". The default is 1.0% of the balance.</li>
+<li>Press BUY or SELL to place the lines. Drag them. Press OPEN, then CONFIRM within 5 seconds.</li>
+<li>Set the partial close, break-even and trailing stop in the inputs (0 = off). Partial close 1 is on by default.</li>
+</ol>
+<p>The defaults work without tuning. Test a trade on a demo account first.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who enter by hand and want the lot sized for a risk they choose. Partial closes, break-even and a trailing stop are handled for them. It also suits traders who place orders from chart lines.</p>
+<p>Not for you if you want an automatic strategy. It cannot make a trade profitable.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Sizing</h3>
+<ul>
+<li><b>Size:</b> risk as a % of the balance, a % of the equity, or a fixed amount of money. The lot is rounded down to the broker's lot step, so the money at the stop is never above the risk you set.</li>
+<li><b>Lot:</b> floor(risk / (loss per lot + commission) / lot step) x lot step.</li>
+<li><b>Commission:</b> on accounts that charge commission, it is added to the money at the stop and taken off the money at the target. The figure comes from your own recent deals on the symbol, or you type it in. The spread needs no extra step: a buy opens at the ask and its stop fills at the bid.</li>
+<li><b>Loss per lot:</b> from the symbol's tick size and tick value, measured on the stop rounded to the price the order is sent with. It works on forex, gold, indices and crypto in any account currency.</li>
+</ul>
+<h3>Sending the order</h3>
+<ul>
+<li><b>Market or pending:</b> while the entry line follows the price, it sends a market order. Drag the line and it sends a limit or stop order.</li>
+<li><b>Checks:</b> free margin, the lot limits and step, the broker's stop level, the spread, an open market and AutoTrading on. MetaTrader 4 has no order dry run, so the checks use the symbol's limits and the reported free margin. The broker's server can still refuse an order. The panel then shows the error.</li>
+<li><b>Confirmation:</b> on the chart (default), in a pop-up window, or none. With none, OPEN sends at once.</li>
+</ul>
+<h3>Managing the trade</h3>
+<ul>
+<li><b>Scale out:</b> up to 3 partial closes, each at its own profit of x R. Each closes a share of the opening volume, for example 50% at 1 R, 25% at 2 R and 15% at 3 R. Each step runs once per trade. A step that would close less than the minimum lot is skipped.</li>
+<li><b>Break-even:</b> at x R, plus a few points to cover costs.</li>
+<li><b>Trailing stop:</b> by ATR or by points, starting at x R. A stop only moves in the trade's favour, in steps of at least a tenth of R.</li>
+<li><b>Buttons:</b> close all, close half, break-even now.</li>
+<li><b>Lock:</b> while <b><i><a href="/tools/prop-rules-guard-mt4/">Prop Rules Guard MT4</a></i></b> has the account locked, it refuses new orders.</li>
+</ul>
+<h3>On the chart</h3>
+<p>Each scale-out step shows as a dashed line with its share and R, for example "50% · 1R". Colours follow the chart background or are set by hand. A colour-blind friendly option uses blue and orange.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th></tr>
+<tr><td>Risk measured as</td><td>% of balance (or % of equity, or fixed money)</td></tr>
+<tr><td>Risk per trade</td><td>1.0</td></tr>
+<tr><td>Commission (added to the risk)</td><td>from my recent deals on this symbol - or fixed per lot, or ignore</td></tr>
+<tr><td>Commission per lot, open + close (when Fixed)</td><td>0.0</td></tr>
+<tr><td>Stop distance when the lines are placed</td><td>1.5 x ATR(14); target 2 x the stop</td></tr>
+<tr><td>Magic number of this manager's trades</td><td>771500</td></tr>
+<tr><td>Confirm an order</td><td>on the chart: OPEN, then CONFIRM within 5 seconds (or a pop-up window, or none)</td></tr>
+<tr><td>Refuse new orders while Prop Rules Guard is locked</td><td>on</td></tr>
+<tr><td>Manage</td><td>trades opened by this manager (or every trade on this symbol)</td></tr>
+<tr><td>Partial close 1</td><td>50% of the opening volume at 1 R (0 = off)</td></tr>
+<tr><td>Partial close 2, 3</td><td>off (set a level in R and a %; each level above the one before, less than 100% in total)</td></tr>
+<tr><td>Break-even</td><td>at 1 R, plus 10 points (0 = off)</td></tr>
+<tr><td>Trailing stop</td><td>off (or ATR(14) x 2, or 300 points); starts at 1 R</td></tr>
+<tr><td>Risk/reward box on the chart</td><td>on</td></tr>
+<tr><td>Colours</td><td>auto, from the chart background (or dark, light); colour-blind friendly option</td></tr>
+<tr><td>Panel</td><td>corner, margins, font size</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td></tr>
+</table></div>
+
+<h2>Strategy Tester</h2>
+<p>In the tester only, the manager opens demo trades from its own lines every few hours. You can watch the sizing, partial close, break-even and trailing in visual mode. <i>On a live or demo account it never opens a trade by itself.</i></p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Code check:</b> the manager ran in the MetaTrader 4 Strategy Tester on EURUSD and XAUUSD, July to October 2026, with five settings. It opened 951 demo trades. Every one of the 944 lots matched an independent calculation from the tick value. The 455 trades closed at their first stop lost what the panel showed.</li>
+<li><b>Scale-out and stops:</b> there were 388 partial closes. Each came at or past its step's level, once per step and in order, with the right lots. 13 trades went through all three steps. All 961 stop moves went in the trade's favour.</li>
+<li><b>Commission and pre-check:</b> with a fixed commission of 7.00 per lot, every lot was sized on the loss at the stop plus the commission. The order pre-check refused a lot below the minimum, above the maximum, off the lot step or too big for the margin.</li>
+<li><b>CONFIRM step:</b> it sent nothing on a first press, after its time ran out, after a change of plan or after a cancel.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>A trade without a stop loss has no R. It is not partially closed, moved to break-even or trailed.</li>
+<li>Management runs while the terminal runs. If the terminal is off, the stop and target sent with the order stay at the broker. Partial closes and trailing wait until it is back.</li>
+<li>The lot is rounded down, so the risk is at or slightly below the amount you set. Slippage and gaps can make a stop fill further away.</li>
+<li>It works on one symbol per chart.</li>
+<li>It does not choose entries and cannot make a trade profitable.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Will it make my trades profitable?</b> No. It sizes and manages trades you decide on. It does not choose entries.</p>
+<p><b>Can it open a trade by mistake?</b> A trade needs OPEN and then CONFIRM within 5 seconds. A drag or another button cancels the step. A drag never sends an order.</p>
+<p><b>Is the risk exact?</b> The lot is rounded down to the lot step, so the risk is at or slightly below the amount you set. Slippage and gaps can make a stop fill further away.</p>
+<p><b>Does it work with other EAs?</b> Yes. Set "Manage" to the trades it opened, so it leaves other EAs' trades alone.</p>
+<p><b>What if the terminal is closed?</b> The stop and target sent with the order stay at the broker. Partial closes and trailing wait until the terminal is back.</p>
+<p><b>Does it work on gold, indices and crypto?</b> Yes, in any account currency.</p>
+<p><b>Can I run it on a VPS?</b> Yes, like any Expert Advisor, with the terminal and chart running.</p>
+
+<h2>Try it first</h2>
+<p>Run the free demo from this page in the Strategy Tester on your own symbol. In visual mode you can watch the sizing, partial closes, break-even and trailing.</p>
+<p>The free <b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b> shows the same lines, lot size, risk and reward without sending or managing any order. You do not need it to use the manager.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/prop-rules-guard-mt4/">Prop Rules Guard MT4</a></i></b></td><td>Put the Guard on one chart of the prop account.</td><td>The manager refuses new orders while the Guard's lock is on.</td></tr>
+<tr><td><b><i><a href="/tools/ut-bot-signal-alerts-mt4/">UT Bot Signal Alerts MT4</a></i></b> or <b><i><a href="/tools/supertrend-signal-alerts-mt4/">SuperTrend Signal Alerts MT4</a></i></b></td><td>Put the indicator on the chart for the idea. Send the order from the manager.</td><td>The indicator shows where. The manager sizes and manages the order.</td></tr>
+</table></div>
+
+<p>Keep "Manage" on the trades it opened if other EAs trade the same symbol.</p>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/risk-trade-manager-mt5/">Risk Trade Manager MT5</a></i></b> - the same Expert Advisor for MetaTrader 5.</li>
+<li><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b> - the same lines, lot size, risk and reward, without sending or managing any order.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want a custom version of this tool, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. This utility calculates and manages orders you choose; it does not predict the market.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Risk Trade Manager MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/211719" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/risk-trade-manager-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/risk-trade-manager-mt5/">Risk Trade Manager MT5</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Sizes the lot from your lines, sends the order when you press OPEN, then partial close, break-even and trailing.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/risk-trade-manager-mt5/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201867" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

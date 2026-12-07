@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Confluence Dashboard: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Confluence Dashboard is an indicator for MetaTrader 5 that shows one row per symbol. Each row has up to eight checks and a BUY, SELL or WAIT verdict. You choo">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/confluence-dashboard/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Confluence Dashboard: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Confluence Dashboard is an indicator for MetaTrader 5 that shows one row per symbol. Each row has up to eight checks and a BUY, SELL or WAIT verdict. You choo">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/confluence-dashboard/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Confluence Dashboard","item":"https://www.dailyscalper.net/tools/confluence-dashboard/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/confluence-dashboard/#app","name":"Confluence Dashboard","description":"Confluence Dashboard is an indicator for MetaTrader 5 that shows one row per symbol. Each row has up to eight checks and a BUY, SELL or WAIT verdict. You choose how many checks must agree, so you see…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","image":"https://www.dailyscalper.net/assets/tools/confluence-dashboard.png","url":"https://www.dailyscalper.net/tools/confluence-dashboard/","sameAs":"https://www.mql5.com/en/market/product/201895"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/confluence-dashboard.png" alt="Confluence Dashboard logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Confluence Dashboard</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">Up to eight indicator checks per symbol and a BUY, SELL or WAIT verdict when enough agree, with alerts.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201895" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/confluence-dashboard-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Confluence Dashboard</b> is an indicator for MetaTrader 5 that shows one row per symbol. Each row has up to eight checks and a BUY, SELL or WAIT verdict. You choose how many checks must agree, so you see at a glance which symbols line up on one timeframe.</p>
+
+<p>Rows use closed bars only, so a verdict never changes after its bar has closed. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It shows verdicts and sends alerts. It places no orders.</b> One copy shows one timeframe.</p></div>
+
+<h2>In plain words</h2>
+<p>Checking many symbols means opening many charts. On each chart, you then ask the same question: do my indicators agree?</p>
+<p>The dashboard asks it for you. Each symbol is a row, and each check is a column. A <b>check</b> is one simple rule, for example "RSI is above 50". It votes bullish, bearish or none.</p>
+<p>The last column shows the verdict. When enough checks vote the same way, it reads BUY or SELL. Otherwise it reads WAIT. You choose how many must agree, and you can make a check count for 2 or 3 votes.</p>
+<p>Agreement between rules is information about the chart. It does not predict what price will do next.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>A panel with one <b>row per symbol</b> and one <b>column per check</b>. A green tint is a bullish vote, a red tint is bearish and grey is no vote.</li>
+<li>The last column is the <b>verdict</b> with its count, for example "BUY 5/6". It means five of six votes agree.</li>
+<li>When a bar of the dashboard's timeframe closes, every row reads that closed bar and votes again.</li>
+<li>Hover over a cell to see the numbers behind it. Click a row to open that symbol.</li>
+<li>When a verdict changes to BUY or SELL, an alert is sent, once for that symbol and bar.</li>
+</ol>
+<h3>Worked example</h3>
+<p>The XAUUSD row on H1, default settings (4 checks must agree). The H1 bars of the parity test, terminal history, server time.</p>
+<p>When the 09:00 bar of 18 June 2026 closed, the row read <b>WAIT</b>. Two checks were bullish (UT Bot and MACD) and three were bearish (SuperTrend, the 200 EMA and RSI). ADX was 19.1, below 25, so it did not vote.</p>
+<p>The 10:00 bar closed at 4,288.71. UT Bot turned bearish, and the other votes stayed the same. Now four checks were bearish and one bullish. The row read <b>SELL 4/6</b>. That change is what sends the alert.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Dashboard indicator for MetaTrader 5: one panel on one chart.</td></tr>
+<tr><td><b>Shows</b></td><td>Per symbol: the vote of each check switched on, and a BUY, SELL or WAIT verdict with its count.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. A row uses closed bars only and never changes after its bar has closed. The forming bar is never read.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The rows are built again and each starts from its last 1,000 closed bars (the default). The values come out the same, with the same history. No alerts are sent for what it finds while loading.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One message when a verdict changes to BUY or SELL, never twice for the same symbol and bar. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. All eight checks are built in.</td></tr>
+<tr><td><b>Symbols</b></td><td>Market Watch (up to 30 by default, at most 60) or your own list. A broker suffix is found automatically.</td></tr>
+<tr><td><b>Timeframe</b></td><td>Any timeframe the terminal offers, set in the Timeframe input. One copy shows one timeframe.</td></tr>
+<tr><td><b>Tested on</b></td><td>EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to any chart. It shows the timeframe set in its inputs (H1 by default).</li>
+<li>Choose the symbols: the Market Watch (default) or "My list".</li>
+<li>Set how many votes must agree (4 by default). Switch off any column you do not want to count.</li>
+<li>Half Trend and Range Filter are off until you switch them on.</li>
+<li>Pop-up and push alerts are on. Turn on sound or e-mail in the alert inputs.</li>
+</ol>
+<p>The defaults work without tuning. The first inputs to change are the timeframe and how many votes must agree.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who want to see several indicators agree across many symbols without opening each chart.</p>
+<p>Not for you if you want automatic trading, or one rule across many timeframes. For that rule, see the scanner under Related products.</p>
+
+<h2>How it works under the hood</h2>
+<h3>What each column votes</h3>
+<ul>
+<li><b>EMA:</b> bullish when the close is above the EMA (200), bearish when below.</li>
+<li><b>ADX:</b> from the level (25) up, the side of +DI against -DI. Below the level the cell says "weak" and does not vote. It is Wilder's ADX, as in TradingView's DMI.</li>
+<li><b>MACD:</b> the MACD line (12, 26) above or below its signal line (9). A second mode uses above or below zero.</li>
+<li><b>RSI (14):</b> bullish above 50, bearish below 50.</li>
+<li><b>SuperTrend:</b> the side of the line (ATR 10, multiplier 3), as in <b><i><a href="/tools/supertrend-signal-alerts/">SuperTrend Signal Alerts</a></i></b>.</li>
+<li><b>UT Bot:</b> the side of the ATR trailing stop (key value 1, ATR 10), as in <b><i><a href="/tools/ut-bot-signal-alerts/">UT Bot Signal Alerts</a></i></b>.</li>
+<li><b>Half Trend</b> (off by default): the side of the Half Trend line (amplitude 2), as in <b><i><a href="/tools/half-trend-adx/">Half Trend ADX</a></i></b>.</li>
+<li><b>Range Filter</b> (off by default): bullish while the filter rises, bearish while it falls (period 100, multiplier 3), as in <b><i><a href="/tools/range-filter-signals/">Range Filter Signals</a></i></b>.</li>
+</ul>
+<h3>How the verdict is built</h3>
+<p>The dashboard adds up the bullish and bearish votes among the columns switched on. Each column counts as 1 vote by default. Give a column 2 or 3 votes to make it count more.</p>
+<p>BUY needs at least your number of bullish votes, and more bullish than bearish votes. SELL is the mirror. Anything else is WAIT. An optional rule also asks for a strong ADX. The total in the verdict, such as 5/6, is the sum of the weights switched on.</p>
+<h3>Closed bars and loading</h3>
+<p>Each row starts from the newest closed bars of its symbol (1,000 by default), then adds one closed bar at a time. The forming bar is never read. If the history changes under a row, the row starts again.</p>
+<p>The panel refreshes every second and starts at most 12 rows per refresh while live. A long list fills in over a few seconds. A row reads "loading" until its history has arrived, and "n/a" when there are too few bars.</p>
+<h3>Starting settings</h3>
+<p>Presets by timeframe. They change how often the verdict flips, not profit, and none is optimised. The table shows changes to BUY or SELL per month on EURUSD, GBPUSD, USDJPY and XAUUSD, October 2023 to October 2026, closed bars. It is a code calculation, not a trading result.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Timeframe</th><th>Columns that agree</th><th>ADX level</th><th>Changes per month</th></tr>
+<tr><td>M15</td><td>6 of 6</td><td>25</td><td>about 54 to 56</td></tr>
+<tr><td>H1</td><td>4 of 6 (default)</td><td>25</td><td>about 40 to 44</td></tr>
+<tr><td>H4</td><td>4 of 6</td><td>20</td><td>about 10 to 11</td></tr>
+<tr><td>D1</td><td>3 of 6</td><td>20</td><td>about 2</td></tr>
+</table></div>
+<p>Requiring more columns to agree gives fewer changes. The other inputs stay at their defaults.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Which symbols</td><td>Market Watch</td><td>Market Watch, or your own list.</td></tr>
+<tr><td>My list, comma separated</td><td>EURUSD,GBPUSD,USDJPY,XAUUSD,BTCUSD</td><td>Used when Which symbols is My list.</td></tr>
+<tr><td>Broker suffix to try first</td><td>empty</td><td>For example .m. Found automatically if empty.</td></tr>
+<tr><td>Most symbols shown</td><td>30</td><td>From 1 to 60.</td></tr>
+<tr><td>Timeframe of the dashboard</td><td>H1</td><td>The one timeframe the rows use.</td></tr>
+<tr><td>EMA on / period</td><td>on / 200</td><td>EMA trend column.</td></tr>
+<tr><td>ADX on / period / level</td><td>on / 14 / 25</td><td>Strength level for a vote.</td></tr>
+<tr><td>MACD on / side means / fast / slow / signal</td><td>on / signal line / 12 / 26 / 9</td><td>Line against signal line, or against zero.</td></tr>
+<tr><td>RSI on / period</td><td>on / 14</td><td>Above or below 50.</td></tr>
+<tr><td>SuperTrend on / ATR / multiplier</td><td>on / 10 / 3.0</td><td>Side of the SuperTrend line.</td></tr>
+<tr><td>UT Bot on / key value / ATR</td><td>on / 1.0 / 10</td><td>Side of the trailing stop.</td></tr>
+<tr><td>Half Trend on / amplitude</td><td>off / 2</td><td>Side of the Half Trend line.</td></tr>
+<tr><td>Range Filter on / period / multiplier</td><td>off / 100 / 3.0</td><td>Rising or falling filter.</td></tr>
+<tr><td>BUY / SELL when at least this many votes agree</td><td>4</td><td>Weights count.</td></tr>
+<tr><td>Also require a strong ADX</td><td>off</td><td>A weak ADX gives WAIT.</td></tr>
+<tr><td>Also alert when a verdict goes back to WAIT</td><td>off</td><td>Adds a WAIT alert.</td></tr>
+<tr><td>Weight of each column (votes, 1 to 3)</td><td>1</td><td>Make a column count for more votes.</td></tr>
+<tr><td>Closed bars each row starts from</td><td>1000</td><td>History per row, 300 to 5000.</td></tr>
+<tr><td>Panel corner, distances, font size, colours</td><td>top left, 10, 20, 9</td><td>Look and place of the panel.</td></tr>
+<tr><td>Clicking a row opens that symbol</td><td>on</td><td>Opens the chart on the dashboard's timeframe.</td></tr>
+<tr><td>Template for charts opened by a click</td><td>empty</td><td>Optional template name.</td></tr>
+<tr><td>Pop-up alert / sound / push / e-mail</td><td>on / off / on / off</td><td>Each switched separately.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisors</h2>
+<p><b>Alerts.</b> An alert is sent when a symbol's verdict changes to BUY or SELL on a closed bar. If you switch it on, one is also sent when it goes back to WAIT. Symbols that change together are sent as one message.</p>
+<p>Nothing is sent while history loads, twice for the same symbol and bar, or in the Strategy Tester.</p>
+<p><b>Buffers.</b> Buffer 0 holds the number of symbols with BUY and buffer 1 the number with SELL, on the newest bar.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Code check:</b> every cell and verdict was compared bar by bar with an independent Python calculation. It covered EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1, with 7 settings, including all eight columns with weights. All 224 files matched (4,542,176 values).</li>
+<li>The code compiles with 0 errors and 0 warnings.</li>
+<li>The frequency table comes from the same calculation on broker history. It is a count of verdict changes. It is not a trading result.</li>
+</ul>
+<p><b>Not covered:</b> alerts, because the tester is silent for alerts. No trading results are claimed.</p>
+<h2>Limits</h2>
+<ul>
+<li>A BUY verdict is not a call to buy. It says several rules point the same way. Price can still turn.</li>
+<li>It places no orders and gives no stop loss, target or lot size.</li>
+<li>One copy shows one timeframe. Use one copy per timeframe.</li>
+<li>A row needs history for its symbol and timeframe. It reads "loading" until the terminal has it.</li>
+<li>The bars come from your broker. Another broker's history can give slightly different votes.</li>
+<li>Alerts need the terminal running and the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Rows use closed bars only. A verdict is fixed once its bar has closed.</p>
+<p><b>What happens if I change the chart timeframe or reload?</b> The rows are built again from closed bars, with the same values and no alerts for old verdicts.</p>
+<p><b>Why does it say WAIT when most columns agree?</b> Your number of votes is not reached, or a weak ADX does not vote.</p>
+<p><b>Does it work on gold and crypto?</b> Yes, on any symbol with history.</p>
+<p><b>My broker adds a suffix to symbol names. Does it work?</b> Yes. The dashboard tries to find the name, and you can type the suffix in the input.</p>
+<p><b>Is it the same as <b><i><a href="/tools/ut-bot-scanner-mt5/">UT Bot Scanner MT5</a></i></b>?</b> No. The scanner shows one rule across many timeframes. This shows several rules and a verdict for one timeframe.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i><a href="/tools/confluence-dashboard-mt4/">Confluence Dashboard MT4</a></i></b>, with the same checks and inputs.</p>
+
+<h2>Try it first</h2>
+<p>Download the free demo from this page and run it in the Strategy Tester on your own symbol. Check the votes against the bars on the chart.</p>
+<p>The free <b><i><a href="/tools/confluence-signal-alerts/">Confluence Signal Alerts</a></i></b> gives the same checks and verdict for the one chart you attach it to. It is a good way to see how a verdict builds before you use the dashboard. You do not need it to use the dashboard.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/ut-bot-scanner-mt5/">UT Bot Scanner MT5</a></i></b></td><td>Use the dashboard for how many checks agree now. Use the scanner for when the last signal came.</td><td>One is a state and the other is timing. Agreement between checks is information; it has not been tested for better results.</td></tr>
+<tr><td><b><i><a href="/tools/supertrend-signal-alerts/">SuperTrend Signal Alerts</a></i></b></td><td>Put it on the chart you open from the dashboard.</td><td>The dashboard's SuperTrend check uses the same calculation.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/confluence-dashboard-mt4/">Confluence Dashboard MT4</a></i></b>: the same dashboard for MetaTrader 4.</li>
+<li><b><i><a href="/tools/confluence-signal-alerts/">Confluence Signal Alerts</a></i></b> (free): the same checks and verdict for one chart, with a card and arrows where the verdict turns.</li>
+<li><b><i><a href="/tools/ut-bot-signal-alerts/">UT Bot Signal Alerts</a></i></b>: its UT Bot column uses the same calculation.</li>
+<li><b><i><a href="/tools/half-trend-adx/">Half Trend ADX</a></i></b>: its Half Trend column uses the same calculation.</li>
+<li><b><i><a href="/tools/range-filter-signals/">Range Filter Signals</a></i></b>: its Range Filter column uses the same calculation.</li>
+<li><b><i><a href="/tools/signal-trader/">Signal Trader</a></i></b>: an Expert Advisor that trades the UT Bot, SuperTrend, Range Filter or Half Trend signal. The calculation is built in.</li>
+<li>More free indicators: <b><i><a href="https://www.mql5.com/en/market/product/212129" target="_blank" rel="noopener">MACD Multi Timeframe Signal Alerts</a></i></b>, <b><i><a href="https://www.mql5.com/en/market/product/211786" target="_blank" rel="noopener">WaveTrend Signals</a></i></b>, <b><i><a href="https://www.mql5.com/en/market/product/212134" target="_blank" rel="noopener">Vix Fix Signal Alerts</a></i></b> and <b><i><a href="https://www.mql5.com/en/market/product/211681" target="_blank" rel="noopener">Squeeze Momentum Signals</a></i></b>.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The dashboard shows the state of technical rules. It does not predict the market, and past signals are no indication of future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Confluence Dashboard</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201895" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/confluence-dashboard.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/confluence-dashboard-mt4/">Confluence Dashboard MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">One row per symbol for MetaTrader 4: up to eight checks (EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend, Range Filter) and a BUY, SELL or WAIT verdict when enough of them agree, with alerts. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/confluence-dashboard-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202396" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

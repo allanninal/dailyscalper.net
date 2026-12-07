@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Vitals: MT4 utility, free for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Vitals is a free indicator for MetaTrader 4 that shows your whole trading account on one card on the chart. It covers equity and margin, floating drawdown, op">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/vitals/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vitals: MT4 utility, free for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Vitals is a free indicator for MetaTrader 4 that shows your whole trading account on one card on the chart. It covers equity and margin, floating drawdown, op">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/vitals/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Vitals","item":"https://www.dailyscalper.net/tools/vitals/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/vitals/#app","name":"Vitals","description":"Vitals is a free indicator for MetaTrader 4 that shows your whole trading account on one card on the chart. It covers equity and margin, floating drawdown, open positions, risk at the stops, currency…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/vitals.png","url":"https://www.dailyscalper.net/tools/vitals/","sameAs":"https://www.mql5.com/en/market/product/194597"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 utility</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/vitals.png" alt="Vitals logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Vitals</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag tag--buy">Free</span></div>
+    <p class="lede" style="margin-top:1rem">An account panel for MetaTrader 4: balance and margin, live risk, open positions and prop-firm-style statistics.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/194597" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/vitals-mt5/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Vitals</b> is a free indicator for MetaTrader 4 that shows your whole trading account on one card on the chart. It covers equity and margin, floating drawdown, open positions, risk at the stops, currency exposure, results by period and statistics. It only reads the account and places no orders. Attach it to any chart.</p>
+
+<div class="callout"><p><b>It only reads the account.</b> It never opens, changes or closes a trade, and it needs no permission to trade.</p></div>
+
+<p>MetaTrader 4 keeps orders, not deals, so each order is read as its opening and closing deal. A program sees only the trades loaded in the Account History tab, so choose All History there. The card, tabs, figures and inputs are otherwise the same as in the MetaTrader 5 version.</p>
+
+<h2>In plain words</h2>
+<p>A trading account has many numbers, and MetaTrader spreads them over several windows. Vitals puts the important ones on one small card on your chart.</p>
+<p>One number is hard to find anywhere else: <b>floating drawdown</b>. It is how far your equity fell below your balance while trades were still open. Prop-firm daily loss limits measure exactly this, but a history report does not record it. Vitals records it itself, as it happens.</p>
+<p>The card also shows your margin, your open positions, the money you would lose if every stop were hit, and your exposure to each currency. Two more tabs show results by day, week, month and year, and the usual statistics such as win rate and profit factor.</p>
+<p>The card reports what your account did. It gives no signals and says nothing about what will happen next.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>A card with a header (the account and a fold button), three tabs and a footer. Drag the card by its header. Click the header button to fold it.</li>
+<li>Equity, balance and floating profit or loss sit at the top of the Overview tab.</li>
+<li>Below them, a gauge shows the floating drawdown now, today's worst point with its time, and the worst day with its date.</li>
+<li>Then come margin, open positions and exposure by currency.</li>
+<li>Click History for results by period, or Stats for the statistics.</li>
+</ol>
+<h3>Overview tab</h3>
+<ul>
+<li>Equity (and as % of balance), balance, floating profit or loss.</li>
+<li><b>Drawdown gauge:</b> now, today's worst (with the time) and the worst day (with the date).</li>
+<li>Margin used, free margin, margin level and the stop-out level.</li>
+<li>Open positions long, short and total: count, lots, profit and pips.</li>
+<li><b>Risk at the stops</b> in money and % of balance. Positions without a stop are counted and flagged, not guessed.</li>
+<li><b>Net exposure per currency</b> in account money, largest first.</li>
+</ul>
+<h3>History tab</h3>
+<ul>
+<li>Today, yesterday, the three trading days before, this week, this month and this year.</li>
+<li>For each: trades (won/lost), net result, gain %, worst floating drawdown of a single day, lots.</li>
+<li>Average gain per trading day and per month.</li>
+</ul>
+<h3>Stats tab</h3>
+<ul>
+<li>Win rate, profit factor, expectancy, average win and loss, reward to risk.</li>
+<li>Maximum and relative drawdown of the closed-trade curve.</li>
+<li>Sharpe ratio of the last 60 days (daily returns), and the strongest and weakest day.</li>
+<li>Costs: commission and swap (MetaTrader 4 has no separate fees).</li>
+</ul>
+<h3>Worked example</h3>
+<p>This example shows the mechanism without prices. A long trade opens and price moves against it. Equity falls below the balance. The gauge shows that gap as a percentage of the balance, and the bar fills from the right.</p>
+<p>The deepest point so far today appears as Today's worst, with the time it was reached. Price recovers. The Now figure returns to 0.00%, but Today's worst stays where it was.</p>
+<p>At the next server midnight a new day starts. The Worst day figure changes only if the new day goes deeper than every earlier day in the journal. In the History tab, the same worst value of each day sits in the Worst DD column.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator that draws a card on the chart, for MetaTrader 4.</td></tr>
+<tr><td><b>What it reads</b></td><td>Balance, equity, margin, open orders and the Account History tab. It changes nothing. Each order is read as an opening and a closing deal.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It never opens, changes or closes a trade and needs no permission to trade.</td></tr>
+<tr><td><b>When a figure is final</b></td><td>Account and open-position figures follow the account live. A trade counts on the day it closed (server time). The drawdown of a day is final when the day ends.</td></tr>
+<tr><td><b>Update</b></td><td>The card checks the account every second and redraws when a number changes.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The card is built again. Its position, fold and tab are remembered per chart. The drawdown journal is read back from its file.</td></tr>
+<tr><td><b>Alerts</b></td><td>None.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. Everything is built in.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any chart. The card shows the whole account, whatever the chart.</td></tr>
+<tr><td><b>Account types</b></td><td>MetaTrader 4 accounts. Balance records (deposits, withdrawals) are cash flow. Credit is kept apart.</td></tr>
+<tr><td><b>Tested on</b></td><td>Synthetic histories, and the order history of four MetaTrader 4 Strategy Tester runs. See How it was checked.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach Vitals to any chart from the Navigator, under Indicators.</li>
+<li>Drag the card by its header to where you want it. Click the header button to fold it.</li>
+<li>Click the tabs: Overview, History, Stats.</li>
+<li>For complete history figures, right-click the Account History tab of the Terminal window and choose All History.</li>
+<li>To measure one strategy on an account that runs several, set a filter, for example the magic number.</li>
+</ol>
+<p>The defaults work without tuning. The theme follows the chart background.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who want the whole account on one card on the chart. It shows equity and margin, floating drawdown, risk at the stops, exposure by currency, results by period and statistics.</p>
+<p>It also suits anyone who runs several strategies on one account and wants to measure each one with the filters. It gives no signals, does not trade, and does not know your prop firm's limits.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Floating drawdown, recorded as it happens</h3>
+<p>A history report records what a trade earned. It does not record how far equity fell below the balance while the trade was open. That is the figure a daily loss limit measures. MetaTrader keeps no past floating equity, so Vitals records it itself.</p>
+<p>Every second it notes the day's lowest point of equity against balance. It writes the point to a small journal file, one line per server day. The journal is read back after a restart. A journal written by the older Vitals 1.0 is imported once. If another chart of the same account runs Vitals, the deeper low of each day is kept.</p>
+<p>The journal can only start on the day you first attach Vitals. For earlier days the card shows the drawdown of the closed-trade curve instead, marked with ~ and dimmed, so the two are never confused. Nothing is estimated.</p>
+<h3>Counted correctly</h3>
+<ul>
+<li>Net = profit + commission + swap of every order of a position. A partly closed order and the orders it leaves ("from #") are one trade.</li>
+<li>A trade belongs to the day it closed (server time). Deposits and withdrawals are never counted as trades.</li>
+<li>Gain % of a period = its net result / the balance at the start of that period.</li>
+<li>Balance records (deposits, withdrawals) are cash flow; credit is kept apart.</li>
+</ul>
+<h3>Statistics</h3>
+<ul>
+<li><b>Win rate</b> = winning trades / all closed trades. <b>Profit factor</b> = gross profit / gross loss. <b>Expectancy</b> = average net result per trade.</li>
+<li><b>Maximum and relative drawdown</b> come from the closed-trade balance curve, not from floating equity.</li>
+<li><b>Sharpe</b> = cumulative return / standard deviation of daily returns, over the last 60 calendar days. It needs at least 2 trading days.</li>
+</ul>
+<h3>Filters</h3>
+<p>The filters apply to trades, positions, risk and exposure, so one strategy can be measured on an account that runs several. Balance, equity and margin are never filtered. The card says when a filter is on.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Only the chart's symbol</td><td>false</td><td>Filters trades, positions, risk and exposure.</td></tr>
+<tr><td>Only this magic number (-1 = all)</td><td>-1</td><td>Measures one Expert Advisor.</td></tr>
+<tr><td>Only comments containing</td><td>empty</td><td>Filters by the trade comment.</td></tr>
+<tr><td>Ignore trades closed before (YYYY.MM.DD)</td><td>empty</td><td>Starts the history on a date you choose.</td></tr>
+<tr><td>Theme</td><td>Auto</td><td>Auto follows the chart background. Or Dark, or Light.</td></tr>
+<tr><td>UI scale</td><td>1.0</td><td>Multiplies the screen DPI scale.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Engine:</b> compiled as MetaTrader 4 code, the card's figures matched an independent Python calculation. It covered 11 synthetic histories (19,799 deals, 6,470 trades, 75,617 values): 0 mismatches.</li>
+<li><b>Order history:</b> on 4 Strategy Tester runs plus 4 mid-run snapshots, an independent conversion of orders into deals gave 29,590 deals and 12,865 trades. The deals, the engine figures, the open positions (10) and the check deposit + deals = balance all matched: 107,958 values, 0 mismatches.</li>
+<li><b>Drawdown journal:</b> 990 samples matched. The import of a journal written by Vitals 1.0 was tested with three cases.</li>
+<li><b>Errors:</b> 20 validator-style runs (deposits of $100 and $100,000, every tick on EURUSD H1 and XAUUSD M5) produced 0 error lines. The card also drew correctly with an empty history (22 screenshots), and 20 of 20 scripted checks passed.</li>
+</ul>
+<p><b>Not covered:</b> an indicator in the MetaTrader 4 tester cannot see the account, so the validator-style runs only show that no errors appear.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>It reports the past and the present. It gives no signal and no forecast.</li>
+<li>The drawdown journal starts on the day you attach it. Earlier days show the closed-trade drawdown, marked with ~.</li>
+<li>Maximum and relative drawdown on the Stats tab use closed trades only.</li>
+<li>History figures are complete only when the Account History tab is set to All History.</li>
+<li>It does not know your prop firm's limits.</li>
+<li>The drawdown journal is kept per account number in the terminal's Files folder. One copy per account is enough.</li>
+<li>History figures come from the Account History tab. Choose All History there for complete figures.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it place or change trades?</b> No. It only reads the account.</p>
+<p><b>Why is the drawdown of earlier days dimmed with a ~?</b> The journal started on the day you first attached the indicator. For earlier days the card shows the drawdown of the closed-trade curve, so the two are never confused.</p>
+<p><b>What happens if I change the timeframe or reload?</b> The card is built again with its position, fold and tab. The journal is read back from its file.</p>
+<p><b>Does it read the same history as the MetaTrader 5 version?</b> It reads the orders of the Account History tab and turns each into an opening and a closing deal. Choose All History there.</p>
+<p><b>Can I measure one Expert Advisor?</b> Yes. Set the magic number input. Balance, equity and margin stay unfiltered.</p>
+<p><b>Does it show my prop firm's limits?</b> No. It shows floating drawdown, not a firm's rules.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/vitals-mt5/">Vitals MT5</a></i></b>, with the same card.</p>
+
+<h2>Try it first</h2>
+<p>This indicator is free. Attach it to any chart of your account and open the three tabs. Compare a few figures with your own history report.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/ea-health-monitor-mt4/">EA Health Monitor MT4</a></i></b></td><td>Attach it to a chart of the same account.</td><td>It splits the results by Expert Advisor (magic number); Vitals shows the whole account.</td></tr>
+<tr><td><b><i><a href="/tools/prop-rules-monitor-mt4/">Prop Rules Monitor MT4</a></i></b></td><td>Attach it to a chart of a prop account.</td><td>It measures the distance to the firm's daily and maximum loss limits.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Use it to size a trade before you place it.</td><td>Vitals then shows the risk at the stops of all open trades together.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/vitals-mt5/">Vitals MT5</a></i></b>: the same card for MetaTrader 5.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want a custom version of this tool, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab of the Terminal window. Copy the lines that start with "DBG" and paste them in a comment on this page.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Past results do not predict future results. This indicator reports what your account did.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Vitals</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/194597" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/vitals-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/vitals-mt5/">Vitals MT5</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Your whole account on one card: equity, floating drawdown journal, positions, risk at stops, exposure, results and stats.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/vitals-mt5/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/205865" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

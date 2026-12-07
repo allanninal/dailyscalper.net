@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Candlestick Signal Alerts MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Candlestick Signal Alerts MT4 is a free indicator for MetaTrader 4 that marks 18 candlestick patterns. Thirteen are classic shapes; the rest are Inside Bar, S">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/candlestick-signal-alerts-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Candlestick Signal Alerts MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Candlestick Signal Alerts MT4 is a free indicator for MetaTrader 4 that marks 18 candlestick patterns. Thirteen are classic shapes; the rest are Inside Bar, S">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/candlestick-signal-alerts-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Candlestick Signal Alerts MT4","item":"https://www.dailyscalper.net/tools/candlestick-signal-alerts-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/candlestick-signal-alerts-mt4/#app","name":"Candlestick Signal Alerts MT4","description":"Candlestick Signal Alerts MT4 is a free indicator for MetaTrader 4 that marks 18 candlestick patterns. Thirteen are classic shapes; the rest are Inside Bar, Strong Bar and Pin Bar. Each gets an arrow…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/candlestick-signal-alerts.png","url":"https://www.dailyscalper.net/tools/candlestick-signal-alerts-mt4/","sameAs":"https://www.mql5.com/en/market/product/202358"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/candlestick-signal-alerts.png" alt="Candlestick Signal Alerts MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Candlestick Signal Alerts MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag tag--buy">Free</span></div>
+    <p class="lede" style="margin-top:1rem">Thirteen classic candlestick patterns for MetaTrader 4, marked on closed bars with optional trend and location filters, with pop-up, sound, push and e-mail alerts.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202358" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/candlestick-signal-alerts/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Candlestick Signal Alerts MT4</b> is a free indicator for MetaTrader 4 that marks 18 candlestick patterns. Thirteen are classic shapes; the rest are Inside Bar, Strong Bar and Pin Bar. Each gets an arrow and a short label on the bar that completes it. A mark appears when its bar closes and never moves afterwards. Attach it to a chart, or watch it on history in the Strategy Tester's visual mode.</p>
+
+<div class="callout"><p><b>It works on closed bars only.</b> A mark appears when its bar has closed and never moves or disappears. It marks and alerts; it places no orders.</p></div>
+
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>A candle shows where price opened, where it closed, and how far it went up and down in one period. Traders name certain shapes of one to three candles, such as an engulfing or a hammer.</p>
+<p>Spotting these shapes by eye takes time, and people disagree on what counts. This indicator checks every closed bar against fixed rules and marks the ones that match.</p>
+<p>Some patterns only make sense after a move. A hammer after a fall is read differently from one after a rise. The indicator checks the trend before the pattern, with the close against a 20-period EMA.</p>
+<p>A pattern describes a few bars. On its own it is not a reason to trade, and the marks do not say what price will do next.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>A bar closes and completes a pattern, for example a Bullish Engulfing.</li>
+<li>The indicator marks that bar. An arrow sits under the low of a bullish bar and over the high of a bearish bar, with a short label. It is 0.5 x ATR(14) from the candle.</li>
+<li>Bullish marks are green and bearish marks are red. An Inside Bar has no direction and gets a grey diamond.</li>
+<li>Point at a label to see the full pattern name.</li>
+<li>If alerts are on, one message is sent when the next bar opens.</li>
+</ol>
+<h3>Worked example</h3>
+<p>XAUUSD H4, default inputs, from the MetaTrader 5 parity test of the same engine (terminal history, bar open times in server time). A Bullish Engulfing on 2 November 2026, 12:00.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Bar opens</th><th>Open</th><th>High</th><th>Low</th><th>Close</th><th>Role</th></tr>
+<tr><td>2 Nov 2026 04:00</td><td>3909.20</td><td>3919.26</td><td>3892.74</td><td>3913.26</td><td>close below its EMA(20) of 3975.97: downtrend</td></tr>
+<tr><td>2 Nov 2026 08:00</td><td>3913.27</td><td>3916.78</td><td>3891.15</td><td>3897.82</td><td>bearish bar, body 15.45</td></tr>
+<tr><td>2 Nov 2026 12:00</td><td>3897.82</td><td>3950.48</td><td>3893.93</td><td>3937.31</td><td>bullish bar, body 39.49: Bullish Engulfing</td></tr>
+</table></div>
+<p>The 12:00 bar opened at the close of the bar before it (3897.82) and closed above that bar's open (3913.27). Its body of 39.49 is larger than 15.45. The trend before the pattern was down. All four conditions hold, so the bar got a green arrow and the label ENG once it had closed.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator on the price chart, for MetaTrader 4.</td></tr>
+<tr><td><b>Draws</b></td><td>An arrow and a short label per pattern, and a grey diamond for the neutral Inside Bar.</td></tr>
+<tr><td><b>MetaTrader 4 edition</b></td><td>The same calculation and the same arrows as the MetaTrader 5 version. Only the arrow distance differs: it is a fraction of ATR.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. A mark never moves or disappears afterwards. The forming bar is never marked.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The indicator scans the last 2000 closed bars again and draws the same marks. It sends no alerts for old signals.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One alert per closed bar with a pattern. Silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any symbol and any chart timeframe. Tested on EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1 and H4.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to any chart and timeframe. Marks appear on the last 2000 closed bars.</li>
+<li>In the inputs, switch pattern groups on or off. All ten are on by default.</li>
+<li>The pop-up and push notification are on by default. Switch on sound or e-mail if you want them.</li>
+<li>Point at a label to see the full pattern name.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who read candles and want the patterns found and marked for them, with alerts. Many use a pattern as one piece of context next to levels or trend.</p>
+<p>Not for you if you want buy and sell instructions. It does not tell you to buy or sell.</p>
+
+<h2>How it works under the hood</h2>
+<h3>The patterns</h3>
+<ul>
+<li>Bullish and Bearish Engulfing.</li>
+<li>Hammer and Hanging Man.</li>
+<li>Inverted Hammer and Shooting Star.</li>
+<li>Doji.</li>
+<li>Morning Star and Evening Star.</li>
+<li>Bullish and Bearish Harami.</li>
+<li>Piercing Line and Dark Cloud Cover.</li>
+<li>Inside Bar (neutral: a grey diamond, no buy or sell side).</li>
+<li>Strong Bull Bar and Strong Bear Bar.</li>
+<li>Bullish and Bearish Pin Bar (also called a rejection candle).</li>
+</ul>
+<h3>How they are recognised</h3>
+<ul>
+<li>Body, wicks and range are compared with each other. They are also compared with the average body and range of the 10 bars before, so the rules adapt to any symbol and timeframe.</li>
+<li>Some patterns depend on what came before: a hammer after a decline, a hanging man after a rise, engulfing, harami, stars, piercing and dark cloud. They use the trend before them: the close against its 20-period EMA.</li>
+<li>A hammer has a lower wick of at least twice the body and 60% of the range. Its upper wick is at most 10% of the range. After a decline it is a Hammer. After a rise it is a Hanging Man. The inverted shapes are the mirror: Inverted Hammer and Shooting Star.</li>
+<li>A doji needs a body of at most 5% of its range. Its range must be at least half the average range, and a trend must come before it. Tiny quiet bars are not counted. After a rise it is bearish, after a fall bullish.</li>
+<li>The labels name the pattern (ENG, HAM, STAR, DOJI, MSTAR, HAR, PIER, DCC, IN, STR, PIN...). The tooltip gives the full name.</li>
+</ul>
+<h3>Inside Bar, Strong Bar and Pin Bar: your own rules</h3>
+<p>No standard defines these three, so every threshold is an input. The defaults are the common ones.</p>
+<ul>
+<li><b>Inside Bar:</b> the bar's high is below the previous high and its low is above the previous low. Optionally one of them may be equal. It marks a bar held inside the one before. It does not point either way.</li>
+<li><b>Strong Bull Bar:</b> it closes up and its upper wick is under 10% of the range. Its range is above 1.5 times the ATR(14) of the 14 bars before it. Strong Bear Bar is the mirror. It is a wide bar that closes near its extreme.</li>
+<li><b>Pin Bar:</b> one wick is at least 66% of the range and the other at most 20%. By default the long wick also reaches past the previous bar, and the close is back inside the previous bar's range. Optionally the close must be in the pin's direction.</li>
+</ul>
+<p>A Strong Bar is not a continuation signal. On the history I checked, the next bar went the same way less than half the time. For a looser rule, set the ATR period to 5 and the multiple to 1.0.</p>
+<h3>When a signal is final</h3>
+<p>Every step uses closed bars. The mark belongs to the bar that closed, and it appears when the next bar opens. The forming bar is never marked.</p>
+<h3>Reload, restart and timeframe change</h3>
+<p>After a reload, a restart or a timeframe change, the indicator reads the last 2000 closed bars again and marks them. The same inputs and history give the same marks. Alerts are sent only for a bar that closes while the indicator runs.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>Description</th></tr>
+<tr><td>Pattern groups (ten)</td><td>all on</td><td>Switch each group of patterns on or off.</td></tr>
+<tr><td>Inside Bar: allow an equal high or low</td><td>false</td><td>Never both at once.</td></tr>
+<tr><td>Strong Bar: ATR period, range above x ATR, wick against the bar below % of range</td><td>14, 1.5, 10</td><td>ATR period from 1 to 50.</td></tr>
+<tr><td>Pin Bar: wick at least % of range, opposite wick at most %</td><td>66, 20</td><td>Shape of the pin.</td></tr>
+<tr><td>Pin Bar: wick reaches past the previous bar, closes back inside it, closes in its direction</td><td>true, true, false</td><td>Extra conditions for a pin.</td></tr>
+<tr><td>Closed bars to scan</td><td>2000</td><td>From 100 to 20000.</td></tr>
+<tr><td>Arrow distance from the candle</td><td>0.5 x ATR(14)</td><td>MetaTrader 4 cannot shift arrows by pixels, so the distance is a fraction of ATR.</td></tr>
+<tr><td>Short labels</td><td>on</td><td>Label font size and colours can be changed.</td></tr>
+<tr><td>Pop-up, push, sound, e-mail</td><td>on, on, off, off</td><td>Push needs your MetaQuotes ID.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisors</h2>
+<p>One alert is sent when a closed bar completes a pattern. The message names the pattern, the symbol and the timeframe. Nothing is sent while history loads or in the Strategy Tester.</p>
+<p><b>Buffers for other programs:</b> arrows, and the patterns of each bar as a bit mask. 0 is the bullish arrow and 1 the bearish arrow. 2 and 3 are their masks. 4 is Inside Bar and 5 its mask. Read them from the last closed bar (shift 1).</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Build:</b> compiled in MetaTrader 4 with 0 errors and 0 warnings. The pattern engine is an exact copy of the MetaTrader 5 one.</li>
+<li><b>Code check:</b> in the MetaTrader 4 Strategy Tester the indicator was compared with the independent Python calculation on 25 test files. All 25 passed (pattern masks exact, arrows by bar).</li>
+<li><b>Non-repainting:</b> a repaint probe over the same 25 files recorded 141,565 live signals and 0 mismatches after the bars closed.</li>
+<li><b>No trading claim:</b> the patterns land near the any-bar baseline in the statistics. No edge is claimed.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts).</p>
+
+<h2>Limits</h2>
+<ul>
+<li>A candlestick pattern describes one to three bars. On its own it is not a reason to trade.</li>
+<li>The marks do not say what price will do next. Most patterns land close to the any-bar baseline.</li>
+<li>Rules for Inside Bar, Strong Bar and Pin Bar are set by inputs, so another tool can mark different bars.</li>
+<li>Patterns that need a prior trend use one fixed rule, the close against the EMA(20).</li>
+<li>The marks depend on your broker's bars. Alerts need the terminal running with the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Patterns are decided on closed bars. A mark never moves or disappears after its bar has closed.</p>
+<p><b>What happens if I change the timeframe or reload the chart?</b> The indicator reads the closed bars again and draws the same marks. It sends no alerts for old signals.</p>
+<p><b>Does a pattern mean I should buy or sell?</b> No. It marks a shape. It does not say what price will do next.</p>
+<p><b>Why is there a mark on one bar but not on a similar-looking one?</b> The rules use exact thresholds against the average bar and the trend. A bar just below a threshold gets no mark.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers listed under Alerts and Expert Advisors, from shift 1.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/candlestick-signal-alerts/">Candlestick Signal Alerts</a></i></b>. It is listed under Related products.</p>
+
+<h2>Try it first</h2>
+<p>It is free. Attach it to a chart on a demo account, or run it in the Strategy Tester in visual mode on history. Check each mark against its bar. The history shows where patterns appeared, not what price did next.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/202384" target="_blank" rel="noopener">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws the Asia, London and New York sessions and killzones, the previous day and week levels and a time panel as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/202375" target="_blank" rel="noopener">SMC Zones MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws order blocks, fair value gaps and structure breaks as context. It describes past bars.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+<tr><td><b><i><a href="/tools/repaint-and-signal-scorecard-mt4/">Repaint and Signal Scorecard MT4</a></i></b></td><td>Name this indicator and its buy and sell buffers. The scorecard checks whether its signals repaint and how they did on the chart history.</td><td>It measures the signals and places no trades. A good score on history is not a forecast.</td></tr>
+<tr><td><b><i><a href="/tools/indicator-arrow-trader-mt4/">Indicator Arrow Trader MT4</a></i></b></td><td>Name this indicator and its arrow buffers. The EA reads the arrow of each closed bar and sends the order with a stop loss and a fixed 0.01 lot.</td><td>It turns the arrows into orders for you. It promises no profit; test it on a demo account first.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/candlestick-signal-alerts/">Candlestick Signal Alerts</a></i></b>: the same indicator for MetaTrader 5.</li>
+<li><b><i><a href="https://www.mql5.com/en/market/product/212135" target="_blank" rel="noopener">Vix Fix Signal Alerts MT4</a></i></b> - a free indicator for the Williams Vix Fix, with the same closed-bar approach and alert options.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. This indicator marks chart patterns; it does not tell you to buy or sell.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Candlestick Signal Alerts MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202358" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/candlestick-signal-alerts.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/candlestick-signal-alerts/">Candlestick Signal Alerts</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Thirteen classic candlestick patterns on one chart, marked on the closed bar that completes them, with alerts.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/candlestick-signal-alerts/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201775" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

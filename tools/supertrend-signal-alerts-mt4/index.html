@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>SuperTrend Signal Alerts MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="SuperTrend Signal Alerts MT4 is a free SuperTrend indicator for MetaTrader 4. It draws the trend line green below price in an uptrend and red above price in a">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/supertrend-signal-alerts-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SuperTrend Signal Alerts MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="SuperTrend Signal Alerts MT4 is a free SuperTrend indicator for MetaTrader 4. It draws the trend line green below price in an uptrend and red above price in a">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/supertrend-signal-alerts-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"SuperTrend Signal Alerts MT4","item":"https://www.dailyscalper.net/tools/supertrend-signal-alerts-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/supertrend-signal-alerts-mt4/#app","name":"SuperTrend Signal Alerts MT4","description":"SuperTrend Signal Alerts MT4 is a free SuperTrend indicator for MetaTrader 4. It draws the trend line green below price in an uptrend and red above price in a downtrend, puts a buy or sell arrow on…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","softwareVersion":"1.2","image":"https://www.dailyscalper.net/assets/tools/supertrend-signal-alerts.png","screenshot":"https://www.dailyscalper.net/assets/products/202324/01-chart-a1.webp","url":"https://www.dailyscalper.net/tools/supertrend-signal-alerts-mt4/","sameAs":"https://www.mql5.com/en/market/product/202324"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/supertrend-signal-alerts.png" alt="SuperTrend Signal Alerts MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">SuperTrend Signal Alerts MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag tag--buy">Free</span><span class="tag">Version 1.2</span></div>
+    <p class="lede" style="margin-top:1rem">The SuperTrend line with buy and sell arrows on each flip for MetaTrader 4, optional EMA and RSI filters, closed bars only, with pop-up, sound, push and e-mail alerts.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202324" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/supertrend-signal-alerts/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/202324/01-chart-a1.webp"><img src="/assets/products/202324/01-chart-a1.webp" alt="Chart a1" width="1200" height="987" loading="eager"></a><figcaption>Chart a1</figcaption></figure>
+      <figure><a href="/assets/products/202324/02-how-the-line-works.webp"><img src="/assets/products/202324/02-how-the-line-works.webp" alt="How the line works" width="1200" height="675" loading="lazy"></a><figcaption>How the line works</figcaption></figure>
+      <figure><a href="/assets/products/202324/03-chart-a2.webp"><img src="/assets/products/202324/03-chart-a2.webp" alt="Chart a2" width="1200" height="987" loading="lazy"></a><figcaption>Chart a2</figcaption></figure>
+      <figure><a href="/assets/products/202324/04-what-you-see.webp"><img src="/assets/products/202324/04-what-you-see.webp" alt="What you see" width="1200" height="675" loading="lazy"></a><figcaption>What you see</figcaption></figure>
+      <figure><a href="/assets/products/202324/05-chart-a3.webp"><img src="/assets/products/202324/05-chart-a3.webp" alt="Chart a3" width="1200" height="987" loading="lazy"></a><figcaption>Chart a3</figcaption></figure>
+      <figure><a href="/assets/products/202324/06-chart-a4.webp"><img src="/assets/products/202324/06-chart-a4.webp" alt="Chart a4" width="1200" height="991" loading="lazy"></a><figcaption>Chart a4</figcaption></figure>
+      <figure><a href="/assets/products/202324/07-how-it-was-checked.webp"><img src="/assets/products/202324/07-how-it-was-checked.webp" alt="How it was checked" width="1200" height="675" loading="lazy"></a><figcaption>How it was checked</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>SuperTrend Signal Alerts MT4</b> is a free SuperTrend indicator for MetaTrader 4. It draws the trend line green below price in an uptrend and red above price in a downtrend, puts a buy or sell arrow on every trend change and sends alerts, with optional EMA, RSI and higher-timeframe filters on the arrows. The calculation follows the SuperTrend as published on TradingView. Arrows appear when a bar closes and do not move afterwards. Attach it to a chart, or watch it on history in the Strategy Tester's visual mode.</p>
+<div class="callout"><p><b>It draws and alerts. It does not trade.</b> It shows which side of a volatility trailing line price is on. It is not a signal system and it promises no profit. The section How it was checked shows what was tested and what was not.</p></div>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+<h2>What's new in 1.2</h2>
+<ul>
+<li><b>Higher-timeframe filter</b> (off by default): arrows and alerts only on the side of the SuperTrend of a higher timeframe (H4 by default), read from its closed bars, with a pill that shows that side.</li>
+<li><b>New look:</b> the line in calm green and red instead of blue and tomato, broken at each flip; a light fill between price and the line, in front of which the candles stay; the line's price at its right end and a status pill (side, line, bars since the flip).</li>
+<li><b>Three new buffers for Expert Advisors</b>: direction, flip before the filters, higher-timeframe side. The buffers of 1.1 keep their numbers.</li>
+<li>The calculation, defaults and alerts are unchanged.</li>
+</ul>
+<h2>In plain words</h2>
+<p>The <b>SuperTrend</b> puts a band around each bar's middle price at a number of ATRs (the average bar range). While price stays on one side, the band below can only rise and the band above can only fall, so the line never steps back. When a bar closes beyond the other band, the trend <b>flips</b> and the line jumps to that side.</p>
+<p>The line follows the trend that has already happened. It does not say what price will do next.</p>
+<h2>What you see on the chart</h2>
+<ol>
+<li>The SuperTrend line: green below price in an uptrend, red above price in a downtrend, broken at each flip.</li>
+<li>A light fill between price and the line (one vertical bar per chart bar in MetaTrader 4). The candles stay in front of it.</li>
+<li>A buy arrow below the candle when the trend turns up, a sell arrow above it when it turns down.</li>
+<li>A dotted EMA line when the EMA filter is on.</li>
+<li>The line's price at its right end and a status pill at the bottom right, for example ST 10 x3.0 | long | line 1.08055 | flipped 7 bars ago; with the higher-timeframe filter on, a second pill with that timeframe's side.</li>
+</ol>
+<h3>Worked example</h3>
+<p>EURUSD H1, default inputs, from the test data of this indicator (broker history, server time). On the bar of 2026-12-04 15:00 the close (1.08348) went above the upper band of the bar before (1.08307), so the trend flipped up. The new line is the middle price (1.08291) minus 3 x ATR (0.00163): 1.07828. The buy arrow sits on that bar and the alert fires when the next bar opens.</p>
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Type</td><td>Indicator for MetaTrader 4, in the chart window</td></tr>
+<tr><td>Line</td><td>Middle price -/+ multiplier x ATR, ATR as Wilder (as TradingView) or simple average</td></tr>
+<tr><td>Filters</td><td>EMA trend, RSI side, higher-timeframe side (off by default)</td></tr>
+<tr><td>When a value is final</td><td>When its bar has closed. Arrows and data on the forming bar stay empty.</td></tr>
+<tr><td>After a reload or timeframe change</td><td>The same closed bars give the same values. Old events send no alerts.</td></tr>
+<tr><td>Alerts</td><td>Buy and sell (after the filters). Pop-up, sound, push, e-mail. Closed bars only.</td></tr>
+<tr><td>Trades</td><td>No. It places no orders.</td></tr>
+<tr><td>Other products needed</td><td>None</td></tr>
+<tr><td>Tested on</td><td>EURUSD, XAUUSD on H1, H4 charts, plus the repaint and error runs below</td></tr>
+</table></div>
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart and timeframe. The defaults are ATR period 10 and multiplier 3.0, as on TradingView.</li>
+<li>Change the multiplier to tune it: lower flips sooner and more often, higher flips later.</li>
+<li>Optionally switch on the EMA, RSI or higher-timeframe filter for the arrows and alerts.</li>
+<li>Pop-up and push alerts are on. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+</ol>
+<h2>Who it is for</h2>
+<p>Traders who follow trends and want the flip points marked and alerted on any symbol and timeframe. Not for those who expect early entries: a trend-following line turns after the move has started, and in sideways markets it can flip often.</p>
+<h2>How it works under the hood</h2>
+<ul>
+<li><b>ATR:</b> Wilder's average of the true range (the first value is the simple average of the first n true ranges), or a simple average.</li>
+<li><b>Bands:</b> up = middle price - multiplier x ATR, down = middle price + multiplier x ATR. While the close of the bar before is above the previous up band, the up band cannot fall; while it is below the previous down band, the down band cannot rise.</li>
+<li><b>Trend:</b> turns up when the close goes above the previous down band, turns down when it goes below the previous up band. A <b>flip</b> is a closed bar where the trend changes.</li>
+<li><b>Filters:</b> a buy also needs the close above the EMA, RSI above 50 and, with the higher-timeframe filter, that timeframe's SuperTrend up (the last of its bars that had closed when the chart bar opened); a sell the opposite.</li>
+</ul>
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>ATR period; multiplier; ATR method</td><td>10; 3.0; RMA / Wilder</td><td>1-1000; above 0; RMA or SMA of the true range.</td></tr>
+<tr><td>Only signals with the EMA trend; EMA period; draw the EMA</td><td>false; 200; true</td><td>EMA filter on arrows and alerts.</td></tr>
+<tr><td>Buy only RSI above 50, sell only below; RSI period</td><td>false; 14</td><td>RSI filter on arrows and alerts.</td></tr>
+<tr><td>Draw the SuperTrend line</td><td>true</td><td>Turn off to keep only the arrows.</td></tr>
+<tr><td>Arrow distance from the candle</td><td>0.3</td><td>In ATRs.</td></tr>
+<tr><td>Pop-up alert</td><td>true</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>false</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>true</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>false</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+<tr><td>Only signals on the side of the higher-timeframe SuperTrend; higher timeframe</td><td>false; H4</td><td>New in 1.2. Must be above the chart's timeframe.</td></tr>
+<tr><td>Light fill / name and line price / status pill</td><td>true / true / true</td><td>New in 1.2. With the fill on, the candles stay in front of it.</td></tr>
+</table></div>
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> One message per closed bar, sent when the next bar opens, for example: SuperTrend EURUSD H1: BUY, trend up from 1.08348. Nothing is sent while the history loads, twice for the same bar, or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors</b> (iCustom). The forming bar stays empty for arrows and events: read from shift 1.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0</td><td>SuperTrend line</td></tr>
+<tr><td>2 / 3</td><td>Buy / sell arrow price (as 1.1)</td></tr>
+<tr><td>5</td><td>Trend EMA</td></tr>
+<tr><td>6</td><td>Direction: 1 up, -1 down (new in 1.2)</td></tr>
+<tr><td>7</td><td>Flipped, before the filters: 1 up, -1 down (new)</td></tr>
+<tr><td>8</td><td>Higher-timeframe side: 1 up, -1 down (new)</td></tr>
+</table></div>
+<h2>How it was checked</h2>
+<ul>
+<li><b>Values:</b> compared with an independent Python version of the rules (TradingView's SuperTrend), on broker history. 25 files (EURUSD, XAUUSD; H1, H4; 6 input settings, covering both ATR methods, the EMA, RSI and H4 / D1 filters) held 1,248,184 buffer values and 5,033 flips. There were 0 differences.</li>
+<li><b>Repaint:</b> 25 Strategy Tester runs (1 with every tick, 24 with open prices only). 164,124 closed bars were compared with the values read when they closed. 0 changed after the close, and 0 signals appeared on the forming bar.</li>
+<li><b>Error check:</b> 88 finished MT4 Strategy Tester runs of the test harness, 0 error lines in the tester log. Same indicator source as the MT5 edition, compiled with the MT4 compiler.</li>
+</ul>
+<p><b>Trading-rule test:</b> I have not tested the flips as a trading rule, and I make no claim about what price does after them.</p>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts), and the MQL5 Market validator itself.</p>
+<h2>Limits</h2>
+<ul>
+<li>A trend-following line lags by design. A flip comes after the move has turned, and in a range it flips often.</li>
+<li>It needs as many bars as the ATR period before it has a value.</li>
+<li>It gives no stop loss, target or lot size.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No value changes after its bar has closed. The line is also drawn on the forming bar and moves with price there, but the trend, the flips, the arrows and the alerts use closed bars only.</p>
+<p><b>Is it the same as TradingView's SuperTrend?</b> Yes for the line and flips: the same bands, ratchet and flip rule, with Wilder ATR as ta.atr. The tests compare it bar by bar with a Python version of those rules.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers listed under Alerts and Expert Advisor use, from shift 1.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/supertrend-signal-alerts/">SuperTrend Signal Alerts</a></i></b>, with the same rules.</p>
+<h2>Try it first</h2>
+<p>It is free. Attach it to a chart on a demo account, or run it in the Strategy Tester in visual mode on history.</p>
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/chandelier-exit-signals-mt4/">Chandelier Exit Signals MT4</a></i></b></td><td>Compare on the same chart.</td><td>Another ATR trailing line, hung from the recent extreme instead of the middle price.</td></tr>
+<tr><td><b><i><a href="/tools/smooth-ma-signals-mt4/">Smooth MA Signals MT4</a></i></b></td><td>Add it to the same chart.</td><td>A smooth average (Hull, McGinley, ALMA) as a trend filter beside the line.</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/202384" target="_blank" rel="noopener">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>Session boxes and the previous day and week levels, for where the line sits against a level.</td></tr>
+</table></div>
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/supertrend-signal-alerts/">SuperTrend Signal Alerts</a></i></b>: the same indicator for MetaTrader 5.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+<h2>Custom work</h2>
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>Trading involves risk of loss. Past behaviour of an indicator does not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get SuperTrend Signal Alerts MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202324" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/supertrend-signal-alerts.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/supertrend-signal-alerts/">SuperTrend Signal Alerts</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">SuperTrend line with buy and sell arrows on each flip, optional EMA and RSI filters, and alerts.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/supertrend-signal-alerts/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201882" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Smooth MA Signals: Indicator, free for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Smooth MA Signals is a free indicator for MetaTrader 5. It draws one smooth moving average of your choice (Hull (HMA), TMA, McGinley Dynamic, ALMA, T3, ZLEMA,">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/smooth-ma-signals/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Smooth MA Signals: Indicator, free for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Smooth MA Signals is a free indicator for MetaTrader 5. It draws one smooth moving average of your choice (Hull (HMA), TMA, McGinley Dynamic, ALMA, T3, ZLEMA,">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/smooth-ma-signals/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Smooth MA Signals","item":"https://www.dailyscalper.net/tools/smooth-ma-signals/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/smooth-ma-signals/#app","name":"Smooth MA Signals","description":"Smooth MA Signals is a free indicator for MetaTrader 5. It draws one smooth moving average of your choice (Hull (HMA), TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA and LWMA; Hull 55 by…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","image":"https://www.dailyscalper.net/assets/tools/smooth-ma-signals.png","screenshot":"https://www.dailyscalper.net/assets/products/214481/01-chart-a1.webp","url":"https://www.dailyscalper.net/tools/smooth-ma-signals/","sameAs":"https://www.mql5.com/en/market/product/214481"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/smooth-ma-signals.png" alt="Smooth MA Signals logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Smooth MA Signals</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag tag--buy">Free</span></div>
+    <p class="lede" style="margin-top:1rem">One smooth moving average of your choice (Hull, TMA, McGinley, ALMA, T3, ZLEMA, VIDYA and more; Hull 55 by default), green while rising and red while falling, with a dot and an alert where it turns. Never trades.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/214481" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/smooth-ma-signals-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/214481/01-chart-a1.webp"><img src="/assets/products/214481/01-chart-a1.webp" alt="Chart a1" width="1200" height="623" loading="eager"></a><figcaption>Chart a1</figcaption></figure>
+      <figure><a href="/assets/products/214481/02-how-the-line-is-coloured.webp"><img src="/assets/products/214481/02-how-the-line-is-coloured.webp" alt="How the line is coloured" width="1200" height="675" loading="lazy"></a><figcaption>How the line is coloured</figcaption></figure>
+      <figure><a href="/assets/products/214481/03-chart-a2.webp"><img src="/assets/products/214481/03-chart-a2.webp" alt="Chart a2" width="1200" height="623" loading="lazy"></a><figcaption>Chart a2</figcaption></figure>
+      <figure><a href="/assets/products/214481/04-what-you-see.webp"><img src="/assets/products/214481/04-what-you-see.webp" alt="What you see" width="1200" height="675" loading="lazy"></a><figcaption>What you see</figcaption></figure>
+      <figure><a href="/assets/products/214481/05-chart-a3.webp"><img src="/assets/products/214481/05-chart-a3.webp" alt="Chart a3" width="1200" height="623" loading="lazy"></a><figcaption>Chart a3</figcaption></figure>
+      <figure><a href="/assets/products/214481/06-chart-a4.webp"><img src="/assets/products/214481/06-chart-a4.webp" alt="Chart a4" width="1200" height="625" loading="lazy"></a><figcaption>Chart a4</figcaption></figure>
+      <figure><a href="/assets/products/214481/07-how-it-was-checked.webp"><img src="/assets/products/214481/07-how-it-was-checked.webp" alt="How it was checked" width="1200" height="675" loading="lazy"></a><figcaption>How it was checked</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Smooth MA Signals</b> is a free indicator for MetaTrader 5. It draws one smooth moving average of your choice (Hull (HMA), TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA and LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot where it turns. Every value is written when a bar closes and never changes afterwards.</p>
+<div class="callout"><p><b>It draws and alerts. It does not trade.</b> It shows which way an average is moving. It is not a signal system and it promises no profit. The section How it was checked shows what was tested and what was not.</p></div>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+<h2>In plain words</h2>
+<p>A <b>moving average</b> is the average close of the last few bars. The plain ones (SMA, EMA) lag behind price. The <b>smooth</b> ones here are built to lag less or to stay calm in a range: Hull reacts fast and stays smooth, McGinley speeds up and slows down with the market, ALMA and T3 are very smooth, ZLEMA removes part of the lag, VIDYA slows down when price goes nowhere.</p>
+<p>The line is coloured by its <b>slope</b>: green while it is higher than one bar before, red while it is lower. Where it changes colour, it has <b>turned</b>.</p>
+<p>The line describes the trend that has already happened. It does not say what price will do next.</p>
+<h2>What you see on the chart</h2>
+<ol>
+<li>The line, green while it rises and red while it falls.</li>
+<li>A small dot below the line where it turns up, above it where it turns down (the last 30 are kept).</li>
+<li>The line's name at its right end, for example Hull 55.</li>
+<li>A status pill at the bottom right, for example Hull 55 | rising | turned up 12 bars ago.</li>
+</ol>
+<h3>Worked example</h3>
+<p>EURUSD H1, Hull 55, from the test data of this indicator (broker history, server time). The line read 1.118157, 1.118156, 1.118219 on the last three closed bars up to 2026-10-08 17:00 (close 1.12074): it had been falling and is now higher than one bar before, so that bar gets the up dot and the turn alert fires when the next bar opens.</p>
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Type</td><td>Indicator for MetaTrader 5, in the chart window</td></tr>
+<tr><td>Averages</td><td>Hull (HMA), TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA and LWMA, length 2-500</td></tr>
+<tr><td>Lines</td><td>1, on the chart's timeframe</td></tr>
+<tr><td>Colour</td><td>Up / down</td></tr>
+<tr><td>When a value is final</td><td>When its bar has closed. Data on the forming bar stays empty.</td></tr>
+<tr><td>After a reload or timeframe change</td><td>The same closed bars give the same values. Old events send no alerts.</td></tr>
+<tr><td>Alerts</td><td>The line turns up or down. Pop-up, sound, push, e-mail. Closed bars only.</td></tr>
+<tr><td>Trades</td><td>No. It places no orders.</td></tr>
+<tr><td>Other products needed</td><td>None</td></tr>
+<tr><td>Tested on</td><td>EURUSD, XAUUSD on H1, H4 charts, plus the repaint and error runs below</td></tr>
+</table></div>
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to any chart. The defaults work without optimising.</li>
+<li>Read the colour and the pill: rising or falling, and how long ago it turned.</li>
+<li>Choose another average or length in the inputs (for example McGinley 14 or ALMA 21).</li>
+<li>Leave the turn alert on, or switch it off.</li>
+</ol>
+<h2>Who it is for</h2>
+<p>Traders who follow one smooth average for direction (the Hull 55 of the Hull Suite, McGinley, ALMA, T3) and want it coloured by slope with clean turn points. It is a reading tool, not an automatic buy and sell signal.</p>
+<h2>How it works under the hood</h2>
+<h3>Averages</h3>
+<ul>
+<li><b>Hull:</b> LWMA(2 x LWMA(n/2) - LWMA(n), square root of n).</li>
+<li><b>TMA:</b> SMA of an SMA, lengths (n+1)/2 rounded up and down. It is plotted on the bar it uses, so it never repaints (the centred TMA does).</li>
+<li><b>McGinley:</b> starts from the SMA of the first n bars, then MD = MD + (close - MD) / (k x n x (close / MD)^4), k 0.6 by default.</li>
+<li><b>ALMA:</b> Gaussian weights, offset 0.85, sigma 6.</li>
+<li><b>T3:</b> six chained EMAs with volume factor 0.7.</li>
+<li><b>ZLEMA:</b> EMA of close + (close - close (n-1)/2 bars ago).</li>
+<li><b>VIDYA:</b> an EMA whose speed is scaled by the 9-bar Chande momentum.</li>
+<li><b>SMA, EMA, LWMA:</b> the standard ones. EMA starts from the SMA of its first bars.</li>
+</ul>
+<h3>Slope and turns</h3>
+<p>On each closed bar the line is <b>up</b> when its value is above the value one bar before, otherwise <b>down</b> (equal counts as down; values within a relative 1e-10 count as equal). A <b>turn</b> is the first bar whose direction differs from the bar before. The first direction after the warm-up is not a turn.</p>
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Average</td><td>Hull</td><td>One of the 10 averages.</td></tr>
+<tr><td>Length</td><td>55</td><td>2-500 bars.</td></tr>
+<tr><td>McGinley k; ALMA offset, sigma; T3 factor</td><td>0.6; 0.85, 6; 0.7</td><td>Settings of those averages.</td></tr>
+<tr><td>Turn dots / dots kept</td><td>true / 30</td><td>1-200, the newest are kept.</td></tr>
+<tr><td>Line name / status pill</td><td>true / true</td><td>Label and pill.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+<tr><td>Pop-up alert</td><td>true</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>false</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>true</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>false</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Alert: the line turns</td><td>true</td><td>Switch.</td></tr>
+</table></div>
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> One message per closed bar, sent when the next bar opens, for example: Hull 55 turned up. Nothing is sent while the history loads, twice for the same bar, or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors</b> (iCustom). The data buffers come first. The forming bar stays empty: read from shift 1.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0</td><td>Line value</td></tr>
+<tr><td>1</td><td>Direction: 1 up, -1 down</td></tr>
+<tr><td>2</td><td>Turned on this bar: 1 up, -1 down</td></tr>
+</table></div>
+<h2>How it was checked</h2>
+<ul>
+<li><b>Values:</b> compared with an independent Python version of the rules, on broker history. 52 files (EURUSD, XAUUSD; H1, H4; 13 input settings, which cover every average) held 10,563,384 buffer values and 319,036 events. There were 0 differences.</li>
+<li><b>Repaint:</b> 6 Strategy Tester runs with every tick (216,418,581 ticks). 31,674 closed bars were compared with the values read when they closed. 0 changed after the close, and 0 values appeared on the forming bar.</li>
+<li><b>Error check:</b> Strategy Tester runs on the 5 symbol and timeframe pairs of the Market validator (EURUSD H1, XAUUSD D1, GBPUSD M30, EURUSD M1, GBPJPY H4), with 100 and 1,000 USD deposits: 10 runs, 0 error lines, highest memory use 776 MB.</li>
+</ul>
+<p><b>Trading-rule test:</b> I have not tested the turns as a trading rule, and I make no claim about what price does after them.</p>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts), and the MQL5 Market validator itself.</p>
+<h2>Limits</h2>
+<ul>
+<li>Every average lags. A turn comes after the move has started, and in a range the line turns often.</li>
+<li>A line needs as many bars as its length before it has a value (T3 needs about six times its length).</li>
+<li>It gives no stop loss, target or lot size.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No value changes after its bar has closed. The line is also drawn on the forming bar, as any moving average is, but the colours of closed bars, the turns and the alerts use closed bars only.</p>
+<p><b>Which average should I pick?</b> Hull 55 is the common default. McGinley and VIDYA turn less in a range; ALMA and T3 are the smoothest; ZLEMA and Hull are the fastest. Try them in the tester on your symbol.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers listed under Alerts and Expert Advisor use, from shift 1.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i><a href="/tools/smooth-ma-signals-mt4/">Smooth MA Signals MT4</a></i></b>, with the same rules.</p>
+<h2>Try it first</h2>
+<p>It is free. Attach it to a chart on a demo account, or run it in the Strategy Tester in visual mode on history.</p>
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/214288" target="_blank" rel="noopener">MA Ribbon Clouds Signals</a></i></b></td><td>Add it to the same chart.</td><td>A ribbon of plain EMAs with clouds, for whether short and long averages agree.</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/201881" target="_blank" rel="noopener">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>Session boxes and the previous day and week levels, for where a trend meets a level.</td></tr>
+<tr><td><b><i><a href="/tools/htf-candle-sweep-signals/">HTF Candle Sweep</a></i></b></td><td>Add it to the same chart.</td><td>The candles of a higher timeframe on this chart.</td></tr>
+</table></div>
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/smooth-ma-signals-mt4/">Smooth MA Signals MT4</a></i></b>: the same indicator for MetaTrader 4.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+<h2>Custom work</h2>
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>Trading involves risk of loss. Past behaviour of an indicator does not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Smooth MA Signals</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/214481" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smooth-ma-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smooth-ma-signals-mt4/">Smooth MA Signals MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">A smooth moving average for MetaTrader 4 (Hull, TMA, McGinley, ALMA, T3, ZLEMA, VIDYA and more), coloured by slope, with a dot and an alert where it turns; final on bar close. Never trades.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smooth-ma-signals-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/214482" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

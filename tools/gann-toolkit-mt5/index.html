@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Gann Toolkit MT5: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Gann Toolkit MT5 is an indicator for MetaTrader 5 that draws W.D. Gann's price and time tools from the swings it confirms: Square of 9 levels, fan angles and ">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/gann-toolkit-mt5/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gann Toolkit MT5: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Gann Toolkit MT5 is an indicator for MetaTrader 5 that draws W.D. Gann's price and time tools from the swings it confirms: Square of 9 levels, fan angles and ">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/gann-toolkit-mt5/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Gann Toolkit MT5","item":"https://www.dailyscalper.net/tools/gann-toolkit-mt5/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/gann-toolkit-mt5/#app","name":"Gann Toolkit MT5","description":"Gann Toolkit MT5 is an indicator for MetaTrader 5 that draws W.D. Gann's price and time tools from the swings it confirms: Square of 9 levels, fan angles and the Gann box. It also draws the HiLo line…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","image":"https://www.dailyscalper.net/assets/tools/gann-toolkit-mt5.png","url":"https://www.dailyscalper.net/tools/gann-toolkit-mt5/","sameAs":"https://www.mql5.com/en/market/product/201807"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/gann-toolkit-mt5.png" alt="Gann Toolkit MT5 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Gann Toolkit MT5</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">Gann Square of 9, fan angles and box from confirmed swings, with a multi-symbol HiLo trend table.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201807" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/gann-toolkit-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Gann Toolkit MT5</b> is an indicator for MetaTrader 5 that draws W.D. Gann's price and time tools from the swings it confirms: Square of 9 levels, fan angles and the Gann box. It also draws the HiLo line and swing line, with a trend table for many symbols and alerts. Everything comes from closed bars, so the drawings change only when a new swing is confirmed. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>The levels, angles and box use confirmed swing pivots on closed bars.</b> They change only when a new swing is confirmed. It draws and alerts; it does not trade.</p></div>
+
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>Many traders place Gann's levels and angles by hand. The result changes with the person, the chart and the day. This indicator draws them by fixed rules, the same way on every symbol.</p>
+<p>First it finds the swing highs and lows of price. A <b>swing pivot</b> is the extreme where price turned. Every drawing starts from one of these pivots.</p>
+<p>The <b>Square of 9</b> gives a ladder of price levels above and below the pivot, in steps of degrees. The <b>fan</b> draws sloping lines from the pivot, each at a different speed. The <b>box</b> splits the last swing into equal parts of price and time.</p>
+<p>These are reference prices from Gann's method. Price may react near them or pass straight through.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>A swing turns and its pivot is confirmed on a closed bar.</li>
+<li>Gold <b>Square of 9 levels</b> appear above and below the pivot, each labelled in degrees.</li>
+<li>The <b>fan</b> runs from the pivot: up from a low, down from a high. It shows the angles 1x8, 1x4, 1x3, 1x2, 1x1, 2x1, 3x1, 4x1 and 8x1.</li>
+<li>The <b>box</b> covers the last swing high and low. It is divided in eighths and thirds in price, and in eighths in time.</li>
+<li>The <b>HiLo line</b>, the swing line and new-trend arrows run on the chart as in the free edition.</li>
+<li>A <b>table</b> in a corner lists symbols and timeframes. A cell shows UP or DOWN and the closed bars since the last new trend. Click a cell to open that chart.</li>
+</ol>
+<h3>Worked example</h3>
+<p>XAUUSD H4, default inputs, from the parity test of this indicator (terminal history, bar open times in server time). On 13 October 2026 at 04:00 a swing low of 4150.73 was confirmed. The swing high before it was 4217.20, on 12 October at 04:00, six bars earlier.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Drawing</th><th>How it is built</th><th>Result</th></tr>
+<tr><td>Square of 9, +45 degrees</td><td>(square root of 4150.73 + 45 / 180) squared</td><td>4183.01</td></tr>
+<tr><td>Square of 9, -45 degrees</td><td>(square root of 4150.73 - 45 / 180) squared</td><td>4118.58</td></tr>
+<tr><td>Fan, 1x1 angle</td><td>(4217.20 - 4150.73) / 6 bars</td><td>11.08 price units per bar</td></tr>
+<tr><td>Fan, 2x1 angle</td><td>2 x the 1x1 speed, up from the low</td><td>22.16 per bar</td></tr>
+<tr><td>Box</td><td>from the low 4150.73 to the high 4217.20, one eighth of price</td><td>8.31</td></tr>
+</table></div>
+<p>The levels and the fan stay as they are until the next swing pivot is confirmed. Then the anchor changes and they are drawn again from the new pivot.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator on the price chart with a table panel, for MetaTrader 5.</td></tr>
+<tr><td><b>Draws</b></td><td>Square of 9 levels, Gann fan, Gann box, HiLo line, swing line, new-trend arrows and a trend table.</td></tr>
+<tr><td><b>When a drawing is final</b></td><td>Levels, fan and box are drawn from a pivot confirmed on a closed bar. They change only when a new pivot is confirmed. Arrows and table cells use closed bars only.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The indicator recalculates the last 3000 closed bars and draws everything again. It sends no alerts for old signals.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. Alerts cover a new trend, a bar closing across a Square of 9 level and new trends in the table. Silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders and gives no stop loss or target.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any symbol and any chart timeframe. The table: M15, H1, H4 and D1 by default.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to a chart. The HiLo line, swing line, Square of 9 levels, fan and box appear.</li>
+<li>Pick the Square of 9 anchor and step (default: latest swing pivot, 45 degrees). Choose "a price I enter" for a fixed anchor.</li>
+<li>Set the table symbols and timeframes (default: your list of five symbols, M15,H1,H4,D1). Click a cell to open that chart.</li>
+<li>The pop-up and push notification are on by default. Switch on sound or e-mail in the inputs.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who use Gann's levels and angles and want them drawn the same way on every chart, without placing them by hand.</p>
+<p>Not for you if you only need the HiLo trend line. The free edition, <b><i><a href="/tools/gann-hilo-swing/">Gann HiLo Swing</a></i></b>, is enough for that. It is also not a trading system.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Swings and the HiLo line</h3>
+<p>The HiLo Activator and the 2-bar swing chart are the engine of the free edition. A swing pivot is confirmed on the bar where the swing turns. The toolkit remembers the latest 8 pivots.</p>
+<h3>Square of 9</h3>
+<p>Level = (square root of the anchor + n x step / 180), squared. Here n runs from the negative to the positive number of levels, and the step is in degrees.</p>
+<p>The price is first scaled to four digits: 1.1329 becomes 11329 and 4159.28 stays 4159.28. A 45-degree step is then close to 1% of the price on any symbol. A "price in points" scale is also available.</p>
+<p>The anchor is the latest swing pivot, the latest swing low, the latest swing high, or a price you enter. The default is 6 levels above and 6 below.</p>
+<h3>Gann fan</h3>
+<p>The fan starts at the latest pivot. It runs up from a swing low and down from a swing high. The 1x1 angle moves at the speed of the last completed swing: its price change divided by its bars. You can set your own price per bar.</p>
+<p>Other angles are multiples of the 1x1 speed: 1x8 is one eighth of it, 8x1 is eight times it. With "all angles" off, only 1x2, 1x1 and 2x1 are drawn.</p>
+<h3>Gann box</h3>
+<p>The box spans the last swing high and the last swing low. Price is divided in eighths, and optionally in thirds. Time is divided in eighths over twice the swing's length, so the box repeats the swing's time once. Two diagonals cross it.</p>
+<h3>Level spacing</h3>
+<p>This is the distance from the anchor to the first level above at a 45-degree step, at September 2026 prices. EURUSD is about 0.0169, GBPUSD about 0.0183, USDJPY about 1.99 and XAUUSD about 32. A 90 or 180-degree step gives wider levels.</p>
+<h3>HiLo trend table</h3>
+<p>Each cell runs the same engine on one symbol and timeframe, starting from 1,000 closed bars. After that it adds only the bars that closed. A cell is highlighted when its new trend is 3 closed bars old or less.</p>
+<p>The table has up to 60 symbols, from your own list or from Market Watch. Symbols and timeframes that have not loaded yet show a count in the title.</p>
+<h3>Alerts</h3>
+<p>A bar closing across a Square of 9 level raises an alert. The test uses the levels drawn before that bar and compares its close with the close before it.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>Description</th></tr>
+<tr><td>HiLo period</td><td>3</td><td>New trend needs the swing chart to agree: on. Draw the line, arrows and swing line: on.</td></tr>
+<tr><td>Square of 9</td><td>on</td><td>Anchor: latest swing pivot (or latest low, latest high, a price I enter). Price scale: four digits. Step: 45 degrees. Levels above and below: 6. Alert when a bar closes across a level: on.</td></tr>
+<tr><td>Gann fan</td><td>on</td><td>1x1 scale: auto from the last swing (or my value). All angles: on.</td></tr>
+<tr><td>Gann box</td><td>on</td><td>Also divide in thirds: on.</td></tr>
+<tr><td>HiLo table</td><td>on</td><td>Symbols: my list (EURUSD, GBPUSD, USDJPY, XAUUSD, BTCUSD) or Market Watch. Timeframes: M15,H1,H4,D1. Fresh cell: 3 bars or less. Most symbols: 20.</td></tr>
+<tr><td>Closed bars to calculate</td><td>3000</td><td>Colours and font size can be changed.</td></tr>
+<tr><td>Pop-up, push, sound, e-mail</td><td>on, on, off, off</td><td>Push needs your MetaQuotes ID.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisors</h2>
+<p>Alerts cover a new trend on the chart and a bar closing across a Square of 9 level. They also cover new trends in the table, sent as one message. Pop-up, sound, push notification and e-mail are switched separately. Nothing is sent while history loads or in the Strategy Tester.</p>
+<p>Buffers: 0 new uptrend, 1 new downtrend, 2 HiLo line, 3 its colour, 4 swing line. Read them from the last closed bar (shift 1).</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Engine:</b> the HiLo line, swings and new trends are the engine of the free edition, <b><i><a href="/tools/gann-hilo-swing/">Gann HiLo Swing</a></i></b>. That engine matched an independent Python calculation on every bar. It also passed a tick-by-tick repaint test in the Strategy Tester (XAUUSD H1, 91 million ticks, 0 changed signals).</li>
+<li><b>Drawings:</b> the Square of 9, fan and box are redrawn only when a new swing pivot is confirmed on a closed bar. No separate numeric test of their prices was made.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart. No profit or accuracy test was made. This is a drawing and alert tool, not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>The levels, angles and box are reference prices. They are not support and resistance by themselves, and price may pass through them.</li>
+<li>They move when a new swing pivot is confirmed, because the anchor changes. Use "a price I enter" for a fixed anchor.</li>
+<li>A pivot is confirmed only after the swing has turned, so it is never marked on the extreme as it forms.</li>
+<li>The fan needs two pivots to set its speed. Without them, enter your own 1x1 value.</li>
+<li>It gives no stop loss, target or lot size.</li>
+<li>The marks depend on your broker's bars. Alerts need the terminal running with the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Are the levels support and resistance?</b> They are reference prices from Gann's method. Price may react near them or pass through. The indicator does not predict which.</p>
+<p><b>Why did the levels move?</b> A new swing pivot was confirmed, so the anchor changed. Choose "a price I enter" to keep a fixed anchor.</p>
+<p><b>Does it repaint?</b> No. Everything comes from closed bars. The drawings change only when a new pivot is confirmed.</p>
+<p><b>How is it different from <b><i><a href="/tools/gann-hilo-swing/">Gann HiLo Swing</a></i></b>?</b> It uses the same trend engine. The toolkit adds the Square of 9, fan, box, the multi-symbol table and level alerts.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers listed under Alerts and Expert Advisors, from shift 1. The levels, fan and box are chart objects, not buffers.</p>
+
+<h2>Try it first</h2>
+<p>Run the free demo in the Strategy Tester on your own symbol before you decide. For the HiLo line and swings alone, the free edition, <b><i><a href="/tools/gann-hilo-swing/">Gann HiLo Swing</a></i></b>, uses the same engine.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/201881" target="_blank" rel="noopener">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>It draws the Asia, London and New York sessions and killzones, the previous day and week levels and a time panel as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/gann-toolkit-mt4/">Gann Toolkit MT4</a></i></b>: the same toolkit for MetaTrader 4.</li>
+<li><b><i><a href="/tools/gann-hilo-swing/">Gann HiLo Swing</a></i></b> — free; the same HiLo line and swing engine, without the levels, fan, box and table.</li>
+<li><b><i><a href="/tools/range-filter-scanner-mt5/">Range Filter Scanner MT5</a></i></b> - another scanner panel for many symbols and timeframes, for range filter signals.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. Gann's tools are a way of reading the chart. They do not predict the market, and past behaviour around a level does not show what price will do next.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Gann Toolkit MT5</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/201807" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/gann-toolkit-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/gann-toolkit-mt4/">Gann Toolkit MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">W.D. Gann's Square of 9 price levels, fan angles and box for MetaTrader 4, anchored to confirmed swings on closed bars, with the HiLo Activator, a multi-symbol HiLo trend table and alerts.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/gann-toolkit-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202424" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Prop Rules Monitor MT4: MT4 utility, free for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Prop Rules Monitor MT4 is a free indicator for MetaTrader 4 that shows how close a prop-firm account is to its loss limits. It shows the daily loss limit and ">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/prop-rules-monitor-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Prop Rules Monitor MT4: MT4 utility, free for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Prop Rules Monitor MT4 is a free indicator for MetaTrader 4 that shows how close a prop-firm account is to its loss limits. It shows the daily loss limit and ">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/prop-rules-monitor-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Prop Rules Monitor MT4","item":"https://www.dailyscalper.net/tools/prop-rules-monitor-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/prop-rules-monitor-mt4/#app","name":"Prop Rules Monitor MT4","description":"Prop Rules Monitor MT4 is a free indicator for MetaTrader 4 that shows how close a prop-firm account is to its loss limits. It shows the daily loss limit and the max loss, read on live equity the way…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/prop-rules-monitor.png","url":"https://www.dailyscalper.net/tools/prop-rules-monitor-mt4/","sameAs":"https://www.mql5.com/en/market/product/202433"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 utility</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/prop-rules-monitor.png" alt="Prop Rules Monitor MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Prop Rules Monitor MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag tag--buy">Free</span></div>
+    <p class="lede" style="margin-top:1rem">Live distance to a prop firm's daily loss limit and max loss for MetaTrader 4, measured on equity with the firm's reset time and zone, with warning and breach alerts. Never trades.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202433" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/prop-rules-monitor/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Prop Rules Monitor MT4</b> is a free indicator for MetaTrader 4 that shows how close a prop-firm account is to its loss limits. It shows the daily loss limit and the max loss, read on live equity the way firms measure them. It only reads the account and places no orders. Attach it to a chart, or watch it in the Strategy Tester's visual mode.</p>
+
+<div class="callout"><p><b>It only watches.</b> It never opens, closes or changes a trade, so it works without AutoTrading.</p></div>
+
+<p>MetaTrader 4 keeps orders, not deals, and a program sees only the trades loaded in the Account History tab. Choose All History there (right-click the tab).</p>
+
+<h2>In plain words</h2>
+<p>A prop firm lets you trade its money under strict rules. Two limits matter most. The <b>daily loss limit</b> says how far your account may fall in one day. The <b>max loss</b> says how far it may fall in total. Break either one and the account is usually closed.</p>
+<p>The firm measures these on <b>equity</b>, which is your balance plus the open profit or loss. A trade that is still open can use up your room without you noticing.</p>
+<p>The Monitor puts your limits in a small panel on the chart. It shows the floor, the money left before it, and how much of the limit is used, as a bar. It also tells you when the next daily reset comes.</p>
+<p>At a level you choose, 80% by default, it sends a warning. If a limit is broken, it sends an alert.</p>
+<p>The Monitor only measures and warns. It cannot stop a trade or protect the account.</p>
+
+<h2>What you see</h2>
+<ol>
+<li><b>Header:</b> the rules in use, the date a firm preset was checked, and a status: OK, WARNING, DAILY LIMIT BREACHED or MAX LOSS BREACHED.</li>
+<li><b>Daily loss limit:</b> the rule, the day start, the floor and the room left. Then the share used, with a bar, and the time to the next reset.</li>
+<li><b>Max loss:</b> the rule, the floor, the room left and a bar. The floor is fixed or trails your best equity, depending on the type.</li>
+<li><b>Account:</b> account size, equity, progress to the profit target, today's result and trading days.</li>
+<li>A last row shows which server clock the Monitor uses.</li>
+</ol>
+<p>The bar turns amber at your warning level and the room turns red when it reaches zero.</p>
+<h3>Worked example</h3>
+<p>The Monitor uses the same rule engine as the other tools from the same author. The numbers below come from a MetaTrader 4 Strategy Tester run of that engine (XAUUSD H1, 8 January 2026). The rules were the defaults: 5% daily limit and 10% static max loss, on an account size of 10,000.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Panel row</th><th>Value</th></tr>
+<tr><td>Day start</td><td>11,066.00</td></tr>
+<tr><td>Daily floor (5% of the account size = 500.00 below the day start)</td><td>10,566.00</td></tr>
+<tr><td>Equity</td><td>10,615.80</td></tr>
+<tr><td>Daily room left</td><td>49.80</td></tr>
+<tr><td>Daily limit used</td><td>90%</td></tr>
+<tr><td>Max loss floor (static, 10% below 10,000.00)</td><td>9,000.00</td></tr>
+</table></div>
+<p>At 10,615.80 the account is 450.20 below the day start. That is 90% of the 500.00 daily limit, so the status reads WARNING from the default warning level of 80%. Had equity touched 10,566.00, the Monitor would send a breach alert.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator with a panel on the chart, for MetaTrader 4.</td></tr>
+<tr><td><b>MetaTrader 4 history</b></td><td>Each closed order counts at its close time, with its profit, swap and commission. The account size, the peaks and the trading days come from the Account History tab. Choose All History there.</td></tr>
+<tr><td><b>What it reads</b></td><td>Balance, equity, open orders and the Account History tab. It changes nothing.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It never opens, closes or changes a trade and works without AutoTrading.</td></tr>
+<tr><td><b>Update</b></td><td>On every timer tick (once a second) and when an order changes the balance or the number of open orders.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The panel is built again. The day start and the peaks are kept across restarts. If the terminal was off at the reset, the day start is rebuilt from the account history.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. A warning at your level and a breach alert for each limit. Alerts are printed in the log in the Strategy Tester.</td></tr>
+<tr><td><b>Rules</b></td><td>Your own rules, or one of 10 firm presets. The presets are for firms that ban purchased EAs.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. Everything is built in.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any chart. The numbers come from the account, not from the chart.</td></tr>
+<tr><td><b>Tested on</b></td><td>A test EA in the MetaTrader 4 Strategy Tester on EURUSD, GBPJPY, XAUUSD and BTCUSD, with four daily resets. Firm presets were checked against each firm's pages, not run in the tester.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Choose All History in the Account History tab (right-click the tab). Then attach the indicator to any chart.</li>
+<li>Pick your firm in Firm preset, or leave Custom and enter your firm's rules. They are the daily loss %, what it is measured from, the reset time zone and hour, and the max loss % and type.</li>
+<li>Set the account size (0 takes the first deposit) and, if you like, the profit target.</li>
+<li>Choose the warning level. The pop-up and the push notification are on by default. Push needs MetaTrader push set up.</li>
+<li>Compare the panel with your firm's own dashboard once, to check the day start and the floors.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders on a prop-firm account who want to see how far equity is from the daily loss limit and the max loss. It updates live and warns before a limit.</p>
+<p>Not for you if you want the account protected. It never closes or changes a trade, so it cannot protect the account by itself.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Day start and daily limit</h3>
+<ul>
+<li><b>Day start:</b> taken at your firm's reset, a time of day (any minute) in a time zone. The zones are Prague, New York, Chicago, London, Eastern Europe, UTC, UTC+2, UTC+3 and server time. Daylight saving is handled.</li>
+<li><b>Daily limit:</b> a % of the account size or of the day start. The floor is the reference value at the reset minus that amount. The reference is the balance, the equity or the higher of the two.</li>
+<li><b>Used:</b> (reference - current value) / limit x 100. The breach can be tested on equity or on closed balance only.</li>
+</ul>
+<h3>Max loss</h3>
+<ul>
+<li><b>Static:</b> the floor is the account size minus the max loss %.</li>
+<li><b>Trailing:</b> the floor follows the highest equity, the highest closed balance, the highest end-of-day balance or the highest end-of-day equity, minus the max loss %.</li>
+<li>A trailing floor can stop at the account size, or lock there after a gain you set. A two-stage type changes the max loss % after a closed gain.</li>
+</ul>
+<h3>Terminal off, restarts and the clock</h3>
+<p>If the terminal was off at the reset, the day start is rebuilt from the account history. The panel says "rebuilt". Peaks and the day start are kept across restarts. The Monitor keeps its own stored values and does not share them with other tools.</p>
+<p>The server clock is detected from live server time, or you set a fixed offset from UTC.</p>
+<h3>Firm presets</h3>
+<p>Pick a firm in Firm preset and the rules are filled in for you. The presets are for firms whose rules ban purchased EAs, so an indicator that never trades fits them. The firms are Maven, The5ers, Goat Funded, Audacity, Tradeify FX, Funding Traders, AtmosFunded, Equity Edge, Get Leveraged and Lux.</p>
+<p>They were checked against each firm's pages on 2026-11-17, and the panel shows that date. Where a firm does not publish a detail, such as the reset time, the preset states what it assumed. Firms change their rules, so compare with your firm's own page. Leave it on Custom to type your own rules.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Firm preset</td><td>Custom</td><td>The rules below, or one of the presets.</td></tr>
+<tr><td>Daily loss limit %</td><td>5</td><td>Limit is % of the account size; measured from the balance at the reset; tested on equity.</td></tr>
+<tr><td>Day resets in time zone / at hour / at minute</td><td>Central Europe (Prague) / 0 / 0</td><td>When the day start is taken.</td></tr>
+<tr><td>Max loss %</td><td>10</td><td>Max loss type static; trailing floor stops at the account size off; locks after a gain of % off.</td></tr>
+<tr><td>Account size</td><td>0 (first deposit)</td><td>Profit target 10%; minimum trading days 4.</td></tr>
+<tr><td>Warn at % used</td><td>80</td><td>Pop-up on; push on.</td></tr>
+<tr><td>Panel position, margins, font size, light colours</td><td>left, 10, 26, 9, off</td><td>Look and place of the panel.</td></tr>
+<tr><td>Broker server clock</td><td>auto</td><td>Or a fixed offset from UTC.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts</h2>
+<p>At a warning level (default 80% of a limit used) and at a breach, you get a pop-up and a push notification. The daily limit alerts once per day. The max loss warning re-arms after a clear recovery.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Rule engine:</b> a test EA traded in the MetaTrader 4 Strategy Tester on EURUSD, GBPJPY, XAUUSD and BTCUSD. It used four daily resets: 00:00 Prague, 17:00 New York, 22:00 London on a server on Eastern European time, and server midnight. It made 61,411 trading operations, including partial closes and stop-loss closes.</li>
+<li>At 33,970 moments, an independent Python calculation from the raw orders checked the day start, each day's closed result and the trading days. It also checked the account size, the highest balance, the highest end-of-day balance and consistency. All matched.</li>
+</ul>
+<p><b>Not covered:</b> the firm presets were checked against each firm's pages on 2026-11-17, but no tester or chart run was made with each preset. No live-account test is claimed.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>It only watches. It cannot stop a trade, close a position or keep you inside a limit.</li>
+<li>Firms measure in different ways and change their rules. Check the panel against your firm's own dashboard.</li>
+<li>Where a firm does not publish a detail, such as the reset time, a preset states its assumption.</li>
+<li>A day start rebuilt from history is a reconstruction. The panel marks it "rebuilt".</li>
+<li>It sees only the trades loaded in the Account History tab. Choose All History there.</li>
+<li>Alerts need the terminal running. A VPS keeps it running.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it close trades?</b> No. It only shows and warns.</p>
+<p><b>Which firms?</b> Any. Type your firm's rules once in the inputs, or use one of the 10 presets.</p>
+<p><b>Is AutoTrading needed?</b> No.</p>
+<p><b>Does it work with manual trading and EAs?</b> Yes. It reads the whole account, so it counts every trade whatever opened it.</p>
+<p><b>What if the terminal was off at the daily reset?</b> The day start is rebuilt from the account history and the panel says "rebuilt".</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/prop-rules-monitor/">Prop Rules Monitor</a></i></b>, with the same measurements and panel.</p>
+
+<h2>Try it first</h2>
+<p>This indicator is free. Attach it to a chart with your own rules and compare the floor and the room left with your firm's dashboard.</p>
+<p>You can also run it in the MetaTrader 4 Strategy Tester's visual mode to see the panel move.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/ea-health-monitor-mt4/">EA Health Monitor MT4</a></i></b></td><td>Attach both to charts of the account.</td><td>The Monitor shows distance to the limits. The EA monitor shows one row per EA.</td></tr>
+<tr><td><b><i><a href="/tools/vitals/">Vitals</a></i></b> (the MetaTrader 4 edition)</td><td>Attach it to a chart of the same account.</td><td>It shows account numbers such as equity, margin and floating drawdown next to the limits.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Size each trade with the tool before you open it.</td><td>You see the risk of a trade before the account limits matter.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/prop-rules-monitor/">Prop Rules Monitor</a></i></b>: the same indicator for MetaTrader 5.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want a custom version of this tool, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The Monitor shows measurements of your account against limits you enter; check them against your firm's own dashboard.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Prop Rules Monitor MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202433" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/prop-rules-monitor.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/prop-rules-monitor/">Prop Rules Monitor</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Live daily loss and max loss of a prop-firm account, with the firm's reset clock and alerts.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/prop-rules-monitor/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201817" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

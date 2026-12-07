@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Character Band Pro: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Character Band Pro is an indicator for MetaTrader 5 that draws market structure with a volatility trend band. It filters and scores every change of character.">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/character-band-pro/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Character Band Pro: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Character Band Pro is an indicator for MetaTrader 5 that draws market structure with a volatility trend band. It filters and scores every change of character.">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/character-band-pro/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Character Band Pro","item":"https://www.dailyscalper.net/tools/character-band-pro/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/character-band-pro/#app","name":"Character Band Pro","description":"Character Band Pro is an indicator for MetaTrader 5 that draws market structure with a volatility trend band. It filters and scores every change of character. Each buy or sell arrow carries a score…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","image":"https://www.dailyscalper.net/assets/tools/character-band-pro.png","url":"https://www.dailyscalper.net/tools/character-band-pro/","sameAs":"https://www.mql5.com/en/market/product/208725"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/character-band-pro.png" alt="Character Band Pro logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Character Band Pro</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">Paid MT5 edition of Character Band: signals filtered by higher timeframes, trend strength and volatility, a 0-10 score, stop and three targets on the chart, and a multi-timeframe panel. Places no orders.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/208725" target="_blank" rel="noopener">Buy on MQL5</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Character Band Pro</b> is an indicator for MetaTrader 5 that draws market structure with a volatility trend band. It filters and scores every change of character. Each buy or sell arrow carries a score from 0 to 10, with its stop and three targets drawn on the chart. Arrows appear when a bar closes and never move afterwards. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It places no orders.</b> Everything comes from closed bars, so an arrow, a score or a level <u>never</u> changes after its bar closed.</p></div>
+
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>Price moves in waves. A <b>swing high</b> is a peak and a <b>swing low</b> is a trough. A <b>break of structure</b> (BOS) is a close beyond the last swing, with the trend. A <b>change of character</b> (CHoCH) is a close beyond the last swing against the trend. It says the trend may be turning.</p>
+<p>Every CHoCH is a candidate signal. Not all are equal. Some happen against the bigger trend, in a quiet market or with a weak candle.</p>
+<p>The Pro edition checks each candidate in three ways. It looks at three higher timeframes. It can require a minimum trend strength (ADX) and a range of volatility. Then it scores the setup from 0 to 10 and draws the stop and three targets.</p>
+<p>The score describes how clean the setup looks. It does not say how the trade will end.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>Structure lines mark each BOS and CHoCH, from the broken swing to the bar that broke it. The trend band shows the trend side.</li>
+<li>A CHoCH bar closes. If it passes the filters you switched on, it gets a <b>buy</b> or <b>sell arrow</b>, with a score such as 7/10 beside it.</li>
+<li>For the latest signal, lines show the <b>entry</b> (the signal close), the <b>stop</b>, and targets at 1R, 2R and 3R. You set the multiples.</li>
+<li>Amber <b>pullback dots</b> mark bars that touched the band and closed back on the trend side.</li>
+<li>A <b>panel</b> in the top right sums up the chart. It shows trend, ADX strength, volatility score, bars since the last signal, the session, three higher timeframes and the last signal with its score.</li>
+</ol>
+<h3>Worked example</h3>
+<p>XAUUSD H4, default inputs, from the parity test of this indicator (terminal history, bar open times in server time). On 5 November 2026 at 00:00 a CHoCH up closed at 4124.59.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Score part</th><th>Value</th><th>Points</th></tr>
+<tr><td>Higher timeframes (H1 up, H4 up, D1 down)</td><td>2 agree, 1 opposes</td><td>1</td></tr>
+<tr><td>Distance to the lower band (3951.07)</td><td>4.4 ATR, ATR 39.72</td><td>0</td></tr>
+<tr><td>Body of the break candle</td><td>61.63, 1.55 ATR</td><td>2</td></tr>
+<tr><td>Candle quality</td><td>close in the top 14% of the range; body 80% of the range</td><td>2</td></tr>
+<tr><td>Stop size (stop 3870.12)</td><td>254.47, 6.4 ATR</td><td>0</td></tr>
+<tr><td><b>Score</b></td><td></td><td><b>5 / 10</b></td></tr>
+</table></div>
+<p>The stop is the lowest low from the broken swing to the signal bar. With the stop 254.47 below the entry, one R is 254.47. The targets are 4379.06 (1R), 4633.53 (2R) and 4888.00 (3R).</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator on the price chart with a panel, for MetaTrader 5.</td></tr>
+<tr><td><b>Draws</b></td><td>Structure lines, trend band, buy and sell arrows with scores, pullback dots, entry, stop and targets of the latest signal, and a panel.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. An arrow, score, stop or target never changes afterwards. Each higher timeframe is read from its last closed bar.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>Structure is calculated again from all closed bars and comes out the same, with the same inputs and history. Higher timeframes are loaded again first. No alerts are sent for old signals.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on for buy and sell signals, with the score and stop. Sound and e-mail are off. Silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders. The stop and targets are drawn for your information.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any symbol and any chart timeframe. Tested on EURUSD and XAUUSD at M15, H1, H4 and D1. The panel uses H1, H4 and D1 by default.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart. With the defaults every change of character is a signal and the panel shows H1, H4 and D1.</li>
+<li>For fewer, cleaner signals, switch on "Higher timeframes must agree" (2 of 3 by default), "Minimum trend strength (ADX)" or "Volatility score range".</li>
+<li>Read the score next to each arrow, and the stop and targets of the latest signal on the right of the chart.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who read structure. It checks each change of character against the bigger picture, and shows a stop and targets.</p>
+<p>Not for you if you want a system that has been proven to win. A high score is not a proven edge.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Structure and band</h3>
+<ul>
+<li><b>Structure:</b> a swing high is the highest high with the chosen number of lower highs on each side, known once those bars have closed. A close beyond the newest unbroken swing is a break. Against the trend, it is a change of character and the trend flips.</li>
+<li><b>The band:</b> a 100-bar weighted moving average of the close, plus or minus 2 times the 21-bar average of the 14-bar ATR.</li>
+<li><b>A pullback:</b> in an uptrend, the low touches the lower band and the close stays at or above it (the mirror in a downtrend). Marks of one side are at least 5 bars apart.</li>
+</ul>
+<h3>Higher timeframes</h3>
+<p>Each higher timeframe has its own structure trend. Its state comes from its last closed bar at the time the chart bar closes. It is bullish when its trend is up and its close is above its own band basis. It is bearish for the mirror case, and flat otherwise.</p>
+<p>A timeframe not above the chart uses the chart's own state. The engine of a higher timeframe is rebuilt when one of its bars closes, from up to 3000 bars.</p>
+<h3>Filters</h3>
+<ul>
+<li><b>Higher timeframes must agree:</b> at least the set number of the three agree with the signal, and none opposes it.</li>
+<li><b>Minimum trend strength:</b> the Wilder ADX on the chart is at or above the minimum.</li>
+<li><b>Volatility score range:</b> 5 times the ATR divided by its 100-bar average, rounded and limited to 0 to 10. 5 is normal. The score must lie between the minimum and the maximum.</li>
+</ul>
+<p>All three filters are off by default. A change of character that fails a filter you switched on gets no arrow.</p>
+<h3>Stop, targets and score</h3>
+<p>The stop is the lowest low (for a buy) or highest high (for a sell) from the broken swing to the signal bar. Targets are the entry plus the set multiples of the stop distance. The score has five parts of 0 to 2.</p>
+<ul>
+<li>Higher timeframes in agreement: 3 gives 2, 2 gives 1.</li>
+<li>Closeness to the band: within 0.5 ATR gives 2, within 1.5 ATR gives 1.</li>
+<li>Body of the break candle: at least 1 ATR gives 2, at least 0.5 ATR gives 1.</li>
+<li>Candle quality: a close in the outer 30% of the range gives 1. A body of at least 60% of the range gives 1.</li>
+<li>Stop size: up to 2 ATR gives 2, up to 4 ATR gives 1.</li>
+</ul>
+<h3>When a signal is final</h3>
+<p>Every step uses closed bars. A signal belongs to the bar that closed, and it appears when the next bar opens. If a higher timeframe has not caught up with the chart bar yet, the bar waits for the next tick. A swing needs the bars on its right side to close first, so structure is always a few bars late.</p>
+<h3>Reload, restart and timeframe change</h3>
+<p>After a reload, a restart or a timeframe change, the indicator calculates all closed bars again and draws the same marks. While a higher timeframe is still loading, its state shows "..." in the panel. The indicator then recalculates once, when the history arrives. Alerts are sent only for a bar that closes while the indicator runs.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Swing size</td><td>10</td><td>Bars on each side of a swing high or low (1 to 50).</td></tr>
+<tr><td>ATR period</td><td>14</td><td>For the band, score and stop size.</td></tr>
+<tr><td>Basis WMA / width SMA / ATR multiplier</td><td>100 / 21 / 2.0</td><td>The band.</td></tr>
+<tr><td>Show the band, signals, pullbacks</td><td>on</td><td>What is drawn.</td></tr>
+<tr><td>Pullbacks: minimum bars between two marks</td><td>5</td><td>Spacing of the pullback dots.</td></tr>
+<tr><td>Higher timeframes must agree</td><td>off</td><td>Signal filter. None of the three may oppose.</td></tr>
+<tr><td>How many of the 3 must agree</td><td>2</td><td>1 to 3.</td></tr>
+<tr><td>Minimum trend strength (ADX)</td><td>off</td><td>Signal filter.</td></tr>
+<tr><td>ADX period / minimum ADX</td><td>14 / 20</td><td>Wilder ADX.</td></tr>
+<tr><td>Volatility score range</td><td>off</td><td>Signal filter.</td></tr>
+<tr><td>Minimum / maximum volatility score</td><td>2 / 9</td><td>0 to 10.</td></tr>
+<tr><td>Timeframe 1 / 2 / 3</td><td>H1 / H4 / D1</td><td>For the panel, score and filter. One not above the chart uses the chart itself.</td></tr>
+<tr><td>Show stop and targets</td><td>on</td><td>The levels of the latest signal.</td></tr>
+<tr><td>Target 1 / 2 / 3 (R)</td><td>1.0 / 2.0 / 3.0</td><td>Multiples of the stop distance.</td></tr>
+<tr><td>Show BOS / CHoCH lines, show the panel</td><td>on</td><td>Display.</td></tr>
+<tr><td>Draw objects for the last N bars</td><td>500</td><td>How far back lines and labels are drawn.</td></tr>
+<tr><td>Colours</td><td>green / red / amber</td><td>Bullish, bearish, pullback.</td></tr>
+<tr><td>Panel sessions: server time minus UTC</td><td>0 (auto)</td><td>Only for the session line of the panel.</td></tr>
+<tr><td>Alert on BUY / SELL, pullbacks, every BOS / CHoCH</td><td>on / off / off</td><td>Which events alert.</td></tr>
+<tr><td>Pop-up, sound, push, e-mail</td><td>on, off, on, off</td><td>Alert channels.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisors</h2>
+<p>One alert per event is sent when the bar that gives it has closed, with the score and stop. Pop-up, sound, push notification and e-mail are switched separately. Nothing is sent while history loads, never twice for the same bar, and not in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors (iCustom).</b> Read them from the last closed bar (shift 1).</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Value</th></tr>
+<tr><td>0 and 1</td><td>The band in a down trend and in an up trend.</td></tr>
+<tr><td>2 and 3</td><td>Buy arrow at the bar's low. Sell arrow at the bar's high.</td></tr>
+<tr><td>4 and 5</td><td>Pullback up and down, at the band price.</td></tr>
+<tr><td>6</td><td>Trend: +1, -1 or 0.</td></tr>
+<tr><td>7</td><td>Structure: +1/-1 for a BOS, +2/-2 for a CHoCH.</td></tr>
+<tr><td>8</td><td>Signal: +1 buy, -1 sell.</td></tr>
+<tr><td>9</td><td>Score, 0 to 10.</td></tr>
+<tr><td>10</td><td>Stop of the signal.</td></tr>
+<tr><td>11</td><td>The band basis.</td></tr>
+<tr><td>12 to 14</td><td>The three timeframe states: +1, 0 or -1. Empty while unknown.</td></tr>
+</table></div>
+
+<h2>How often it signals</h2>
+<p>Signals per month per symbol, filters off, closed bars. Symbols: EURUSD, GBPUSD, USDJPY and XAUUSD. Period: October 2023 to October 2026 (D1: ten years). Each filter you switch on gives fewer. <i>A code count, not a trading result.</i></p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Timeframe</th><th>Signals per month</th><th>Pullbacks per month</th></tr>
+<tr><td>M15</td><td>about 26 to 30</td><td>about 22 to 25</td></tr>
+<tr><td>H1</td><td>about 6 to 7</td><td>about 5 to 7</td></tr>
+<tr><td>H4</td><td>about 2</td><td>about 1 to 2</td></tr>
+<tr><td>D1</td><td>about 0.2 to 0.3</td><td>about 0.2 to 0.3</td></tr>
+</table></div>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Non-repainting:</b> a Strategy Tester run on XAUUSD H1, every tick based on real ticks, covered January to October 2026 (91 million ticks, 4,406 bars). 52 signals appeared. None changed after its bar closed or was drawn on the forming bar. With every filter on, on XAUUSD M15 over the same months (17,619 bars), 37 signals appeared and none changed.</li>
+<li><b>Code check:</b> all 15 buffers (band, signals, score, stop, the three timeframe states) were compared bar by bar with an independent Python calculation. It covered EURUSD and XAUUSD, D1, H4, H1 and M15, three settings including all filters. The results were identical.</li>
+<li><b>No trading claim:</b> the signals were also tested as a mechanical strategy on 31 symbols and three timeframes, with the settings fixed before the test. They showed no edge over chance. The score and filters describe a setup; they do not predict its outcome.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts).</p>
+
+<h2>Limits</h2>
+<ul>
+<li>The score describes how clean a setup looks. A high score is not proven to give a better trade.</li>
+<li>A change of character is not a reversal call. Price can break a swing and then continue the old trend.</li>
+<li>Structure is a few bars late, because a swing needs the bars on its right side to close.</li>
+<li>The stop and targets are drawn for the latest signal only. The indicator does not manage or place any trade.</li>
+<li>A timeframe still loading shows "..." in the panel until its history arrives.</li>
+<li>The marks depend on your broker's bars. Alerts need the terminal running with the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Closed bars only, and each higher timeframe is read from its last closed bar.</p>
+<p><b>What happens if I change the timeframe or reload the chart?</b> The indicator calculates the closed bars again and draws the same marks. It sends no alerts for old signals.</p>
+<p><b>Why does the panel show "..." for a timeframe?</b> Its history is still loading, or the chart bar is older than the 3,000 bars kept for that timeframe. The indicator recalculates once the history arrives.</p>
+<p><b>Is a 9/10 signal a better trade?</b> Not proven. The score describes how clean the setup is. Test it on your symbol before relying on it.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers listed under Alerts and Expert Advisors, from shift 1.</p>
+<p><b>What is different from the free edition?</b> <b><i><a href="/tools/character-band/">Character Band</a></i></b> marks every change of character. It has no filters, score, levels or panel.</p>
+
+<h2>Try it first</h2>
+<p>Run the free demo in the Strategy Tester on your own symbol before you decide. To see the structure, band and signals without filters and scores, try the free edition, <b><i><a href="/tools/character-band/">Character Band</a></i></b>.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Put the entry and stop lines on the indicator's entry and stop.</td><td>It gives the lot for your risk. The tool places no orders.</td></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/201879" target="_blank" rel="noopener">SMC Session Scanner MT5</a></i></b></td><td>Scan many symbols for fresh breaks, then open the chart with this indicator.</td><td>One finds the chart, the other shows the setup in detail.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+
+<ul>
+<li><b><i><a href="/tools/character-band/">Character Band</a></i></b>: the free edition with the structure, band, signals, pullbacks and alerts, without the filters, score, levels and panel.</li>
+<li><b><i><a href="/tools/repaint-and-signal-scorecard-pro/">Repaint and Signal Scorecard Pro</a></i></b>: check that the arrows do not repaint and score them after your own costs.</li>
+<li><b><i><a href="/tools/indicator-arrow-trader-pro/">Indicator Arrow Trader Pro</a></i></b>: an EA that can trade the BUY/SELL buffers of an indicator you name, such as this one.</li>
+<li><b><i><a href="https://www.mql5.com/en/market/product/201880" target="_blank" rel="noopener">SMC Zones</a></i></b>: the same structure engine with order blocks, fair value gaps and liquidity sweeps.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The indicator shows market structure, a trend band and a setup score. It does not predict the market, and past signals are no indication of future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Character Band Pro</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/208725" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

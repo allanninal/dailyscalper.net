@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>HTF Candle Sweep Signals Pro MT4: MT4 indicator for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="HTF Candle Sweep Signals Pro MT4 is an indicator for MetaTrader 4. It draws higher-timeframe candles on up to three timeframes and signals a sweep of the prev">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/htf-candle-sweep-signals-pro-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="HTF Candle Sweep Signals Pro MT4: MT4 indicator for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="HTF Candle Sweep Signals Pro MT4 is an indicator for MetaTrader 4. It draws higher-timeframe candles on up to three timeframes and signals a sweep of the prev">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/htf-candle-sweep-signals-pro-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"HTF Candle Sweep Signals Pro MT4","item":"https://www.dailyscalper.net/tools/htf-candle-sweep-signals-pro-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/htf-candle-sweep-signals-pro-mt4/#app","name":"HTF Candle Sweep Signals Pro MT4","description":"HTF Candle Sweep Signals Pro MT4 is an indicator for MetaTrader 4. It draws higher-timeframe candles on up to three timeframes and signals a sweep of the previous candle's high or low on each. It…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/htf-candle-sweep-signals-pro.png","screenshot":"https://www.dailyscalper.net/assets/products/212742/01-chart-b1.webp","url":"https://www.dailyscalper.net/tools/htf-candle-sweep-signals-pro-mt4/","sameAs":"https://www.mql5.com/en/market/product/212742"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/htf-candle-sweep-signals-pro.png" alt="HTF Candle Sweep Signals Pro MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">HTF Candle Sweep Signals Pro MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">HTF Candle Sweep Signals Pro for MetaTrader 4: higher-timeframe candles and sweeps on up to three timeframes, a change-of-delivery mark, a candle statistics panel and a scanner for sweeps on other symbols, with alerts. No repaint; places no orders.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212742" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/htf-candle-sweep-signals-pro/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/212742/01-chart-b1.webp"><img src="/assets/products/212742/01-chart-b1.webp" alt="Chart b1" width="1200" height="675" loading="eager"></a><figcaption>Chart b1</figcaption></figure>
+      <figure><a href="/assets/products/212742/02-how-a-sweep-works.webp"><img src="/assets/products/212742/02-how-a-sweep-works.webp" alt="How a sweep works" width="1200" height="675" loading="lazy"></a><figcaption>How a sweep works</figcaption></figure>
+      <figure><a href="/assets/products/212742/03-chart-b3.webp"><img src="/assets/products/212742/03-chart-b3.webp" alt="Chart b3" width="1200" height="675" loading="lazy"></a><figcaption>Chart b3</figcaption></figure>
+      <figure><a href="/assets/products/212742/04-what-pro-adds.webp"><img src="/assets/products/212742/04-what-pro-adds.webp" alt="What pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What pro adds</figcaption></figure>
+      <figure><a href="/assets/products/212742/05-chart-b2.webp"><img src="/assets/products/212742/05-chart-b2.webp" alt="Chart b2" width="1200" height="675" loading="lazy"></a><figcaption>Chart b2</figcaption></figure>
+      <figure><a href="/assets/products/212742/06-change-of-delivery.webp"><img src="/assets/products/212742/06-change-of-delivery.webp" alt="Change of delivery" width="1200" height="675" loading="lazy"></a><figcaption>Change of delivery</figcaption></figure>
+      <figure><a href="/assets/products/212742/07-chart-b5.webp"><img src="/assets/products/212742/07-chart-b5.webp" alt="Chart b5" width="1200" height="675" loading="lazy"></a><figcaption>Chart b5</figcaption></figure>
+      <figure><a href="/assets/products/212742/08-chart-b4.webp"><img src="/assets/products/212742/08-chart-b4.webp" alt="Chart b4" width="1200" height="675" loading="lazy"></a><figcaption>Chart b4</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>HTF Candle Sweep Signals Pro MT4</b> is an indicator for MetaTrader 4. It draws higher-timeframe candles on up to three timeframes and signals a sweep of the previous candle's high or low on each. It adds a change-of-delivery mark, a candle statistics panel and a scanner that looks for sweeps on other symbols. Signals come from completed candles and closed bars, and they do not move afterwards. Run the free edition in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It draws, marks, scans and alerts. It does not trade.</b> It places no orders and promises no profit. The section How it was checked shows what held up.</p></div>
+
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+
+<p>A daily candle holds 24 hourly candles. Many traders watch the higher-timeframe candle because its open, high, low and close show where price traded over a longer span. This indicator draws those candles on the chart you already use.</p>
+
+<p>The idea behind the signal is simple. Take two higher-timeframe candles in a row. If the second one goes above the first one's high but closes back below it, price reached beyond the high and did not stay there. That is a <b>sweep</b>. The mirror at the low is a buy sweep. This idea is often called candle range theory.</p>
+
+<p>Traders also describe a candle as three phases: the open, a move against the main direction (the sweep), and the move that follows. The dashed open line and the dashed forming candle let you see which phase the current candle is in.</p>
+
+<p>A sweep is context for your own decision. It does not say that price will reverse.</p>
+
+<h2>What you see on the chart</h2>
+
+<ol>
+
+<li>Each completed <b>higher-timeframe candle</b> is a soft green or red body with a thin wick, drawn over the time it covers. Green closed above its open, red below.</li>
+
+<li>The <b>forming candle</b> is dashed and labelled, for example H4 forming. It changes until it is complete, and no signal ever uses it.</li>
+
+<li>A dashed line marks the forming candle's <b>open</b>. Dotted blue lines mark the <b>previous candle's high and low</b>, named PH and PL.</li>
+
+<li>A small <b>pill</b> in the bottom left says what the forming candle has done so far. It reads inside the previous range, swept the previous high, swept the previous low, or swept both.</li>
+
+<li>When a candle completes with a sweep, its last chart bar gets an <b>arrow</b>. Red above the bar means a sweep of the high (sell). Green below it means a sweep of the low (buy). A short line shows the swept level.</li>
+
+</ol>
+
+<h3>Worked example: a sell sweep</h3>
+
+<p>EURUSD H1 chart, higher timeframe H4, default settings, from the parity test of the MetaTrader 5 edition (same rule), on broker history in server time.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table"><tr><th>H4 candle opens</th><th>Open</th><th>High</th><th>Low</th><th>Close</th></tr><tr><td>19 Nov 2026 08:00 (previous)</td><td>1.09651</td><td>1.09998</td><td>1.09626</td><td>1.09920</td></tr><tr><td>19 Nov 2026 12:00 (sweeping)</td><td>1.09919</td><td>1.10095</td><td>1.09840</td><td>1.09985</td></tr></table></div>
+
+<p>The 12:00 candle went above the previous high 1.09998 (it reached 1.10095). Its low 1.09840 stayed above the previous low 1.09626. It closed at 1.09985, back below 1.09998. The last H1 bar of that candle opened at 15:00. When it closed, a red sell arrow appeared above it, and it stays there.</p>
+
+<h2>Key facts</h2>
+
+<div class="table-scroll"><table class="ledger table-text product-table"><tr><td><b>Type</b></td><td>Indicator drawn on the price chart, for MetaTrader 4.</td></tr><tr><td><b>Draws</b></td><td>Higher-timeframe candles with body and wick. The forming candle is dashed, with its open line. Also the previous candle's high and low, and sweep arrows with a name and a line at the swept level. Pro also draws outlined candles of a second and third timeframe, change-of-delivery dots and a statistics panel, and shows a scanner panel.</td></tr><tr><td><b>When a signal is final</b></td><td>A sweep arrow is final when the last chart bar of the sweeping candle has closed and the next bar has opened. The arrow, the buffer value and the alert never change afterwards. The forming bar stays empty. A change of delivery is final when its bar closes.</td></tr><tr><td><b>Reload and timeframe change</b></td><td>Everything is calculated again from closed bars and comes out the same, with the same inputs and the same history. No alerts are sent for old signals.</td></tr><tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One alert per closed bar, for sweeps, changes of delivery and new scanner sweeps. Alerts are silent in the Strategy Tester.</td></tr><tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr><tr><td><b>Other products needed</b></td><td>None.</td></tr><tr><td><b>Symbols and timeframes</b></td><td>Any symbol. Any chart timeframe from M1 to W1, with a higher timeframe above it: M15, M30, H1, H4, D1, W1 or MN1. Tested on EURUSD, GBPJPY, XAUUSD and BTCUSD.</td></tr><tr><td><b>Higher-timeframe candles</b></td><td>Built from the chart's own bars, so no other timeframe has to be loaded. They match the platform's own candles, as the section How it was checked shows.</td></tr></table></div>
+
+<h2>Quick start</h2>
+
+<ol>
+
+<li>Attach it to any chart. Candles, lines and arrows appear at once. The defaults work without tuning.</li>
+
+<li>The higher timeframe is chosen for you. M1 shows M15, M5 shows H1, M15 and M30 show H4, and H1 and H4 show D1. D1 shows W1, and W1 shows MN1. Pick another one in the first input.</li>
+
+<li>Read the pill at the bottom left. It tells you what the forming candle has done.</li>
+
+<li>Choose your alert types. Pop-up and push alerts are on by default. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+
+<li>To see two more timeframes, set the second and third higher timeframe. The scanner reads your Market Watch by default.</li>
+
+</ol>
+
+<h2>Who it is for</h2>
+
+<p>For traders who read the higher-timeframe candle on a lower-timeframe chart. It marks the previous high and low, and the sweeps of them, without switching charts.</p>
+
+<p>Not for you if you want a trading system. It draws, marks and alerts. I have not tested sweeps as a trading rule.</p>
+
+<h2>How it works under the hood</h2>
+
+<h3>Higher-timeframe candles from chart bars</h3>
+
+<p>The indicator groups the chart's closed bars by the period of the higher timeframe. Each period gives one candle: the open of its first bar, the highest high, the lowest low and the close of its last bar.</p>
+
+<p>Periods follow the broker's server time. H1 and H4 start on the hour grid. D1 starts at server midnight. W1 starts on Sunday 00:00, as the platform's weekly bars do. MN1 starts on the first of the month.</p>
+
+<p>The first candle that the indicator sees may start before its data, so it is never used as a reference or as a sweeping candle. With the default 5000 bars, that is the oldest candle only.</p>
+
+<h3>The sweep rule</h3>
+
+<p>Let the previous completed candle have high PH and low PL, and the candle just completed have high H, low L and close C.</p>
+
+<ul>
+
+<li><b>Sell sweep:</b> H is above PH, L is not below PL, and C is below PH.</li>
+
+<li><b>Buy sweep:</b> L is below PL, H is not above PH, and C is above PL.</li>
+
+</ul>
+
+<p>A candle that goes beyond both sides is not a sweep. With a minimum sweep above 0, H must reach beyond PH (or L beyond PL) by at least that share of the previous candle's range.</p>
+
+<h3>When a signal is final</h3>
+
+<p>A candle is complete when the next chart bar opens in a later period. The arrow goes on the last chart bar of the sweeping candle. It appears when that bar has closed and the next bar has opened, and it does not move afterwards.</p>
+
+<p>Before a weekend or holiday gap, the next bar opens late. The arrow then appears when trading resumes, still on the last bar of its candle.</p>
+
+<p>The forming candle is drawn from the bars so far, and the pill reads it. It is never used for an arrow, a buffer value or an alert.</p>
+
+<h3>Reload, restart and timeframe change</h3>
+
+<p>After a reload, a terminal restart or a timeframe change, the indicator feeds the closed bars again and redraws everything. With the same inputs and the same history, the arrows land on the same bars. No alert is sent for signals found during that reload. If your broker corrects old bars, arrows on those bars can change.</p>
+
+<h3>More timeframes</h3>
+
+<p>The second and third timeframe run the same engine. Their candles are drawn as outlines, so they stay readable beside the first timeframe's filled candles. Each one gives its own sweep arrows, named with its timeframe, and its own alerts. A timeframe that is not above the chart's, or that repeats another one, is left out.</p>
+
+<h3>Change of delivery</h3>
+
+<p>A <b>run</b> is bars in a row that close in one direction. The default minimum is 2. After a run of up bars ends, a bar within 10 bars may close below the first open of that run. The first such bar is a <b>bearish change of delivery</b>. After a run of down bars, a close above the run's first open is a bullish one.</p>
+
+<p>By default the run must also have gone beyond the previous higher-timeframe candle's high (or low), as it stood at that bar. This ties the mark to a sweep. Switch that off to see every change of delivery. A change of delivery is a dot at the closing price with the label CoD. It is decided on closed bars only.</p>
+
+<h3>Candle statistics</h3>
+
+<p>The panel covers the last 20 completed candles of the first timeframe that have a completed candle before them. It shows the average range and the body share of the range. It shows the upper and lower wick shares and the share of bullish candles. It also shows the share of candles that swept the previous high or low and closed back inside. A last row shows how much of the average range the forming candle has used. The numbers describe the past. They are not a forecast.</p>
+
+<h3>The scanner</h3>
+
+<p>The scanner reads the platform's own completed candles of each symbol and timeframe in the list. For each cell it applies the same sweep rule to the last 3 completed candles. It shows the newest sweep, BUY or SELL, with its age in candles. A caret ^ or v after the text means the forming candle has already gone beyond the previous high or low. That is not a signal until the candle is complete.</p>
+
+<p>Cells fill in as the history loads. A new sweep that appears while the scanner runs raises one alert. What is already there at the start raises none. Clicking a cell opens that symbol and timeframe.</p>
+
+<h2>Inputs</h2>
+
+<p>MetaTrader 4 shows the inputs in one list, without groups. The names and defaults are the same as on MetaTrader 5.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table"><tr><th>Input</th><th>Default</th><th>Description</th></tr><tr><td>First higher timeframe (must be above the chart's)</td><td>Automatic</td><td>Automatic, or M15, M30, H1, H4, D1, W1 or MN1. A choice that is not above the chart's timeframe is replaced by the automatic one.</td></tr><tr><td>Completed candles drawn (1-30)</td><td>6</td><td>How many completed candles are drawn.</td></tr><tr><td>Line at the forming candle's open</td><td>true</td><td>The dashed open line.</td></tr><tr><td>Previous candle's high and low</td><td>true</td><td>The dotted lines.</td></tr><tr><td>Name next to the high / low lines</td><td>true</td><td>PH and PL labels.</td></tr><tr><td>Second higher timeframe</td><td>Off</td><td>A second timeframe, drawn as outlines, with its own sweep arrows.</td></tr><tr><td>Third higher timeframe</td><td>Off</td><td>A third timeframe, the same way.</td></tr><tr><td>Minimum sweep, % of the previous candle's range</td><td>0.0</td><td>How far beyond the previous high or low a candle must reach. 0 means any distance.</td></tr><tr><td>Show sweep arrows</td><td>true</td><td>Arrows, names and lines for sweeps.</td></tr><tr><td>Name next to each mark</td><td>true</td><td>The sweep name beside each mark.</td></tr><tr><td>Draw at most this many marks (newest first)</td><td>60</td><td>Older marks are removed from the chart.</td></tr><tr><td>Show change of delivery</td><td>true</td><td>The dots with the label CoD.</td></tr><tr><td>Only after the previous candle's high / low was swept</td><td>true</td><td>Ties the mark to a sweep.</td></tr><tr><td>Run: at least this many bars in a row (1-10)</td><td>2</td><td>Bars in one direction before a change of delivery counts.</td></tr><tr><td>Valid for this many bars after the run (1-50)</td><td>10</td><td>How long a run can still be taken back.</td></tr><tr><td>Statistics panel for the first timeframe</td><td>true</td><td>The panel.</td></tr><tr><td>Completed candles in the statistics (5-100)</td><td>20</td><td>The sample size.</td></tr><tr><td>Panel corner / Distance from the side / Distance from the top</td><td>Top right / 10 / 24</td><td>Where the statistics panel sits.</td></tr><tr><td>Calculate this many bars back (0 = all)</td><td>5000</td><td>0 = all bars.</td></tr><tr><td>Status pill (state of the forming candle)</td><td>true</td><td>The pill at the bottom left.</td></tr><tr><td>Buy and sell colours</td><td>soft tones</td><td>Soft mid-tones that read on dark and light charts.</td></tr><tr><td>Show the scanner</td><td>true</td><td>The scanner panel.</td></tr><tr><td>Which symbols</td><td>Market Watch</td><td>Market Watch, or your own list.</td></tr><tr><td>My list, comma separated</td><td>EURUSD,GBPUSD,USDJPY,XAUUSD,BTCUSD</td><td>Used when you choose your own list.</td></tr><tr><td>Broker suffix to try first</td><td>empty</td><td>For example .m. It is found automatically when empty.</td></tr><tr><td>Most symbols shown (1-60)</td><td>10</td><td>Limits the rows.</td></tr><tr><td>Candle timeframes, comma separated</td><td>H1,H4,D1</td><td>The columns.</td></tr><tr><td>Look back this many completed candles (1-10)</td><td>3</td><td>How many completed candles each cell checks.</td></tr><tr><td>Scanner corner, distances, font size</td><td>Top left / 10 / 24 / 9</td><td>Where and how large the scanner is.</td></tr><tr><td>Clicking a cell opens that symbol and timeframe</td><td>true</td><td>Opens or shows the chart.</td></tr><tr><td>Template for charts opened by a click</td><td>empty</td><td>Applied to a chart a click opens.</td></tr><tr><td>Scanner panel, text and header colours</td><td>soft tones</td><td>The scanner's dark panel colours.</td></tr><tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr><tr><td>Pop-up alert</td><td>true</td><td>Alert window in the terminal.</td></tr><tr><td>Play a sound</td><td>false</td><td>Plays the sound file below.</td></tr><tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr><tr><td>Push notification</td><td>true</td><td>Needs your MetaQuotes ID.</td></tr><tr><td>E-mail</td><td>false</td><td>Needs e-mail set up in the terminal options.</td></tr><tr><td>Alert: sweep signal</td><td>true</td><td>Alert for sweeps.</td></tr><tr><td>Alert: change of delivery</td><td>true</td><td>Alert for the dots.</td></tr><tr><td>Alert: new sweep in the scanner</td><td>true</td><td>Alert for a new sweep in a cell.</td></tr></table></div>
+
+<h2>Alerts and Expert Advisor use</h2>
+
+<p><b>Alerts.</b> One alert per closed bar, sent when the next bar opens. The message names the timeframe, the side and the swept level, for example H4 sweep sell. Nothing is sent while the history loads, twice for the same bar, or in the Strategy Tester.</p>
+
+<p><b>Buffers for Expert Advisors</b> (iCustom). A buffer holds a price on the bar of a mark and is empty otherwise. The forming bar stays empty. Read from shift 1.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table"><tr><th>Buffer</th><th>Content</th></tr><tr><td>0 / 1</td><td>Sweep buy / sell: the bar's low / high</td></tr><tr><td>2 / 3</td><td>Previous candle high / low, as seen from this bar</td></tr><tr><td>4 / 5 / 6 / 7</td><td>Open, high, low and close of the higher-timeframe candle so far</td></tr><tr><td>8 / 9</td><td>Change of delivery buy / sell: the closing price</td></tr><tr><td>10 / 11</td><td>Sweep buy / sell, second timeframe</td></tr><tr><td>12 / 13</td><td>Sweep buy / sell, third timeframe</td></tr><tr><td>14</td><td>Average range of the last completed candles</td></tr><tr><td>15</td><td>Average body, share of the range, %</td></tr><tr><td>16</td><td>Candles that swept and closed back inside, %</td></tr></table></div>
+
+<h2>How it was checked</h2>
+
+<ul>
+
+<li><b>Candles:</b> the candles built from chart bars equal the platform's own candles. It covered EURUSD, GBPJPY, XAUUSD and BTCUSD on H1, H4, D1, W1 and MN1. 130,519 candles were compared, with 0 differences. That includes the server-midnight D1 and the Sunday W1 boundaries.</li>
+
+<li><b>Signals and lines:</b> every buffer of this edition equals the same Python rules in the MetaTrader 4 Strategy Tester. It covered 37 files (4 symbols, H1, H4 and D1 charts, 3 settings) and 3,621,901 values, with 0 differences.</li>
+
+<li><b>Repaint:</b> every run of the MetaTrader 4 Strategy Tester records each bar's values when it closes and compares them with the final values. It covered 4 symbols and 3 timeframes, plus one run with every tick on EURUSD H1. It checked 189,537 closed bars. 0 values changed after the bar closed, and 0 values were ever shown on the forming bar.</li>
+
+<li><b>Error check:</b> the MetaTrader 4 Strategy Tester logs of all these runs hold 0 error lines. I searched for array out of range, zero divide, invalid handle and failed calls.</li>
+
+<li><b>Scanner:</b> its cell function equals the Python rule on the platform's candles for 9616 cells. The sweeps it finds equal the chart engine's on the same candles, with 0 differences.</li>
+
+</ul>
+
+<p><b>Not tested as a trading rule.</b> I did not test sweeps or changes of delivery as an entry or exit system. The tester runs only check that the indicator calculates the rules correctly and never repaints.</p>
+
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts), and the scanner on a live account with a large Market Watch.</p>
+
+<h2>Limits</h2>
+
+<ul>
+
+<li>A sweep is a pattern on completed candles. It does not say that price will reverse.</li>
+
+<li>The arrow comes when the higher-timeframe candle is complete, so it is late by design. That is the price of not repainting.</li>
+
+<li>The higher timeframe must be above the chart's timeframe.</li>
+
+<li>Candles follow the broker's server-time periods. A symbol whose daily session does not start at server midnight can differ from candles you see elsewhere.</li>
+
+<li>It gives no stop loss, target or lot size.</li>
+
+<li>The candles depend on your broker's bars. Another broker's history gives slightly different candles and sometimes different sweeps.</li>
+
+<li>The scanner reads the platform's candles, so a symbol with no history loaded shows loading until the terminal has fetched it.</li>
+
+<li>Alerts need the terminal to be running with the chart open.</li>
+
+</ul>
+
+<h2>FAQ</h2>
+
+<p><b>Does it repaint?</b> Arrows, buffers and alerts of a completed candle never change. Only the forming candle changes, and it is drawn dashed and never used for a signal.</p>
+
+<p><b>Why does the arrow come late?</b> A sweep needs the whole higher-timeframe candle, because its close decides it. The arrow waits for that close.</p>
+
+<p><b>Which higher timeframe should I use?</b> The automatic choice is a sensible start. Choose H4 or D1 over lower charts if you want a longer view. It must be above the chart's timeframe.</p>
+
+<p><b>What happens if I change the timeframe or reload the chart?</b> The indicator feeds the closed bars again and draws the same arrows, as long as the inputs and the history are the same. It sends no alerts for old signals.</p>
+
+<p><b>Why do my candles differ from another platform?</b> Candles follow your broker's bars and server time. Brokers with a different midnight or daily break give different daily candles.</p>
+
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers listed under Alerts and Expert Advisor use, from shift 1.</p>
+
+<p><b>Can I run it on a VPS?</b> Yes, like any indicator. It needs a terminal that is running with the chart open. It places no orders.</p>
+
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/htf-candle-sweep-signals-pro/">HTF Candle Sweep Signals Pro</a></i></b>, with the same calculation and buffer numbers.</p>
+
+<h2>Try it first</h2>
+
+<p>Run the free edition, <b><i><a href="/tools/htf-candle-sweep-signals-mt4/">HTF Candle Sweep Signals MT4</a></i></b>, in the Strategy Tester in visual mode on your own symbol. It has the candles, the previous high and low and the sweep arrows. This edition adds more timeframes, change of delivery, statistics and the scanner.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table"><tr><th>Product</th><th>How to use them together</th><th>Why</th></tr><tr><td><b><i><a href="https://www.mql5.com/en/market/product/202384" target="_blank" rel="noopener">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws session boxes and previous day and week levels as context. It is not a signal.</td></tr><tr><td><b><i><a href="/tools/touch-strength-zones-mt4/">Touch Strength Zones MT4</a></i></b></td><td>Add it to the same chart.</td><td>Its support and resistance zones sit beside the previous high and low lines.</td></tr><tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr></table></div>
+
+<h2>Related products</h2>
+
+<ul><li><b><i><a href="/tools/htf-candle-sweep-signals-pro/">HTF Candle Sweep Signals Pro</a></i></b>: the same indicator for MetaTrader 5.</li><li><b><i><a href="/tools/htf-candle-sweep-signals-mt4/">HTF Candle Sweep Signals MT4</a></i></b>: the free edition, with the candles, the previous high and low and the sweep arrows.</li><li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li></ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+
+<ol><li>In the inputs, set "Debug log for bug reports" to true.</li><li>Repeat what went wrong.</li><li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li><li>Set the debug log back to false.</li></ol>
+
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk of loss. Backtest results do not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get HTF Candle Sweep Signals Pro MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212742" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/htf-candle-sweep-signals-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/htf-candle-sweep-signals-pro/">HTF Candle Sweep Signals Pro</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Paid MT5 edition: candles and sweeps on up to three higher timeframes, a change-of-delivery mark, a candle statistics panel and a scanner for sweeps on other symbols. No repaint, no orders.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/htf-candle-sweep-signals-pro/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212739" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

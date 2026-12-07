@@ -8,6 +8,7 @@
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { head, masthead, footer, sparkline, esc, stackTables } from './templates.mjs';
 import { journalPage, journalTeaser } from './build-journal.mjs';
+import { loadProducts, productCard, productPages, GROUPS } from './products.mjs';
 import { GATES, LINKS, AFFILIATE, MARTINGALE, BOARDS, TOOLS, AUTHOR_STRATEGY, PARTNERS } from './config.mjs';
 
 const SITE = 'https://www.dailyscalper.net';
@@ -827,18 +828,8 @@ ${footer(data.generatedAt)}`;
 
 /* ------------------------------------------------------------ tools page */
 
-const toolCard = (t) => `
-      <div class="panel" style="display:flex;flex-direction:column;gap:.75rem">
-        <div style="display:flex;gap:1rem;align-items:center">
-          <img src="/assets/tools/${esc(t.logo)}" alt="${esc(t.name)} logo" width="64" height="64" loading="lazy" style="border-radius:12px">
-          <div>
-            <h3 style="margin:0">${esc(t.name)}</h3>
-            <p class="dim" style="margin:.25rem 0 0">${esc(t.kind)} · ${esc(t.price)} on MQL5</p>
-          </div>
-        </div>
-        <p style="margin:0">${esc(t.text)}</p>
-        <div class="btn-row" style="margin-top:auto"><a class="btn btn--ghost" href="${esc(LINKS.mql5Product(t.id))}" target="_blank" rel="noopener">View on MQL5</a></div>
-      </div>`;
+const products = await loadProducts();
+
 
 
 const author = data.author;
@@ -915,7 +906,7 @@ const toolsPage = `${head({
             name: t.name,
             applicationCategory: 'FinanceApplication',
             operatingSystem: t.kind.startsWith('MT4') ? 'MetaTrader 4' : 'MetaTrader 5',
-            url: LINKS.mql5Product(t.id),
+            url: products[String(t.id)] ? `${SITE}/tools/${products[String(t.id)].slug}/` : LINKS.mql5Product(t.id),
           },
         })),
       }
@@ -945,8 +936,16 @@ ${masthead('tools')}
   <div class="wrap">
     <p class="eyebrow">On the MQL5 Market</p>
     <h2>${TOOLS.length} tools, ${TOOLS.filter((t) => t.price === 'Free').length} of them free</h2>
-    <div class="grid-2" style="margin-top:2rem">${TOOLS.map(toolCard).join('')}
-    </div>
+    <nav class="chips" aria-label="Tool types" style="margin-top:1rem">${GROUPS.map(
+      (g) => `<a href="#${g.key}">${g.title} (${TOOLS.filter(g.test).length})</a>`
+    ).join('')}</nav>${GROUPS.map(
+      (g) => `
+    <h3 id="${g.key}" style="margin-top:2.5rem;font-size:1.35rem">${g.title}</h3>
+    <div class="product-grid" style="margin-top:1rem">${TOOLS.filter(g.test)
+      .map((t) => productCard(products, t))
+      .join('')}
+    </div>`
+    ).join('')}
     <p class="risk-note" style="margin-top:2rem">
       These are the author's own products: buying a paid one pays the author through MQL5. Backtests
       describe the past on broker history, weak years included, and do not predict the future.
@@ -1195,6 +1194,8 @@ await emit('rankings/index.html', rankingsPage);
 await emit('methodology/index.html', methodologyPage);
 await emit('partners/index.html', partnersPage);
 await emit('tools/index.html', toolsPage);
+const toolPages = productPages(products, { SITE, ORG, graph, breadcrumbs, generatedAt: data.generatedAt });
+for (const p of toolPages) await emit(p.path, p.html);
 await emit('404.html', notFoundPage);
 if (journal) await emit('journal/index.html', journalPage(journal, journalNotes));
 
@@ -1213,6 +1214,7 @@ const generated = [
   { url: '/methodology/', freq: 'monthly', priority: '0.7' },
   { url: '/partners/', freq: 'monthly', priority: '0.6' },
   { url: '/tools/', freq: 'monthly', priority: '0.6' },
+  ...toolPages.map((p) => ({ url: p.url, freq: 'monthly', priority: '0.5' })),
   ...BOARDS.map((b) => ({ url: b.slug, freq: b.key === 'daily' ? 'daily' : 'weekly', priority: '0.8' })),
 ];
 

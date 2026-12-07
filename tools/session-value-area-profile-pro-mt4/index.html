@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Session Value Area Profile Pro MT4: MT4 indicator for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Session Value Area Profile Pro MT4 is a paid indicator for MetaTrader 4. It draws volume by price for each session, a fixed range, a rolling window or the las">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/session-value-area-profile-pro-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Session Value Area Profile Pro MT4: MT4 indicator for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Session Value Area Profile Pro MT4 is a paid indicator for MetaTrader 4. It draws volume by price for each session, a fixed range, a rolling window or the las">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/session-value-area-profile-pro-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Session Value Area Profile Pro MT4","item":"https://www.dailyscalper.net/tools/session-value-area-profile-pro-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/session-value-area-profile-pro-mt4/#app","name":"Session Value Area Profile Pro MT4","description":"Session Value Area Profile Pro MT4 is a paid indicator for MetaTrader 4. It draws volume by price for each session, a fixed range, a rolling window or the last sessions together. It adds the…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/session-value-area-profile-pro.png","screenshot":"https://www.dailyscalper.net/assets/products/212748/01-chart-b1.webp","url":"https://www.dailyscalper.net/tools/session-value-area-profile-pro-mt4/","sameAs":"https://www.mql5.com/en/market/product/212748"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/session-value-area-profile-pro.png" alt="Session Value Area Profile Pro MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Session Value Area Profile Pro MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">Session Value Area Profile Pro for MetaTrader 4: volume profiles for a session, a fixed range, a rolling window or several sessions, the developing POC, untouched POCs, session statistics and a scanner of other symbols against their previous value area, with alerts. Not a signal system; places no trades.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212748" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/session-value-area-profile-pro/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/212748/01-chart-b1.webp"><img src="/assets/products/212748/01-chart-b1.webp" alt="Chart b1" width="1200" height="675" loading="eager"></a><figcaption>Chart b1</figcaption></figure>
+      <figure><a href="/assets/products/212748/02-how-a-profile-is-built.webp"><img src="/assets/products/212748/02-how-a-profile-is-built.webp" alt="How a profile is built" width="1200" height="675" loading="lazy"></a><figcaption>How a profile is built</figcaption></figure>
+      <figure><a href="/assets/products/212748/03-what-pro-adds.webp"><img src="/assets/products/212748/03-what-pro-adds.webp" alt="What pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What pro adds</figcaption></figure>
+      <figure><a href="/assets/products/212748/04-chart-b3.webp"><img src="/assets/products/212748/04-chart-b3.webp" alt="Chart b3" width="1200" height="675" loading="lazy"></a><figcaption>Chart b3</figcaption></figure>
+      <figure><a href="/assets/products/212748/05-naked-poc.webp"><img src="/assets/products/212748/05-naked-poc.webp" alt="Naked poc" width="1200" height="675" loading="lazy"></a><figcaption>Naked poc</figcaption></figure>
+      <figure><a href="/assets/products/212748/06-chart-b5.webp"><img src="/assets/products/212748/06-chart-b5.webp" alt="Chart b5" width="1200" height="675" loading="lazy"></a><figcaption>Chart b5</figcaption></figure>
+      <figure><a href="/assets/products/212748/07-scanner.webp"><img src="/assets/products/212748/07-scanner.webp" alt="Scanner" width="1200" height="675" loading="lazy"></a><figcaption>Scanner</figcaption></figure>
+      <figure><a href="/assets/products/212748/08-chart-b6.webp"><img src="/assets/products/212748/08-chart-b6.webp" alt="Chart b6" width="1200" height="675" loading="lazy"></a><figcaption>Chart b6</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Session Value Area Profile Pro MT4</b> is a paid indicator for MetaTrader 4. It draws volume by price for each session, a fixed range, a rolling window or the last sessions together. It adds the developing POC, untouched POCs, session statistics and a scanner that compares other symbols with their previous value area. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+<div class="callout"><p><b>It draws and alerts. It does not trade.</b> It shows where trading concentrated. It is not a signal system and it promises no profit. The section How it was checked shows what was tested and what was not.</p></div>
+<h2>In plain words</h2>
+<p>A <b>volume profile</b> shows how much trading happened at each price, not at each moment. It is a horizontal histogram: a long bar means a lot of trading at that price.</p>
+<p>The row with the most volume is the <b>point of control</b> (POC). The <b>value area</b> is the band of rows around it that holds 70% of the volume. Its top is the <b>value area high</b> (VAH). Its bottom is the <b>value area low</b> (VAL).</p>
+<p>Many traders use the previous session's POC, VAH and VAL as reference levels for the current session. This indicator draws them and carries them across the next session.</p>
+<p>Forex has no central volume. The indicator uses <b>tick volume</b>: the number of price changes in each bar. It is a proxy for activity, not a count of traded contracts.</p>
+<p>The levels show where trading concentrated before. They do not say that price will react there again.</p>
+<h2>What you see on the chart</h2>
+<ol>
+<li>Each of the last completed sessions (5 by default, up to 30) gets a <b>histogram</b> that starts at the session's first bar. Rows inside the value area are blue, the POC row is a stronger blue, and the other rows are grey.</li>
+<li>Thin lines mark the <b>POC</b> (dashed) and the <b>VAH</b> and <b>VAL</b> (dotted) across each session.</li>
+<li>The last completed session's three levels are carried to the right edge, with their names and prices.</li>
+<li>The session in progress has its own lighter histogram with the label <b>forming</b>. It is rebuilt when a bar closes.</li>
+<li>Two blue dashed vertical lines mark a <b>fixed range</b>. Its profile is drawn between them. Drag a line to move the range.</li>
+<li>Blue dots follow the <b>developing POC</b>: the POC of the session so far.</li>
+<li>A dotted amber line keeps a completed session's POC on the chart until a closed bar touches it. The label is nPOC.</li>
+<li>One extra profile sits at the right edge: the last N bars (rolling) or the last N sessions together (composite).</li>
+<li>A small panel gives session statistics. The scanner shows other symbols and timeframes.</li>
+<li>A pill at the bottom left states the previous session's POC and value area.</li>
+</ol>
+<h3>Worked example: one session</h3>
+<p>EURUSD H1, Day sessions, default inputs, taken from the parity test of this indicator (broker history, server time).</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>Session</td><td>27 Nov 2026 (server time), 24 H1 bars</td></tr>
+<tr><td>Price range</td><td>1.09308 to 1.09860, cut into 48 rows of 0.00012</td></tr>
+<tr><td>POC</td><td>1.09613 (centre of the row with the most volume)</td></tr>
+<tr><td>Value area</td><td>1.09492 to 1.09825 (70% of 49,543 tick volume)</td></tr>
+</table></div>
+<p>From the next bar on, these three numbers are the levels carried across the following session. They never change afterwards.</p>
+<h3>Worked example: a crossing</h3>
+<p>EURUSD H1, same test. The previous session's POC was 1.09690.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Bar opens</th><th>Close</th><th>Against the POC</th></tr>
+<tr><td>27 Nov 2026 09:00</td><td>1.09758</td><td>above</td></tr>
+<tr><td>27 Nov 2026 10:00</td><td>1.09635</td><td>below: crossing</td></tr>
+</table></div>
+<p>The bar closed on the other side of the POC. The crossing belongs to that bar. It appears, and the alert is sent, when the next bar opens.</p>
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator drawn on the price chart, for MetaTrader 4.</td></tr>
+<tr><td><b>Draws</b></td><td>Histograms, POC, VAH and VAL lines, carried levels, a forming profile and a fixed-range profile. Also developing POC dots, untouched POC lines, a rolling or composite profile, a statistics panel and a scanner.</td></tr>
+<tr><td><b>When a profile is final</b></td><td>When its session has ended: on the bar whose next bar opens in another session. A completed profile never changes.</td></tr>
+<tr><td><b>The session in progress</b></td><td>Drawn lighter and labelled forming. It is rebuilt from the closed bars each time a bar closes. The open bar is never used.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>Everything is calculated again from closed bars. With the same inputs and the same history the levels come out the same. No alerts are sent for old crossings.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One alert per closed bar: a close crosses the previous session's POC, VAH or VAL, or a bar touches an untouched POC. The scanner sends its own alert. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Volume</b></td><td>Tick volume.</td></tr>
+<tr><td><b>Bars used</b></td><td>The chart's own closed bars. No other timeframe is read for the profile, so there is no history-loading state.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any symbol, M1 to H4 for session profiles. It was tested on EURUSD, GBPJPY, XAUUSD and BTCUSD at M15 and H1.</td></tr>
+<tr><td><b>History needed</b></td><td>The first complete session. By default the indicator calculates the last 5000 bars.</td></tr>
+</table></div>
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to a chart of M5 to H1. The profiles and levels appear at once. The defaults work without tuning.</li>
+<li>Read the carried levels at the right edge: prev POC, prev VAH and prev VAL are the previous session's levels.</li>
+<li>To change the picture, set the session (Day, Week or an hours window in server time), the rows and the value area percentage.</li>
+<li>Drag the two blue vertical lines to profile any stretch of bars.</li>
+<li>Choose the extra profile (rolling or composite), and set the scanner's symbols and timeframes.</li>
+<li>Choose your alerts. Pop-up and push alerts are on by default. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+</ol>
+<h2>Who it is for</h2>
+<p>For traders who want to see where trading concentrated in the last sessions. They use the POC and the value area as reference levels on any symbol.</p>
+<p>Not for you if you want a trading system. It draws levels and sends alerts. I have not tested the levels as a trading rule.</p>
+<h2>How it works under the hood</h2>
+<h3>Sessions</h3>
+<p>Times are server time. <b>Day</b> runs from midnight to midnight. <b>Week</b> runs from Sunday 00:00 to Saturday. <b>Hours</b> is a window you set, for example 8 to 16. A window may cross midnight: start 22 and end 6.</p>
+<p>A bar belongs to the session its open time falls in. In an hours window, a bar outside the window belongs to no session. A broker's daylight-saving change moves an hours window against UTC, but not a Day or Week session.</p>
+<p>A session is complete on the chart bar whose next bar opens in another session. A session with fewer bars than the minimum (3 by default) is skipped, for example a short Sunday. The first session is skipped when the history starts inside it.</p>
+<h3>Volume</h3>
+<p>The volume of a bar is its tick volume, the number of price changes in that bar.</p>
+<h3>Rows and the spread of a bar's volume</h3>
+<p>The price range of the session, from its lowest low to its highest high, is cut into equal rows (48 by default). The volume of each closed bar is spread evenly over the bar's high-low range.</p>
+<p>A row gets the bar's volume times the share of the bar's range that lies inside the row. A bar with high equal to low puts all its volume in the row that holds the price. The row sums are the histogram.</p>
+<p>Only the chart's own bars are used. So the same session looks a little finer on M5 than on H1, because more bars share the range.</p>
+<h3>POC and value area</h3>
+<p>The <b>POC</b> is the row with the most volume. If several rows tie, the lowest one is used. Its price is the centre of the row.</p>
+<p>The <b>value area</b> starts at the POC row. The indicator adds the two rows above or the two rows below, whichever pair holds more volume. The pair above wins a tie. It repeats until the area holds the chosen share of the volume (70% by default).</p>
+<p>The <b>VAH</b> is the top edge of the highest row in the area. The <b>VAL</b> is the bottom edge of the lowest row.</p>
+<h3>The levels in force</h3>
+<p>On any bar, the levels in force are those of the latest session that was completed before that bar. They switch on the first bar of the next session.</p>
+<h3>Crossings and alerts</h3>
+<p>A close crosses a level upward when the previous close was at or below it and this close is above it. Downward is the mirror. A margin of one billionth of the price keeps a level that sits exactly on a close from flipping.</p>
+<p>The crossing is decided on a closed bar against levels that were final before the bar opened. The forming bar never raises an alert.</p>
+<h3>Fixed range</h3>
+<p>The profile covers the closed bars whose open time lies between the two lines. If the end line is right of the last closed bar, the range is still open. It is drawn lighter and grows with each closed bar.</p>
+<h3>Developing levels</h3>
+<p>The developing POC, VAH and VAL are the levels of the current session, built from its bars up to the bar that just closed. Each value is written when its bar has closed and does not change afterwards. Buffers 6 to 8 hold them, and dots mark the POC.</p>
+<h3>Untouched (naked) POCs</h3>
+<p>When a session is complete, its POC joins a list. A closed bar whose high-low range contains the price removes it from the list. Until then a dotted amber line runs to the right edge. The list keeps the newest 10 by default. Older ones are dropped and not drawn.</p>
+<p>The latest session's POC is also the carried prev POC line, so its separate line starts with the next session. Buffer 9 counts the untouched POCs and buffer 10 holds the one nearest to the close.</p>
+<h3>Rolling and composite profile</h3>
+<p><b>Rolling</b> profiles the last N closed bars (200 by default), whatever the sessions. <b>Composite</b> profiles the bars of the last N completed sessions together. Both grow leftwards from the right edge. Buffers 11 to 13 hold the rolling POC, VAH and VAL.</p>
+<h3>Session statistics</h3>
+<p>The panel looks at the last N completed sessions (20 by default) that have a previous session. It counts how often a session opened inside the previous value area, touched the previous POC, and closed inside the previous value area.</p>
+<p>It also gives the average value-area width as a share of the session's range. These are counts of what happened. They are not a forecast.</p>
+<h3>The scanner</h3>
+<p>Each cell is built from its own symbol and timeframe: the last closed bar's close against the previous completed session's value area. A cell reads <b>&gt; VA</b> above the area, <b>&lt; VA</b> below it, and <b>VA +</b> or <b>VA -</b> inside it, above or below the POC. An x means a level was crossed on that bar.</p>
+<p>A cell is built from about three sessions of that timeframe's bars. A timeframe too high for the session (fewer bars than the minimum) shows a dash. A cell that is still loading history shows loading.</p>
+<h3>When a value is final</h3>
+<p>Every decision uses closed bars. A completed session's profile, a buffer value and an alert never change afterwards. The forming session, and an open fixed range, are redrawn when a bar closes and are labelled so.</p>
+<h3>Reload, restart and timeframe change</h3>
+<p>After a reload, a restart or a timeframe change, the indicator feeds the closed bars again and redraws everything. With the same inputs and the same history it draws the same levels. The profile of a session can look different on another timeframe, because the bars differ.</p>
+<p>No alert is sent for crossings found during that reload. An alert is sent only for a bar that closes while the indicator runs.</p>
+<h3>Speed</h3>
+<p>Each completed session is drawn once. Only the forming session and the fixed range are redrawn, and only when a bar closes. By default the indicator calculates the last 5000 bars and draws at most 100 rows per profile.</p>
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>Description</th></tr>
+<tr><td>Session</td><td>Day</td><td>Day, Week or Hours window (server time).</td></tr>
+<tr><td>Hours window: start hour / end hour</td><td>8 / 16</td><td>0 to 23, server time. May cross midnight, for example 22 and 6.</td></tr>
+<tr><td>Completed sessions drawn</td><td>8</td><td>1 to 30.</td></tr>
+<tr><td>Rows per profile</td><td>48</td><td>10 to 100.</td></tr>
+<tr><td>Value area, % of the volume</td><td>70</td><td>50 to 95.</td></tr>
+<tr><td>Skip sessions with fewer bars than this</td><td>3</td><td>1 to 50.</td></tr>
+<tr><td>Longest row, % of the session length</td><td>30</td><td>10 to 90, counted in bars.</td></tr>
+<tr><td>Volume</td><td>Tick volume</td><td>Tick volume.</td></tr>
+<tr><td>Carry the previous session's levels to the right edge</td><td>true</td><td>The prev POC, VAH and VAL lines.</td></tr>
+<tr><td>Name and price next to the carried levels</td><td>true</td><td>The labels at the right edge.</td></tr>
+<tr><td>Developing POC of the session in progress (dots)</td><td>true</td><td>Buffers 6 to 8 are filled either way.</td></tr>
+<tr><td>Keep each completed session's POC until a bar touches it</td><td>true</td><td>The untouched POC lines.</td></tr>
+<tr><td>Keep at most this many untouched POCs</td><td>10</td><td>1 to 30.</td></tr>
+<tr><td>Extra profile</td><td>Rolling</td><td>Off, Rolling (last N bars) or Composite (last N sessions).</td></tr>
+<tr><td>Rolling: number of bars</td><td>200</td><td>20 to 1000.</td></tr>
+<tr><td>Composite: number of completed sessions</td><td>5</td><td>2 to 20.</td></tr>
+<tr><td>Show the fixed-range profile</td><td>true</td><td>Two draggable vertical lines.</td></tr>
+<tr><td>Fixed range: start time / end time</td><td>0 / 0</td><td>0 means 96 bars back and the last closed bar. Drag the lines to change them.</td></tr>
+<tr><td>Statistics panel</td><td>true</td><td>Switch the panel on or off.</td></tr>
+<tr><td>Completed sessions in the statistics</td><td>20</td><td>5 to 100.</td></tr>
+<tr><td>Panel corner, distance from the side, distance from the top</td><td>Top left, 10, 24</td><td>Pixels.</td></tr>
+<tr><td>Calculate this many bars back</td><td>5000</td><td>0 = all bars.</td></tr>
+<tr><td>Status pill</td><td>true</td><td>The line at the bottom left.</td></tr>
+<tr><td>Scanner: show</td><td>true</td><td>Switch the scanner on or off.</td></tr>
+<tr><td>Scanner: which symbols</td><td>Market Watch</td><td>The account's Market Watch, or your own list.</td></tr>
+<tr><td>Scanner: my list</td><td>EURUSD,GBPUSD,USDJPY,XAUUSD,BTCUSD</td><td>Comma separated.</td></tr>
+<tr><td>Scanner: broker suffix</td><td>empty</td><td>Found automatically if empty.</td></tr>
+<tr><td>Scanner: most symbols shown</td><td>10</td><td>1 to 60.</td></tr>
+<tr><td>Scanner: timeframes</td><td>M15,H1</td><td>The bars the profile is built from, comma separated.</td></tr>
+<tr><td>Scanner: corner, distance from the side, distance from the top, font size</td><td>Top left, 10, 142, 9</td><td>Panel position. The default sits below the statistics panel.</td></tr>
+<tr><td>Scanner: clicking a cell opens that chart</td><td>true</td><td>Optional template for the opened chart.</td></tr>
+<tr><td>Scanner: panel, text and muted colours</td><td>dark tones</td><td>Soft Desk colours.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+<tr><td>Pop-up alert</td><td>true</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>false</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>true</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>false</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Alert: close crosses the previous session's POC / VAH / VAL</td><td>true</td><td>Three switches.</td></tr>
+<tr><td>Alert: a closed bar touches an untouched POC</td><td>true</td><td>Alert for the untouched POC.</td></tr>
+<tr><td>Alert: a level is crossed in the scanner</td><td>true</td><td>One message per refresh.</td></tr>
+</table></div>
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> One alert per closed bar, sent when the next bar opens. The message names each level and the close, for example close 1.09130 crossed up through the previous session POC 1.09100. Nothing is sent while the history loads, twice for the same bar, or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors</b> (iCustom). A level buffer holds the same price on every bar of a session. The forming bar stays empty. Read from shift 1.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0 / 1 / 2</td><td>Previous session POC / VAH / VAL, as known at the bar</td></tr>
+<tr><td>3 / 4 / 5</td><td>The close crossed the POC / VAH / VAL on this bar: 1 up, -1 down</td></tr>
+<tr><td>6 / 7 / 8</td><td>Developing POC / VAH / VAL of the session so far</td></tr>
+<tr><td>9</td><td>Number of untouched POCs</td></tr>
+<tr><td>10</td><td>The untouched POC nearest to the close</td></tr>
+<tr><td>11 / 12 / 13</td><td>Rolling POC / VAH / VAL (last N bars)</td></tr>
+</table></div>
+<h2>How it was checked</h2>
+<ul>
+<li><b>Profiles:</b> compared with an independent Python version of the rules, on broker history. 33 files (EURUSD, GBPJPY, XAUUSD and BTCUSD at M15 and H1, four session settings) held 9,573 completed sessions and 407,268 row volumes. There were 0 differences in the POC, VAH, VAL, volumes or statistics. </li>
+<li><b>Buffers:</b> 13,589,142 buffer values on the same files, including 94,099 crossings. There were 0 differences. The MetaTrader 5 edition has the same engine, and it was checked the same way.</li>
+<li><b>Scanner:</b> 61 scanner cells equal the engine's levels and the Python rule on the same bars: 0 differences.</li>
+<li><b>Repaint:</b> a Strategy Tester test with every tick. 959,244 closed bars were recorded as they closed and compared with the final values. 0 changed, and 0 values appeared on the forming bar.</li>
+<li><b>Error check:</b> the tester logs of all 69 MetaTrader 4 test runs (parity and repaint) held 0 error lines.</li>
+</ul>
+<p>The final build was checked again on a smaller grid: EURUSD, M15 and H1. The result was the same: no differences.</p>
+<p><b>Trading-rule test:</b> I have not tested these levels as a trading rule. In an earlier lab test of a third-party volume profile, 1 of 832 level rules passed. I rebuilt its standard profiles on 37 symbols from M5 to H1 and judged them out of sample. The one that passed was fragile, so treat the levels as context.</p>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts).</p>
+<h2>Limits</h2>
+<ul>
+<li>Forex volume is tick volume. It counts price changes, not traded contracts, and it differs between brokers.</li>
+<li>The levels show where trading concentrated before. They do not say that price will react there again.</li>
+<li>It gives no stop loss, target or lot size.</li>
+<li>The profile is built from the chart's own bars. A higher timeframe has fewer bars per session and a coarser picture. Use M1 to H1 for Day sessions.</li>
+<li>On a timeframe where a session has fewer bars than the minimum, no session is complete and nothing is drawn. The pill says that the chart timeframe is too high.</li>
+<li>A different row count or value-area percentage gives different levels. The defaults are 48 rows and 70%.</li>
+<li>Sessions follow server time. Another broker's server time gives other session edges and other levels.</li>
+<li>Many rows and sessions mean many chart objects. At most 100 rows and 30 sessions are drawn, and each completed session is drawn once.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> A completed session's profile, its levels, the buffers and the alerts never change. The session in progress is labelled forming and is rebuilt when a bar closes. An open fixed range does the same.</p>
+<p><b>What happens if I change the timeframe or reload the chart?</b> The indicator feeds the closed bars again and draws the same levels for the same history and inputs. On another timeframe the bars differ, so the picture differs a little. It sends no alerts for old crossings.</p>
+<p><b>Why is nothing drawn with an hours window on H4?</b> A session needs at least the minimum number of bars (3 by default). An hours window of 9 hours holds two H4 bars, so no session is complete. The pill says the chart timeframe is too high. Use a lower timeframe or a longer window.</p>
+<p><b>Why does the forming profile keep changing?</b> It is built from the bars closed so far. Its price range and its rows change as the session goes on. Only the completed profile is final.</p>
+<p><b>Why do my levels differ from another tool?</b> Volume source, bar data, row count, session times and the value-area rule all change the result. This page states each rule so you can compare.</p>
+<p><b>Is it real volume?</b> Not on forex. It is tick volume, a proxy.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers listed under Alerts and Expert Advisor use, from shift 1.</p>
+<p><b>Can I run it on a VPS?</b> Yes, like any indicator. It needs a terminal that is running with the chart open. It places no orders.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/session-value-area-profile-pro/">Session Value Area Profile Pro</a></i></b>, with the same rules.</p>
+<h2>Try it first</h2>
+<p>Run the free demo in the Strategy Tester in visual mode on your own symbol before you decide. Alerts are silent there, but the profiles and levels show. The free edition, <b><i><a href="/tools/session-value-area-profile-mt4/">Session Value Area Profile MT4</a></i></b>, has the session profiles, levels and fixed range without the Pro features. It is a way to learn the picture first.</p>
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/202384" target="_blank" rel="noopener">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws session boxes and the previous day and week levels. The profile shows where volume sat inside those sessions.</td></tr>
+<tr><td><b><i><a href="/tools/touch-strength-zones-mt4/">Touch Strength Zones MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws support and resistance zones from swing points. Compare them with the POC and the value area.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+</table></div>
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/session-value-area-profile-pro/">Session Value Area Profile Pro</a></i></b>: the same indicator for MetaTrader 5.</li>
+<li><b><i><a href="/tools/session-value-area-profile-mt4/">Session Value Area Profile MT4</a></i></b> is the free edition. It has the session profiles, levels, alerts and the fixed range, without the Pro features.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+<h2>Custom work</h2>
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>Trading involves risk of loss. Backtest results do not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Session Value Area Profile Pro MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212748" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/session-value-area-profile-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/session-value-area-profile-pro/">Session Value Area Profile Pro</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Paid MT5 edition: profiles for a session, a fixed range, a rolling window or several sessions, the developing POC, untouched POCs, session statistics and a scanner of other symbols against their previous value area. Places no trades.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/session-value-area-profile-pro/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212746" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

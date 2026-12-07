@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Sequential Scanner MT4: MT4 indicator for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Sequential Scanner MT4 is a panel indicator for MetaTrader 4 that runs the 9-13 sequential count on many symbols and timeframes at once. Each cell shows a fre">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/sequential-scanner-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sequential Scanner MT4: MT4 indicator for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Sequential Scanner MT4 is a panel indicator for MetaTrader 4 that runs the 9-13 sequential count on many symbols and timeframes at once. Each cell shows a fre">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/sequential-scanner-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Sequential Scanner MT4","item":"https://www.dailyscalper.net/tools/sequential-scanner-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/sequential-scanner-mt4/#app","name":"Sequential Scanner MT4","description":"Sequential Scanner MT4 is a panel indicator for MetaTrader 4 that runs the 9-13 sequential count on many symbols and timeframes at once. Each cell shows a fresh 9 or 13, a count one bar from…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","image":"https://www.dailyscalper.net/assets/tools/sequential-scanner-mt5.png","url":"https://www.dailyscalper.net/tools/sequential-scanner-mt4/","sameAs":"https://www.mql5.com/en/market/product/202422"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/sequential-scanner-mt5.png" alt="Sequential Scanner MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Sequential Scanner MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">Paid</span></div>
+    <p class="lede" style="margin-top:1rem">The 9-13 sequential count for MetaTrader 4 on a symbols x timeframes panel: setup and countdown progress with perfected marks, alerts on completed counts, and a click on a cell opens that chart.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202422" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/sequential-scanner-mt5/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Sequential Scanner MT4</b> is a panel indicator for MetaTrader 4 that runs the 9-13 sequential count on many symbols and timeframes at once. Each cell shows a fresh 9 or 13, a count one bar from completing, or a countdown in progress.</p>
+<p>A cell uses closed bars only and never changes after its bar has closed. It reads the bars and places no orders. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It counts, marks and alerts. It does not trade.</b> A 9 or a 13 is a count, not a signal to buy or sell.</p></div>
+
+<p><b>Standalone:</b> Everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>The 9-13 sequential count numbers a price move. The <b>setup</b> counts up to 9 bars that keep closing below (or above) the close 4 bars earlier. The <b>countdown</b> then counts up to 13 after a setup completes.</p>
+<p>Following the count on one chart is easy. Following it on many symbols and timeframes is not. You would have to open and read each chart.</p>
+<p>The scanner puts all of them in one panel. Each cell shows where that symbol and timeframe stands: a fresh 9 or 13, one bar from completing, or a countdown still running.</p>
+<p>The count is a way to see how long a move has lasted. It does not say where price goes next.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>The panel lists your symbols in rows and your timeframes in columns. By default it uses your Market Watch symbols and H1, H4, D1 and W1.</li>
+<li>Each cell reads the closed bars of its symbol and timeframe and runs the count.</li>
+<li>A bright cell such as <b>B13 0</b> or <b>S9p 1</b> is fresh. "B" is buy, "S" is sell, the number after it is the 9 or 13, and "p" means a perfected 9. The last number is its age in closed bars.</li>
+<li>A cell such as <b>B8</b> or <b>S cd12</b> is one bar away: a setup at 8, or a countdown at 12. It has its own colour.</li>
+<li>A cell such as <b>B cd7</b> is a countdown in progress, at 7 here.</li>
+<li>Any other cell shows the latest 9 or 13 with its age, for example <b>B9 14</b>. "-" means no 9 in the bars loaded.</li>
+<li>Hover over a cell for a tooltip with the full state. Click a cell to open that symbol and timeframe.</li>
+</ol>
+<p>"loading" means the history for that cell has not arrived yet. "n/a" means there are too few bars (under 20).</p>
+<p>The scanner's own chart also shows two step lines. They show the highest high of the latest completed buy setup and the lowest low of the latest completed sell setup.</p>
+<h3>Worked example</h3>
+<p>The scanner uses the same count as the free indicator. Take the XAUUSD H4 column in the MetaTrader 4 test data (terminal history, server time), default settings.</p>
+<p>The buy setup completed with a perfected 9 on the bar that opened on 18 May 2026 at 00:00. When that bar closed, the cell read <b>B9p 0</b>. The countdown reached 12 on 26 May at 08:00, and the cell read <b>B cd12</b>. The next qualifying bar, opened 26 May at 12:00, completed the 13, and the cell read <b>B13 0</b>.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator with a panel of symbols x timeframes, for MetaTrader 4.</td></tr>
+<tr><td><b>Shows</b></td><td>Per cell: a fresh 9 or 13, a count one bar away (setup 8, countdown 12), or a countdown in progress. Otherwise the latest 9 or 13 with its age. Setup levels on its own chart.</td></tr>
+<tr><td><b>When a cell is final</b></td><td>When its bar closes. A cell uses closed bars only and never changes after its bar has closed.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The panel is built again and every cell reloads its closed bars (1000 by default). Loading sends no alerts. The columns come from the Timeframes input, not from the chart.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. 9, 12 and 13 are on, 8 is off. Cells that signal in the same second are sent as one message. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. The count is built in.</td></tr>
+<tr><td><b>Symbols</b></td><td>Market Watch (up to 30 by default, at most 60) or your own list. A broker suffix is found automatically.</td></tr>
+<tr><td><b>Timeframes</b></td><td>Up to 8 columns, from the nine MetaTrader 4 timeframes (M1 to MN1).</td></tr>
+<tr><td><b>Tested on</b></td><td>EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1, H4 and D1 (details under How it was checked).</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart. By default it scans your Market Watch symbols on H1, H4, D1 and W1.</li>
+<li>To scan your own list, set Which symbols to My list and fill in My list, comma separated. Type plain names such as EURUSD.</li>
+<li>Change Timeframes if you want other columns, for example H1,H4,D1.</li>
+<li>Choose which alerts to receive: 9, 12 and 13 are on, 8 is off. Choose the delivery: pop-up, sound, push or e-mail.</li>
+<li>Click a cell to open that symbol and timeframe.</li>
+</ol>
+<p>The defaults work without tuning. A cell reads "loading" until its history arrives. The panel title counts how many cells are loaded.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who follow the 9-13 count on many symbols and timeframes. It shows where a 9 or 13 just completed, or is one bar away.</p>
+<p>Not for you if you only watch one chart. The free <b><i><a href="/tools/sequential-countdown-mt4/">Sequential Countdown MT4</a></i></b> does that. It is also not for you if you want trade signals or an automatic trading system.</p>
+
+<h2>How it works under the hood</h2>
+<p>All bars below are closed bars. The engine reads the high, low and close of each closed bar, oldest first. It keeps a setup state and a countdown state, for buy and for sell.</p>
+<h3>The setup</h3>
+<ul>
+<li><b>Buy setup:</b> a bar counts when its close is below the close 4 bars earlier. The count starts at 1 only after a "flip": the bar before closed above the close 4 bars before it.</li>
+<li>The count goes up by 1 on each bar that keeps the condition. Any other bar resets it to 0. At 9 the setup is complete and the count resets.</li>
+<li><b>Sell setup:</b> the mirror. A close above the close 4 bars earlier, after a flip the other way.</li>
+<li><b>Perfected 9:</b> for a buy, the low of bar 8 or bar 9 is at or below the lows of bars 6 and 7. For a sell, the high of bar 8 or 9 is at or above the highs of bars 6 and 7. A 9 that is not perfected shows as 9'.</li>
+</ul>
+<h3>The countdown</h3>
+<ul>
+<li>A completed buy setup starts a buy countdown. It counts from the setup's bar 9 itself.</li>
+<li>A buy countdown bar closes at or below the low 2 bars earlier. The bars do not need to follow each other.</li>
+<li>The 13 must also have a low at or below the close of countdown bar 8. A bar that meets only the first condition is deferred. It shows "+" and is not counted.</li>
+<li>The sell countdown is the mirror. A bar closes at or above the high 2 bars earlier. The 13 needs a high at or above the close of countdown bar 8.</li>
+<li>A 13 completes the countdown and ends it.</li>
+</ul>
+<h3>Cancel and restart</h3>
+<ul>
+<li>A completed setup cancels the opposite countdown.</li>
+<li>A buy countdown also stops when price closes above the highest high of the setup that started it. A sell countdown stops on a close below that setup's lowest low.</li>
+<li>A new completed setup in the same direction starts the countdown again.</li>
+</ul>
+<p>The 9-13 count has several published variants. This indicator uses the one described here. Another tool can show different numbers.</p>
+<h3>Cells and loading</h3>
+<p>Each cell runs the same engine as the free <b><i><a href="/tools/sequential-countdown-mt4/">Sequential Countdown MT4</a></i></b>. A cell starts from the newest closed bars of its history (1000 by default), then adds one closed bar at a time. The forming bar is never used.</p>
+<p>If the history changes under a cell, or a gap appears, the cell starts again from the history. The panel refreshes every second. It starts a limited number of cells per refresh, so a large list fills in over a few seconds.</p>
+<p>Add or remove a symbol in the Market Watch and the panel is rebuilt within a few seconds.</p>
+<h3>What a cell shows</h3>
+<p>The cell shows the first state in this order that applies.</p>
+<ol>
+<li>A 13 no older than the fresh limit (2 closed bars by default), for example B13 0.</li>
+<li>A 9 no older than the fresh limit, for example S9p 1.</li>
+<li>A count one bar away, if that input is on: a countdown at 12 (B cd12, S cd12) or a setup at 8 (B8, S8). The tooltip of a cd12 cell says how many bars were deferred so far.</li>
+<li>A running countdown, for example B cd7.</li>
+<li>The latest 9 or 13 and its age, or "-" if there is none in the bars loaded.</li>
+</ol>
+<p>The age is the number of closed bars since the bar of that 9 or 13. 0 means the newest closed bar.</p>
+<h3>Setup levels on the chart</h3>
+<p>A completed buy setup sets a resistance level: the highest high of its 9 bars. A completed sell setup sets a support level: the lowest low of its 9 bars. The scanner draws the latest of each as a step line on its own chart, from the bar where that setup completed. These levels follow the timeframe of the chart you attach it to.</p>
+<h3>Buffers for other programs</h3>
+<p>Buffer 0 holds the setup resistance and buffer 1 the setup support. Buffers 2 and 3 hold the number of fresh buy and fresh sell cells on the newest bar.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Which symbols</td><td>Market Watch</td><td>Market Watch, or your own list.</td></tr>
+<tr><td>My list, comma separated</td><td>EURUSD,GBPUSD,USDJPY,XAUUSD,BTCUSD</td><td>Used when Which symbols is My list.</td></tr>
+<tr><td>Broker suffix to try first</td><td>empty</td><td>For example .m. Found automatically if empty.</td></tr>
+<tr><td>Most symbols shown</td><td>30</td><td>From 1 to 60.</td></tr>
+<tr><td>Timeframes</td><td>H1,H4,D1,W1</td><td>Comma separated, up to 8. They become the columns.</td></tr>
+<tr><td>Closed bars each cell starts from</td><td>1000</td><td>History per cell, 100 to 5000.</td></tr>
+<tr><td>Highlight a 9 or 13 this many bars old or less</td><td>2</td><td>Brighter cell for a fresh 9 or 13.</td></tr>
+<tr><td>Show counts one bar away</td><td>on</td><td>Setup at 8 and countdown at 12 get their own cells.</td></tr>
+<tr><td>Draw the setup levels on the chart</td><td>on</td><td>The resistance and support step lines.</td></tr>
+<tr><td>Alerts on 8 / 9 / 12 / 13</td><td>off / on / on / on</td><td>Which events send an alert.</td></tr>
+<tr><td>Panel corner, distances, font size, colours</td><td>top left, 10, 20, 9</td><td>Look and place of the panel.</td></tr>
+<tr><td>Clicking a cell opens that symbol and timeframe</td><td>on</td><td>Opens the chart, or brings it to the front.</td></tr>
+<tr><td>Template for charts opened by a click</td><td>empty</td><td>Optional template name.</td></tr>
+<tr><td>Pop-up alert</td><td>on</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>off</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>on</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>off</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> Pop-up, sound, push and e-mail, each switched separately. The message names Buy or Sell, the event (9, 13, countdown at 12, setup at 8), the symbol and the timeframe. Cells that signal together are sent as one message. Nothing is sent while history loads, twice for the same cell and bar, or in the Strategy Tester.</p>
+<p><b>Buffers.</b> An Expert Advisor can read the four buffers with iCustom. They are listed under How it works under the hood.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Count:</b> the count is the one in the free <b><i><a href="/tools/sequential-countdown-mt4/">Sequential Countdown MT4</a></i></b>. In the MetaTrader 4 Strategy Tester it matched an independent Python calculation on every bar. It also passed an every-tick repaint test (EURUSD H1, 2026, 8,417,316 ticks, 0 changed marks).</li>
+<li><b>Scanner:</b> in the MetaTrader 4 Strategy Tester, 1,091,786 bar records matched the same Python calculation. Each covers the setup and countdown counts, the 9s and 13s, the setup levels and the ages of the latest 9 and 13.</li>
+<li>They came from the engine, the loader and a run through the test period. That was 108 files: EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1, with two settings. Cells used only closed bars. After start-up the panel counts matched on all 8,718,672 checks.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts). No profit or accuracy test was made. The scanner counts bars and is not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>A 9 or a 13 is a count, not a buy or sell signal and not a call that price will turn.</li>
+<li>It places no orders and gives no stop loss, target or lot size.</li>
+<li>A cell needs history for its symbol and timeframe. It reads "loading" until the terminal has it, and "n/a" when there are too few bars.</li>
+<li>A cell shows the latest 9 or 13 within the bars it loaded (1000 by default). An older one reads "-".</li>
+<li>The 9-13 count has variants. Your numbers can differ from another tool that uses another rule.</li>
+<li>The bars come from your broker. Another broker's history can give different counts.</li>
+<li>The panel runs on one chart. Alerts need the terminal running and that chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Cells use closed bars only. They never change after their bar has closed.</p>
+<p><b>What happens if I change the chart timeframe or reload?</b> The panel is built again and every cell reloads its closed bars. You get the same counts with the same history, and no alerts for old counts.</p>
+<p><b>Why might my count differ from another tool?</b> The 9-13 count has variants, such as how the countdown is cancelled or restarted and how the 13 qualifies. This one is described above.</p>
+<p><b>My broker adds a suffix to symbol names. Does it work?</b> Yes. Type EURUSD and the scanner finds names such as EURUSD.m, EURUSDm, EURUSD# or m.EURUSD. You can also put the suffix in Broker suffix to try first.</p>
+<p><b>What do the setup levels on the chart mean?</b> They are the highest high of the latest completed buy setup and the lowest low of the latest completed sell setup. They are reference levels, not signals.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Buffers 2 and 3 hold the number of fresh buy and sell cells.</p>
+<p><b>Can I run it on a VPS?</b> Yes, like any indicator. It needs a running terminal with the chart open. It places no orders.</p>
+<p><b>Is there a free version?</b> Yes. <b><i><a href="/tools/sequential-countdown-mt4/">Sequential Countdown MT4</a></i></b> shows the full count on one chart, with alerts on 9 and 13.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/sequential-scanner-mt5/">Sequential Scanner MT5</a></i></b>, with the same count and panel.</p>
+
+<h2>Try it first</h2>
+<p>Download the free demo from this page and run it in the Strategy Tester on your own symbol. Check the cells against the bars on the charts.</p>
+<p>The free <b><i><a href="/tools/sequential-countdown-mt4/">Sequential Countdown MT4</a></i></b> shows the same count on one chart. It is a good way to learn how a setup and a countdown look before you use the scanner. You do not need it to use the scanner.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+
+<tr><td><b><i><a href="https://www.mql5.com/en/market/product/202384" target="_blank" rel="noopener">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws the Asia, London and New York sessions and killzones, the previous day and week levels and a time panel as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/sequential-scanner-mt5/">Sequential Scanner MT5</a></i></b>: the same scanner for MetaTrader 5.</li>
+<li><b><i><a href="/tools/sequential-countdown-mt4/">Sequential Countdown MT4</a></i></b>: free; the same count on one MetaTrader 4 chart, with alerts on 9 and 13.</li>
+<li><b><i><a href="https://www.mql5.com/en/market/product/211790" target="_blank" rel="noopener">WaveTrend Scanner MT4</a></i></b> - another scanner panel for many symbols and timeframes, for WaveTrend signals.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The scanner counts bars; it does not tell you to buy or sell.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Sequential Scanner MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202422" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/sequential-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/sequential-scanner-mt5/">Sequential Scanner MT5</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The 9-13 sequential count on many symbols and timeframes in one table, with alerts on 9 and 13.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/sequential-scanner-mt5/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201877" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 25 Nov 2026 22:16:09 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

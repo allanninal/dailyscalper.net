@@ -494,3 +494,22 @@ h1 + p, h2 + p, h2 + .lede, h3 + p { margin-top: 0.6rem; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* ============================================================================
+   Product pages (/tools/<slug>/), 7 Dec 2026
+   ========================================================================== */
+.tag--buy { background: var(--buy-bg); color: var(--buy); }
+.shots { display: flex; gap: 0.75rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.5rem; margin-top: 1rem; }
+.shots figure { flex: 0 0 min(88%, 560px); margin: 0; scroll-snap-align: start; }
+.shots img { display: block; width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 10px; background: var(--surface); }
+.shots figcaption { font-size: 0.875rem; color: var(--text-faint); margin-top: 0.35rem; }
+.product-body { max-width: 760px; }
+.product-body h2 { margin-top: 2rem; }
+.product-body h3 { margin-top: 1.5rem; }
+.product-body ul, .product-body ol { padding-left: 1.25rem; }
+.product-body li { margin: 0.3rem 0; }
+.product-body p, .product-body li { overflow-wrap: anywhere; }
+.product-body .quote { border-left: 3px solid var(--accent-fill); padding: 0.25rem 0 0.25rem 1rem; color: var(--text-dim); margin: 1rem 0; }
+.product-body .table-scroll { margin: 1rem 0; }
+.product-table td, .product-table th { text-align: left; vertical-align: top; }
+.product h3 a { display: inline-block; min-height: 24px; padding-block: 2px; }
