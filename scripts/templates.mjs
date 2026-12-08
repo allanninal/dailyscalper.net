@@ -4,6 +4,9 @@
  */
 import { LINKS, SOCIAL } from './config.mjs';
 
+// Link-preview image (og-image.png, source scripts/og-image.html). Bump after re-rendering it so Facebook/X refetch.
+const OG_VERSION = '20261208';
+
 export const esc = (s) =>
   String(s ?? '')
     .replace(/&/g, '&amp;')
@@ -79,8 +82,12 @@ export function head({ title, description, canonical, jsonLd = [] }) {
     <meta property="og:title" content="${esc(title)}">
     <meta property="og:description" content="${esc(description)}">
     <meta property="og:url" content="${esc(canonical)}">
-    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png?v=${OG_VERSION}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DailyScalper: free trade setups, explained step by step. Example sell setup with zone, stop and two targets.">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/og-image.png?v=${OG_VERSION}">
 
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}" crossorigin="anonymous"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>

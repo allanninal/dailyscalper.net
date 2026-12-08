@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- Source of /og-image.png (the link preview on Facebook, X, WhatsApp, Telegram…). 1200x630.
+     Render: scripts/make-og-image.sh  (headless Chrome screenshot). Palette = assets/site.css.
+     Rules: no prices, no win rate / yield / performance claims; the chart is a labelled example. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --bg:#f7f5f0; --surface:#fffdf9; --raised:#efebe2; --hair:#e2ddd1; --text:#26231f; --dim:#5a554c;
+          --accent:#8a5a00; --gold:#e3a72f; --buy:#0b6e4f; --buy-bg:#e3f1ea; --sell:#b3322e; --sell-bg:#f8e4e1; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { background: var(--bg); color: var(--text);
+         font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+         position: relative; }
+  body::before { content: ""; position: absolute; inset: 0;
+    background: radial-gradient(700px 420px at 100% 0%, rgb(227 167 47 / .16), transparent 70%),
+                radial-gradient(600px 380px at 0% 100%, rgb(11 110 79 / .07), transparent 70%); }
+  .wrap { position: absolute; inset: 0; padding: 54px 0 56px 72px; display: grid; grid-template-columns: 590px 1fr; gap: 40px; }
+  .brand { display: flex; align-items: center; gap: 16px; font-weight: 700; font-size: 32px; letter-spacing: -.01em; }
+  .brand svg { width: 60px; height: 60px; }
+  h1 { margin-top: 30px; font-size: 58px; line-height: 1.06; letter-spacing: -.025em; font-weight: 800; }
+  h1 em { font-style: normal; color: var(--accent); }
+  p.sub { margin-top: 18px; font-size: 24px; line-height: 1.4; color: var(--dim); max-width: 560px; }
+  .chips { margin-top: 24px; display: flex; gap: 8px; flex-wrap: nowrap; }
+  .chip { background: var(--surface); border: 1.5px solid var(--hair); border-radius: 999px; padding: 8px 14px;
+          font-size: 17px; white-space: nowrap; font-weight: 600; color: var(--text); display: flex; align-items: center; gap: 8px; }
+  .chip i { width: 10px; height: 10px; border-radius: 50%; background: var(--gold); display: inline-block; }
+  .url { position: absolute; left: 72px; bottom: 40px; font-size: 22px; font-weight: 600; color: var(--accent); }
+  .card { align-self: center; margin-right: 56px; background: var(--surface); border: 1.5px solid var(--hair);
+          border-radius: 22px; box-shadow: 0 2px 4px rgb(38 35 31 / .06), 0 18px 40px rgb(38 35 31 / .10); padding: 22px 22px 18px; }
+  .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .tag { font-size: 17px; font-weight: 700; color: var(--dim); letter-spacing: .04em; text-transform: uppercase; }
+  .side { background: var(--sell-bg); color: var(--sell); font-weight: 800; font-size: 17px; padding: 6px 14px; border-radius: 8px; letter-spacing: .04em; }
+  .foot { margin-top: 10px; display: flex; gap: 8px; }
+  .step { flex: 1; background: var(--raised); border-radius: 8px; padding: 8px 0; text-align: center; font-size: 15px; font-weight: 700; color: var(--dim); }
+  .step b { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <div class="brand">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fffdf9"/><rect x="3" y="3" width="58" height="58" rx="12" fill="none" stroke="#e2ddd1" stroke-width="2"/><path d="M13 44l11-12 9 7 17-20" fill="none" stroke="#8a5a00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 19h10v10" fill="none" stroke="#8a5a00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      DailyScalper
+    </div>
+    <h1>Free trade setups, explained <em>step by&nbsp;step</em></h1>
+    <p class="sub">Gold, forex, indices, stocks and crypto. Each with a zone, a stop and two targets.</p>
+    <div class="chips">
+      <span class="chip"><i></i>Daily &amp; weekly</span>
+      <span class="chip"><i></i>Step-by-step videos</span>
+      <span class="chip"><i></i>Every result tracked</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><span class="tag">Example setup</span><span class="side">SELL</span></div>
+    <svg width="436" height="300" viewBox="0 0 436 300" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="14">
+      <!-- grid -->
+      <g stroke="#efebe2" stroke-width="1">
+        <line x1="0" y1="50" x2="436" y2="50"/><line x1="0" y1="110" x2="436" y2="110"/>
+        <line x1="0" y1="170" x2="436" y2="170"/><line x1="0" y1="230" x2="436" y2="230"/>
+      </g>
+      <!-- stop -->
+      <line x1="0" y1="34" x2="436" y2="34" stroke="#b3322e" stroke-width="2.5" stroke-dasharray="8 6"/>
+      <rect x="352" y="21" width="84" height="26" rx="6" fill="#b3322e"/><text x="394" y="39" fill="#fff" text-anchor="middle">STOP</text>
+      <!-- sell zone -->
+      <rect x="0" y="56" width="436" height="40" fill="#e3a72f" fill-opacity=".22"/>
+      <line x1="0" y1="56" x2="436" y2="56" stroke="#e3a72f" stroke-width="1.5"/><line x1="0" y1="96" x2="436" y2="96" stroke="#e3a72f" stroke-width="1.5"/>
+      <rect x="352" y="63" width="84" height="26" rx="6" fill="#8a5a00"/><text x="394" y="81" fill="#fff" text-anchor="middle">ZONE</text>
+      <!-- targets -->
+      <line x1="0" y1="200" x2="436" y2="200" stroke="#0b6e4f" stroke-width="2.5" stroke-dasharray="8 6"/>
+      <rect x="352" y="187" width="84" height="26" rx="6" fill="#0b6e4f"/><text x="394" y="205" fill="#fff" text-anchor="middle">TP1</text>
+      <line x1="0" y1="262" x2="436" y2="262" stroke="#0b6e4f" stroke-width="2.5" stroke-dasharray="8 6"/>
+      <rect x="352" y="249" width="84" height="26" rx="6" fill="#0b6e4f"/><text x="394" y="267" fill="#fff" text-anchor="middle">TP2</text>
+      <!-- candles: rally into the zone, rejection -->
+      <g id="c"></g>
+      <!-- planned path -->
+      <path d="M284 90 C 300 130, 316 200, 330 252" fill="none" stroke="#26231f" stroke-width="2.5" stroke-dasharray="3 6" stroke-linecap="round"/>
+      <path d="M322 244 L331 256 L337 243" fill="none" stroke="#26231f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="foot"><span class="step"><b>1</b> Trend</span><span class="step"><b>2</b> Zone</span><span class="step"><b>3</b> Stop</span><span class="step"><b>4</b> Targets</span></div>
+  </div>
+</div>
+<div class="url">dailyscalper.net</div>
+<script>
+  // [open, high, low, close] in chart pixels (y grows down): a climb into the zone, then a rejection candle.
+  const k = [[238,228,250,232],[232,214,236,218],[218,206,226,210],[210,186,214,190],[190,178,200,196],[196,160,200,166],
+             [166,150,176,156],[156,132,160,138],[138,124,150,146],[146,108,150,114],[114,96,120,100],[100,74,106,82],
+             [82,60,90,90],[90,66,104,100]];
+  const g = document.getElementById('c'), ns = 'http://www.w3.org/2000/svg';
+  k.forEach(([o,h,l,c], i) => {
+    const x = 16 + i * 19, up = c < o, col = up ? '#0b6e4f' : '#b3322e';
+    const w = document.createElementNS(ns, 'line');
+    Object.entries({x1:x+6,x2:x+6,y1:h,y2:l,stroke:col,'stroke-width':2}).forEach(([a,v]) => w.setAttribute(a,v)); g.appendChild(w);
+    const r = document.createElementNS(ns, 'rect');
+    Object.entries({x, y:Math.min(o,c), width:12, height:Math.max(2,Math.abs(o-c)), rx:1.5, fill:col}).forEach(([a,v]) => r.setAttribute(a,v)); g.appendChild(r);
+  });
+</script>
+</body>
+</html>
