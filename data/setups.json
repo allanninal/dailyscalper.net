@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T11:26:54.744Z",
+ "generatedAt": "2026-12-08T11:44:34.748Z",
  "feedAt": "2026-12-08T11:20",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122162360175083453",
-   "video": null
+   "video": {
+    "id": "C5ujQSiTUM8",
+    "title": "Why I'm buying Meta Platforms today"
+   }
   },
   {
    "id": "884170384769932_122162356263083453",
