@@ -132,6 +132,7 @@ export const BOARDS = [
     slug: '/rankings/weekly/',
     source: 'roboforex',
     roboforexPeriod: 1,
+    allTimeDrawdownGate: true, // 8 Dec 2026: also reject all-time max drawdown > maxDrawdownPct
     yieldLabel: 'Yield 1w',
     rankLabel: 'Return per unit of drawdown, ranked on the last 7 days',
   },
@@ -141,6 +142,7 @@ export const BOARDS = [
     slug: '/rankings/monthly/',
     source: 'roboforex',
     roboforexPeriod: 2,
+    allTimeDrawdownGate: true, // 8 Dec 2026: also reject all-time max drawdown > maxDrawdownPct
     yieldLabel: 'Yield 1mo',
     rankLabel: 'Return per unit of drawdown, ranked on the last 30 days',
   },

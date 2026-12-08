@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Session Levels MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="Session Levels MT4 is a free MetaTrader 4 indicator that draws session boxes, killzones and the previous day and week levels. Alerts use closed bars and never">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/session-levels-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Session Levels MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="Session Levels MT4 is a free MetaTrader 4 indicator that draws session boxes, killzones and the previous day and week levels. Alerts use closed bars and never">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/session-levels-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Session Levels MT4","item":"https://www.dailyscalper.net/tools/session-levels-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/session-levels-mt4/#app","name":"Session Levels MT4","description":"Session Levels MT4 is a free MetaTrader 4 indicator that draws session boxes, killzones and the previous day and week levels. Alerts use closed bars and never change after the bar closes. Attach it…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","softwareVersion":"1.3","image":"https://www.dailyscalper.net/assets/tools/session-levels.png","screenshot":"https://www.dailyscalper.net/assets/products/202384/01-eurusd-m15-dark.webp","url":"https://www.dailyscalper.net/tools/session-levels-mt4/","sameAs":"https://www.mql5.com/en/market/product/202384"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/session-levels.png" alt="Session Levels MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Session Levels MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag tag--buy">Free</span><span class="tag">Version 1.3</span></div>
+    <p class="lede" style="margin-top:1rem">The Asia, London and New York session ranges, the London and New York killzones (each in its own city's time, daylight saving included), today's open and the previous day and week highs and lows for MetaTrader 4, with a 50% midline in every box, &quot;Fakeout up&quot; and &quot;Fakeout down&quot; labels and alerts on the first close beyond a level. A time panel shows your local time and the next killzone. Closed bars only; it places no trades. Version 1.3.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202384" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/session-levels/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/202384/01-eurusd-m15-dark.webp"><img src="/assets/products/202384/01-eurusd-m15-dark.webp" alt="Eurusd m15 dark" width="1200" height="675" loading="eager"></a><figcaption>Eurusd m15 dark</figcaption></figure>
+      <figure><a href="/assets/products/202384/02-xauusd-m15-light.webp"><img src="/assets/products/202384/02-xauusd-m15-light.webp" alt="Xauusd m15 light" width="1200" height="675" loading="lazy"></a><figcaption>Xauusd m15 light</figcaption></figure>
+      <figure><a href="/assets/products/202384/03-gbpjpy-m15-killzones.webp"><img src="/assets/products/202384/03-gbpjpy-m15-killzones.webp" alt="Gbpjpy m15 killzones" width="1200" height="675" loading="lazy"></a><figcaption>Gbpjpy m15 killzones</figcaption></figure>
+      <figure><a href="/assets/products/202384/04-how-to-read-it.webp"><img src="/assets/products/202384/04-how-to-read-it.webp" alt="How to read it" width="1200" height="675" loading="lazy"></a><figcaption>How to read it</figcaption></figure>
+      <figure><a href="/assets/products/202384/05-inputs.webp"><img src="/assets/products/202384/05-inputs.webp" alt="Inputs" width="1200" height="675" loading="lazy"></a><figcaption>Inputs</figcaption></figure>
+      <figure><a href="/assets/products/202384/06-alerts.webp"><img src="/assets/products/202384/06-alerts.webp" alt="Alerts" width="1200" height="675" loading="lazy"></a><figcaption>Alerts</figcaption></figure>
+      <figure><a href="/assets/products/202384/07-killzones.webp"><img src="/assets/products/202384/07-killzones.webp" alt="Killzones" width="1200" height="675" loading="lazy"></a><figcaption>Killzones</figcaption></figure>
+      <figure><a href="/assets/products/202384/08-data-window.webp"><img src="/assets/products/202384/08-data-window.webp" alt="Data window" width="1200" height="675" loading="lazy"></a><figcaption>Data window</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Session Levels MT4</b> is a free MetaTrader 4 indicator that draws session boxes, killzones and the previous day and week levels. Alerts use closed bars and never change after the bar closes. Attach it to a chart, or watch it on history in the Strategy Tester's visual mode.</p>
+
+<div class="callout"><p><b>It draws, marks and alerts. It does not trade.</b> It shows levels, not entries.</p></div>
+
+<h2>In plain words</h2>
+<p>Forex and gold trade around the clock, but activity comes in waves. Asia, London and New York each open at a different hour, and price often moves most at those opens.</p>
+<p>Many traders mark three things by hand. They are each session's high and low, the high and low of yesterday and last week, and today's open. Price often reacts near these levels. They are easy to misplace, and the hours shift when clocks change.</p>
+<p><b><i><a href="/tools/session-levels/">Session Levels</a></i></b> draws them for you, at the same hours on any broker. A small panel shows your own time and the next <b>killzone</b>, a short window that many traders watch.</p>
+<p>The indicator shows where the levels are. It does not say which way price will go.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>Three <b>session boxes</b> appear: Asia, London and New York. The top and bottom of a box are the session high and low. The session in progress grows live and its label says "forming".</li>
+<li>Filled <b>killzone boxes</b> sit inside the sessions. By default these are the London and New York killzones, 07:00 to 10:00 in each city's own time.</li>
+<li>Horizontal lines mark the <b>previous day</b> and <b>previous week</b> high and low, with price labels, and a line marks <b>today's open</b>.</li>
+<li>After Asia closes, its high and low run on as lines to the end of the trading day. Each box also has a 50% midline.</li>
+<li>When a bar closes beyond a level, you get an alert. A bar that breaks the overnight range and closes back inside gets a <b>Fakeout</b> label ("Fakeout down" or "Fakeout up").</li>
+<li>A <b>time panel</b> in the lower-left corner shows your time, New York and London time, and the next killzone in your time.</li>
+</ol>
+<h3>Worked example</h3>
+<p>With the defaults, the London killzone is the 07:00 to 10:00 window in London. The indicator draws it as a filled box at that London time on any broker. The box label shows its start in your time, and the panel counts down to the next killzone in your time.</p>
+<p>An alert reads, for example, "EURUSD M15: closed above previous day high 1.0850". The price in that line is an example of the format, not a signal.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator for MetaTrader 4, drawn on the price chart. Sessions and killzones work on M1 to H4 (killzones on M1 to H1). Above H4 it draws only the previous day and week levels.</td></tr>
+<tr><td><b>Draws</b></td><td>Session boxes, killzones, 50% midlines, previous day and week high and low, today's open, Asia high and low run-on lines, fakeout labels, a time panel.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. Alerts, signal values and fakeout marks use closed bars and do not change afterwards. Only the box of the session in progress grows while it forms.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>Everything is calculated again from history, so you get the same boxes and levels. No alerts are sent while the history loads.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. Each kind fires at most once per trading day.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. Everything is built in.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any symbol your broker offers. Tested in the MetaTrader 4 Strategy Tester on EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1 and H4 (see How it was checked).</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to an M1 to H4 chart. Boxes and levels are drawn for the last 5 days.</li>
+<li>Leave Broker server clock on Auto. The indicator detects your broker's time and daylight saving.</li>
+<li>Read the time panel in the lower-left corner. It takes your time zone from your computer.</li>
+<li>Choose which alerts you want. Pop-up and push are on. For push, set your MetaQuotes ID in the terminal options.</li>
+</ol>
+<p>The defaults work without tuning. The first input to change is usually the killzone times.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who mark session ranges and daily or weekly levels by hand and want them drawn automatically, on any symbol.</p>
+<p>Not for you if you want buy and sell signals or an automatic trading system.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Session times and the broker clock</h3>
+<p>Session times are entered in New York time. The defaults are Asia 19:00 to 04:00, London 03:00 to 12:00 and New York 08:00 to 17:00. The indicator converts each bar from your broker's clock, including daylight saving, so the boxes sit on the same hours on any broker.</p>
+<p>The broker's clock is turned into UTC with the broker's offset. Auto reads that offset as the server time minus UTC, and it knows New York close and European server clocks. New York time then follows the US daylight-saving rules. London time follows the UK rules. Your time comes from your computer's clock, or from an offset you type in.</p>
+<h3>Killzones</h3>
+<p>The defaults are common ones. You can change every start and end time.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Killzone</th><th>Default times</th><th>On by default</th></tr>
+<tr><td>Asia</td><td>20:00 to 00:00 New York time</td><td>no</td></tr>
+<tr><td>London</td><td>07:00 to 10:00 London time</td><td>yes</td></tr>
+<tr><td>New York</td><td>07:00 to 10:00 New York time</td><td>yes</td></tr>
+<tr><td>London close</td><td>15:00 to 17:00 London time</td><td>no</td></tr>
+</table></div>
+<p>The London killzone moves on the chart for about three weeks a year, when only one of the two countries is on summer time. It stays at 07:00 in London. Box labels show the start in your time.</p>
+<h3>Levels and alerts</h3>
+<p>Alerts fire on a close above the previous day high or below the previous day low. After the Asia session they also fire on a close above the Asia high or below the Asia low. Each kind fires at most once per trading day.</p>
+<h3>Fakeout marker</h3>
+<p>The overnight range is the high and low from 17:00 to 02:00 New York time (22:00 to 07:00 UK). From 02:00 to 11:00 the indicator watches the first bar that trades beyond one side of the range.</p>
+<p>If that bar or the next one closes back inside the range, the closing bar gets a label "Fakeout down" (bearish) or "Fakeout up" (bullish). Above the high is bearish and below the low is bullish. Each side is marked once per day.</p>
+<p>The range is separate from the Asia box, which keeps its own times. The marker works on M1 to H1. An optional filter keeps only bearish fakeouts after lower daily highs and lows, and only bullish ones after higher highs and lows.</p>
+<p><b>Test result:</b> trading this fakeout toward the other side of the range was tested on all 37 RoboForex symbols, 2020 to 2026. Data from July 2023 was held out. It did not pass on any symbol, including EURUSD, GBPUSD and XAUUSD. So the marker is a chart note and an alert, not a trade signal.</p>
+<h3>Colours</h3>
+<p>On a dark or a light chart the boxes and lines pick a matching set. Any colour can still be set by hand.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th></tr>
+<tr><td>Days to draw</td><td>5 – how many days get boxes and lines.</td></tr>
+<tr><td>Show Asia / London / New York</td><td>on – draw each session, with its own colour.</td></tr>
+<tr><td>Session start and end (HH:MM, New York time)</td><td>Asia 19:00 to 04:00, London 03:00 to 12:00, New York 08:00 to 17:00.</td></tr>
+<tr><td>Label each box</td><td>on – box text.</td></tr>
+<tr><td>Fill the session boxes</td><td>off – sessions are outlined and the killzones filled. Where two filled boxes overlap, the chart mixes their colours, so only one kind is filled. On turns it around.</td></tr>
+<tr><td>Previous day, previous week, today's open</td><td>on – show each level.</td></tr>
+<tr><td>Price labels, Line width</td><td>on, 1 – level labels and line width.</td></tr>
+<tr><td>Broker server clock</td><td>Auto – Auto, New York close, EET, or fixed offset.</td></tr>
+<tr><td>Broker offset from UTC, hours</td><td>0 – used only with the fixed offset.</td></tr>
+<tr><td>Alert kinds</td><td>all on – previous day high, previous day low, Asia high, Asia low.</td></tr>
+<tr><td>Mark fakeouts of the overnight range, Draw the marker</td><td>on – the label "Fakeout down" (bearish) or "Fakeout up" (bullish).</td></tr>
+<tr><td>Range start and end, Fakeout window start and end (HH:MM, New York time)</td><td>Range 17:00 to 02:00, window 02:00 to 11:00.</td></tr>
+<tr><td>Bars to close back inside</td><td>2 – the break bar or the next one. 1 means the break bar only; the maximum is 5.</td></tr>
+<tr><td>Daily-structure filter</td><td>off – when on, only fakeouts that agree with the daily swing highs and lows.</td></tr>
+<tr><td>Alert on a fakeout</td><td>on.</td></tr>
+<tr><td>Pop-up</td><td>on; Sound – off (file alert.wav); Push – on; E-mail – off.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false – Prints lines that start with "DBG" in the Experts tab, for bug reports.</td></tr>
+<tr><td>Draw killzones</td><td>on – all killzones on M1 to H1.</td></tr>
+<tr><td>Asia, London, New York, London close killzone</td><td>London and New York on. Each has a start and end (HH:MM), the city its times are in, and a colour.</td></tr>
+<tr><td>50% midline</td><td>on – in each session and killzone box.</td></tr>
+<tr><td>Session open lines</td><td>off – each session's open, to the end of the trading day.</td></tr>
+<tr><td>Asia / London / New York high and low run on</td><td>Asia on, London and New York off.</td></tr>
+<tr><td>Time panel, Panel corner</td><td>on, lower left.</td></tr>
+<tr><td>Your time zone from this computer</td><td>on. When off, your offset from UTC in hours (5.5 for India, for example).</td></tr>
+<tr><td>Box labels show the start in your time</td><td>on.</td></tr>
+<tr><td>Colours</td><td>None – follow the chart. Pick a colour to set it by hand.</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisor use</h2>
+<p>An alert starts with the indicator name, then the symbol and timeframe, and reads, for example, "EURUSD M15: closed above previous day high 1.0850". For push alerts, set your MetaQuotes ID under Tools, Options, Notifications.</p>
+<p>You can read twelve buffers with iCustom. They hold the previous day high and low, the previous week high and low, and the Asia high and low so far. The seventh is a signal value. It is +1 for a close above the previous day high and -1 below the low. It is +2 above the Asia high and -2 below the Asia low. The eighth is the fakeout marker: -1 bearish, +1 bullish, +2 both on one bar, empty otherwise. Buffers nine to twelve hold the killzone of the bar, its high and low so far, and its open. The killzone is 1 Asia, 2 London, 3 New York or 4 London close.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Values and fakeout marker:</b> in the MetaTrader 4 Strategy Tester the fakeout marks and the seven older buffers matched an independent Python calculation. It covered EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1 and H4 in four settings (48 files, all matched). The default setting gave 1,441 marks on H1 across the four symbols. Above H1 the marker is off, and the test confirmed it stays empty there.</li>
+<li><b>Repaint:</b> an every-tick run in the MetaTrader 4 Strategy Tester on EURUSD H1, 2026, used 8,417,316 ticks and 4,812 closed bars. It produced 513 signal and fakeout values. 0 signals or fakeout marks changed after their bar closed, and 0 appeared on the live bar.</li>
+<li><b>Killzones (1.3):</b> the four killzone buffers matched an independent Python calculation. London used London time and New York used New York time (72 files, 64,338 killzones, all matched). The data covered 12 weeks when only the US or only the UK was on summer time.</li>
+<li>Strategy Tester runs on EURUSD, GBPJPY, XAUUSD and BTCUSD finished with no errors. The chart screenshots are real MetaTrader 4 charts.</li>
+</ul>
+<p>MetaTrader 4 has no transparency, so a filled box is the session colour blended into the chart background. On a closed market, the Auto clock assumes the New York close. Set Broker server clock if your broker uses another clock.</p>
+<p><b>Not tested:</b> alerts on a live chart. No profit or accuracy test of the levels was made. They are context, not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>It does not trade and gives no entry, stop loss, target or lot size.</li>
+<li>A level is not a promise. Price can pass through any level.</li>
+<li>The box of the session in progress changes until the session ends.</li>
+<li>Above H4 only the previous day and week levels are drawn. Killzones and the fakeout marker need H1 or lower.</li>
+<li>Bars come from your broker. Another broker's history can give slightly different highs and lows.</li>
+<li>In the Strategy Tester, Auto assumes a New York close server clock. Choose the clock yourself there.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> The box of the session in progress grows as price moves. Alerts and signal values use closed bars and do not change.</p>
+<p><b>What happens if I change the timeframe or reload?</b> Everything is calculated again from history and looks the same. No alerts are sent for old levels.</p>
+<p><b>Is a fakeout a trade signal?</b> No. The test found no edge on any of 37 symbols, so treat it as a marker and an alert.</p>
+<p><b>Why does the London killzone shift by an hour on the chart in March and in October or November?</b> The US and the UK change their clocks on different dates. The killzone stays at 07:00 London time.</p>
+<p><b>Do I need to set my broker's time zone?</b> No, Auto detects it. In the Strategy Tester choose the clock yourself.</p>
+<p><b>Does it work in the Strategy Tester?</b> Yes, in visual mode, on any symbol. Without visual mode it skips the drawing and runs fast.</p>
+<p><b>Does it work on gold and crypto?</b> Yes, on any symbol the broker offers.</p>
+<p><b>Will I get alerts on my phone?</b> Yes, push is on by default. Set your MetaQuotes ID.</p>
+
+<h2>Try it first</h2>
+<p>Add it to a chart of your own symbol. Or open the Strategy Tester in visual mode and watch the boxes and levels form on history. Compare them with the bars you know.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/smc-zones-mt4/">SMC Zones MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws order blocks, fair value gaps and structure breaks as context. It describes past bars.</td></tr>
+<tr><td><b><i><a href="/tools/prior-day-breakout-mt4/">Prior Day Breakout MT4</a></i></b></td><td>Run the EA on the same symbol.</td><td>The EA trades a close beyond the previous-day high or low, the levels this indicator draws. The indicator uses New York time and the EA uses the server day, so they match on a New York-close broker.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+<tr><td><b><i><a href="/tools/squeeze-momentum-signals-mt4/">Squeeze Momentum Signals MT4</a></i></b></td><td>Add it to the same chart.</td><td>It shows when volatility is compressed and when it releases, with a momentum histogram.</td></tr>
+<tr><td><b><i><a href="/tools/wavetrend-signals-mt4/">WaveTrend Signals MT4</a></i></b></td><td>Add it to the same chart.</td><td>It marks WT1 and WT2 crosses in the overbought and oversold zones, another view of momentum.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/session-levels/">Session Levels</a></i></b>: the same indicator for MetaTrader 5.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>The defaults are a starting point. An indicator does not predict price, and trading carries a risk of loss.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Session Levels MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202384" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/session-levels.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/session-levels/">Session Levels</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Asia, London and New York session ranges, London and New York killzones in each city's own time, a 50% midline, previous day and week highs and lows and a time panel, with break alerts. Version 1.3.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/session-levels/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201881" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Tue, 08 Dec 2026 01:37:41 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

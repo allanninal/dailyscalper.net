@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>MACD Multi Timeframe Signal Alerts: Indicator, free for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="MACD Multi Timeframe Signal Alerts is a free MetaTrader 5 indicator that draws MACD from the chart's timeframe or a higher one. It marks a BUY or SELL where M">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/macd-multi-timeframe-signal-alerts/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MACD Multi Timeframe Signal Alerts: Indicator, free for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="MACD Multi Timeframe Signal Alerts is a free MetaTrader 5 indicator that draws MACD from the chart's timeframe or a higher one. It marks a BUY or SELL where M">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/macd-multi-timeframe-signal-alerts/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"MACD Multi Timeframe Signal Alerts","item":"https://www.dailyscalper.net/tools/macd-multi-timeframe-signal-alerts/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/macd-multi-timeframe-signal-alerts/#app","name":"MACD Multi Timeframe Signal Alerts","description":"MACD Multi Timeframe Signal Alerts is a free MetaTrader 5 indicator that draws MACD from the chart's timeframe or a higher one. It marks a BUY or SELL where MACD crosses its signal line, marks…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","softwareVersion":"1.0","image":"https://www.dailyscalper.net/assets/tools/macd-multi-timeframe-signal-alerts.png","url":"https://www.dailyscalper.net/tools/macd-multi-timeframe-signal-alerts/","sameAs":"https://www.mql5.com/en/market/product/212129"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/macd-multi-timeframe-signal-alerts.png" alt="MACD Multi Timeframe Signal Alerts logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">MACD Multi Timeframe Signal Alerts</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag tag--buy">Free</span><span class="tag">Version 1.0</span></div>
+    <p class="lede" style="margin-top:1rem">Free MetaTrader 5 indicator. MACD from the chart’s timeframe or any higher one, with a four-colour histogram; BUY or SELL marks on signal-line crosses, zero-line cross marks and alerts. Closed bars only, no repaint.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212129" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/macd-multi-timeframe-signal-alerts-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>MACD Multi Timeframe Signal Alerts</b> is a free MetaTrader 5 indicator that draws MACD from the chart's timeframe or a higher one. It marks a BUY or SELL where MACD crosses its signal line, marks zero-line crosses and sends alerts. Marks and alerts appear when a bar closes and never move afterwards. Attach it to a chart, or watch it on history in the Strategy Tester's visual mode.</p>
+
+<div class="callout"><p><b>It draws, marks and alerts. It does not trade.</b></p></div>
+
+<h2>In plain words</h2>
+<p><b>MACD</b> compares two moving averages of the closing price, a fast one and a slow one. When the fast average pulls away from the slow one, price is moving with force. When the gap shrinks, the move is losing speed.</p>
+<p>The gap between the two averages is drawn as the <b>MACD line</b>. A second, smoother line averages the MACD line itself. It is the <b>signal line</b>.</p>
+<p>When the MACD line crosses above the signal line, momentum is turning up. When it crosses below, momentum is turning down. The indicator marks each crossing: green for BUY, red for SELL. A third mark shows when MACD crosses the zero line.</p>
+<p>Many traders read MACD on a higher timeframe than the one they trade. Here you can do that on one chart. The higher-timeframe line uses only bars that had already closed, so the history you see is what you would have seen live.</p>
+<p>The marks show where momentum crossed. They do not say where price goes next.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>The <b>MACD line</b> (soft blue) and the <b>signal line</b> (thin grey) run in their own window below the chart, around a dotted zero line.</li>
+<li>The <b>histogram</b>, MACD minus the signal line, has four colours. Above zero: strong green while it rises, pale green while it falls. Below zero: pale red while it rises, strong red while it falls.</li>
+<li>MACD crosses above the signal line and the bar closes. That bar gets a <b>green dot</b> on the MACD line and a blue arrow under its low on the price chart. This is the BUY mark.</li>
+<li>MACD crosses below the signal line and the bar closes. The bar gets a <b>red dot</b> and a red arrow over its high. This is the SELL mark.</li>
+<li>A small mark on the zero line shows MACD crossing zero: green upward, red downward.</li>
+</ol>
+<p>A small label in the window shows the timeframe used and the histogram state. It also shows the latest signal with its age, for example "last BUY 3 bars ago". The colours are soft mid-tones that read on dark and light charts.</p>
+<h3>Worked example</h3>
+<p>XAUUSD H4, default inputs, taken from the parity test of this indicator (terminal history, bar open times in server time). MACD and the signal line are in price units.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Bar opens</th><th>Close</th><th>MACD</th><th>Signal line</th><th>Histogram</th><th>State</th></tr>
+<tr><td>16 Nov 2026 12:00</td><td>3865.68</td><td>-47.03</td><td>-44.68</td><td>-2.36</td><td>MACD below the signal line</td></tr>
+<tr><td>16 Nov 2026 16:00</td><td>3856.22</td><td>-46.05</td><td>-44.95</td><td>-1.10</td><td>MACD below the signal line</td></tr>
+<tr><td>16 Nov 2026 20:00</td><td>3854.78</td><td>-44.87</td><td>-44.94</td><td>0.06</td><td>crosses above: BUY mark</td></tr>
+<tr><td>17 Nov 2026 00:00</td><td>3866.31</td><td>-42.52</td><td>-44.45</td><td>1.94</td><td>stays above</td></tr>
+</table></div>
+<p>On the 16:00 bar MACD was 1.10 below its signal line. On the 20:00 bar it is 0.06 above it, so the histogram turns positive. The bar before had MACD below the line, so this is a cross. Once the 20:00 bar has closed, it gets the green dot and the arrow.</p>
+<p>Both lines are below zero here. With "BUY only below zero" switched on, this BUY would be kept.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator in its own window below the chart, for MetaTrader 5.</td></tr>
+<tr><td><b>Draws</b></td><td>The MACD line, the signal line, a four-colour histogram, BUY and SELL dots, zero-cross marks, arrows on the price chart and a state label.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. A dot, arrow or alert never moves afterwards. The lines of the forming bar move with price, and the forming bar is never marked.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>All marks are calculated again from closed bars and come out the same, with the same inputs and the same history. No alerts are sent for old signals.</td></tr>
+<tr><td><b>Higher timeframe</b></td><td>Optional input, up to W1. A lower timeframe than the chart's falls back to the chart's own. A chart bar shows only higher-timeframe bars that had already closed.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One alert per closed-bar signal, and zero-line crosses alert too. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. Everything is built in.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Any symbol and any chart timeframe. Tested on EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1 and H4.</td></tr>
+<tr><td><b>History needed</b></td><td>The first values appear on the 34th bar of history with the default lengths.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart from the Navigator, under Indicators. It opens in its own window below the chart.</li>
+<li>Leave Timeframe on current to read the chart's own MACD, or choose a higher one, for example H4 on an H1 chart. The lengths 12, 26 and 9 are the usual MACD values.</li>
+<li>Look for a green dot (BUY) and a red dot (SELL), each with an arrow on the price chart.</li>
+<li>The defaults work without tuning. Change Timeframe first. Change Signal line average (EMA or SMA) if you compare with MetaTrader's own MACD.</li>
+<li>Pop-up and push alerts are on. For push alerts, set your MetaQuotes ID under Tools, Options, Notifications.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who read MACD on a higher timeframe while they trade a lower one. Also for those who know the four-colour MACD from TradingView and want it in MetaTrader 5 with alerts.</p>
+<p>Not for you if you want a ready-made trading system. MACD crosses often, and you decide which crosses matter.</p>
+
+<h2>How it works under the hood</h2>
+<h3>The formula</h3>
+<ul>
+<li><b>MACD</b> = EMA of the close over 12 bars minus EMA over 26 bars.</li>
+<li><b>Signal line</b> = EMA of MACD over 9 bars, or an SMA of MACD, as in MetaTrader's own MACD.</li>
+<li><b>Histogram</b> = MACD minus the signal line.</li>
+</ul>
+<p>Each EMA starts from the average of its first closes, as on TradingView. This is why values can differ a little from other MACD indicators. The signal line starts once 9 MACD values exist.</p>
+<h3>Signals and marks</h3>
+<ul>
+<li><b>BUY</b>: MACD is above the signal line and was at or below it on the bar before. <b>SELL</b>: the mirror image.</li>
+<li><b>Zero filter</b> (off by default): a BUY needs MACD below zero, a SELL needs MACD above zero. A cross the filter skips gets a small grey dot.</li>
+<li><b>Zero cross</b>: MACD moves from at or below zero to above zero (green), or from at or above zero to below it (red).</li>
+<li><b>Histogram colour</b>: above zero when the histogram is zero or more. Rising means it is higher than on the bar before.</li>
+</ul>
+<h3>Higher timeframe without repainting</h3>
+<p>Set Timeframe to H4 on an H1 chart and the window shows the H4 MACD. A chart bar shows the newest H4 bar that has closed by the time the chart bar closes. The line steps once per H4 bar, on the H1 bar that completes it, and stays there.</p>
+<p>Many multi-timeframe indicators show the forming higher-timeframe bar on older chart bars. Their history then looks better than it was live. This one never does. A mark is placed on the chart bar where its higher-timeframe bar first shows.</p>
+<h3>Closed bars and alerts</h3>
+<p>Marks and arrows are drawn for closed chart bars only. An alert fires once, when the bar that carries the signal has just closed. Nothing is sent while the history loads. If the higher-timeframe history is still arriving, the window fills in when it is complete.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Timeframe</td><td>current</td><td>The chart's own, or a higher one up to W1. A lower one falls back to the chart's.</td></tr>
+<tr><td>Fast EMA, slow EMA, signal line length</td><td>12, 26, 9</td><td>The MACD lengths.</td></tr>
+<tr><td>Signal line average</td><td>EMA</td><td>EMA (TradingView) or SMA (MetaTrader's MACD).</td></tr>
+<tr><td>BUY only below zero, SELL only above zero</td><td>off</td><td>A cross on the other side gets only a small grey dot.</td></tr>
+<tr><td>Mark crosses the zero filter skipped</td><td>on</td><td>The small grey dot for skipped crosses.</td></tr>
+<tr><td>Mark zero-line crosses</td><td>on</td><td>The mark on the zero line.</td></tr>
+<tr><td>Alert on zero-line crosses too</td><td>on</td><td>Zero-line crosses send an alert as well.</td></tr>
+<tr><td>Arrows on the price chart</td><td>on</td><td>For BUY and SELL, on the last 2000 bars.</td></tr>
+<tr><td>Arrow colours</td><td>blue / red</td><td>BUY and SELL arrows.</td></tr>
+<tr><td>State label in the window</td><td>on</td><td>The small label with the state and the latest signal.</td></tr>
+<tr><td>Pop-up</td><td>on</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Sound</td><td>off (file alert.wav)</td><td>Plays a file from the terminal Sounds folder.</td></tr>
+<tr><td>Push</td><td>on</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>off</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> One alert per closed bar, never while the history loads. The message says BUY or SELL (and the zero cross, if any), the timeframe used and the close.</p>
+<p><b>Buffers for Expert Advisors.</b> Buffer 2 is MACD, 3 is the signal line, 0 is the histogram and 1 its colour (0 to 3). Buffer 7 holds MACD on a BUY bar and buffer 8 on a SELL bar. Buffers 11 and 12 hold 0 on a zero cross up and down. They are empty otherwise.</p>
+
+<h2>How often</h2>
+<p>Per month per symbol with the defaults (EURUSD, GBPUSD, USDJPY, XAUUSD, BTCUSD, closed bars, 2024 to 2026; <i>a code count, not a trading result</i>). BUY and SELL together: M15 about 152 to 234, H1 about 37 to 55, H4 about 9 to 14, D1 about 1 to 2. Zero-line crosses: M15 about 67 to 106, H1 about 16 to 25, H4 about 4 to 7, D1 about 1. With a higher timeframe set, the counts are those of that timeframe.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Calculation:</b> an independent Python version was compared bar by bar with MACD, the signal line, the histogram colour and every signal and zero cross. It ran on EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1 and H4. Four input sets were used, two with a higher timeframe (H4 and D1). All 48 files matched (147,755 signals and zero crosses).</li>
+<li><b>Repaint:</b> an every-tick run on EURUSD H1 with the H4 MACD (10.4 million ticks, 4,644 closed bars). No MACD or signal-line value and no signal changed after its bar closed, and no signal showed on the live bar.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts). No profit or accuracy test was made. The indicator marks MACD crosses and is not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>A cross is not a turning point. MACD often crosses back and forth in a sideways market, and many marks follow.</li>
+<li>MACD is built from past prices, so it reacts after price has moved.</li>
+<li>It places no orders and gives no stop loss, target or lot size.</li>
+<li>The lines of the forming bar move until it closes. Only closed bars carry marks.</li>
+<li>The bars come from your broker. Another broker's history gives slightly different values and sometimes different crosses.</li>
+<li>Alerts need the terminal running and the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> The lines of the forming bar move with price. Once a bar has closed, its values, dots, arrows and alerts do not change. With a higher timeframe, a chart bar shows only higher-timeframe bars that had closed by then.</p>
+<p><b>What happens if I change the timeframe or reload?</b> All marks are calculated again from closed bars. You get the same marks with the same history, and no alerts for old signals.</p>
+<p><b>Why does the line look like steps with a higher timeframe?</b> Each step is one closed higher-timeframe bar. A smooth line would need the forming bar, which changes until it closes.</p>
+<p><b>Why does it differ a little from another MACD?</b> Versions differ in how the averages start and in the signal line (EMA or SMA). Here the EMAs start from the average of their first bars, as on TradingView.</p>
+<p><b>Does it work in the Strategy Tester?</b> Yes, in visual mode, on any symbol. Alerts are silent there.</p>
+<p><b>Does it work on gold and crypto?</b> Yes, on any symbol and timeframe.</p>
+<p><b>Will I get alerts on my phone?</b> Yes, push is on by default. Set your MetaQuotes ID.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. See the buffers above.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i><a href="/tools/macd-multi-timeframe-signal-alerts-mt4/">MACD Multi Timeframe Signal Alerts MT4</a></i></b>, with the same inputs and signals.</p>
+
+<h2>Try it first</h2>
+<p>This indicator is free. Attach it to a chart, or run it in the Strategy Tester's visual mode on your own symbol. Watch the marks appear as bars close.</p>
+<p>Compare a mark with the MACD of your own platform before you rely on it. Use a demo account first if you plan to trade on the signals.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+<tr><td><b><i><a href="/tools/session-levels/">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>It draws session boxes, killzones and previous day and week levels as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="/tools/divergence-signal-alerts/">Divergence Signal Alerts</a></i></b></td><td>Add it to the same chart.</td><td>It marks RSI and MACD divergences against price, a second view of the same momentum.</td></tr>
+<tr><td><b><i><a href="/tools/wavetrend-signals/">WaveTrend Signals</a></i></b></td><td>Add it to the same chart.</td><td>It marks WT1 and WT2 crosses in the overbought and oversold zones, another view of momentum.</td></tr>
+<tr><td><b><i><a href="/tools/indicator-arrow-trader/">Indicator Arrow Trader</a></i></b></td><td>Name this indicator and the buffers that hold its signals in the EA.</td><td>The EA trades the signals of an indicator you choose, on the closed bar, with a stop loss and a fixed 0.01 lot. Test it on a demo account first.</td></tr>
+<tr><td><b><i><a href="/tools/repaint-and-signal-scorecard/">Repaint and Signal Scorecard</a></i></b></td><td>Name this indicator and the buffers that hold its signals in the scorecard.</td><td>It checks whether those signals repaint and how they did on the chart's history. It places no trades.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/macd-multi-timeframe-signal-alerts-mt4/">MACD Multi Timeframe Signal Alerts MT4</a></i></b>: the same indicator for MetaTrader 4.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>The defaults are a starting point. An indicator does not predict price, and trading carries a risk of loss.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get MACD Multi Timeframe Signal Alerts</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212129" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/macd-multi-timeframe-signal-alerts.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/macd-multi-timeframe-signal-alerts-mt4/">MACD Multi Timeframe Signal Alerts MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The MetaTrader 4 edition of MACD Multi Timeframe Signal Alerts: MACD from the chart's timeframe or any higher one with a four-colour histogram, BUY or SELL marks on signal-line crosses, zero-line cross marks and alerts. Closed bars only, no repaint.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/macd-multi-timeframe-signal-alerts-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212131" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Tue, 08 Dec 2026 01:37:41 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

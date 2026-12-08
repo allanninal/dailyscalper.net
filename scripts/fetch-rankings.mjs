@@ -57,7 +57,7 @@ async function collectRoboForex(maxRows = 500, period = PERIOD.roboforex) {
   return rows;
 }
 
-function evaluateRoboForex(raw) {
+function evaluateRoboForex(raw, allTime = null) {
   const g = GATES.roboforex;
   const curve = (raw.profit_percent_chart ?? []).map(([, pct]) => pct);
   const ddOfficial = Math.abs(raw.dd_max ?? 0);
@@ -68,6 +68,14 @@ function evaluateRoboForex(raw) {
   if (trackDays !== null && trackDays < g.minTrackRecordDays)
     rejections.push(`only ${trackDays}d track record`);
   if (ddOfficial > g.maxDrawdownPct) rejections.push(`${round(ddOfficial, 1)}% max drawdown`);
+  // Allan, 8 Dec 2026: a short window can hide a deep past fall, so the weekly and monthly boards also gate on the
+  // strategy's ALL-TIME drawdown (RoboForex period 0). Unknown all-time drawdown = not eligible.
+  let ddAllTime = null;
+  if (allTime) {
+    ddAllTime = allTime.get(`${raw.source_id}-${raw.login}`) ?? null;
+    if (ddAllTime === null) rejections.push('all-time drawdown not published');
+    else if (ddAllTime > g.maxDrawdownPct) rejections.push(`${round(ddAllTime, 1)}% all-time drawdown`);
+  }
   if ((raw.deal_count ?? 0) < g.minDeals) rejections.push(`${raw.deal_count ?? 0} trades`);
   if ((raw.subscriber_count ?? 0) < g.minCopiers)
     rejections.push(`${raw.subscriber_count ?? 0} copiers`);
@@ -89,6 +97,7 @@ function evaluateRoboForex(raw) {
     yieldPct: round(raw.profit_percent, 2),
     drawdownPct: round(ddOfficial, 2),
     drawdownSource: 'broker-published',
+    ...(ddAllTime !== null ? { drawdownAllTimePct: round(ddAllTime, 2) } : {}),
     trades: raw.deal_count ?? null,
     copiers: raw.subscriber_count ?? 0,
     trackDays,
@@ -341,7 +350,7 @@ async function main() {
   let lf = [];
 
   try {
-    rf = (await collectRoboForex()).map(evaluateRoboForex);
+    rf = (await collectRoboForex()).map((r) => evaluateRoboForex(r));
   } catch (e) {
     errors.push(`roboforex: ${e.message}`);
   }
@@ -363,10 +372,23 @@ async function main() {
      parameter at all, so it joins the all-time board only. A board that fails to
      fetch is omitted rather than published empty. */
   const boards = {};
+  let allTime = null; // id -> all-time max drawdown, for boards with allTimeDrawdownGate
+  if (BOARDS.some((b) => b.allTimeDrawdownGate)) {
+    try {
+      allTime = new Map(
+        (await collectRoboForex(20000, 0)).map((e) => [`${e.source_id}-${e.login}`, Math.abs(e.dd_max ?? 0)])
+      );
+    } catch (e) {
+      errors.push(`all-time drawdown: ${e.message}`);
+    }
+  }
   for (const board of BOARDS) {
     if (board.source !== 'roboforex') continue;
+    if (board.allTimeDrawdownGate && !allTime) continue; // never publish these boards without the gate
     try {
-      const rows = (await collectRoboForex(500, board.roboforexPeriod)).map(evaluateRoboForex);
+      const rows = (await collectRoboForex(500, board.roboforexPeriod)).map((r) =>
+        evaluateRoboForex(r, board.allTimeDrawdownGate ? allTime : null)
+      );
       boards[board.key] = {
         label: board.label,
         roboforex: summarise(rows),

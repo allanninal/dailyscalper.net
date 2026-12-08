@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>WaveTrend Scanner MT4: MT4 indicator for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="WaveTrend Scanner MT4 is an indicator for MetaTrader 4 that scans many symbols and timeframes in one panel. Each cell shows the latest WaveTrend signal and it">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/wavetrend-scanner-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="WaveTrend Scanner MT4: MT4 indicator for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="WaveTrend Scanner MT4 is an indicator for MetaTrader 4 that scans many symbols and timeframes in one panel. Each cell shows the latest WaveTrend signal and it">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/wavetrend-scanner-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"WaveTrend Scanner MT4","item":"https://www.dailyscalper.net/tools/wavetrend-scanner-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/wavetrend-scanner-mt4/#app","name":"WaveTrend Scanner MT4","description":"WaveTrend Scanner MT4 is an indicator for MetaTrader 4 that scans many symbols and timeframes in one panel. Each cell shows the latest WaveTrend signal and its age, or that WaveTrend is stretched…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","softwareVersion":"1.0","image":"https://www.dailyscalper.net/assets/tools/wavetrend-scanner-mt5.png","url":"https://www.dailyscalper.net/tools/wavetrend-scanner-mt4/","sameAs":"https://www.mql5.com/en/market/product/211790"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/wavetrend-scanner-mt5.png" alt="WaveTrend Scanner MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">WaveTrend Scanner MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">Paid</span><span class="tag">Version 1.0</span></div>
+    <p class="lede" style="margin-top:1rem">The MetaTrader 4 edition of WaveTrend Scanner MT5: one panel shows, for many symbols and timeframes, the latest WaveTrend BUY or SELL and how many bars ago, the overbought or oversold zone, a '+' when the next timeframe agrees and DIV for a divergence, with alerts. Closed bars only; it places no orders.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/211790" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/wavetrend-scanner-mt5/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>WaveTrend Scanner MT4</b> is an indicator for MetaTrader 4 that scans many symbols and timeframes in one panel. Each cell shows the latest WaveTrend signal and its age, or that WaveTrend is stretched now. On its own chart it also draws divergences between price and WaveTrend. Cells use closed bars only and never change after their bar has closed. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It draws, marks and alerts. It does not trade.</b> It places no orders. It runs the WaveTrend calculation (LazyBear's public method) for a whole list of charts at once.</p></div>
+
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+
+<h2>In plain words</h2>
+<p>Checking one chart after another for a setup takes time, and a signal on a chart you did not open is a signal you missed. The scanner does that checking for you.</p>
+<p>It uses <b>WaveTrend</b>, an oscillator that shows how stretched price is from its recent average. It has two lines, WT1 and WT2. A signal is a cross of the two lines while price is stretched. A cross up in the <b>oversold</b> zone is a BUY. A cross down in the <b>overbought</b> zone is a SELL.</p>
+<p>The panel has one row for each symbol and one column for each timeframe. A cell tells you how many closed bars ago the latest signal appeared. A fresh signal stands out.</p>
+<p>The scanner also shows two helpers. A "+" tells you that the next timeframe points the same way. A "DIV" tells you that a divergence between price and WaveTrend appeared near the signal.</p>
+<p>The cells show where momentum turned while price was stretched. They do not say where price goes next.</p>
+
+<h2>What you see on the chart</h2>
+<ol>
+<li>A panel with symbols as rows and timeframes as columns. A cell reads "loading" until its history arrives.</li>
+<li><b>BUY 2</b> or <b>SELL 2</b>: the latest signal was 2 closed bars ago. A BUY is WT1 crossing above WT2 in the oversold zone. A SELL is the mirror in the overbought zone.</li>
+<li>A brighter, bold cell while the signal is fresh. You set how many bars count as fresh (3 by default).</li>
+<li><b>OB</b> or <b>OS</b> with a number, in amber: WT1 is in the overbought or oversold zone now and no signal is fresh. The number is WT1, rounded, as in "OB 64". It is a "watch this" state.</li>
+<li>A "+" after BUY or SELL when, on the next timeframe to the right, WT1 is on the same side of WT2.</li>
+<li>"DIV" when a divergence of the same direction was confirmed near the signal.</li>
+<li>A tooltip on each cell with WT1, WT2, the latest signal and the next timeframe's reading. Click a cell to open that chart.</li>
+<li><b>On the chart where the scanner runs:</b> a thin dashed line joins two price pivots. It is green for bullish and red for bearish, with a small tag.</li>
+</ol>
+<h3>Worked example</h3>
+<p>EURUSD H4, default inputs. The values come from the parity data of the free <b><i><a href="/tools/wavetrend-signals-mt4/">WaveTrend Signals MT4</a></i></b> indicator, which has the same calculation. Bar open times are in server time.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Bar opens</th><th>WT1</th><th>WT2</th><th>What the H4 cell shows once this bar has closed</th></tr>
+<tr><td>31 Aug 2026 12:00</td><td>-71.89</td><td>-74.41</td><td>BUY 0 (WT1 crossed above WT2, WT2 below -53)</td></tr>
+<tr><td>31 Aug 2026 16:00</td><td>-65.43</td><td>-71.93</td><td>BUY 1</td></tr>
+<tr><td>31 Aug 2026 20:00</td><td>-57.45</td><td>-67.30</td><td>BUY 2, while the 1 Sep 00:00 bar forms</td></tr>
+</table></div>
+<p>On the 12:00 bar WT1 closed above WT2 while WT2 was at -74.41, below the oversold level of -53. That bar holds the BUY. Each later closed bar adds 1 to the age. The cell stays bright while the age is 3 or less.</p>
+<p>The age counts closed bars, so a cell never changes while a bar is still forming. If the next timeframe to the right has WT1 above WT2 at that moment, the cell also gets a "+".</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Scanner indicator on the chart, for MetaTrader 4. One panel for many symbols and timeframes.</td></tr>
+<tr><td><b>Edition</b></td><td>The same engine, panel, inputs, alerts and buffers as <b><i><a href="/tools/wavetrend-scanner-mt5/">WaveTrend Scanner MT5</a></i></b>. It reads the nine MetaTrader 4 timeframes, M1 to MN1.</td></tr>
+<tr><td><b>Draws</b></td><td>The panel, a tooltip for each cell and, on its own chart, divergence lines with tags.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. A cell and an alert never change afterwards. The forming bar is never used.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The scanner builds every cell again from closed bars and gets the same result, with the same inputs and the same history. It sends no alerts for signals found while loading.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. Cells that signal together come in one message. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None.</td></tr>
+<tr><td><b>Symbols and timeframes</b></td><td>Up to 60 symbols: your Market Watch or your own list. Any of M1, M5, M15, M30, H1, H4, D1, W1 and MN1. The default is M15, H1, H4 and D1.</td></tr>
+<tr><td><b>History needed</b></td><td>Each cell starts from 1000 closed bars by default (200 to 5000). A cell with too few bars shows "n/a".</td></tr>
+<tr><td><b>Calculation tested on</b></td><td>EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1, H4 and D1, in the MetaTrader 4 Strategy Tester.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any one chart. By default the panel lists the symbols in your Market Watch (Most symbols shown: 30) against M15, H1, H4 and D1.</li>
+<li>For your own symbols, set Which symbols to My list and fill My list, comma separated. Change Timeframes the same way.</li>
+<li>A cell reads "loading" until its history arrives. The panel title counts how many are loaded.</li>
+<li>Pop-up and push alerts are on. Switch on Play a sound or E-mail if you want them. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+<li>Click a cell to open that symbol and timeframe.</li>
+</ol>
+
+<h2>Who it is for</h2>
+<p>For traders who use WaveTrend. It shows, across many symbols and timeframes, where a zone signal just happened and where WaveTrend is stretched now.</p>
+<p>Not for you if you want a system that trades for you. The scanner shows momentum and divergences. You decide what to do.</p>
+
+<h2>How it works under the hood</h2>
+<h3>The WaveTrend calculation</h3>
+<p>The scanner runs the same maths as the free <b><i><a href="/tools/wavetrend-signals-mt4/">WaveTrend Signals MT4</a></i></b> indicator. With the default lengths 10 and 21:</p>
+<ul>
+<li><b>Average price</b> = (high + low + close) / 3, with ESA and D as exponential averages over 10 bars.</li>
+<li><b>CI</b> = (average price - ESA) / (0.015 x D). <b>WT1</b> = exponential average of CI over 21 bars.</li>
+<li><b>WT2</b> = simple average of the last 4 values of WT1.</li>
+</ul>
+<h3>Signals and cell states</h3>
+<ul>
+<li><b>BUY:</b> WT1 crosses above WT2 on a closed bar with WT2 at or below -53. <b>SELL:</b> the mirror with WT2 at or above 53.</li>
+<li><b>Age:</b> the number of closed bars since the latest signal. A signal is fresh while its age is at most the Fresh setting (3).</li>
+<li><b>OB or OS:</b> WT1 on the newest closed bar is at or above 53 (OB) or at or below -53 (OS). No signal is fresh.</li>
+<li><b>Plus mark:</b> on the next timeframe column to the right, WT1 is above WT2 for a BUY, or below it for a SELL. The last column has no plus mark.</li>
+</ul>
+<h3>Divergences</h3>
+<ul>
+<li>A pivot is a price low or high that beats the 5 bars on its left and the 3 bars on its right. It is known 3 bars after it, and the divergence is drawn on that bar.</li>
+<li><b>Regular bullish:</b> price makes a lower low while WT1 makes a higher low. <b>Hidden bullish:</b> price makes a higher low while WT1 makes a lower low. Bearish mirrors it on highs.</li>
+<li>The two pivots must be 5 to 60 bars apart. With Clean lines only on, no bar may cross the straight line between the pivots, in price or in WT1.</li>
+<li>The DIV mark appears when a divergence of the signal's direction was confirmed at most 10 bars before the signal, or after it.</li>
+<li>The lines are drawn only on the chart where the scanner runs, over its last 1000 bars. Cells use divergences for the DIV mark only.</li>
+</ul>
+<h3>When a signal is final</h3>
+<p>The scanner feeds only closed bars to each cell. The forming bar is never used. A cell and its alert are decided when a bar closes and do not change afterwards.</p>
+<h3>How the cells load, reload and timeframe change</h3>
+<p>Each cell loads its closed bars once, then adds one closed bar at a time. Cells load a few at a time, so a large panel takes a while to fill. If a gap or a changed bar shows up in the history, that cell starts again from the loaded history.</p>
+<p>After a reload, a terminal restart or a change of the chart's timeframe, every cell is built again. With the same inputs and the same history, it shows the same result. A signal older than the loaded bars is not shown. The cell then reads "-".</p>
+<p>No alert is sent for signals found while a cell loads. An alert is sent only for a bar that closes while the scanner runs. A change in the Market Watch list rebuilds the panel.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Which symbols</td><td>Market Watch</td><td>Market Watch, or your own list.</td></tr>
+<tr><td>My list, comma separated</td><td>EURUSD,GBPUSD,USDJPY,XAUUSD,BTCUSD</td><td>Used when Which symbols is My list.</td></tr>
+<tr><td>Broker suffix to try first</td><td>empty</td><td>For example .m. Found automatically if empty.</td></tr>
+<tr><td>Most symbols shown</td><td>30</td><td>From 1 to 60.</td></tr>
+<tr><td>Timeframes</td><td>M15,H1,H4,D1</td><td>Comma separated. They become the columns, left to right.</td></tr>
+<tr><td>Channel length, average length</td><td>10, 21</td><td>The WaveTrend lengths.</td></tr>
+<tr><td>Overbought / oversold level</td><td>53 / -53</td><td>A SELL needs WT2 at or above the first, a BUY at or below the second.</td></tr>
+<tr><td>Look for divergences</td><td>on</td><td>The DIV mark and the lines on this chart.</td></tr>
+<tr><td>Regular / hidden divergences</td><td>on / on</td><td>Which kinds count.</td></tr>
+<tr><td>Clean lines only</td><td>on</td><td>No bar may cross the line between the two pivots.</td></tr>
+<tr><td>Pivot bars on the left / right</td><td>5 / 3</td><td>The right side is the delay before a pivot is known.</td></tr>
+<tr><td>Pivots at least / at most this many bars apart</td><td>5 / 60</td><td>Distance between the two pivots.</td></tr>
+<tr><td>DIV mark distance</td><td>10</td><td>A divergence counts if confirmed at most this many bars before the signal, or after it.</td></tr>
+<tr><td>Draw the divergences on this chart</td><td>on</td><td>Over the last 1000 bars of the chart.</td></tr>
+<tr><td>Mark "+" when the next timeframe agrees</td><td>on</td><td>Higher-timeframe agreement mark.</td></tr>
+<tr><td>Alert only when the next timeframe agrees</td><td>off</td><td>Limits alerts to signals with a "+".</td></tr>
+<tr><td>Closed bars each cell starts from</td><td>1000</td><td>History per cell, 200 to 5000.</td></tr>
+<tr><td>Highlight a signal this many bars old or less</td><td>3</td><td>Brighter cell for a fresh signal.</td></tr>
+<tr><td>Show OB / OS</td><td>on</td><td>The amber zone state when no signal is fresh.</td></tr>
+<tr><td>Panel corner, font size, colours</td><td>top left, 9</td><td>Look and place of the panel and the divergence lines.</td></tr>
+<tr><td>Clicking a cell opens that symbol and timeframe</td><td>on</td><td>Opens the chart, or brings it to the front.</td></tr>
+<tr><td>Template for charts opened by a click</td><td>empty</td><td>Optional template name.</td></tr>
+<tr><td>Pop-up alert</td><td>on</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>off</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>on</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>off</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisor use</h2>
+
+<p><b>Alerts.</b> Pop-up, sound, push notification and e-mail, each switched separately. The message names BUY or SELL, the symbol, the timeframe, WT2 and the price. Cells that signal together are sent as one message. Nothing is sent while history loads, twice for the same cell and bar, or in the Strategy Tester.</p>
+
+<p><b>Buffers for Expert Advisors.</b> The scanner holds three counts on the newest bar. Buffer 0 counts fresh BUY cells and buffer 1 counts fresh SELL cells. Buffer 2 counts cells in a zone.</p>
+
+<p><b>How often.</b> This is a code count, not a trading result. It covers EURUSD, GBPUSD, USDJPY, XAUUSD and BTCUSD, closed bars, 2024 to 2026, default inputs. Signals per month per symbol: M15 about 45 to 70, H1 about 11 to 18, H4 about 3 to 5, D1 under 1. Divergences: M15 about 42 to 58, H1 about 11 to 16, H4 about 2 to 5, D1 under 1.</p>
+
+<h2>How it was checked</h2>
+
+<ul>
+<li><b>Calculation:</b> the WaveTrend calculation is the one in the free <b><i><a href="/tools/wavetrend-signals-mt4/">WaveTrend Signals MT4</a></i></b> indicator. In the MetaTrader 4 Strategy Tester it matched an independent Python calculation on every bar (21,893 signals). No value changed after its bar closed.</li>
+<li><b>Engine, loader and live cells:</b> they were compared with the same Python calculation in the MetaTrader 4 Strategy Tester. It covered 96 files, 1,037,393 cell states and 23,372 divergences. There were 0 differences.</li>
+<li><b>Buffers:</b> a test Expert Advisor read the scanner's buffers through iCustom on every tick (8.7 million ticks in all). It found 0 mismatches with its own cells and 0 errors.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts). No profit or accuracy test was made. This is a scanner, not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>A BUY or SELL cell is not a bottom or top call. WaveTrend can stay in a zone for a long time in a strong trend.</li>
+<li>A signal needs a cross inside a zone, so it comes after momentum has already turned.</li>
+<li>The "+" and "DIV" marks describe agreement and divergence. They are not a promise.</li>
+<li>The amber OB or OS state means WT1 is in a zone now. A signal may follow, or not.</li>
+<li>It gives no stop loss, target or lot size.</li>
+<li>The cells depend on your broker's bars. Another broker's history gives slightly different bars and sometimes different results.</li>
+<li>A large panel needs time to load, and each cell needs history on that symbol and timeframe.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<p><b>Does it repaint?</b> No. Cells and divergences use closed bars only. A divergence appears 3 bars after its pivot, when the pivot is confirmed, and stays.</p>
+<p><b>What happens if I change the timeframe or reload the chart?</b> Every cell is built again from closed bars and shows the same result, as long as the inputs and the history are the same. No alerts are sent for old signals.</p>
+<p><b>What does "+" mean?</b> On the next timeframe to the right, WT1 is above WT2 (for BUY) or below it (for SELL). It describes agreement, not a promise.</p>
+<p><b>Why is a cell amber?</b> WT1 is in a zone now and no signal is fresh. A signal may follow, or not.</p>
+<p><b>Why does a cell show "-"?</b> There is no signal in the bars the cell loaded. A longer history in "Closed bars each cell starts from" may find an older one.</p>
+<p><b>Does it work on gold and crypto?</b> Yes, on any symbol with history.</p>
+<p><b>Does my broker's symbol suffix matter?</b> Set it in "Broker suffix to try first". If it is empty, the scanner tries to find the suffix itself.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the three buffers listed under Alerts and Expert Advisor use.</p>
+<p><b>Can I run it on a VPS?</b> Yes, like any indicator. It needs a terminal that is running with the chart open. It places no orders.</p>
+<p><b>How is it different from the free indicator?</b> The free <b><i><a href="/tools/wavetrend-signals-mt4/">WaveTrend Signals MT4</a></i></b> draws the oscillator on one chart. The scanner covers many symbols and timeframes and adds divergences and a higher-timeframe check.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/wavetrend-scanner-mt5/">WaveTrend Scanner MT5</a></i></b>, with the same engine and inputs.</p>
+
+<h2>Try it first</h2>
+<p>Run the free demo in the Strategy Tester in visual mode on your own symbol before you decide. Alerts are silent there, but the panel and the divergence lines show. To see the oscillator on one chart, the free <b><i><a href="/tools/wavetrend-signals-mt4/">WaveTrend Signals MT4</a></i></b> uses the same calculation.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+<tr><td><b><i><a href="/tools/session-levels-mt4/">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws session boxes, killzones and previous day and week levels as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="/tools/smc-zones-mt4/">SMC Zones MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws order blocks, fair value gaps and structure breaks as context. It describes past bars.</td></tr>
+<tr><td><b><i><a href="/tools/divergence-signal-alerts-mt4/">Divergence Signal Alerts MT4</a></i></b></td><td>Add it to the same chart.</td><td>It marks RSI and MACD divergences against price, a second view of the same momentum.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+
+<ul>
+<li><b><i><a href="/tools/wavetrend-signals-mt4/">WaveTrend Signals MT4</a></i></b>: the free indicator that draws WaveTrend on one chart.</li>
+<li><b><i><a href="/tools/wavetrend-scanner-mt5/">WaveTrend Scanner MT5</a></i></b>: the same scanner for MetaTrader 5.</li>
+<li><b><i><a href="/tools/divergence-scanner-mt4/">Divergence Scanner MT4</a></i></b>: a scanner of the same kind for RSI, MACD and other oscillator divergences.</li>
+<li><b><i><a href="/tools/ut-bot-scanner-pro-mt4/">UT Bot Scanner Pro MT4</a></i></b>: a scanner of the same kind for the UT Bot signal.</li>
+<li><b><i><a href="/tools/confluence-dashboard-mt4/">Confluence Dashboard MT4</a></i></b>: up to eight checks per symbol and timeframe, voted into one verdict.</li>
+<li><b><i><a href="/tools/macd-multi-timeframe-scanner-mt4/">MACD Multi Timeframe Scanner MT4</a></i></b>: a scanner for MACD crosses and divergences.</li>
+<li><b><i><a href="/tools/vix-fix-scanner-mt4/">Vix Fix Scanner MT4</a></i></b>: a scanner for Vix Fix spike signals.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The scanner shows momentum and divergences. It does not predict the market, and past signals are no indication of future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get WaveTrend Scanner MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/211790" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/wavetrend-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/wavetrend-scanner-mt5/">WaveTrend Scanner MT5</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The WaveTrend signal on many symbols and timeframes in one panel: latest BUY or SELL and how many bars ago, overbought or oversold zone, next-timeframe agreement and divergences, with alerts. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/wavetrend-scanner-mt5/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/211789" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Tue, 08 Dec 2026 01:37:41 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

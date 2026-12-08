@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Vix Fix Scanner MT5: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Vix Fix Scanner MT5 is a MetaTrader 5 indicator that shows the latest Williams Vix Fix signal and its age for many symbols and timeframes. Every cell uses clo">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/vix-fix-scanner-mt5/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vix Fix Scanner MT5: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Vix Fix Scanner MT5 is a MetaTrader 5 indicator that shows the latest Williams Vix Fix signal and its age for many symbols and timeframes. Every cell uses clo">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/vix-fix-scanner-mt5/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Vix Fix Scanner MT5","item":"https://www.dailyscalper.net/tools/vix-fix-scanner-mt5/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/vix-fix-scanner-mt5/#app","name":"Vix Fix Scanner MT5","description":"Vix Fix Scanner MT5 is a MetaTrader 5 indicator that shows the latest Williams Vix Fix signal and its age for many symbols and timeframes. Every cell uses closed bars only, so it never changes after…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","softwareVersion":"1.0","image":"https://www.dailyscalper.net/assets/tools/vix-fix-scanner-mt5.png","url":"https://www.dailyscalper.net/tools/vix-fix-scanner-mt5/","sameAs":"https://www.mql5.com/en/market/product/212136"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/vix-fix-scanner-mt5.png" alt="Vix Fix Scanner MT5 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Vix Fix Scanner MT5</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span><span class="tag">Version 1.0</span></div>
+    <p class="lede" style="margin-top:1rem">Williams Vix Fix signals on many symbols and timeframes in one panel: latest ended spike and how many bars ago, next-timeframe agreement, a building-spike mark, spike-length and trend filters, with alerts. Closed bars only.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212136" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/vix-fix-scanner-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Vix Fix Scanner MT5</b> is a MetaTrader 5 indicator that shows the latest Williams Vix Fix signal and its age for many symbols and timeframes. Every cell uses closed bars only, so it never changes after its bar has closed. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It shows signals and sends alerts. It places no orders.</b></p></div>
+
+<h2>In plain words</h2>
+<p>A fast drop in price is often called panic selling. The <b>Williams Vix Fix</b> measures that drop from a symbol's own prices. A tall bar is a <b>spike</b>. Many traders wait for the spike to end before they look for a long trade.</p>
+<p>Watching one chart for this is easy. Watching 30 symbols on four timeframes is not. The scanner does that work and puts the result in one panel.</p>
+<p>Each cell shows the latest signal of one symbol and timeframe. A BUY is a fear spike that ended. A SELL is a top spike that ended. The number says how many closed bars ago it happened.</p>
+<p>Two small marks add context. A "+" says the next timeframe has the same latest signal. A "!" says a new spike is building. Two optional filters keep only longer spikes and signals that go with the trend.</p>
+<p>The panel points you to a chart to look at. It does not say what price will do.</p>
+
+<h2>What you see on the chart</h2>
+<p>A panel with symbols as rows and timeframes as columns. A cell shows one of these:</p>
+<ul>
+<li><b>BUY 2</b> or <b>SELL 2</b>: the latest signal was 2 closed bars ago. A BUY is the end of a fear spike. A SELL is the end of a top spike.</li>
+<li>A brighter, bold cell while the signal is fresh. You set how many bars count as fresh.</li>
+<li>"+" after the text: the next timeframe to the right has the same latest signal.</li>
+<li>"!" after the text: the newest closed bar is a spike again on the signal's side.</li>
+<li>"loading": the history for this cell has not arrived yet. "-": no signal in the bars loaded. "n/a": not enough bars.</li>
+</ul>
+<p>Hover over a cell for a tooltip. It shows the Vix Fix with its upper Bollinger band and range high on both sides, the latest signal and the next timeframe's reading. Click a cell to open that chart.</p>
+<h3>Worked example</h3>
+<p>The scanner uses the same calculation as the free indicator. Take XAUUSD in the H4 column, default settings, with the bars of the parity test (terminal history, server time). The H4 bars that opened on 19 May 2026 at 16:00 to 20 May 2026 at 04:00 were four fear spikes in a row. The Vix Fix stayed at or above the range high of 4.34.</p>
+<p>The bar that opened on 20 May at 08:00 had a Vix Fix of 4.10, below both lines. When it closed, the cell read <b>BUY 0</b>. After the next H4 bar closed it read <b>BUY 1</b>, and so on. The cell stayed brighter while the age was 3 or less.</p>
+<p>Whether the D1 cell showed a "+" depends on its own latest signal, so no value is given here.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator on one chart with a panel of symbols x timeframes, for MetaTrader 5.</td></tr>
+<tr><td><b>Shows</b></td><td>Per cell: the latest BUY or SELL, its age in closed bars, a mark for the next timeframe and a mark for a new spike.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. A cell uses closed bars only and never changes after its bar has closed.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The panel is built again and every cell reloads its closed bars. The values come out the same, with the same history. No alerts are sent for signals found while loading.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One message per closed-bar signal and cell. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. The calculation is built in.</td></tr>
+<tr><td><b>Symbols</b></td><td>Market Watch (up to 30 by default, at most 60) or your own list. A broker suffix is found automatically.</td></tr>
+<tr><td><b>Timeframes</b></td><td>Up to 8 columns. Any of the 21 MetaTrader 5 timeframes, from M1 to MN1.</td></tr>
+<tr><td><b>Tested on</b></td><td>EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1 and H4, plus a two-week hourly smoke run and five validator-style runs.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any one chart. By default the panel lists the symbols in your Market Watch (up to 30) against M15, H1, H4 and D1.</li>
+<li>For your own symbols, set Which symbols to My list and fill My list, comma separated. Type plain names such as EURUSD.</li>
+<li>Change Timeframes the same way, for example H1,H4,D1. The list order sets the columns, left to right.</li>
+<li>A cell reads "loading" until its history arrives. The panel title counts how many cells are loaded.</li>
+<li>Pop-up and push alerts are on. Click a cell to open that symbol and timeframe.</li>
+</ol>
+<p>The defaults work without tuning. The filters are off until you set them.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who use the Vix Fix across many symbols and timeframes. It shows where a spike just ended and whether the next timeframe points the same way.</p>
+<p>Not for you if you want one chart with the Vix Fix drawn bar by bar, or an automatic trading system. A signal here only says a spike ended.</p>
+
+<h2>How it works under the hood</h2>
+<h3>The formula</h3>
+<p>Each cell runs Larry Williams' public Vix Fix formula on one symbol and timeframe. The lookback is 22 bars, including the bar itself.</p>
+<ul>
+<li><b>Vix Fix</b> = (highest close - low) / highest close x 100.</li>
+<li><b>Mirror</b> = (high - lowest close) / lowest close x 100.</li>
+</ul>
+<h3>Spikes and signals</h3>
+<ul>
+<li><b>Upper band</b> = average of the side's value over 20 bars + 2.0 x its standard deviation (population form).</li>
+<li><b>Range high</b> = 0.85 x the highest value of the last 50 bars.</li>
+<li><b>Spike</b>: a value at or above the upper band or at or above the range high. Either trigger can be switched off.</li>
+<li><b>BUY</b>: a fear spike ended (this bar is calm, the bar before was a spike). <b>SELL</b>: the same on the mirror side. With "when a spike starts" the signal comes on the first spike bar.</li>
+<li>A bar that gives both a BUY and a SELL gets none.</li>
+</ul>
+<h3>Filters</h3>
+<ul>
+<li><b>Spike length:</b> a spike must last at least this many bars (1 to 50). With "when a spike starts", the signal comes on that bar of the spike.</li>
+<li><b>Trend EMA:</b> a BUY only when the close is above the EMA, a SELL only when it is below. The EMA starts from the average of its first closes. 0 switches it off.</li>
+</ul>
+<h3>The two marks</h3>
+<p>The "+" compares each cell with the cell to its right in the panel. It shows when both latest signals have the same direction. They do not have to be on the same bar.</p>
+<p>The "!" shows when the newest closed bar is a spike again on the side of the cell's latest signal. That is fear on a BUY cell and a top spike on a SELL cell.</p>
+<h3>Closed bars and loading</h3>
+<p>The forming bar is never used. A cell starts from the newest closed bars of its history (1000 by default), then adds one closed bar at a time. If the history changes under a cell, the cell starts again from the history.</p>
+<p>The panel refreshes every second. It starts a limited number of cells per refresh, so a large list fills in over a few seconds. Add or remove a symbol in the Market Watch and the panel is rebuilt within a few seconds.</p>
+<h3>Reload, restart and timeframe change</h3>
+<p>The columns come from the Timeframes input, not from the chart. Changing the chart's timeframe rebuilds the panel and reloads every cell from closed bars. The values are the same as before, with the same history. Loading sends no alerts.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Which symbols</td><td>Market Watch</td><td>Market Watch, or your own list.</td></tr>
+<tr><td>My list, comma separated</td><td>EURUSD,GBPUSD,USDJPY,XAUUSD,BTCUSD</td><td>Used when Which symbols is My list.</td></tr>
+<tr><td>Broker suffix to try first</td><td>empty</td><td>For example .m. Found automatically if empty.</td></tr>
+<tr><td>Most symbols shown</td><td>30</td><td>From 1 to 60.</td></tr>
+<tr><td>Timeframes</td><td>M15,H1,H4,D1</td><td>Comma separated, up to 8. They become the columns, left to right.</td></tr>
+<tr><td>Lookback of the highest close</td><td>22</td><td>The Vix Fix length.</td></tr>
+<tr><td>Tops</td><td>on</td><td>The mirrored Vix Fix and its SELL signals.</td></tr>
+<tr><td>Upper Bollinger band trigger</td><td>on, 20, 2.0</td><td>Spike at or above the band.</td></tr>
+<tr><td>Range high trigger</td><td>on, 50, 0.85</td><td>Spike at or above this share of the lookback's highest value.</td></tr>
+<tr><td>Signal</td><td>when a spike ends</td><td>Or when a spike starts.</td></tr>
+<tr><td>A spike must last at least</td><td>1 bar</td><td>From 1 to 50.</td></tr>
+<tr><td>Trend EMA</td><td>0 (off)</td><td>BUY only when the close is above the EMA, SELL only below it.</td></tr>
+<tr><td>Mark "+" when the next timeframe agrees</td><td>on</td><td>Higher-timeframe agreement mark.</td></tr>
+<tr><td>Alert only when the next timeframe agrees</td><td>off</td><td>Limits alerts to signals with a "+".</td></tr>
+<tr><td>Closed bars each cell starts from</td><td>1000</td><td>History per cell, 200 to 5000.</td></tr>
+<tr><td>Highlight a signal this many bars old or less</td><td>3</td><td>Brighter cell for a fresh signal.</td></tr>
+<tr><td>Panel corner, distances, font size, colours</td><td>top left, 10, 20, 9</td><td>Look and place of the panel.</td></tr>
+<tr><td>Clicking a cell opens that symbol and timeframe</td><td>on</td><td>Opens the chart, or brings it to the front.</td></tr>
+<tr><td>Template for charts opened by a click</td><td>empty</td><td>Optional template name.</td></tr>
+<tr><td>Pop-up alert</td><td>on</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>off</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>on</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>off</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> Pop-up, sound, push and e-mail, each switched separately. The message names BUY or SELL, the symbol, the timeframe and the close price. Cells that signal together are sent as one message. Nothing is sent while history loads, twice for the same cell and bar, or in the Strategy Tester.</p>
+<p><b>Buffers.</b> Buffer 0 holds the number of fresh BUY cells and buffer 1 the number of fresh SELL cells, on the newest bar. A cell is fresh while its latest signal is no older than the highlight setting.</p>
+<p><b>How often.</b> Per month per symbol with the defaults (EURUSD, GBPUSD, USDJPY, XAUUSD, BTCUSD, closed bars, 2024 to 2026; <i>a code count, not a trading result</i>). Signals (BUY and SELL together): M15 about 189 to 281, H1 about 47 to 72, H4 about 12 to 18, D1 about 2 to 3. With both filters on (a spike of 2 bars or more, the 200 EMA), the counts are lower. They are M15 about 55 to 81, H1 about 13 to 21, H4 about 3 to 5, D1 about 1.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Calculation:</b> the Vix Fix calculation is the one in the free <b><i><a href="/tools/vix-fix-signal-alerts/">Vix Fix Signal Alerts</a></i></b> indicator. It matched an independent Python calculation on every bar (4 symbols, 3 timeframes, 5 input sets, 128,751 signals). It also passed a tick-by-tick repaint test in the Strategy Tester (EURUSD H1, 10.4 million ticks, 0 changes after a bar closed).</li>
+<li><b>Loader:</b> the scanner starts a cell from history, then adds one closed bar at a time. It was compared with the same Python calculation on the terminal's own bars, with and without the filters: 32 files, 580 signals, 0 differences.</li>
+<li><b>Runs:</b> a two-week run in the Strategy Tester read the scanner every hour (240 readings, 0 errors). Five validator-style runs on different symbols and timeframes ended with 0 error lines. The peak memory use was 170 MB.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts). No profit or accuracy test was made. The scanner reports where spikes ended and is not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>A BUY is not a bottom call. A spike can end and price can fall again. A SELL is not a top call.</li>
+<li>It places no orders and gives no stop loss, target or lot size.</li>
+<li>A cell needs history for its symbol and timeframe. It reads "loading" until the terminal has it, and "n/a" when there are too few bars.</li>
+<li>A cell shows the latest signal within the bars it loaded (1000 by default). An older signal reads "-".</li>
+<li>The bars come from your broker. Another broker's history gives slightly different bars and sometimes different signals.</li>
+<li>The panel runs on one chart. Alerts need the terminal running and that chart open.</li>
+<li>It is not the real VIX. It is computed from each symbol's own prices.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Cells use closed bars only. They never change after their bar has closed.</p>
+<p><b>What happens if I change the chart timeframe or reload?</b> The panel is built again and every cell reloads its closed bars. You get the same values with the same history, and no alerts for old signals.</p>
+<p><b>Which symbols and timeframes can I scan?</b> Any symbol with history on your server and any timeframe in the Timeframes list, up to 8 columns and 60 rows. It was tested on forex, gold and crypto symbols.</p>
+<p><b>My broker adds a suffix to symbol names. Does it work?</b> Yes. Type EURUSD and the scanner finds names such as EURUSD.m, EURUSDm, EURUSD# or m.EURUSD. You can also put the suffix in Broker suffix to try first. A name it cannot find is reported in the Experts tab.</p>
+<p><b>What does "+" mean?</b> The next timeframe to the right has the same latest signal (BUY or SELL). It describes agreement, not a promise.</p>
+<p><b>Is it the real VIX?</b> No. It is computed from each symbol's own prices, so it works on symbols that have no volatility index.</p>
+<p><b>Does it work on gold and crypto?</b> Yes, on any symbol with history.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Buffer 0 and buffer 1 hold the number of fresh BUY and SELL cells.</p>
+<p><b>Can I run it on a VPS?</b> Yes, like any indicator. It needs a running terminal with the chart open. It places no orders.</p>
+<p><b>How is it different from the free indicator?</b> The free <b><i><a href="/tools/vix-fix-signal-alerts/">Vix Fix Signal Alerts</a></i></b> draws the Vix Fix from one timeframe on one chart. The scanner covers many symbols and timeframes and adds the spike-length and trend filters and a higher-timeframe check.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i><a href="/tools/vix-fix-scanner-mt4/">Vix Fix Scanner MT4</a></i></b>, with the same engine and inputs.</p>
+
+<h2>Try it first</h2>
+<p>Download the free demo from this page and run it in the Strategy Tester on your own symbol. Check the cells against the bars on the charts.</p>
+<p>The free <b><i><a href="/tools/vix-fix-signal-alerts/">Vix Fix Signal Alerts</a></i></b> shows the same Vix Fix and the same signals on one chart. It is a good way to learn how a spike and its end look before you use the scanner. You do not need it to use the scanner.</p>
+
+<h2>Works well with</h2>
+
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+<tr><td><b><i><a href="/tools/session-levels/">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>It draws session boxes, killzones and previous day and week levels as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="/tools/smc-zones/">SMC Zones</a></i></b></td><td>Add it to the same chart.</td><td>It draws order blocks, fair value gaps and structure breaks as context. It describes past bars.</td></tr>
+<tr><td><b><i><a href="/tools/divergence-signal-alerts/">Divergence Signal Alerts</a></i></b></td><td>Add it to the same chart.</td><td>It marks RSI and MACD divergences against price, a second view of the same momentum.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+
+<ul>
+<li><b><i><a href="/tools/vix-fix-signal-alerts/">Vix Fix Signal Alerts</a></i></b>: the free indicator that draws the Vix Fix on one chart.</li>
+<li><b><i><a href="/tools/vix-fix-scanner-mt4/">Vix Fix Scanner MT4</a></i></b>: the same scanner for MetaTrader 4.</li>
+<li><b><i><a href="/tools/divergence-scanner-mt5/">Divergence Scanner MT5</a></i></b>: a scanner of the same kind for RSI, MACD and other oscillator divergences.</li>
+<li><b><i><a href="/tools/ut-bot-scanner-mt5/">UT Bot Scanner MT5</a></i></b>: a scanner of the same kind for the UT Bot signal.</li>
+<li><b><i><a href="/tools/confluence-dashboard/">Confluence Dashboard</a></i></b>: up to eight checks per symbol and timeframe, voted into one verdict.</li>
+<li><b><i><a href="/tools/macd-multi-timeframe-scanner-mt5/">MACD Multi Timeframe Scanner MT5</a></i></b>: a scanner for MACD crosses and divergences.</li>
+<li><b><i><a href="/tools/wavetrend-scanner-mt5/">WaveTrend Scanner MT5</a></i></b>: a scanner for WaveTrend signals and divergences.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The scanner shows where Vix Fix spikes ended. It does not predict the market, and past signals are no indication of future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Vix Fix Scanner MT5</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212136" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/vix-fix-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/vix-fix-scanner-mt4/">Vix Fix Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The MetaTrader 4 edition of Vix Fix Scanner MT5: Williams Vix Fix signals on many symbols and timeframes in one panel, the latest ended fear or top spike and how many bars ago, a mark when the next timeframe agrees and when a new spike is building, spike-length and trend filters, with alerts. Closed bars only; it places no orders.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/vix-fix-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212137" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Tue, 08 Dec 2026 01:37:41 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

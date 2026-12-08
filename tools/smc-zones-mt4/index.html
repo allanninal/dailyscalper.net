@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>SMC Zones MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="SMC Zones MT4 is a free smart money concepts indicator for MetaTrader 4. It draws order blocks, fair value gaps, BOS / CHoCH structure, equal highs and lows, ">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/smc-zones-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SMC Zones MT4: MT4 indicator, free for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="SMC Zones MT4 is a free smart money concepts indicator for MetaTrader 4. It draws order blocks, fair value gaps, BOS / CHoCH structure, equal highs and lows, ">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/smc-zones-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"SMC Zones MT4","item":"https://www.dailyscalper.net/tools/smc-zones-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/smc-zones-mt4/#app","name":"SMC Zones MT4","description":"SMC Zones MT4 is a free smart money concepts indicator for MetaTrader 4. It draws order blocks, fair value gaps, BOS / CHoCH structure, equal highs and lows, and marks every liquidity sweep where…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","softwareVersion":"1.3","image":"https://www.dailyscalper.net/assets/tools/smc-zones.png","screenshot":"https://www.dailyscalper.net/assets/products/202375/01-eurusd-m15-dark.webp","url":"https://www.dailyscalper.net/tools/smc-zones-mt4/","sameAs":"https://www.mql5.com/en/market/product/202375"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/smc-zones.png" alt="SMC Zones MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">SMC Zones MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag tag--buy">Free</span><span class="tag">Version 1.3</span></div>
+    <p class="lede" style="margin-top:1rem">Smart-money concepts for MetaTrader 4: swing structure with BOS and CHoCH, liquidity sweeps, order blocks and fair value gaps as zones until mitigated, with alerts. Closed bars only.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202375" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/smc-zones/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/202375/01-eurusd-m15-dark.webp"><img src="/assets/products/202375/01-eurusd-m15-dark.webp" alt="Eurusd m15 dark" width="1200" height="987" loading="eager"></a><figcaption>Eurusd m15 dark</figcaption></figure>
+      <figure><a href="/assets/products/202375/02-xauusd-h1-light.webp"><img src="/assets/products/202375/02-xauusd-h1-light.webp" alt="Xauusd h1 light" width="1200" height="987" loading="lazy"></a><figcaption>Xauusd h1 light</figcaption></figure>
+      <figure><a href="/assets/products/202375/03-gbpjpy-h1-dark.webp"><img src="/assets/products/202375/03-gbpjpy-h1-dark.webp" alt="Gbpjpy h1 dark" width="1200" height="987" loading="lazy"></a><figcaption>Gbpjpy h1 dark</figcaption></figure>
+      <figure><a href="/assets/products/202375/04-btcusd-m15-light.webp"><img src="/assets/products/202375/04-btcusd-m15-light.webp" alt="Btcusd m15 light" width="1200" height="991" loading="lazy"></a><figcaption>Btcusd m15 light</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>SMC Zones MT4</b> is a free smart money concepts indicator for MetaTrader 4. It draws order blocks, fair value gaps, BOS / CHoCH structure, equal highs and lows, and marks every liquidity sweep where price took a level and closed back inside, with alerts. Every mark is decided on a closed bar. Attach it to a chart, or watch it on history in the Strategy Tester's visual mode.</p>
+<div class="callout"><p><b>It draws and alerts. It does not trade.</b> It marks areas and events from written rules. It is not a signal system and it promises no profit. The section How it was checked shows what was tested and what was not.</p></div>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+<h2>What's new in 1.3</h2>
+<ul>
+<li><b>Equal highs and lows (EQH / EQL):</b> two or more swing highs (or lows) within 0.1 ATR of each other are marked with an amber dotted line, where stops tend to rest. When a wick takes them and the bar closes back inside, the line ends there, turns grey and an x marks the wick.</li>
+<li><b>Sweep marks on by default:</b> an x at the wick of every swing that was taken and reclaimed.</li>
+<li><b>Calmer chart:</b> only the 3 nearest live zones of each kind on each side of price (an input), order blocks filled and gaps outlined in soft tones that follow your chart colours, and a status pill.</li>
+<li><b>Four new buffers and two new alerts</b> for EQH / EQL. The 16 buffers of 1.2 keep their numbers; the new inputs come after the old ones, so an Expert Advisor that reads 1.2 keeps working.</li>
+<li>The zone, structure and sweep rules are unchanged.</li>
+</ul>
+<h2>In plain words</h2>
+<p>Price moves from <b>swing</b> to swing. When a bar closes beyond the last swing high or low, the structure <b>breaks</b> (BOS); a break against the previous one is a change of character (<b>CHoCH</b>). The candle that started the breaking move leaves an <b>order block</b>, and a fast move leaves a <b>fair value gap</b> between three candles.</p>
+<p>Many traders keep their stops just beyond equal highs and lows. When price wicks through such a level and closes back inside, that <b>liquidity</b> was taken: a <b>sweep</b>. The indicator marks the levels and the sweeps. It does not say what price will do next.</p>
+<h2>What you see on the chart</h2>
+<ol>
+<li><b>Order blocks</b> as light filled boxes (green bullish, red bearish) and <b>fair value gaps</b> as outlined boxes, each with a small OB / FVG label. By default the 3 nearest live ones of each kind on each side of price.</li>
+<li><b>BOS</b> (dotted) and <b>CHoCH</b> (solid) lines at the broken level, with their name.</li>
+<li><b>EQH / EQL</b> as amber dotted lines with their label at the right, x3 when three swings line up. Swept ones turn grey and end at the sweep bar.</li>
+<li>An <b>x</b> at the wick of a sweep: green when lows were taken and price closed back above, red for highs.</li>
+<li>A status pill at the bottom right, for example: bullish, CHoCH 12 bars ago | 3 EQH/EQL | sweep 4 bars ago.</li>
+<li>Optional: zones of a higher timeframe as outlines, and mitigated zones up to their mitigation bar.</li>
+</ol>
+<h3>Worked example</h3>
+<p>EURUSD H1, default inputs, from the test data of this indicator (broker history, server time). Swing lows at 1.13585 and 1.13589 were 0.03 ATR apart (ATR 0.00121), under the 0.1 ATR tolerance, so an EQL line was drawn at 1.13585 when the second swing was confirmed (2026-09-25 00:00). On the bar of 2026-09-28 16:00 the low went to 1.13565, more than 0.1 ATR below the line, and the bar closed at 1.13629, back above it: the line ended there, an x marked the wick and the EQL alert fired when the next bar opened.</p>
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Type</td><td>Indicator for MetaTrader 4, in the chart window</td></tr>
+<tr><td>Draws</td><td>Order blocks, fair value gaps, BOS / CHoCH, EQH / EQL, sweeps; optional higher-timeframe zones</td></tr>
+<tr><td>When a mark is final</td><td>When its bar has closed. The forming bar is never used.</td></tr>
+<tr><td>After a reload or timeframe change</td><td>The same closed bars give the same marks. Old events send no alerts.</td></tr>
+<tr><td>Alerts</td><td>New zone, zone touched, BOS / CHoCH, EQH / EQL swept (on); zone mitigated, swing sweep, new EQH / EQL (off). Pop-up, sound, push, e-mail.</td></tr>
+<tr><td>Trades</td><td>No. It places no orders.</td></tr>
+<tr><td>Other products needed</td><td>None</td></tr>
+<tr><td>Tested on</td><td>EURUSD, XAUUSD on H1, H4 charts, plus the repaint and error runs below</td></tr>
+</table></div>
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart and timeframe. The defaults work as they are: swing strength 3, equal within 0.1 ATR.</li>
+<li>Raise the swing strength for fewer, larger structures; raise the equal tolerance for more EQH / EQL lines.</li>
+<li>Set how many live zones you want per side (0 shows them all).</li>
+<li>Pop-up and push alerts are on. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+</ol>
+<h2>Who it is for</h2>
+<p>Traders who read smart money concepts and want order blocks, gaps, structure and liquidity marked by the same written rules every time, on any symbol: forex, gold, indices, crypto. Not for anyone who wants buy or sell signals or an automatic strategy.</p>
+<h2>How it works under the hood</h2>
+<ul>
+<li><b>Swing:</b> a high with lower highs on the N bars to its left and no higher high on the N bars to its right (N = 3); known N bars later. Lows mirror this.</li>
+<li><b>BOS / CHoCH:</b> a bar closes beyond the latest unbroken swing. A break against the previous one is a CHoCH, otherwise a BOS.</li>
+<li><b>Order block:</b> the last candle against the move at the start of the leg that made the break.</li>
+<li><b>Fair value gap:</b> a three-candle gap of at least 0.2 x ATR (Wilder, 14).</li>
+<li><b>Mitigation:</b> your choice, from a touch to a close beyond the far edge.</li>
+<li><b>Sweep:</b> a wick beyond an untouched swing (at most 60 bars old) by at least 0.1 x ATR, on a bar that closes back inside.</li>
+<li><b>EQH / EQL:</b> when a swing is confirmed, the newest untouched swing of the same side at most 60 bars before it, within 0.1 x ATR, makes a level with it (a third equal swing joins it). The level sits at the more extreme of the swings. A later wick beyond it by 0.1 x ATR ends it; when that bar closes back inside, it is a sweep and reclaim.</li>
+</ul>
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Swing strength; ATR period</td><td>3; 14</td><td>Bars on each side of a swing; ATR for gap, sweep and EQH / EQL sizes.</td></tr>
+<tr><td>Draw order blocks; mitigated when</td><td>true; close</td><td>Touch, midpoint, far-edge wick or far-edge close.</td></tr>
+<tr><td>Draw fair value gaps; minimum gap; mitigated when</td><td>true; 0.20 x ATR; wick</td><td>Smaller gaps are ignored.</td></tr>
+<tr><td>Mark liquidity sweeps; look-back; minimum wick</td><td>true; 60 bars; 0.10 x ATR</td><td>The x marks (on by default since 1.3).</td></tr>
+<tr><td>Only in the session; start; end</td><td>false; 7; 17</td><td>Server hours.</td></tr>
+<tr><td>Also draw zones of this timeframe</td><td>current (off)</td><td>Higher-timeframe zones as outlines.</td></tr>
+<tr><td>BOS / CHoCH lines; keep mitigated zones</td><td>true; false</td><td>Structure lines; faded zones up to their mitigation.</td></tr>
+<tr><td>Draw within bars; at most zones; extend</td><td>1000; 80; 12</td><td>Newest first; length past the last bar.</td></tr>
+<tr><td>Fill the order blocks; five colours</td><td>true; None (automatic)</td><td>Automatic = soft tones from your chart background.</td></tr>
+<tr><td>Pop-up alert</td><td>true</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>false</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>true</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>false</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Alert: new zone / touched / mitigated / BOS-CHoCH / swing sweep</td><td>true / true / false / true / false</td><td>Switches.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+<tr><td>Mark equal highs / lows; equal within; lines shown</td><td>true; 0.10 x ATR; 6</td><td>New in 1.3.</td></tr>
+<tr><td>Alert: new EQH / EQL; EQH / EQL swept and reclaimed</td><td>false; true</td><td>New in 1.3.</td></tr>
+<tr><td>Live zones per kind and side; marks shown; status pill</td><td>3; 12; true</td><td>New in 1.3. 0 zones = all.</td></tr>
+</table></div>
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> One message per closed bar, sent when the next bar opens, for example: SMC Zones EURUSD H1: equal lows 1.08217 swept, closed back above. Nothing is sent while the history loads, twice for the same bar, or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors</b> (iCustom). The forming bar stays empty: read from shift 1.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0-3</td><td>Order block top / bottom: bullish, bearish (on the bar it was made)</td></tr>
+<tr><td>4-7</td><td>Fair value gap top / bottom: bullish, bearish</td></tr>
+<tr><td>8</td><td>Structure: 1 BOS, 2 CHoCH, sign = direction</td></tr>
+<tr><td>9</td><td>Broken level</td></tr>
+<tr><td>10 / 11</td><td>Sweep of a low / of a high: the swing price</td></tr>
+<tr><td>12 / 13</td><td>Zones mitigated / touched on this bar</td></tr>
+<tr><td>14 / 15</td><td>Live bullish / bearish zones</td></tr>
+<tr><td>16 / 17</td><td>EQH / EQL formed (or grew) on this bar: its price (new in 1.3)</td></tr>
+<tr><td>18 / 19</td><td>EQH swept and closed back below / EQL swept and closed back above: its price (new)</td></tr>
+</table></div>
+<h2>How it was checked</h2>
+<ul>
+<li><b>Values:</b> compared with an independent Python version of the rules, on broker history. 21 files (EURUSD, XAUUSD; H1, H4; 5 input settings, covering every mitigation rule, swing 2 to 5, the session filter and EQH / EQL on, wider and off) held 676,650 buffer values, 1,988 EQH / EQL levels and 6,065 sweeps. There were 0 differences.</li>
+<li><b>Repaint:</b> 21 Strategy Tester runs (1 with every tick, 20 with open prices only). 137,572 closed bars were compared with the values read when they closed. 0 changed after the close, and 0 events appeared on the forming bar.</li>
+<li><b>Error check:</b> 21 finished MT4 Strategy Tester runs of the test harness, 0 error lines in the tester log. Same indicator source as the MT5 edition, compiled with the MT4 compiler.</li>
+</ul>
+<p><b>Trading-rule test:</b> I have not tested sweeps or zones as a trading rule and make no claim about what price does after them. No independent study I found shows an edge for sweeps or equal highs and lows.</p>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts) and the MQL5 Market validator itself.</p>
+<h2>Limits</h2>
+<ul>
+<li>A swing is known 3 bars after it (swing strength), so structure and EQH / EQL appear a few bars late by design.</li>
+<li>Sweeps can keep going: in a strong trend price often takes a level and does not come back.</li>
+<li>It gives no entry, stop loss, target or lot size.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. A zone's creation and mitigation bar, a break, a sweep and an EQH / EQL are all fixed once their bar has closed.</p>
+<p><b>Why do fewer zones show than before?</b> 1.3 shows the 3 nearest live zones of each kind per side. Set the input to 0 to see them all.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers above from shift 1. The 1.2 buffers and inputs keep their places.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i><a href="/tools/smc-zones/">SMC Zones</a></i></b>, with the same rules.</p>
+<h2>Try it first</h2>
+<p>It is free. Attach it to a chart on a demo account, or run it in the Strategy Tester in visual mode on history.</p>
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/session-levels-mt4/">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>Session boxes and the previous day and week levels: more places where stops rest.</td></tr>
+<tr><td><b><i><a href="/tools/htf-candle-sweep-signals-mt4/">HTF Candle Sweep Signals MT4</a></i></b></td><td>Add it to the same chart.</td><td>Higher-timeframe candles and their sweeps beside the chart's own structure.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></i></b></td><td>Drag the entry and stop lines from the chart.</td><td>It gives the lot for your risk. The tool places no orders.</td></tr>
+</table></div>
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/smc-zones/">SMC Zones</a></i></b>: the same indicator for MetaTrader 5.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+<h2>Custom work</h2>
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>Trading involves risk of loss. Past behaviour of an indicator does not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get SMC Zones MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/202375" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smc-zones.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smc-zones/">SMC Zones</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">BOS, CHoCH, liquidity sweeps, order blocks and fair value gaps on the chart, with alerts. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smc-zones/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201880" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Tue, 08 Dec 2026 01:37:41 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

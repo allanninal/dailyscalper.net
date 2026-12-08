@@ -528,6 +528,7 @@ ${masthead('methodology')}
       <div style="margin-top:1.25rem">
         ${gateRow(`At least ${GATES.roboforex.minTrackRecordDays} days live`, 'Shorter records are indistinguishable from luck.')}
         ${gateRow(`Max drawdown ≤ ${GATES.roboforex.maxDrawdownPct}%`, "Uses the broker's own published dd_max figure.")}
+        ${gateRow(`Weekly and monthly lists: all-time drawdown ≤ ${GATES.roboforex.maxDrawdownPct}% too`, "A calm week or month can hide a deep fall earlier in the strategy's life, so these two short lists also check the broker's all-time figure (added 8 December 2026).")}
         ${gateRow(`At least ${GATES.roboforex.minDeals} trades`, 'A handful of wins is not a strategy.')}
         ${gateRow(`At least ${GATES.roboforex.minCopiers} copiers`, 'Someone else already has real money at stake.')}
         ${gateRow(`Yield between ${GATES.roboforex.minYieldPct}% and ${GATES.roboforex.maxYieldPct}%`, 'Above the ceiling, returns are a red flag rather than an achievement.')}
@@ -1093,7 +1094,7 @@ function boardPage(board) {
       : `
     <p class="lede" style="margin:1.25rem 0 2.5rem">
       ${b.roboforex.screened} strategies screened · ${b.roboforex.rejectedForMartingale} martingale-flagged ·
-      ${b.roboforex.eligibleCount} cleared every gate. ${esc(board.rankLabel)}.
+      ${b.roboforex.eligibleCount} cleared every gate${board.allTimeDrawdownGate ? `, including an all-time drawdown of ${GATES.roboforex.maxDrawdownPct}% or less` : ''}. ${esc(board.rankLabel)}.
     </p>
     ${roboforexTable(rfRows, board.yieldLabel)}
     ${

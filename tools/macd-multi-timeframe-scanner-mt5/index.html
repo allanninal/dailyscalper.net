@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>MACD Multi Timeframe Scanner MT5: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="MACD Multi Timeframe Scanner MT5 is a MetaTrader 5 indicator that shows the latest MACD signal-line cross and its age for many symbols and timeframes. Every c">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/macd-multi-timeframe-scanner-mt5/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MACD Multi Timeframe Scanner MT5: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="MACD Multi Timeframe Scanner MT5 is a MetaTrader 5 indicator that shows the latest MACD signal-line cross and its age for many symbols and timeframes. Every c">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/macd-multi-timeframe-scanner-mt5/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"MACD Multi Timeframe Scanner MT5","item":"https://www.dailyscalper.net/tools/macd-multi-timeframe-scanner-mt5/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/macd-multi-timeframe-scanner-mt5/#app","name":"MACD Multi Timeframe Scanner MT5","description":"MACD Multi Timeframe Scanner MT5 is a MetaTrader 5 indicator that shows the latest MACD signal-line cross and its age for many symbols and timeframes. Every cell uses closed bars only, so it never…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","softwareVersion":"1.0","image":"https://www.dailyscalper.net/assets/tools/macd-multi-timeframe-scanner-mt5.png","url":"https://www.dailyscalper.net/tools/macd-multi-timeframe-scanner-mt5/","sameAs":"https://www.mql5.com/en/market/product/212132"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/macd-multi-timeframe-scanner-mt5.png" alt="MACD Multi Timeframe Scanner MT5 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">MACD Multi Timeframe Scanner MT5</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">Paid</span><span class="tag">Version 1.0</span></div>
+    <p class="lede" style="margin-top:1rem">MACD signal-line crosses on many symbols and timeframes in one panel: latest BUY or SELL and how many bars ago, next-timeframe agreement and divergences on its own chart, with alerts. Closed bars only.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212132" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/macd-multi-timeframe-scanner-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>MACD Multi Timeframe Scanner MT5</b> is a MetaTrader 5 indicator that shows the latest MACD signal-line cross and its age for many symbols and timeframes. Every cell uses closed bars only, so it never changes after its bar has closed. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>It shows signals, draws divergences and sends alerts. It places no orders.</b></p></div>
+
+<h2>In plain words</h2>
+<p><b>MACD</b> compares a fast and a slow moving average of the closing price. Its <b>signal line</b> is a smoother average of MACD itself. When MACD crosses above the signal line, momentum is turning up. When it crosses below, momentum is turning down.</p>
+<p>Watching one chart for these crosses is easy. Watching 30 symbols on four timeframes is not. The scanner does that work and puts the result in one panel.</p>
+<p>Each cell shows the latest cross of one symbol and timeframe. A BUY is MACD crossing up. A SELL is MACD crossing down. The number says how many closed bars ago it happened.</p>
+<p>Two small marks add context. A "+" says MACD on the next timeframe is on the same side. A "DIV" says price and MACD disagreed near the cross, which some traders read as a warning.</p>
+<p>The panel points you to a chart to look at. It does not say what price will do.</p>
+
+<h2>What you see on the chart</h2>
+<p>A panel with symbols as rows and timeframes as columns. A cell shows one of these:</p>
+<ul>
+<li><b>BUY 2</b> or <b>SELL 2</b>: the latest cross was 2 closed bars ago. A BUY is MACD crossing above its signal line. A SELL is MACD crossing below it.</li>
+<li>A brighter, bold cell while the signal is fresh. You set how many bars count as fresh.</li>
+<li>"+" after the text: on the next timeframe to the right, MACD is on the same side of its signal line.</li>
+<li>"DIV" after the text: a divergence of the same direction was confirmed near the signal.</li>
+<li>"loading": the history for this cell has not arrived yet. "-": no signal in the bars loaded. "n/a": not enough bars.</li>
+</ul>
+<p>Hover over a cell for a tooltip. It shows MACD, the signal line, the side of zero, the latest signal and the next timeframe's reading. Click a cell to open that chart.</p>
+<p>On the chart that carries the scanner, a thin dashed line joins two price pivots wherever a divergence was confirmed. It is green for bullish and red for bearish, with a small tag. Regular divergences point to a turn. Hidden ones point to a trend that continues.</p>
+<h3>Worked example</h3>
+<p>The scanner uses the same calculation as the free indicator. Take XAUUSD in the H4 column with default settings, using the bars of the parity test (terminal history, server time).</p>
+<p>The H4 bar that opened on 16 Nov 2026 at 20:00 closed at 3854.78. MACD was -44.87 and the signal line -44.94. The bar before had MACD at -46.05 and the signal line at -44.95. So MACD had crossed above its signal line.</p>
+<p>When that bar closed, the cell read <b>BUY 0</b>. After the next H4 bar closed it read <b>BUY 1</b>, and so on. The cell stayed brighter while the age was 3 or less.</p>
+<p>Whether the cell showed a "+" depends on the D1 column, so no value is given here.</p>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Indicator on one chart with a panel of symbols x timeframes, for MetaTrader 5.</td></tr>
+<tr><td><b>Shows</b></td><td>Per cell: the latest BUY or SELL, its age in closed bars, a mark for the next timeframe and a mark for a divergence. Divergence lines are drawn on the chart that carries the scanner.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>When its bar closes. A cell uses closed bars only and never changes after its bar has closed. A divergence appears 3 bars after its pivot, when the pivot is confirmed, and stays.</td></tr>
+<tr><td><b>Reload and timeframe change</b></td><td>The panel is built again and every cell reloads its closed bars. The values come out the same, with the same history. No alerts are sent for signals found while loading.</td></tr>
+<tr><td><b>Alerts</b></td><td>Pop-up and push are on. Sound and e-mail are off. One message per closed-bar signal and cell. Alerts are silent in the Strategy Tester.</td></tr>
+<tr><td><b>Trades</b></td><td>No. It places no orders.</td></tr>
+<tr><td><b>Other products needed</b></td><td>None. The calculation is built in.</td></tr>
+<tr><td><b>Symbols</b></td><td>Market Watch (up to 30 by default, at most 60) or your own list. A broker suffix is found automatically.</td></tr>
+<tr><td><b>Timeframes</b></td><td>Up to 8 columns. Any of the 21 MetaTrader 5 timeframes, from M1 to MN1.</td></tr>
+<tr><td><b>Tested on</b></td><td>The MACD calculation on EURUSD, GBPJPY, XAUUSD and BTCUSD at M15, H1 and H4. The cell loader on 4 symbols and 4 timeframes. A two-week hourly smoke run and five validator-style runs.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any one chart. By default the panel lists the symbols in your Market Watch (up to 30) against M15, H1, H4 and D1.</li>
+<li>For your own symbols, set Which symbols to My list and fill My list, comma separated. Type plain names such as EURUSD.</li>
+<li>Change Timeframes the same way, for example H1,H4,D1. The list order sets the columns, left to right.</li>
+<li>A cell reads "loading" until its history arrives. The panel title counts how many cells are loaded.</li>
+<li>Pop-up and push alerts are on. Click a cell to open that symbol and timeframe.</li>
+</ol>
+<p>The defaults work without tuning. The zero filter is off until you set it.</p>
+
+<h2>Who it is for</h2>
+<p>For traders who use MACD across many symbols and timeframes. It shows where a cross just happened and whether the next timeframe points the same way.</p>
+<p>Not for you if you want one chart with MACD drawn bar by bar, or an automatic trading system. A signal here only says a cross happened.</p>
+
+<h2>How it works under the hood</h2>
+<h3>The formula</h3>
+<p>Each cell runs Gerald Appel's public MACD method on one symbol and timeframe.</p>
+<ul>
+<li><b>MACD</b> = EMA of the close over 12 bars minus EMA over 26 bars.</li>
+<li><b>Signal line</b> = EMA of MACD over 9 bars, or an SMA, as in MetaTrader's own MACD.</li>
+</ul>
+<p>Each EMA starts from the average of its first closes, as on TradingView.</p>
+<h3>Signals</h3>
+<ul>
+<li><b>BUY</b>: MACD is above the signal line and was at or below it on the bar before. <b>SELL</b>: the mirror image.</li>
+<li>An optional filter keeps only BUYs below zero and SELLs above zero.</li>
+</ul>
+<h3>The "+" mark</h3>
+<p>The "+" compares each cell with the cell to its right in the panel. It shows when MACD on that timeframe is on the signal's side of its signal line. It is not the same bar and not a cross.</p>
+<h3>Divergences and the "DIV" mark</h3>
+<ul>
+<li><b>Pivot</b>: a low that is lower than the 5 bars on its left and not higher than the 3 bars on its right. Highs work the same way. A pivot is known only 3 bars after it.</li>
+<li><b>Regular bullish</b>: price makes a lower low while MACD makes a higher low. <b>Hidden bullish</b>: price makes a higher low while MACD makes a lower low. Bearish mirrors this on highs.</li>
+<li>The two pivots are 5 to 60 bars apart. With "Clean lines only", no bar may cross the straight line between the pivots, on price or on MACD.</li>
+<li>"DIV" shows when a divergence of the signal's direction was confirmed at most 10 bars before the signal, or after it.</li>
+</ul>
+<h3>Closed bars and loading</h3>
+<p>The forming bar is never used. A cell starts from the newest closed bars of its history (1000 by default), then adds one closed bar at a time. If the history changes under a cell, the cell starts again from the history.</p>
+<p>The panel refreshes every second. It starts a limited number of cells per refresh, so a large list fills in over a few seconds. Add or remove a symbol in the Market Watch and the panel is rebuilt within a few seconds.</p>
+<h3>Reload, restart and timeframe change</h3>
+<p>The columns come from the Timeframes input, not from the chart. Changing the chart's timeframe rebuilds the panel and reloads every cell from closed bars. The divergence lines on the chart are drawn again from the chart's closed bars. Loading sends no alerts.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Which symbols</td><td>Market Watch</td><td>Market Watch, or your own list.</td></tr>
+<tr><td>My list, comma separated</td><td>EURUSD,GBPUSD,USDJPY,XAUUSD,BTCUSD</td><td>Used when Which symbols is My list.</td></tr>
+<tr><td>Broker suffix to try first</td><td>empty</td><td>For example .m. Found automatically if empty.</td></tr>
+<tr><td>Most symbols shown</td><td>30</td><td>From 1 to 60.</td></tr>
+<tr><td>Timeframes</td><td>M15,H1,H4,D1</td><td>Comma separated, up to 8. They become the columns, left to right.</td></tr>
+<tr><td>Fast EMA, slow EMA, signal line length</td><td>12, 26, 9</td><td>The MACD lengths.</td></tr>
+<tr><td>Signal line average</td><td>EMA</td><td>EMA (TradingView) or SMA (MetaTrader's MACD).</td></tr>
+<tr><td>BUY only below zero, SELL only above zero</td><td>off</td><td>Keeps only crosses on the far side of zero.</td></tr>
+<tr><td>Look for divergences</td><td>on</td><td>The DIV mark and the lines on this chart.</td></tr>
+<tr><td>Regular / hidden divergences</td><td>on / on</td><td>Which kinds count.</td></tr>
+<tr><td>Clean lines only</td><td>on</td><td>No bar may cross the line between the two pivots.</td></tr>
+<tr><td>Pivot bars on the left / right</td><td>5 / 3</td><td>The right side is the delay before a pivot is known.</td></tr>
+<tr><td>Pivots at least / at most this many bars apart</td><td>5 / 60</td><td>Distance between the two pivots.</td></tr>
+<tr><td>DIV mark distance</td><td>10</td><td>A divergence counts if confirmed at most this many bars before the signal, or after it.</td></tr>
+<tr><td>Draw the divergences on this chart</td><td>on</td><td>Over the last 1000 bars of the chart.</td></tr>
+<tr><td>Mark "+" when the next timeframe agrees</td><td>on</td><td>Higher-timeframe agreement mark.</td></tr>
+<tr><td>Alert only when the next timeframe agrees</td><td>off</td><td>Limits alerts to signals with a "+".</td></tr>
+<tr><td>Closed bars each cell starts from</td><td>1000</td><td>History per cell, 200 to 5000.</td></tr>
+<tr><td>Highlight a signal this many bars old or less</td><td>3</td><td>Brighter cell for a fresh signal.</td></tr>
+<tr><td>Panel corner, distances, font size, colours</td><td>top left, 10, 20, 9</td><td>Look and place of the panel and the divergence lines.</td></tr>
+<tr><td>Clicking a cell opens that symbol and timeframe</td><td>on</td><td>Opens the chart, or brings it to the front.</td></tr>
+<tr><td>Template for charts opened by a click</td><td>empty</td><td>Optional template name.</td></tr>
+<tr><td>Pop-up alert</td><td>on</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>off</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>on</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>off</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+</table></div>
+
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> Pop-up, sound, push and e-mail, each switched separately. The message names BUY or SELL, the symbol, the timeframe and the price. Cells that signal together are sent as one message. Nothing is sent while history loads, twice for the same cell and bar, or in the Strategy Tester.</p>
+<p><b>Buffers.</b> Buffer 0 holds the number of fresh BUY cells and buffer 1 the number of fresh SELL cells, on the newest bar. A cell is fresh while its latest signal is no older than the highlight setting.</p>
+
+<h2>How often</h2>
+<p>Per month per symbol with the defaults (EURUSD, GBPUSD, USDJPY, XAUUSD, BTCUSD, closed bars, 2024 to 2026; <i>a code count, not a trading result</i>). Signals (BUY and SELL together): M15 about 152 to 234, H1 about 37 to 55, H4 about 9 to 14, D1 about 1 to 2. Divergences: M15 about 38 to 53, H1 about 10 to 13, H4 about 2 to 4, D1 under 1.</p>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Calculation:</b> the MACD calculation is the one in the free <b><i><a href="/tools/macd-multi-timeframe-signal-alerts/">MACD Multi Timeframe Signal Alerts</a></i></b> indicator. It matched an independent Python calculation on every bar (4 symbols, 3 timeframes, 4 input sets, 147,755 signals and zero crosses). It also passed a tick-by-tick repaint test in the Strategy Tester (EURUSD H1, 10.4 million ticks, 0 changes after a bar closed).</li>
+<li><b>Loader:</b> the scanner starts a cell from history, then adds one closed bar at a time. It was compared with the same Python calculation on the terminal's own bars: 32 files, 782 signals and 388 divergences, 0 differences.</li>
+<li><b>Runs:</b> a two-week run in the Strategy Tester read the scanner every hour (240 readings). Five validator-style runs on different symbols and timeframes ended with 0 errors.</li>
+</ul>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts). No profit or accuracy test was made. The scanner reports where crosses and divergences happened and is not a strategy.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>A BUY is not a bottom call and a SELL is not a top call. MACD crosses back and forth in a sideways market.</li>
+<li>MACD is built from past prices, so it reacts after price has moved.</li>
+<li>A divergence does not mean price will turn. It is shown only to give context.</li>
+<li>It places no orders and gives no stop loss, target or lot size.</li>
+<li>A cell needs history for its symbol and timeframe. It reads "loading" until the terminal has it, and "n/a" when there are too few bars.</li>
+<li>A cell shows the latest signal within the bars it loaded (1000 by default). An older signal reads "-".</li>
+<li>The bars come from your broker. Another broker's history gives slightly different bars and sometimes different signals.</li>
+<li>The panel runs on one chart. Alerts need the terminal running and that chart open.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Cells and divergences use closed bars only. A divergence appears 3 bars after its pivot, when the pivot is confirmed, and stays.</p>
+<p><b>What happens if I change the chart timeframe or reload?</b> The panel is built again and every cell reloads its closed bars. You get the same values with the same history, and no alerts for old signals.</p>
+<p><b>Which symbols and timeframes can I scan?</b> Any symbol with history on your server and any timeframe in the Timeframes list, up to 8 columns and 60 rows.</p>
+<p><b>My broker adds a suffix to symbol names. Does it work?</b> Yes. Type EURUSD and the scanner finds names such as EURUSD.m or EURUSDm. You can also put the suffix in Broker suffix to try first.</p>
+<p><b>What does "+" mean?</b> On the next timeframe to the right, MACD is above its signal line (for BUY) or below it (for SELL). It describes agreement, not a promise.</p>
+<p><b>Does it work on gold and crypto?</b> Yes, on any symbol with history.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Buffer 0 and buffer 1 hold the number of fresh BUY and SELL cells.</p>
+<p><b>Can I run it on a VPS?</b> Yes, like any indicator. It needs a running terminal with the chart open. It places no orders.</p>
+<p><b>How is it different from the free indicator?</b> The free <b><i><a href="/tools/macd-multi-timeframe-signal-alerts/">MACD Multi Timeframe Signal Alerts</a></i></b> draws MACD from one timeframe on one chart. The scanner covers many symbols and timeframes and adds divergences and a higher-timeframe check.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i><a href="/tools/macd-multi-timeframe-scanner-mt4/">MACD Multi Timeframe Scanner MT4</a></i></b>, with the same engine and inputs.</p>
+
+<h2>Try it first</h2>
+<p>Download the free demo from this page and run it in the Strategy Tester on your own symbol. Check the cells against the bars on the charts.</p>
+<p>The free <b><i><a href="/tools/macd-multi-timeframe-signal-alerts/">MACD Multi Timeframe Signal Alerts</a></i></b> shows the same MACD and the same signals on one chart. It is a good way to learn how a cross looks before you use the scanner. You do not need it to use the scanner.</p>
+
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/session-levels/">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>It draws session boxes and previous day and week levels as context. It is not a signal.</td></tr>
+<tr><td><b><i><a href="/tools/smc-zones/">SMC Zones</a></i></b></td><td>Add it to the same chart.</td><td>It draws order blocks, fair value gaps and structure breaks as context. It describes past bars.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Pick the trade from the chart, then drag the entry and stop lines. The tool gives the lot for your risk.</td><td>It separates where you enter from how much you risk. The tool places no orders.</td></tr>
+</table></div>
+
+<h2>Related products</h2>
+
+<ul>
+<li><b><i><a href="/tools/macd-multi-timeframe-scanner-mt4/">MACD Multi Timeframe Scanner MT4</a></i></b>: the same scanner for MetaTrader 4.</li>
+<li><b><i><a href="/tools/macd-multi-timeframe-signal-alerts/">MACD Multi Timeframe Signal Alerts</a></i></b>: the free indicator with the same MACD calculation, on one chart.</li>
+<li><b><i><a href="/tools/divergence-scanner-mt5/">Divergence Scanner MT5</a></i></b>: a scanner of the same kind for RSI, MACD and other oscillator divergences.</li>
+<li><b><i><a href="/tools/ut-bot-scanner-mt5/">UT Bot Scanner MT5</a></i></b>: a scanner of the same kind for the UT Bot signal.</li>
+<li><b><i><a href="/tools/confluence-dashboard/">Confluence Dashboard</a></i></b>: up to eight checks per symbol and timeframe, voted into one verdict.</li>
+<li><b><i><a href="/tools/wavetrend-scanner-mt5/">WaveTrend Scanner MT5</a></i></b>: a scanner for WaveTrend signals and divergences.</li>
+<li><b><i><a href="/tools/vix-fix-scanner-mt5/">Vix Fix Scanner MT5</a></i></b>: a scanner for Vix Fix spike signals.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading involves risk. The scanner shows momentum and divergences. It does not predict the market, and past signals are no indication of future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get MACD Multi Timeframe Scanner MT5</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/212132" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/macd-multi-timeframe-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/macd-multi-timeframe-scanner-mt4/">MACD Multi Timeframe Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">Paid</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The MetaTrader 4 edition of MACD Multi Timeframe Scanner MT5: MACD signal-line crosses on many symbols and timeframes in one panel, the latest BUY or SELL and how many bars ago, a mark when the next timeframe agrees and divergences on its own chart, with alerts. Closed bars only; it places no orders.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/macd-multi-timeframe-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212133" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Tue, 08 Dec 2026 01:37:41 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

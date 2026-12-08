@@ -37,10 +37,10 @@ slugs = {i: slugify(n.replace("\\'", "")) for i, n in names.items()}
 # ------------------------------------------------------------------ bundles
 bundles = {}
 for t in HOME.glob("*/dist/*/*/title.txt"):
-    txt = t.read_text(errors="ignore"); m = re.search(r"MQL5 ID:\s*(\d+)", txt)
+    txt = t.read_text(errors="ignore"); m = re.search(r"MQL5 ID:?\s*(\d+)", txt)
     if not m: continue
     d = t.parent; date = (re.search(r"(\d{4}-\d{2}-\d{2})", d.parent.name) or [None, "0000-00-00"])[1]
-    ver = (re.search(r"Version:\s*([\w.]+)", txt) or [None, None])[1]
+    ver = (re.search(r"(?:Live )?[Vv]ersion:?\s*([\d.]+)", txt) or [None, None])[1]
     bundles.setdefault(int(m.group(1)), []).append({"dir": d, "date": date, "version": ver})
 
 
