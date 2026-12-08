@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-08T10:13:16.428Z",
- "feedAt": "2026-12-08T09:50",
+ "generatedAt": "2026-12-08T10:25:40.502Z",
+ "feedAt": "2026-12-08T10:20",
  "setups": [
+  {
+   "id": "884170384769932_122162356263083453",
+   "folder": "2026-12-08-daily-s2",
+   "key": "foxa",
+   "kind": "daily",
+   "session": "s2",
+   "sym": "FOXA",
+   "title": "FOX CORP · FOXA",
+   "side": "buy",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    69.25,
+    69.6
+   ],
+   "sl": 68.8,
+   "tp1": 70.73,
+   "tp2": 71.3,
+   "from_utc": "2026-12-07T12:00",
+   "to_utc": "2026-12-08T21:00",
+   "posted_utc": "2026-12-08T10:17",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162356263083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122162354493083453",
    "folder": "2026-12-08-daily-s1",
