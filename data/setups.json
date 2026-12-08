@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T09:55:56.922Z",
+ "generatedAt": "2026-12-08T10:13:16.428Z",
  "feedAt": "2026-12-08T09:50",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122162354493083453",
-   "video": null
+   "video": {
+    "id": "sBdio7GIb2s",
+    "title": "Why I'm selling Bank Of America today"
+   }
   },
   {
    "id": "884170384769932_122162249553083453",
