@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-08T09:05:14.448Z",
- "feedAt": "2026-12-08T09:00",
+ "generatedAt": "2026-12-08T09:55:56.922Z",
+ "feedAt": "2026-12-08T09:50",
  "setups": [
+  {
+   "id": "884170384769932_122162354493083453",
+   "folder": "2026-12-08-daily-s1",
+   "key": "bac",
+   "kind": "daily",
+   "session": "s1",
+   "sym": "BAC",
+   "title": "BANK OF AMERICA · BAC",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    46.8,
+    46.9
+   ],
+   "sl": 47.25,
+   "tp1": 46,
+   "tp2": 45.65,
+   "from_utc": "2026-12-07T12:00",
+   "to_utc": "2026-12-08T21:00",
+   "posted_utc": "2026-12-08T09:47",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162354493083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122162249553083453",
    "folder": "2026-12-07-daily-s5",
