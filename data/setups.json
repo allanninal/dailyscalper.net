@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T14:50:07.168Z",
- "feedAt": "2026-12-08T14:45",
+ "generatedAt": "2026-12-08T15:50:06.087Z",
+ "feedAt": "2026-12-08T15:45",
  "setups": [
   {
    "id": "884170384769932_122162360175083453",
@@ -89,12 +89,12 @@
    "from_utc": "2026-12-07T12:00",
    "to_utc": "2026-12-08T21:00",
    "posted_utc": "2026-12-08T09:47",
-   "state": "pending",
+   "state": "cancelled",
    "result_r": null,
    "usd": null,
    "exit": null,
-   "how": null,
-   "closed_utc": null,
+   "how": "tp1_first",
+   "closed_utc": "2026-12-08T15:30",
    "fb_url": "https://www.facebook.com/884170384769932_122162354493083453",
    "video": {
     "id": "sBdio7GIb2s",
