@@ -67,7 +67,7 @@ export const GUIDES = [
         h: 'Pick a strategy from the screened list',
         img: 'ds-rankings-rf',
         alt: 'DailyScalper rankings on a phone: Top 10 RoboForex with yield, max drawdown, trades, copiers, minimum deposit, fee and a Copy button',
-        html: `<p>Open <a href="/rankings/">Copy trading</a>. Every strategy on it has already passed our gates: at least 90 days of history, 50 or more trades, real copiers, no martingale pattern and a maximum drawdown under 40% (<a href="/methodology/">how the screening works</a>). On the Weekly and Monthly tabs that 40% limit also applies to the strategy’s whole history. The broker page still shows more than our list, which is why step 3 matters. Note the <b>Min dep.</b> (smallest deposit) and <b>Fee</b> (the trader’s share of your profit), then tap <b>Copy</b>.</p>`,
+        html: `<p>Open <a href="/rankings/">Copy trading</a>. Every strategy on it has already passed our gates: at least 90 days of history, 50 or more trades, real copiers, no martingale pattern and a maximum drawdown under 40% (<a href="/methodology/">how the screening works</a>). Since 8 December that 40% limit also applies to the strategy’s whole history, on every tab. The broker page still shows more than our list, which is why step 3 matters. Note the <b>Min dep.</b> (smallest deposit) and <b>Fee</b> (the trader’s share of your profit), then tap <b>Copy</b>.</p>`,
       },
       {
         h: 'Read the strategy page on RoboForex',
@@ -83,7 +83,7 @@ export const GUIDES = [
         h: 'Check the full history, not only the last weeks',
         img: 'rf-strategy-copy',
         alt: 'RoboForex yield chart for the whole history with 197.75% yield and a maximum drawdown of minus 46.34%, plus the Kopyahin ngayon (Copy now) button',
-        html: `<p>Set the chart to <b>Lahat</b> (all) and read <b>Max drawdown</b>, the deepest fall from a peak. This example (shown for the steps only, not as a recommendation) looked calm in its recent weeks, yet its whole history shows a −46.34% drawdown; since 8 December our weekly and monthly lists reject it for exactly that reason. Ask yourself whether you could sit through a fall that size. Below the chart, <b>“Mga instrumento”</b> shows what it trades; here more than half is gold (XAUUSD).</p>`,
+        html: `<p>Set the chart to <b>Lahat</b> (all) and read <b>Max drawdown</b>, the deepest fall from a peak. This example (shown for the steps only, not as a recommendation) looked calm in its recent weeks, yet its whole history shows a −46.34% drawdown; since 8 December our lists reject it for exactly that reason. Ask yourself whether you could sit through a fall that size. Below the chart, <b>“Mga instrumento”</b> shows what it trades; here more than half is gold (XAUUSD).</p>`,
       },
       {
         h: 'Open a RoboForex account',

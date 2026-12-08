@@ -68,7 +68,7 @@ function evaluateRoboForex(raw, allTime = null) {
   if (trackDays !== null && trackDays < g.minTrackRecordDays)
     rejections.push(`only ${trackDays}d track record`);
   if (ddOfficial > g.maxDrawdownPct) rejections.push(`${round(ddOfficial, 1)}% max drawdown`);
-  // Allan, 8 Dec 2026: a short window can hide a deep past fall, so the weekly and monthly boards also gate on the
+  // Allan, 8 Dec 2026: a short window can hide a deep past fall, so the 3-month list and the weekly/monthly boards also gate on the
   // strategy's ALL-TIME drawdown (RoboForex period 0). Unknown all-time drawdown = not eligible.
   let ddAllTime = null;
   if (allTime) {
@@ -332,13 +332,13 @@ async function pruneSnapshots(today) {
 }
 
 /** The author's own strategy, evaluated with the same gates; null when the broker does not list it. */
-async function findAuthor(rf) {
+async function findAuthor(rf, allTime = null) {
   const hit = rf.find((r) => String(r.login) === String(AUTHOR_STRATEGY.login));
   if (hit) return hit;
   for (let offset = 500; offset < 3000; offset += 100) {
     const { entries, more } = await fetchRoboForexPage(offset, 100);
     const raw = entries.find((e) => String(e.login) === String(AUTHOR_STRATEGY.login));
-    if (raw) return evaluateRoboForex(raw);
+    if (raw) return evaluateRoboForex(raw, allTime);
     if (!more || entries.length === 0) break;
   }
   return null;
@@ -349,8 +349,19 @@ async function main() {
   let rf = [];
   let lf = [];
 
+  // id -> all-time max drawdown. Allan, 8 Dec 2026: the 3-month list and the weekly/monthly boards all reject a
+  // strategy whose ALL-TIME drawdown is over the limit, so this is fetched first; without it RoboForex is not published.
+  let allTime = null;
   try {
-    rf = (await collectRoboForex()).map((r) => evaluateRoboForex(r));
+    allTime = new Map(
+      (await collectRoboForex(20000, 0)).map((e) => [`${e.source_id}-${e.login}`, Math.abs(e.dd_max ?? 0)])
+    );
+  } catch (e) {
+    errors.push(`all-time drawdown: ${e.message}`);
+  }
+  try {
+    if (!allTime) throw new Error('no all-time drawdown data, RoboForex skipped');
+    rf = (await collectRoboForex()).map((r) => evaluateRoboForex(r, allTime));
   } catch (e) {
     errors.push(`roboforex: ${e.message}`);
   }
@@ -372,16 +383,6 @@ async function main() {
      parameter at all, so it joins the all-time board only. A board that fails to
      fetch is omitted rather than published empty. */
   const boards = {};
-  let allTime = null; // id -> all-time max drawdown, for boards with allTimeDrawdownGate
-  if (BOARDS.some((b) => b.allTimeDrawdownGate)) {
-    try {
-      allTime = new Map(
-        (await collectRoboForex(20000, 0)).map((e) => [`${e.source_id}-${e.login}`, Math.abs(e.dd_max ?? 0)])
-      );
-    } catch (e) {
-      errors.push(`all-time drawdown: ${e.message}`);
-    }
-  }
   for (const board of BOARDS) {
     if (board.source !== 'roboforex') continue;
     if (board.allTimeDrawdownGate && !allTime) continue; // never publish these boards without the gate
@@ -401,7 +402,7 @@ async function main() {
 
   let author = null;
   try {
-    author = await findAuthor(rf);
+    author = await findAuthor(rf, allTime);
   } catch (e) {
     errors.push(`author strategy: ${e.message}`);
   }

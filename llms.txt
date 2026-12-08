@@ -1,7 +1,7 @@
 # DailyScalper
 
 > Independent weekly screening of public copy-trading strategies on RoboForex and
-> LiteFinance. 546 strategies screened, 113 flagged as martingale,
+> LiteFinance. 546 strategies screened, 114 flagged as martingale,
 > 20 published. Last updated 2026-12-08.
 
 DailyScalper ranks copy-trading strategies by return per unit of drawdown
@@ -24,16 +24,16 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 ## Current rankings
 
 ### RoboForex (yield over a rolling 3-month window, broker-published drawdown)
-1. Full AI managed  — yield 77.08%, max drawdown 7.39%, 133 trades, 4 copiers, score 10.43
-2. FLOW MATRIX gold — yield 36.46%, max drawdown 3.77%, 1081 trades, 4 copiers, score 9.67
-3. XAU TAKE STOP e 3 p  — yield 24.41%, max drawdown 3.05%, 168 trades, 5 copiers, score 8
-4. Garimpo Do Ouro AG — yield 39.85%, max drawdown 5.15%, 101 trades, 13 copiers, score 7.74
-5. Forex Take e Stop — yield 40.62%, max drawdown 5.85%, 168 trades, 11 copiers, score 6.94
-6. SMOOTH GROWTH 30DD — yield 37.86%, max drawdown 5.88%, 571 trades, 6 copiers, score 6.44
-7. tolong kawan2 — yield 51.07%, max drawdown 11.75%, 3097 trades, 13 copiers, score 4.35
-8. GOLDEN ROBOT — yield 34.59%, max drawdown 9.78%, 233 trades, 28 copiers, score 3.54
-9. LetsTry — yield 36.71%, max drawdown 10.9%, 5007 trades, 10 copiers, score 3.37
-10. Diversified Investor — yield 46.63%, max drawdown 14.31%, 349 trades, 8 copiers, score 3.26
+1. Full AI managed  — yield 77.86%, max drawdown 7.39%, 133 trades, 4 copiers, score 10.54
+2. XAU TAKE STOP e 3 p  — yield 24.41%, max drawdown 3.05%, 168 trades, 5 copiers, score 8
+3. Garimpo Do Ouro AG — yield 39.85%, max drawdown 5.15%, 101 trades, 13 copiers, score 7.74
+4. Forex Take e Stop — yield 40.62%, max drawdown 5.85%, 168 trades, 11 copiers, score 6.94
+5. tolong kawan2 — yield 51.07%, max drawdown 11.75%, 3097 trades, 13 copiers, score 4.35
+6. LetsTry — yield 36.71%, max drawdown 10.9%, 5007 trades, 10 copiers, score 3.37
+7. Lucky Cat MT4 — yield 24.97%, max drawdown 11.14%, 123 trades, 3 copiers, score 2.24
+8. TradeWithEase — yield 73.97%, max drawdown 34.22%, 104 trades, 108 copiers, score 2.16
+9. HORIZON — yield 23.34%, max drawdown 11.6%, 15407 trades, 18 copiers, score 2.01
+10. LongLife NoSaruja — yield 31.23%, max drawdown 16.78%, 256 trades, 127 copiers, score 1.86
 
 ### LiteFinance (yield all-time, drawdown derived from the published curve, lower bound)
 1. TS_ISP — yield 1865.19%, drawdown at least 9.06%, risk 5/10, 8 copiers, score 205.87
