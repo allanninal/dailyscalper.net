@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-08T10:50:53.320Z",
- "feedAt": "2026-12-08T10:20",
+ "generatedAt": "2026-12-08T11:26:54.744Z",
+ "feedAt": "2026-12-08T11:20",
  "setups": [
+  {
+   "id": "884170384769932_122162360175083453",
+   "folder": "2026-12-08-daily-s4",
+   "key": "meta",
+   "kind": "daily",
+   "session": "s4",
+   "sym": "META",
+   "title": "META PLATFORMS · META",
+   "side": "buy",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    649.5,
+    650.5
+   ],
+   "sl": 644.5,
+   "tp1": 658.86,
+   "tp2": 666.5,
+   "from_utc": "2026-12-07T12:00",
+   "to_utc": "2026-12-08T21:00",
+   "posted_utc": "2026-12-08T11:18",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162360175083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122162356263083453",
    "folder": "2026-12-08-daily-s2",
