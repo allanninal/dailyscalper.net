@@ -23,7 +23,7 @@ test('masthead has the desktop nav and the phone tab bar, both with Setups and R
   const html = masthead('setups');
   assert.equal((html.match(/href="\/"/g) ?? []).length, 3); // wordmark + top nav + tab bar
   assert.equal((html.match(/href="\/setups\/"/g) ?? []).length, 2);
-  assert.doesNotMatch(html, /href="\/guides\/"/); // no Guides link until the guides exist
+  assert.match(html, /href="\/guides\/"/); // Guides published 8 Dec 2026
   assert.match(html, /<nav class="tabbar"/);
   assert.match(html, /<details>\s*<summary>/); // More sheet works without JavaScript
   assert.equal((html.match(/aria-current="page"/g) ?? []).length, 2);

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>How to get a forex VPS for your Expert Advisor | DailyScalper</title>
+    <meta name="description" content="Why an EA needs a computer that never sleeps, the free RoboForex VPS and its conditions, a paid FXVM server, and how to put MetaTrader on it.">
+    <link rel="canonical" href="https://www.dailyscalper.net/guides/forex-vps-for-your-ea/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="How to get a forex VPS for your Expert Advisor | DailyScalper">
+    <meta property="og:description" content="Why an EA needs a computer that never sleeps, the free RoboForex VPS and its conditions, a paid FXVM server, and how to put MetaTrader on it.">
+    <meta property="og:url" content="https://www.dailyscalper.net/guides/forex-vps-for-your-ea/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://www.dailyscalper.net/guides/"},{"@type":"ListItem","position":3,"name":"Get a forex VPS","item":"https://www.dailyscalper.net/guides/forex-vps-for-your-ea/"}]},{"@type":"HowTo","@id":"https://www.dailyscalper.net/guides/forex-vps-for-your-ea/#howto","name":"How to get a forex VPS for your Expert Advisor","description":"Why an EA needs a computer that never sleeps, the free RoboForex VPS and its conditions, a paid FXVM server, and how to put MetaTrader on it.","totalTime":"PT6M","step":[{"@type":"HowToStep","position":1,"name":"Why a VPS","url":"https://www.dailyscalper.net/guides/forex-vps-for-your-ea/#step-1","text":"An Expert Advisor only trades while its MetaTrader is open and online. A laptop that sleeps, loses Wi-Fi or restarts for updates stops the EA, sometimes in the middle of a trade. A VPS (virtual private server) is a Windows computer in a data centre that stays on 24/7; you connect to it from your phone or PC and leave MetaTrader running there."},{"@type":"HowToStep","position":2,"name":"Option 1: the free VPS from RoboForex","url":"https://www.dailyscalper.net/guides/forex-vps-for-your-ea/#step-2","text":"RoboForex offers a free VPS server to its clients. It is a small machine (1 CPU core, 1 GB RAM, 30 GB disk, Windows Server 2019, connected by Remote Desktop), enough for one MetaTrader with a few EAs.","image":"https://www.dailyscalper.net/assets/guides/inf-vps-top.webp"},{"@type":"HowToStep","position":3,"name":"Read the conditions before you count on it","url":"https://www.dailyscalper.net/guides/forex-vps-for-your-ea/#step-3","text":"As of 8 December 2026 the terms say the VPS stays free only while your account equity is above 300 USD (bonuses excluded) and you trade at least 3 standard lots a month (trades on CFDs, including US stocks, do not count). If you trade less, it costs 5 USD a month, taken from your wallet if you chose “Renew automatically”, otherwise the server is switched off. The banner at the top of the same page still shows an older offer (deposit 500 USD, free until 31 December 2025), so trust the terms section.","image":"https://www.dailyscalper.net/assets/guides/inf-vps-tc.webp"},{"@type":"HowToStep","position":4,"name":"Apply in the Members Area","url":"https://www.dailyscalper.net/guides/forex-vps-for-your-ea/#step-4","text":"Open and verify a RoboForex account, keep at least 300 USD on it, then apply in the “Your VPS 2.0 server” section of the Members Area. The server address, login and password arrive by email.","image":"https://www.dailyscalper.net/assets/guides/inf-vps-how.webp"},{"@type":"HowToStep","position":5,"name":"Option 2: a paid VPS from FXVM","url":"https://www.dailyscalper.net/guides/forex-vps-for-your-ea/#step-5","text":"If you are not with RoboForex, or you run several terminals, a paid server is simpler: no trading-volume conditions and it works with any broker. FXVM is a forex-only VPS host with servers next to the brokers’ own (Equinix data centres in London, New York and others), which keeps the delay between your EA and the broker low.","image":"https://www.dailyscalper.net/assets/guides/fxvm-home.webp"},{"@type":"HowToStep","position":6,"name":"Choose a plan","url":"https://www.dailyscalper.net/guides/forex-vps-for-your-ea/#step-6","text":"The smallest plan, Lite VPS (2 cores, 1.5 GB RAM, 60 GB SSD), is enough for one or two terminals; as of 8 December 2026 it lists at 25 USD a month, with a 30% discount running. Pick the location nearest your broker’s server, then tap Launch Now . FXVM states a 7-day money-back guarantee.","image":"https://www.dailyscalper.net/assets/guides/fxvm-plans.webp"},{"@type":"HowToStep","position":7,"name":"Connect and install MetaTrader","url":"https://www.dailyscalper.net/guides/forex-vps-for-your-ea/#step-7","text":"Open Remote Desktop: on Windows press Start and type Remote Desktop Connection ; on a Mac, iPhone or Android install Microsoft’s Windows App . Enter the server address, user name and password from the email. On the server, download MetaTrader 4 or 5 from your broker’s website, install it and log in to your trading account. Add your EA to the chart, switch on Algo Trading (MT5) or AutoTrading (MT4), and check the smiley or the EA name in the chart corner. Close the Remote Desktop window with the X. Do not sign out of Windows, or MetaTrader closes with it."}]}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/guides/" aria-current="page">Guides</a>
+      <a href="/tools/">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/guides/" aria-current="page">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/guides/">Guides</a> · 7 steps · 6 min read</p>
+    <h1>How to get a forex VPS for your Expert Advisor</h1>
+    <p class="lede">Why an EA needs a computer that never sleeps, the free RoboForex VPS and its conditions, a paid FXVM server, and how to put MetaTrader on it.</p>
+    <p class="dim" style="font-size:0.95rem">Screenshots taken 8 December 2026 on a phone. Sites change: if a button has moved, the step still applies.</p>
+    <p class="dim" style="font-size:0.95rem">Some links in this guide are affiliate links: if you open an account or buy through them, DailyScalper may earn a commission at no extra cost to you. It never changes which strategies are ranked or how.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap guide">
+    <ol class="guide-steps">
+    <li class="guide-step" id="step-1">
+      <h2><span class="guide-step__n">1</span>Why a VPS</h2>
+      <p>An Expert Advisor only trades while its MetaTrader is open and online. A laptop that sleeps, loses Wi-Fi or restarts for updates stops the EA, sometimes in the middle of a trade. A VPS (virtual private server) is a Windows computer in a data centre that stays on 24/7; you connect to it from your phone or PC and leave MetaTrader running there.</p>
+      
+    </li>
+    <li class="guide-step" id="step-2">
+      <h2><span class="guide-step__n">2</span>Option 1: the free VPS from RoboForex</h2>
+      <p>RoboForex offers a <a href="https://rinfinity.com/en/free-vps-server?a=vbes" target="_blank" rel="sponsored nofollow noopener">free VPS server</a> to its clients. It is a small machine (1 CPU core, 1 GB RAM, 30 GB disk, Windows Server 2019, connected by Remote Desktop), enough for one MetaTrader with a few EAs.</p>
+      <figure class="guide-shot"><img src="/assets/guides/inf-vps-top.webp" alt="RoboForex free VPS server page with the Open an account and enable VPS button" width="600" height="1169" loading="lazy" decoding="async"></figure>
+    </li>
+    <li class="guide-step" id="step-3">
+      <h2><span class="guide-step__n">3</span>Read the conditions before you count on it</h2>
+      <p>As of 8 December 2026 the terms say the VPS stays free only while your account <b>equity is above 300 USD</b> (bonuses excluded) <b>and</b> you trade <b>at least 3 standard lots a month</b> (trades on CFDs, including US stocks, do not count). If you trade less, it costs 5 USD a month, taken from your wallet if you chose “Renew automatically”, otherwise the server is switched off. The banner at the top of the same page still shows an older offer (deposit 500 USD, free until 31 December 2025), so trust the terms section.</p>
+      <figure class="guide-shot"><img src="/assets/guides/inf-vps-tc.webp" alt="RoboForex free VPS terms: equity above 300 USD and at least 3 standard lots traded a month, otherwise 5 USD a month" width="600" height="1169" loading="lazy" decoding="async"></figure>
+    </li>
+    <li class="guide-step" id="step-4">
+      <h2><span class="guide-step__n">4</span>Apply in the Members Area</h2>
+      <p>Open and verify a RoboForex account, keep at least 300 USD on it, then apply in the <b>“Your VPS 2.0 server”</b> section of the Members Area. The server address, login and password arrive by email.</p>
+      <figure class="guide-shot"><img src="/assets/guides/inf-vps-how.webp" alt="Three steps on the RoboForex page: open and verify an account, apply for free VPS, get the details by email" width="600" height="1169" loading="lazy" decoding="async"></figure>
+    </li>
+    <li class="guide-step" id="step-5">
+      <h2><span class="guide-step__n">5</span>Option 2: a paid VPS from FXVM</h2>
+      <p>If you are not with RoboForex, or you run several terminals, a paid server is simpler: no trading-volume conditions and it works with any broker. <a href="https://fxvm.net/?aff=30702" target="_blank" rel="sponsored nofollow noopener">FXVM</a> is a forex-only VPS host with servers next to the brokers’ own (Equinix data centres in London, New York and others), which keeps the delay between your EA and the broker low.</p>
+      <figure class="guide-shot"><img src="/assets/guides/fxvm-home.webp" alt="FXVM home page with the Launch VPS now button" width="600" height="1169" loading="lazy" decoding="async"></figure>
+    </li>
+    <li class="guide-step" id="step-6">
+      <h2><span class="guide-step__n">6</span>Choose a plan</h2>
+      <p>The smallest plan, <b>Lite VPS</b> (2 cores, 1.5 GB RAM, 60 GB SSD), is enough for one or two terminals; as of 8 December 2026 it lists at 25 USD a month, with a 30% discount running. Pick the location nearest your broker’s server, then tap <b>Launch Now</b>. FXVM states a 7-day money-back guarantee.</p>
+      <figure class="guide-shot"><img src="/assets/guides/fxvm-plans.webp" alt="FXVM Lite VPS plan: 25 USD a month with a winter discount, 2 CPU cores, 1.5 GB RAM, 60 GB SSD, Windows Server" width="600" height="1169" loading="lazy" decoding="async"></figure>
+    </li>
+    <li class="guide-step" id="step-7">
+      <h2><span class="guide-step__n">7</span>Connect and install MetaTrader</h2>
+      <ol><li>Open Remote Desktop: on Windows press Start and type <b>Remote Desktop Connection</b>; on a Mac, iPhone or Android install Microsoft’s <b>Windows App</b>.</li>
+<li>Enter the server address, user name and password from the email.</li>
+<li>On the server, download MetaTrader 4 or 5 from your broker’s website, install it and log in to your trading account.</li>
+<li>Add your EA to the chart, switch on <b>Algo Trading</b> (MT5) or <b>AutoTrading</b> (MT4), and check the smiley or the EA name in the chart corner.</li>
+<li>Close the Remote Desktop window with the X. Do not sign out of Windows, or MetaTrader closes with it.</li></ol>
+      
+    </li>
+    </ol>
+    <div class="prose"><p>Check on the VPS once a day at first: that MetaTrader is connected (bottom-right corner) and the EA is still active.</p></div>
+    <h2 style="margin-top:2.5rem">More guides</h2>
+    <ul class="guide-list"><li><a href="/guides/follow-our-setups/">Follow our setups</a></li><li><a href="/guides/copy-a-trader-on-roboforex/">Copy a trader on RoboForex</a></li><li><a href="/guides/copy-a-trader-on-litefinance/">Copy a trader on LiteFinance</a></li><li><a href="/guides/install-mql5-indicators-and-eas/">Install our EAs and indicators</a></li><li><a href="/guides/hire-a-developer/">Hire a developer</a></li></ul>
+    <p class="risk-note" style="margin-top:2rem">Education only, not financial advice. Trading CFDs and forex carries a high risk of losing money.</p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 07 Dec 2026 22:16:10 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

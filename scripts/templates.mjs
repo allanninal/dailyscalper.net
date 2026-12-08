@@ -104,7 +104,7 @@ const HIRE = 'https://www.allanninal.dev/hire/';
 const NAV = [
   ['/', 'Setups', 'home'],
   ['/setups/', 'Results', 'setups'],
-  // ['/guides/', 'Guides', 'guides'],  // back when the first guides are published
+  ['/guides/', 'Guides', 'guides'],  // published 8 Dec 2026
   ['/tools/', 'EAs &amp; Indicators', 'tools'],
   [HIRE, 'Hire a developer', 'hire'],
   ['/rankings/', 'Copy trading', 'rankings'],

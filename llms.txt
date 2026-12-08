@@ -66,3 +66,10 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 - [Tools](https://www.dailyscalper.net/tools/): the author's own MetaTrader Expert Advisors and indicators on the MQL5 Market
   (125, 63 free; details at https://www.allanninal.dev/mql5/) and forex VPS options.
   The page also shows the author's own RoboForex strategy, screened with the same gates; it is never ranked by hand.
+- [Guides](https://www.dailyscalper.net/guides/): step-by-step how-tos with phone screenshots:
+  - [Follow our setups](https://www.dailyscalper.net/guides/follow-our-setups/): Where each setup is posted, how to read the entry zone, stop and targets, how to check how it ended, and how to follow one pair with a hashtag.
+  - [Copy a trader on RoboForex](https://www.dailyscalper.net/guides/copy-a-trader-on-roboforex/): Pick a strategy from our screened list, read its risk on the broker’s own page, open a RoboForex account and start copying, with what to check before you put money in.
+  - [Copy a trader on LiteFinance](https://www.dailyscalper.net/guides/copy-a-trader-on-litefinance/): Find a screened LiteFinance trader, read the risk score, the trader’s own money at stake and the monthly results, then register and copy.
+  - [Get a forex VPS](https://www.dailyscalper.net/guides/forex-vps-for-your-ea/): Why an EA needs a computer that never sleeps, the free RoboForex VPS and its conditions, a paid FXVM server, and how to put MetaTrader on it.
+  - [Install our EAs and indicators](https://www.dailyscalper.net/guides/install-mql5-indicators-and-eas/): Find a tool on this site, try it free in the Strategy Tester, buy or download it on the MQL5 Market, and put it on a chart in MetaTrader.
+  - [Hire a developer](https://www.dailyscalper.net/guides/hire-a-developer/): What to write down before you order a custom MetaTrader robot or indicator, or an API integration for your website, and how the order and payment work.

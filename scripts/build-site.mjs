@@ -9,6 +9,7 @@ import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { head, masthead, footer, sparkline, esc, stackTables } from './templates.mjs';
 import { journalPage, journalTeaser } from './build-journal.mjs';
 import { loadProducts, productCard, productPages, GROUPS } from './products.mjs';
+import { guidePages, GUIDES } from './guides.mjs';
 import { GATES, LINKS, AFFILIATE, MARTINGALE, BOARDS, TOOLS, AUTHOR_STRATEGY, PARTNERS } from './config.mjs';
 
 const SITE = 'https://www.dailyscalper.net';
@@ -1196,6 +1197,8 @@ await emit('partners/index.html', partnersPage);
 await emit('tools/index.html', toolsPage);
 const toolPages = productPages(products, { SITE, ORG, graph, breadcrumbs, generatedAt: data.generatedAt });
 for (const p of toolPages) await emit(p.path, p.html);
+const guides = guidePages({ SITE, ORG, graph, breadcrumbs, generatedAt: data.generatedAt });
+for (const p of guides) await emit(p.path, p.html);
 await emit('404.html', notFoundPage);
 if (journal) await emit('journal/index.html', journalPage(journal, journalNotes));
 
@@ -1215,6 +1218,7 @@ const generated = [
   { url: '/partners/', freq: 'monthly', priority: '0.6' },
   { url: '/tools/', freq: 'monthly', priority: '0.6' },
   ...toolPages.map((p) => ({ url: p.url, freq: 'monthly', priority: '0.5' })),
+  ...guides.map((p) => ({ url: p.url, freq: 'monthly', priority: p.url === '/guides/' ? '0.7' : '0.6' })),
   ...BOARDS.map((b) => ({ url: b.slug, freq: b.key === 'daily' ? 'daily' : 'weekly', priority: '0.8' })),
 ];
 
@@ -1309,6 +1313,8 @@ ${lf.ranked
   The page also shows the author's own RoboForex strategy, screened with the same gates; it is never ranked by hand${
     data.author ? (data.author.eligible ? ' (it currently passes every gate)' : ` and currently fails: ${data.author.rejections.join(', ')}`) : ''
   }.
+- [Guides](${SITE}/guides/): step-by-step how-tos with phone screenshots:
+${GUIDES.map((g) => `  - [${g.short}](${SITE}/guides/${g.slug}/): ${g.lead}`).join('\n')}
 `;
 await emit('llms.txt', llms);
 
