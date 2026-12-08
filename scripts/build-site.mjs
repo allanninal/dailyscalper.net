@@ -434,6 +434,7 @@ ${masthead('rankings')}
     <p class="lede" style="margin:1.25rem 0 2.5rem">
       Yield is over a rolling 3-month window. Max drawdown, trade count and copier count are
       published by the broker.
+      Any strategy whose all-time drawdown is over ${GATES.roboforex.maxDrawdownPct}% is left out, even if its last three months were calm.
     </p>
     ${roboforexTable(rf.ranked)}
   </div>
