@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T10:25:40.502Z",
+ "generatedAt": "2026-12-08T10:50:53.320Z",
  "feedAt": "2026-12-08T10:20",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122162356263083453",
-   "video": null
+   "video": {
+    "id": "n2ry129hHBU",
+    "title": "Fox Corp buy: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122162354493083453",
