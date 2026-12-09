@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T13:05:07.498Z",
- "feedAt": "2026-12-09T13:00",
+ "generatedAt": "2026-12-09T14:35:05.910Z",
+ "feedAt": "2026-12-09T14:30",
  "setups": [
   {
    "id": "884170384769932_122162360175083453",
@@ -320,12 +320,12 @@
    "from_utc": "2026-12-01T00:00",
    "to_utc": "2026-12-12T00:00",
    "posted_utc": "2026-12-06T08:50",
-   "state": "triggered",
-   "result_r": null,
-   "usd": null,
-   "exit": null,
-   "how": null,
-   "closed_utc": null,
+   "state": "closed",
+   "result_r": -0.28,
+   "usd": -3.58,
+   "exit": "1.30576",
+   "how": "news_cut",
+   "closed_utc": "2026-12-09T14:30",
    "fb_url": "https://www.facebook.com/884170384769932_122162087793083453",
    "video": {
     "id": "B8SOzAJrAGw",
