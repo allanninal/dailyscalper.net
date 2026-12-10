@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T12:43:09.531Z",
+ "generatedAt": "2026-12-10T13:02:02.490Z",
  "feedAt": "2026-12-10T12:40",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122162606079083453",
-   "video": null
+   "video": {
+    "id": "GOIiB6KiUmE",
+    "title": "Citigroup sell: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122162584797083453",
