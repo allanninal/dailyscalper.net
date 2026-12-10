@@ -36,7 +36,8 @@ const setups = feed.setups.map((s) => ({ ...s, video: videos[s.id] ? { id: video
 const doc = { generatedAt: new Date().toISOString(), feedAt: feed.generated_utc, setups };
 
 let old = null;
-if (existsSync(OUT)) old = JSON.parse(await readFile(OUT, 'utf8'));
+// an empty/half-written file (it happened 10 Dec 2026: 0 bytes, every run failed) is treated as missing, then rewritten
+if (existsSync(OUT)) { try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch { old = null; } }
 const same = old && JSON.stringify(old.setups) === JSON.stringify(setups);
 const had = new Set((old?.setups ?? []).filter((s) => s.video).map((s) => s.video.id));
 const newVideos = setups.filter((s) => s.video && !had.has(s.video.id)).length;

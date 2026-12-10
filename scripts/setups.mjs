@@ -158,6 +158,54 @@ function offers() {
 </section>`;
 }
 
+// Builder board (Allan, 10 Dec 2026): right under the home hero, the three ways to work with the developer behind the
+// setups: ready-made MQL5 tools, a custom EA/indicator via MQL5 Freelance, or a trading app / API integration.
+const MQL5_SELLER = 'https://www.mql5.com/en/users/allanninal/seller';
+const MQL5_JOB = 'https://www.mql5.com/en/job/new?prefered=allanninal';
+function builderBoard(nTools) {
+  // Copy rules (research 10 Dec 2026): free first; say what a tool does, never what it earns; one bold button;
+  // tell people the link opens MQL5.com; the escrow line in MQL5's own terms. Clicks -> GA4 "board_click" (js/analytics.js).
+  return `
+<section class="block board-wrap" id="build">
+  <div class="wrap">
+    <div class="board">
+      <p class="eyebrow">From the developer behind these setups</p>
+      <h2>Free MT4/MT5 tools, and custom builds when you need one</h2>
+      <p class="lede">The charts, levels and videos on this site run on software I write. Start with a free tool today,
+        or have the rules you already trade by turned into code.</p>
+      <div class="grid-3 board__grid">
+        <div class="panel board__card">
+          <p class="board__tag">Free to try</p>
+          <h3>Try free MT4 &amp; MT5 tools</h3>
+          <p>${nTools} indicators, Expert Advisors and utilities on the official MQL5 Market, many of them free. They install
+            straight into MetaTrader, with updates included.</p>
+          <p><a class="btn btn--primary" data-cta="market" href="${MQL5_SELLER}" target="_blank" rel="noopener">See the free tools</a></p>
+          <p class="board__more">Opens MQL5.com in a new tab · <a data-cta="tools_page" href="/tools/">or browse all ${nTools} here</a></p>
+        </div>
+        <div class="panel board__card">
+          <p class="board__tag">Custom build · MQL4 / MQL5</p>
+          <h3>Get your own rules coded</h3>
+          <p>Tired of re-drawing the same levels and waiting all day for the same setup? Tell me the rules you follow and
+            I'll build them as an indicator, EA or script. On MQL5 Freelance you approve the spec first, MQL5 holds the
+            payment, and it is released only after you accept the work.</p>
+          <p><a class="btn btn--ghost" data-cta="freelance" href="${MQL5_JOB}" target="_blank" rel="noopener">Describe my tool</a></p>
+          <p class="board__more">Free to post a job · opens MQL5.com</p>
+        </div>
+        <div class="panel board__card">
+          <p class="board__tag">Beyond MetaTrader</p>
+          <h3>Bots, copiers and dashboards</h3>
+          <p>Broker and exchange API connections, trade copiers, Telegram or Discord alerts, and dashboards or web apps
+            for your trading accounts.</p>
+          <p><a class="btn btn--ghost" data-cta="apps" href="${MQL5_JOB}" target="_blank" rel="noopener">Start a project</a></p>
+          <p class="board__more">Opens an MQL5 job form · <a data-cta="hire" href="${HIRE}" target="_blank" rel="noopener">more about my work</a></p>
+        </div>
+      </div>
+      <p class="board__note">Tools help you carry out your own rules. They don't promise results, and trading carries risk.</p>
+    </div>
+  </div>
+</section>`;
+}
+
 function follow() {
   return `
 <section class="block rule-top" id="follow">
@@ -197,6 +245,8 @@ export async function setupsSite() {
   const open = all.filter(isOpen);
   const withVideo = all.filter((s) => s.video);
   const updated = when(data.feedAt);
+  let nTools = 125;
+  try { const pr = JSON.parse(await readFile('data/products.json', 'utf8')); const v = pr.products ?? pr; nTools = Array.isArray(v) ? v.length : Object.keys(v).length; } catch {}
   const pages = [];
 
   const sumMeta = `
@@ -237,6 +287,7 @@ ${masthead('home')}
     </div>${sumMeta}
   </div>
 </section>
+${builderBoard(nTools)}
 
 <section class="block rule-top" id="open">
   <div class="wrap">

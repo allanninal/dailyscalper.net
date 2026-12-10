@@ -344,6 +344,21 @@ h1 + p, h2 + p, h2 + .lede, h3 + p { margin-top: 0.6rem; }
 .setup-page .short { max-width: 340px; margin-inline: auto; }
 
 .offers { margin-top: 1rem; }
+/* builder board under the home hero (10 Dec 2026) */
+.board-wrap { padding-top: 0.5rem; }
+.board { background: linear-gradient(160deg, #fff6e2 0%, var(--surface) 55%); border: 2px solid var(--accent-fill); border-radius: calc(var(--radius) + 4px); padding: 1.5rem 1.1rem; box-shadow: var(--shadow); }
+.board h2 { margin-top: 0.25rem; }
+.board__grid { margin-top: 1.25rem; }
+.board__card { display: flex; flex-direction: column; }
+.board__card h3 { margin-top: 0.35rem; }
+.board__card p:last-of-type { margin-bottom: 0; }
+.board__card .btn { width: 100%; }
+.board__tag { margin: 0; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+.board__more { margin: 0.6rem 0 0; font-size: 0.875rem; color: var(--text-dim); }
+.board__note { margin: 1.1rem 0 0; font-size: 0.85rem; color: var(--text-dim); }
+.board__card .btn { min-height: 48px; }
+.board__card p:has(> .btn) { margin-top: auto; padding-top: 0.25rem; }
+@media (min-width: 720px) { .board { padding: 2rem 2rem; } }
 .offers .panel h3 { margin-top: 0; }
 .offers .panel p:last-child { margin-bottom: 0; }
 .partner-note { font-size: 0.875rem; color: var(--text-faint); margin-top: 0.75rem; }

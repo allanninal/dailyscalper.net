@@ -49,6 +49,29 @@
         });
     }, true);
 
+    // --- Builder board under the home hero (10 Dec 2026): which card gets the click ---
+    document.addEventListener('click', function (e) {
+        var link = e.target.closest('a[data-cta]');
+        if (!link) return;
+        gtag('event', 'board_click', {
+            'cta_id': link.getAttribute('data-cta'),
+            'link_url': link.href,
+            'event_label': (link.textContent || '').trim().substring(0, 50),
+            'page': page,
+            'transport_type': 'beacon'
+        });
+    }, true);
+    if ('IntersectionObserver' in window) {
+        var board = document.querySelector('.board');
+        if (board) {
+            var seen = false, io = new IntersectionObserver(function (es) {
+                if (seen || !es[0].isIntersecting) return;
+                seen = true; io.disconnect(); gtag('event', 'board_view', { 'page': page });
+            }, { threshold: 0.4 });
+            io.observe(board);
+        }
+    }
+
     // --- Generic internal link_click (GA4 Enhanced Measurement already handles outbound) ---
     document.addEventListener('click', function (e) {
         var link = e.target.closest('a');

@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-09T21:20:06.477Z",
- "feedAt": "2026-12-09T21:15",
+ "generatedAt": "2026-12-10T09:04:50.341Z",
+ "feedAt": "2026-12-10T08:35",
  "setups": [
+  {
+   "id": "884170384769932_122162584797083453",
+   "folder": "2026-12-10-daily-x4",
+   "key": "nzdusd",
+   "kind": "daily",
+   "session": "x4",
+   "sym": "NZDUSD",
+   "title": "NZD/USD",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 5,
+   "entry": [
+    0.54175,
+    0.54205
+   ],
+   "sl": 0.5429,
+   "tp1": 0.53912,
+   "tp2": 0.5379,
+   "from_utc": "2026-12-09T12:00",
+   "to_utc": "2026-12-10T21:00",
+   "posted_utc": "2026-12-10T08:30",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162584797083453",
+   "video": {
+    "id": "pzPnhuM8gE0",
+    "title": "NZD/USD sell: 1 zone, 1 stop, 2 targets"
+   }
+  },
   {
    "id": "884170384769932_122162360175083453",
    "folder": "2026-12-08-daily-s4",
