@@ -345,7 +345,9 @@ h1 + p, h2 + p, h2 + .lede, h3 + p { margin-top: 0.6rem; }
 
 .offers { margin-top: 1rem; }
 /* builder board under the home hero (10 Dec 2026) */
-.board-wrap { padding-top: 0.5rem; }
+.board-wrap { padding-top: 1.25rem; padding-bottom: 0.25rem; }
+.board-wrap.block { padding-bottom: 0; }
+.board-wrap + .hero { padding-top: 1.5rem; }  /* first block on the home page (Allan 10 Dec) */
 .board { background: linear-gradient(160deg, #fff6e2 0%, var(--surface) 55%); border: 2px solid var(--accent-fill); border-radius: calc(var(--radius) + 4px); padding: 1.5rem 1.1rem; box-shadow: var(--shadow); }
 .board h2 { margin-top: 0.25rem; }
 .board__grid { margin-top: 1.25rem; }

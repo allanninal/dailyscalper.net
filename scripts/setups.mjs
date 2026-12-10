@@ -270,6 +270,7 @@ export async function setupsSite() {
       jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, url: `${SITE}/`, name: 'DailyScalper' }],
     })}
 ${masthead('home')}
+${builderBoard(nTools)}
 
 <section class="hero">
   <div class="wrap hero__inner">
@@ -287,7 +288,6 @@ ${masthead('home')}
     </div>${sumMeta}
   </div>
 </section>
-${builderBoard(nTools)}
 
 <section class="block rule-top" id="open">
   <div class="wrap">
