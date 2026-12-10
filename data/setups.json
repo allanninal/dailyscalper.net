@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-10T10:35:02.884Z",
- "feedAt": "2026-12-10T10:30",
+ "generatedAt": "2026-12-10T12:43:09.531Z",
+ "feedAt": "2026-12-10T12:40",
  "setups": [
+  {
+   "id": "884170384769932_122162606079083453",
+   "folder": "2026-12-10-daily-s1",
+   "key": "c",
+   "kind": "daily",
+   "session": "s1",
+   "sym": "C",
+   "title": "CITIGROUP · C",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    113.7,
+    114.15
+   ],
+   "sl": 114.95,
+   "tp1": 110.79,
+   "tp2": 110.5,
+   "from_utc": "2026-12-09T12:00",
+   "to_utc": "2026-12-10T21:00",
+   "posted_utc": "2026-12-10T12:37",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162606079083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122162584797083453",
    "folder": "2026-12-10-daily-x4",
