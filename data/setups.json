@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-11T16:05:07.745Z",
- "feedAt": "2026-12-11T16:00",
+ "generatedAt": "2026-12-11T18:40:08.182Z",
+ "feedAt": "2026-12-11T18:35",
  "setups": [
+  {
+   "id": "884170384769932_122162750289083453",
+   "folder": "2026-12-11-daily-s4-re1820-msft",
+   "key": "msft",
+   "kind": "daily",
+   "session": "s4-re1820-msft",
+   "sym": "MSFT",
+   "title": "MICROSOFT · MSFT",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    442.8,
+    443.7
+   ],
+   "sl": 447.2,
+   "tp1": 435.9,
+   "tp2": 431.4,
+   "from_utc": "2026-12-10T12:00",
+   "to_utc": "2026-12-11T21:00",
+   "posted_utc": "2026-12-11T18:31",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162750289083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122162717583083453",
    "folder": "2026-12-11-daily-s5",
