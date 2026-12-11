@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T18:40:08.182Z",
+ "generatedAt": "2026-12-11T18:48:59.829Z",
  "feedAt": "2026-12-11T18:35",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122162750289083453",
-   "video": null
+   "video": {
+    "id": "K1PJHMUTj6w",
+    "title": "Why I'm selling Microsoft today"
+   }
   },
   {
    "id": "884170384769932_122162717583083453",
