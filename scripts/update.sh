@@ -55,7 +55,7 @@ if ! git diff --quiet -- data index.html 404.html rankings methodology partners 
   exit 1
 fi
 
-git pull --rebase --quiet origin main 2>>"$LOG" || { log "FAIL git pull"; exit 1; }
+git pull --rebase --autostash --quiet origin main 2>>"$LOG" || { log "FAIL git pull"; exit 1; }
 
 if ! node scripts/fetch-rankings.mjs >>"$LOG" 2>&1; then
   log "FAIL fetch-rankings — both broker sources unavailable, nothing overwritten"
