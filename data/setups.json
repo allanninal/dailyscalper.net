@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-11T18:48:59.829Z",
- "feedAt": "2026-12-11T18:35",
+ "generatedAt": "2026-12-13T14:45:08.951Z",
+ "feedAt": "2026-12-13T14:40",
  "setups": [
+  {
+   "id": "884170384769932_122162944185083453",
+   "folder": "2026-12-14-weekly",
+   "key": "gbpusd",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "GBPUSD",
+   "title": "GBP/USD",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 5,
+   "entry": [
+    1.2995,
+    1.3018
+   ],
+   "sl": 1.3085,
+   "tp1": 1.2885,
+   "tp2": 1.282,
+   "from_utc": "2026-12-04T00:00",
+   "to_utc": "2026-12-19T00:00",
+   "posted_utc": "2026-12-13T14:36",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162944185083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122162750289083453",
    "folder": "2026-12-11-daily-s4-re1820-msft",
