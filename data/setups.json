@@ -1,7 +1,103 @@
 {
- "generatedAt": "2026-12-13T14:45:08.951Z",
- "feedAt": "2026-12-13T14:40",
+ "generatedAt": "2026-12-13T15:39:05.405Z",
+ "feedAt": "2026-12-13T15:05",
  "setups": [
+  {
+   "id": "884170384769932_122162946843083453",
+   "folder": "2026-12-14-weekly",
+   "key": "nvda",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "NVDA",
+   "title": "NVIDIA · NVDA",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 2,
+   "entry": [
+    132.5,
+    135.5
+   ],
+   "sl": 138.2,
+   "tp1": 127.5,
+   "tp2": 123,
+   "from_utc": "2026-12-04T00:00",
+   "to_utc": "2026-12-19T00:00",
+   "posted_utc": "2026-12-13T15:00",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162946843083453",
+   "video": null
+  },
+  {
+   "id": "884170384769932_122162945739083453",
+   "folder": "2026-12-14-weekly",
+   "key": "xauusd",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "XAUUSD",
+   "title": "GOLD · XAUUSD",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 2,
+   "entry": [
+    3800,
+    3830
+   ],
+   "sl": 3885,
+   "tp1": 3705,
+   "tp2": 3641,
+   "from_utc": "2026-12-04T00:00",
+   "to_utc": "2026-12-19T00:00",
+   "posted_utc": "2026-12-13T14:50",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162945739083453",
+   "video": {
+    "id": "9Lh-kgvedRo",
+    "title": "Why I'm selling Gold this week"
+   }
+  },
+  {
+   "id": "884170384769932_122162945379083453",
+   "folder": "2026-12-14-weekly",
+   "key": "xagusd",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "XAGUSD",
+   "title": "SILVER · XAGUSD",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 3,
+   "entry": [
+    45.9,
+    46.7
+   ],
+   "sl": 48,
+   "tp1": 43.7,
+   "tp2": 42.45,
+   "from_utc": "2026-12-04T00:00",
+   "to_utc": "2026-12-19T00:00",
+   "posted_utc": "2026-12-13T14:46",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162945379083453",
+   "video": {
+    "id": "THqfzdAqsIw",
+    "title": "Why I'm selling Silver this week"
+   }
+  },
   {
    "id": "884170384769932_122162944185083453",
    "folder": "2026-12-14-weekly",
@@ -30,7 +126,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122162944185083453",
-   "video": null
+   "video": {
+    "id": "sU1SJpEvGmo",
+    "title": "Where I'm wrong on GBP/USD this week"
+   }
   },
   {
    "id": "884170384769932_122162750289083453",
