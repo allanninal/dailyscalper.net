@@ -1,7 +1,139 @@
 {
- "generatedAt": "2026-12-13T15:39:05.405Z",
- "feedAt": "2026-12-13T15:05",
+ "generatedAt": "2026-12-13T16:07:29.184Z",
+ "feedAt": "2026-12-13T15:25",
  "setups": [
+  {
+   "id": "884170384769932_122162950059083453",
+   "folder": "2026-12-14-weekly",
+   "key": "usdjpy",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "USDJPY",
+   "title": "USD/JPY",
+   "side": "buy",
+   "tf": "H4",
+   "digits": 3,
+   "entry": [
+    160.6,
+    160.85
+   ],
+   "sl": 159.9,
+   "tp1": 162,
+   "tp2": 162.8,
+   "from_utc": "2026-12-04T00:00",
+   "to_utc": "2026-12-19T00:00",
+   "posted_utc": "2026-12-13T15:17",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162950059083453",
+   "video": {
+    "id": "b_eKepIGiWo",
+    "title": "USD/JPY buy: 1 zone, 1 stop, 2 targets"
+   }
+  },
+  {
+   "id": "884170384769932_122162949489083453",
+   "folder": "2026-12-14-weekly",
+   "key": "usdchf",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "USDCHF",
+   "title": "USD/CHF",
+   "side": "buy",
+   "tf": "H4",
+   "digits": 5,
+   "entry": [
+    0.8567,
+    0.8588
+   ],
+   "sl": 0.849,
+   "tp1": 0.871,
+   "tp2": 0.878,
+   "from_utc": "2026-12-04T00:00",
+   "to_utc": "2026-12-19T00:00",
+   "posted_utc": "2026-12-13T15:12",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162949489083453",
+   "video": {
+    "id": "UcmtFaiJPwA",
+    "title": "Why I'm buying USD/CHF this week"
+   }
+  },
+  {
+   "id": "884170384769932_122162949087083453",
+   "folder": "2026-12-14-weekly",
+   "key": "usdcad",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "USDCAD",
+   "title": "USD/CAD",
+   "side": "buy",
+   "tf": "H4",
+   "digits": 5,
+   "entry": [
+    1.433,
+    1.4355
+   ],
+   "sl": 1.426,
+   "tp1": 1.447,
+   "tp2": 1.455,
+   "from_utc": "2026-12-04T00:00",
+   "to_utc": "2026-12-19T00:00",
+   "posted_utc": "2026-12-13T15:08",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162949087083453",
+   "video": {
+    "id": "RsXtOZkMriA",
+    "title": "USD/CAD buy: 1 zone, 1 stop, 2 targets"
+   }
+  },
+  {
+   "id": "884170384769932_122162948043083453",
+   "folder": "2026-12-14-weekly",
+   "key": "tsla",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "TSLA",
+   "title": "TESLA · TSLA",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 2,
+   "entry": [
+    361.5,
+    367.5
+   ],
+   "sl": 376,
+   "tp1": 346.5,
+   "tp2": 337.7,
+   "from_utc": "2026-12-04T00:00",
+   "to_utc": "2026-12-19T00:00",
+   "posted_utc": "2026-12-13T15:04",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122162948043083453",
+   "video": {
+    "id": "1VnZkbh2q-c",
+    "title": "Why I'm selling Tesla this week"
+   }
+  },
   {
    "id": "884170384769932_122162946843083453",
    "folder": "2026-12-14-weekly",
@@ -30,7 +162,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122162946843083453",
-   "video": null
+   "video": {
+    "id": "nziP-hU3_PA",
+    "title": "Why I'm selling Nvidia this week"
+   }
   },
   {
    "id": "884170384769932_122162945739083453",
