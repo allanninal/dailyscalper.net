@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-14T10:19:23.049Z",
- "feedAt": "2026-12-14T10:00",
+ "generatedAt": "2026-12-14T10:37:01.824Z",
+ "feedAt": "2026-12-14T10:10",
  "setups": [
+  {
+   "id": "884170384769932_122163024135083453",
+   "folder": "2026-12-14-daily-s1",
+   "key": "cat",
+   "kind": "daily",
+   "session": "s1",
+   "sym": "CAT",
+   "title": "CATERPILLAR · CAT",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    535.2,
+    536.2
+   ],
+   "sl": 540.2,
+   "tp1": 527.95,
+   "tp2": 520,
+   "from_utc": "2026-12-11T12:00",
+   "to_utc": "2026-12-14T21:00",
+   "posted_utc": "2026-12-14T10:05",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163024135083453",
+   "video": {
+    "id": "HG5HFCnQQmM",
+    "title": "Caterpillar sell: 1 zone, 1 stop, 2 targets"
+   }
+  },
   {
    "id": "884170384769932_122163023043083453",
    "folder": "2026-12-14-daily-s1",
