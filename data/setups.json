@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-14T02:20:08.753Z",
- "feedAt": "2026-12-14T02:15",
+ "generatedAt": "2026-12-14T08:05:06.908Z",
+ "feedAt": "2026-12-14T08:00",
  "setups": [
+  {
+   "id": "884170384769932_122163011169083453",
+   "folder": "2026-12-14-daily-x4",
+   "key": "wti",
+   "kind": "daily",
+   "session": "x4",
+   "sym": "WTI",
+   "title": "WTI CRUDE OIL · WTI",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    77.3,
+    77.45
+   ],
+   "sl": 77.7,
+   "tp1": 76.73,
+   "tp2": 76.44,
+   "from_utc": "2026-12-11T12:00",
+   "to_utc": "2026-12-14T21:00",
+   "posted_utc": "2026-12-14T07:55",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163011169083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122162950059083453",
    "folder": "2026-12-14-weekly",
