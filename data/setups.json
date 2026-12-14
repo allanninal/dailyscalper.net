@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T11:00:10.934Z",
+ "generatedAt": "2026-12-14T11:13:45.725Z",
  "feedAt": "2026-12-14T10:55",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163027561083453",
-   "video": null
+   "video": {
+    "id": "lhX6sUxuY34",
+    "title": "Where I'm wrong on Alphabet (Google) today"
+   }
   },
   {
    "id": "884170384769932_122163024135083453",
