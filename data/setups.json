@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-14T10:37:01.824Z",
- "feedAt": "2026-12-14T10:10",
+ "generatedAt": "2026-12-14T11:00:10.934Z",
+ "feedAt": "2026-12-14T10:55",
  "setups": [
+  {
+   "id": "884170384769932_122163027561083453",
+   "folder": "2026-12-14-daily-s3",
+   "key": "googl",
+   "kind": "daily",
+   "session": "s3",
+   "sym": "GOOGL",
+   "title": "ALPHABET (GOOGLE) · GOOGL",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    269.2,
+    270.1
+   ],
+   "sl": 271.9,
+   "tp1": 262.03,
+   "tp2": 260.65,
+   "from_utc": "2026-12-11T12:00",
+   "to_utc": "2026-12-14T21:00",
+   "posted_utc": "2026-12-14T10:50",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163027561083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163024135083453",
    "folder": "2026-12-14-daily-s1",
