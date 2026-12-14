@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-14T09:50:07.394Z",
- "feedAt": "2026-12-14T09:45",
+ "generatedAt": "2026-12-14T10:19:23.049Z",
+ "feedAt": "2026-12-14T10:00",
  "setups": [
+  {
+   "id": "884170384769932_122163023043083453",
+   "folder": "2026-12-14-daily-s1",
+   "key": "c",
+   "kind": "daily",
+   "session": "s1",
+   "sym": "C",
+   "title": "CITIGROUP · C",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    108.7,
+    109.1
+   ],
+   "sl": 109.85,
+   "tp1": 107,
+   "tp2": 106,
+   "from_utc": "2026-12-11T12:00",
+   "to_utc": "2026-12-14T21:00",
+   "posted_utc": "2026-12-14T09:56",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163023043083453",
+   "video": {
+    "id": "9z5gwCeEAjU",
+    "title": "Where I'm wrong on Citigroup today"
+   }
+  },
   {
    "id": "884170384769932_122163011169083453",
    "folder": "2026-12-14-daily-x4",
