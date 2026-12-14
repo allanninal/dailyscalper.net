@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-14T11:24:42.378Z",
- "feedAt": "2026-12-14T11:05",
+ "generatedAt": "2026-12-14T11:44:08.064Z",
+ "feedAt": "2026-12-14T11:30",
  "setups": [
+  {
+   "id": "884170384769932_122163030957083453",
+   "folder": "2026-12-14-daily-s4",
+   "key": "msft",
+   "kind": "daily",
+   "session": "s4",
+   "sym": "MSFT",
+   "title": "MICROSOFT · MSFT",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    442,
+    443.09
+   ],
+   "sl": 446.2,
+   "tp1": 435.51,
+   "tp2": 431.6,
+   "from_utc": "2026-12-11T12:00",
+   "to_utc": "2026-12-14T21:00",
+   "posted_utc": "2026-12-14T11:25",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163030957083453",
+   "video": {
+    "id": "vfHac9sgFLk",
+    "title": "Microsoft sell: 1 zone, 1 stop, 2 targets"
+   }
+  },
   {
    "id": "884170384769932_122163028611083453",
    "folder": "2026-12-14-daily-s3",
