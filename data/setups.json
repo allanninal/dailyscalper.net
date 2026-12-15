@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-15T08:41:40.177Z",
- "feedAt": "2026-12-15T07:15",
+ "generatedAt": "2026-12-15T08:59:44.912Z",
+ "feedAt": "2026-12-15T08:35",
  "setups": [
+  {
+   "id": "884170384769932_122163210855083453",
+   "folder": "2026-12-15-daily-x2",
+   "key": "eurcad",
+   "kind": "daily",
+   "session": "x2",
+   "sym": "EURCAD",
+   "title": "EUR/CAD",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 5,
+   "entry": [
+    1.5499,
+    1.55022
+   ],
+   "sl": 1.5513,
+   "tp1": 1.54739,
+   "tp2": 1.54583,
+   "from_utc": "2026-12-14T12:00",
+   "to_utc": "2026-12-15T21:00",
+   "posted_utc": "2026-12-15T08:32",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163210855083453",
+   "video": {
+    "id": "Yv2s44AjeTU",
+    "title": "Where I'm wrong on EUR/CAD today"
+   }
+  },
   {
    "id": "884170384769932_122163195117083453",
    "folder": "2026-12-15-daily-london",
