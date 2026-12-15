@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T12:40:11.522Z",
+ "generatedAt": "2026-12-15T13:03:49.457Z",
  "feedAt": "2026-12-15T12:30",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163232701083453",
-   "video": null
+   "video": {
+    "id": "c0IJTDru3k0",
+    "title": "Tesla sell: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122163226041083453",
