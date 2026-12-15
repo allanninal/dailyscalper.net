@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-15T11:48:10.268Z",
- "feedAt": "2026-12-15T11:30",
+ "generatedAt": "2026-12-15T12:40:11.522Z",
+ "feedAt": "2026-12-15T12:30",
  "setups": [
+  {
+   "id": "884170384769932_122163232701083453",
+   "folder": "2026-12-15-daily-s6",
+   "key": "tsla",
+   "kind": "daily",
+   "session": "s6",
+   "sym": "TSLA",
+   "title": "TESLA · TSLA",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    366.8,
+    368.4
+   ],
+   "sl": 370.6,
+   "tp1": 360.87,
+   "tp2": 358.6,
+   "from_utc": "2026-12-14T12:00",
+   "to_utc": "2026-12-15T21:00",
+   "posted_utc": "2026-12-15T12:27",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163232701083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163226041083453",
    "folder": "2026-12-15-daily-s4",
