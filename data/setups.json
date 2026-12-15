@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-15T10:35:16.595Z",
- "feedAt": "2026-12-15T10:30",
+ "generatedAt": "2026-12-15T11:36:12.168Z",
+ "feedAt": "2026-12-15T11:30",
  "setups": [
+  {
+   "id": "884170384769932_122163226041083453",
+   "folder": "2026-12-15-daily-s4",
+   "key": "ko",
+   "kind": "daily",
+   "session": "s4",
+   "sym": "KO",
+   "title": "COCA-COLA · KO",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    94.25,
+    94.4
+   ],
+   "sl": 95.15,
+   "tp1": 92.87,
+   "tp2": 91.85,
+   "from_utc": "2026-12-14T12:00",
+   "to_utc": "2026-12-15T21:00",
+   "posted_utc": "2026-12-15T11:23",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163226041083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163211281083453",
    "folder": "2026-12-15-daily-crypto",
