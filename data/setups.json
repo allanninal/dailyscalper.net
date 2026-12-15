@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T11:36:12.168Z",
+ "generatedAt": "2026-12-15T11:48:10.268Z",
  "feedAt": "2026-12-15T11:30",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163226041083453",
-   "video": null
+   "video": {
+    "id": "vnjnZ6dtJyE",
+    "title": "Where I'm wrong on Coca-Cola today"
+   }
   },
   {
    "id": "884170384769932_122163211281083453",
