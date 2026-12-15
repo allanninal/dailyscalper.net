@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:25:14.980Z",
+ "generatedAt": "2026-12-15T08:41:40.177Z",
  "feedAt": "2026-12-15T07:15",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": "tp2",
    "closed_utc": "2026-12-15T07:00",
    "fb_url": "https://www.facebook.com/884170384769932_122163195117083453",
-   "video": null
+   "video": {
+    "id": "-KJG1qoDfKg",
+    "title": "GBP/USD sell: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122163030957083453",
