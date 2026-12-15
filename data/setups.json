@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-15T08:59:44.912Z",
- "feedAt": "2026-12-15T08:35",
+ "generatedAt": "2026-12-15T09:18:04.221Z",
+ "feedAt": "2026-12-15T08:45",
  "setups": [
+  {
+   "id": "884170384769932_122163211281083453",
+   "folder": "2026-12-15-daily-crypto",
+   "key": "ethusd",
+   "kind": "daily",
+   "session": "crypto",
+   "sym": "ETHUSD",
+   "title": "ETHEREUM · ETH",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    1368.5,
+    1373
+   ],
+   "sl": 1384,
+   "tp1": 1350,
+   "tp2": 1325,
+   "from_utc": "2026-12-14T12:00",
+   "to_utc": "2026-12-15T21:00",
+   "posted_utc": "2026-12-15T08:38",
+   "state": "triggered",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163211281083453",
+   "video": {
+    "id": "W9QeqwKFIMU",
+    "title": "Why I'm selling Ethereum today"
+   }
+  },
   {
    "id": "884170384769932_122163210855083453",
    "folder": "2026-12-15-daily-x2",
