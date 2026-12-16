@@ -4,6 +4,8 @@
  * levels from the setup files, states and results from the tracker, every setup counted (cancelled ones too).
  */
 import { readFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
+import { slugify } from './course.mjs';
 import { head, masthead, footer, esc } from './templates.mjs';
 import { LINKS, SOCIAL } from './config.mjs';
 
@@ -158,6 +160,34 @@ function offers() {
 </section>`;
 }
 
+// Course banner (Allan, 16 Dec 2026: "add a course banner on the home page"): the newest lesson of the free course, under
+// the builder board and above the hero. Built from data/course.json; lessons go out at 14:00 UTC, and the home page is
+// rebuilt several times a day, so "out today" can lag a few hours. Clicks -> GA4 board_click with cta_id course_*.
+function courseBanner() {
+  let lessons;
+  try { ({ lessons } = JSON.parse(readFileSync(new URL('../data/course.json', import.meta.url)))); } catch { return ''; }
+  const now = Date.now();
+  const out = lessons.filter((l) => Date.parse(l.release) <= now);
+  const l = out[out.length - 1] || lessons[0];
+  const url = (x) => `/course/lesson-${String(x.n).padStart(2, '0')}-${slugify(x.title)}/`;
+  const today = out.length && now - Date.parse(l.release) < 86400000;
+  const done = out.length === lessons.length;
+  const kicker = done ? 'Free course · all 28 lessons out' : today ? `Free course · lesson ${l.n} of 28 out today` : `Free course · lesson ${l.n} of 28`;
+  return `
+<section class="wrap course-banner-wrap" aria-label="Free trading course">
+  <a class="course-banner" href="${url(l)}" data-cta="course_banner_lesson">
+    <img src="/assets/course/ep${String(l.n).padStart(2, '0')}.webp" alt="" width="960" height="540" loading="lazy">
+    <span class="course-banner__text">
+      <span class="eyebrow">${kicker}</span>
+      <strong>${done ? 'Learn to trade gold and forex in 28 short video lessons' : esc(l.title)}</strong>
+      <span class="dim">Free, no signup. About 8 minutes a day: risk, price action, indicators tested on real gold data, psychology and automation.</span>
+    </span>
+    <span class="course-banner__go btn btn--primary">${done ? 'Start lesson 1' : `Watch lesson ${l.n}`} →</span>
+  </a>
+  <p class="course-banner__all"><a href="/course/" data-cta="course_banner_all">See all 28 lessons</a></p>
+</section>`;
+}
+
 // Builder board (Allan, 10 Dec 2026): right under the home hero, the three ways to work with the developer behind the
 // setups: ready-made MQL5 tools, a custom EA/indicator via MQL5 Freelance, or a trading app / API integration.
 const MQL5_SELLER = 'https://www.mql5.com/en/users/allanninal/seller';
@@ -271,6 +301,7 @@ export async function setupsSite() {
     })}
 ${masthead('home')}
 ${builderBoard(nTools)}
+${courseBanner()}
 
 <section class="hero">
   <div class="wrap hero__inner">

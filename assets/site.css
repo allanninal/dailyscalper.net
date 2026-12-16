@@ -714,3 +714,20 @@ h1 + p, h2 + p, h2 + .lede, h3 + p { margin-top: 0.6rem; }
 @media (min-width: 1200px) {
   .lesson-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+/* course banner on the home page (16 Dec 2026), between the builder board and the hero */
+.course-banner-wrap { padding-top: 1rem; }
+.course-banner { display: grid; grid-template-columns: 112px 1fr; gap: 0.6rem 0.9rem; align-items: center; padding: 0.8rem; background: var(--surface); border: 1px solid var(--hairline); border-left: 4px solid var(--accent-fill); border-radius: var(--radius); box-shadow: var(--shadow); color: var(--text); text-decoration: none; }
+.course-banner img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; display: block; }
+.course-banner__text { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+.course-banner__text .eyebrow { margin: 0; }
+.course-banner__text strong { font-size: 1.02rem; line-height: 1.3; }
+.course-banner__text .dim { display: none; font-size: 0.9rem; }
+.course-banner__go { grid-column: 1 / -1; width: 100%; }
+.course-banner:hover strong { text-decoration: underline; }
+.course-banner__all { margin: 0.4rem 0 0; text-align: right; font-size: 0.9rem; }
+@media (min-width: 700px) {
+  .course-banner { grid-template-columns: 200px 1fr auto; padding: 0.9rem 1.1rem 0.9rem 0.9rem; }
+  .course-banner__go { grid-column: auto; width: auto; white-space: nowrap; }
+  .course-banner__text .dim { display: block; }
+}
