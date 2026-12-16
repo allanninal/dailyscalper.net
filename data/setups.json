@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-16T07:20:08.041Z",
- "feedAt": "2026-12-16T07:15",
+ "generatedAt": "2026-12-16T07:44:50.974Z",
+ "feedAt": "2026-12-16T07:25",
  "setups": [
+  {
+   "id": "884170384769932_122163315147083453",
+   "folder": "2026-12-16-daily-x1",
+   "key": "audjpy",
+   "kind": "daily",
+   "session": "x1",
+   "sym": "AUDJPY",
+   "title": "AUD/JPY",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 3,
+   "entry": [
+    103.99,
+    104.03
+   ],
+   "sl": 104.115,
+   "tp1": 103.827,
+   "tp2": 103.695,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T07:20",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163315147083453",
+   "video": {
+    "id": "W1RLMax_T7w",
+    "title": "Why I'm selling AUD/JPY today"
+   }
+  },
   {
    "id": "884170384769932_122163314475083453",
    "folder": "2026-12-16-daily-x1",
@@ -30,7 +63,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163314475083453",
-   "video": null
+   "video": {
+    "id": "ljY4x9hFpI8",
+    "title": "Germany 40 (Dax) sell: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122163232701083453",
