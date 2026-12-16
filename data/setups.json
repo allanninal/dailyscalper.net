@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-16T03:50:09.377Z",
- "feedAt": "2026-12-16T03:45",
+ "generatedAt": "2026-12-16T07:20:08.041Z",
+ "feedAt": "2026-12-16T07:15",
  "setups": [
+  {
+   "id": "884170384769932_122163314475083453",
+   "folder": "2026-12-16-daily-x1",
+   "key": "de40",
+   "kind": "daily",
+   "session": "x1",
+   "sym": "DE40",
+   "title": "GERMANY 40 (DAX) · DE40",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 1,
+   "entry": [
+    25095,
+    25125
+   ],
+   "sl": 25165,
+   "tp1": 24980.7,
+   "tp2": 24902.4,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T07:10",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163314475083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163232701083453",
    "folder": "2026-12-15-daily-s6",
