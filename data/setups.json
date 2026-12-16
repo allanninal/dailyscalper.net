@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-16T09:50:09.482Z",
- "feedAt": "2026-12-16T09:45",
+ "generatedAt": "2026-12-16T10:20:46.354Z",
+ "feedAt": "2026-12-16T10:00",
  "setups": [
+  {
+   "id": "884170384769932_122163328599083453",
+   "folder": "2026-12-16-daily-s1",
+   "key": "adbe",
+   "kind": "daily",
+   "session": "s1",
+   "sym": "ADBE",
+   "title": "ADOBE · ADBE",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    200.2,
+    200.9
+   ],
+   "sl": 202.2,
+   "tp1": 196.96,
+   "tp2": 195.6,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T09:55",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163328599083453",
+   "video": {
+    "id": "0sXExBtvz6Y",
+    "title": "Why I'm selling Adobe today"
+   }
+  },
   {
    "id": "884170384769932_122163318327083453",
    "folder": "2026-12-16-daily-x4",
