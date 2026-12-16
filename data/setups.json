@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T11:30:09.434Z",
+ "generatedAt": "2026-12-16T11:38:29.027Z",
  "feedAt": "2026-12-16T11:25",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163336735083453",
-   "video": null
+   "video": {
+    "id": "izjwM-CHYbI",
+    "title": "Where I'm wrong on 3M today"
+   }
   },
   {
    "id": "884170384769932_122163329841083453",
