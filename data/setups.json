@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-16T11:38:29.027Z",
- "feedAt": "2026-12-16T11:25",
+ "generatedAt": "2026-12-16T12:00:09.490Z",
+ "feedAt": "2026-12-16T11:55",
  "setups": [
+  {
+   "id": "884170384769932_122163338835083453",
+   "folder": "2026-12-16-daily-s5",
+   "key": "pfe",
+   "kind": "daily",
+   "session": "s5",
+   "sym": "PFE",
+   "title": "PFIZER · PFE",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    26.82,
+    26.92
+   ],
+   "sl": 27.12,
+   "tp1": 26.48,
+   "tp2": 26.12,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T11:51",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163338835083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163336735083453",
    "folder": "2026-12-16-daily-s4",
