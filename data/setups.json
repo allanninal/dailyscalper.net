@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-16T18:22:45.181Z",
- "feedAt": "2026-12-16T18:05",
+ "generatedAt": "2026-12-16T18:50:07.697Z",
+ "feedAt": "2026-12-16T18:45",
  "setups": [
+  {
+   "id": "884170384769932_122163376767083453",
+   "folder": "2026-12-16-daily-s2-re1830-cvx",
+   "key": "cvx",
+   "kind": "daily",
+   "session": "s2-re1830-cvx",
+   "sym": "CVX",
+   "title": "CHEVRON · CVX",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    192.6,
+    193
+   ],
+   "sl": 194.4,
+   "tp1": 190.35,
+   "tp2": 188,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T18:40",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163376767083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163372045083453",
    "folder": "2026-12-16-daily-s3-re1750-googl",
