@@ -10,6 +10,7 @@ import { head, masthead, footer, sparkline, esc, stackTables } from './templates
 import { journalPage, journalTeaser } from './build-journal.mjs';
 import { loadProducts, productCard, productPages, GROUPS } from './products.mjs';
 import { guidePages, GUIDES } from './guides.mjs';
+import { coursePages } from './course.mjs';
 import { GATES, LINKS, AFFILIATE, MARTINGALE, BOARDS, TOOLS, AUTHOR_STRATEGY, PARTNERS } from './config.mjs';
 
 const SITE = 'https://www.dailyscalper.net';
@@ -1201,6 +1202,8 @@ const toolPages = productPages(products, { SITE, ORG, graph, breadcrumbs, genera
 for (const p of toolPages) await emit(p.path, p.html);
 const guides = guidePages({ SITE, ORG, graph, breadcrumbs, generatedAt: data.generatedAt });
 for (const p of guides) await emit(p.path, p.html);
+const course = coursePages({ SITE, ORG, graph, breadcrumbs, generatedAt: data.generatedAt });
+for (const p of course.pages) await emit(p.path, p.html);
 await emit('404.html', notFoundPage);
 if (journal) await emit('journal/index.html', journalPage(journal, journalNotes));
 
@@ -1221,6 +1224,8 @@ const generated = [
   { url: '/tools/', freq: 'monthly', priority: '0.6' },
   ...toolPages.map((p) => ({ url: p.url, freq: 'monthly', priority: '0.5' })),
   ...guides.map((p) => ({ url: p.url, freq: 'monthly', priority: p.url === '/guides/' ? '0.7' : '0.6' })),
+  { url: '/course/', freq: 'daily', priority: '0.9' },
+  ...course.pages.filter((p) => p.out).map((p) => ({ url: p.url, freq: 'monthly', priority: '0.7', lastmod: p.lastmod })),
   ...BOARDS.map((b) => ({ url: b.slug, freq: b.key === 'daily' ? 'daily' : 'weekly', priority: '0.8' })),
 ];
 
@@ -1315,6 +1320,8 @@ ${lf.ranked
   The page also shows the author's own RoboForex strategy, screened with the same gates; it is never ranked by hand${
     data.author ? (data.author.eligible ? ' (it currently passes every gate)' : ` and currently fails: ${data.author.rejections.join(', ')}`) : ''
   }.
+- [Free course](${SITE}/course/): 28 short video lessons on trading gold and forex (risk, price action, indicators tested on gold 2015–2026, psychology, automation), one a day from 15 Dec 2026:
+${course.lessons.map((l) => `  - [Lesson ${l.n}: ${l.title}](${SITE}${l.url})`).join('\n')}
 - [Guides](${SITE}/guides/): step-by-step how-tos with phone screenshots:
 ${GUIDES.map((g) => `  - [${g.short}](${SITE}/guides/${g.slug}/): ${g.lead}`).join('\n')}
 `;

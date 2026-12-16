@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Lesson 28: Your Trading Plan &amp; Journal: The Whole Series on Two Pages | Free Trading Course | DailyScalper</title>
+    <meta name="description" content="The capstone of the 28-episode series: a one-page trading plan (markets, setups, risk, costs, limits, news rules, if-then rules, review), a one-line-per-trade">
+    <link rel="canonical" href="https://www.dailyscalper.net/course/lesson-28-your-trading-plan-and-journal-the-whole-series-on-two-pages/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lesson 28: Your Trading Plan &amp; Journal: The Whole Series on Two Pages | Free Trading Course | DailyScalper">
+    <meta property="og:description" content="The capstone of the 28-episode series: a one-page trading plan (markets, setups, risk, costs, limits, news rules, if-then rules, review), a one-line-per-trade">
+    <meta property="og:url" content="https://www.dailyscalper.net/course/lesson-28-your-trading-plan-and-journal-the-whole-series-on-two-pages/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DailyScalper: free trade setups, explained step by step. Example sell setup with zone, stop and two targets.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Free course","item":"https://www.dailyscalper.net/course/"},{"@type":"ListItem","position":3,"name":"Lesson 28","item":"https://www.dailyscalper.net/course/lesson-28-your-trading-plan-and-journal-the-whole-series-on-two-pages/"}]}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/" aria-current="page">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/" aria-current="page">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<div class="wrap course-lesson" data-course-lesson="28">
+  <div class="course-main">
+    <p class="eyebrow"><a href="/course/">Free course</a> · Week 4: Process &amp; automation · Lesson 28 of 28</p>
+    <h1 class="course-h1">Your Trading Plan &amp; Journal: The Whole Series on Two Pages</h1>
+    <p class="course-meta"><span>8 min</span><span data-release-label="2027-01-11T14:00:00Z">Out 11 Jan 2027, 14:00 UTC</span><span class="course-meta__done" hidden>✓ Completed</span></p>
+
+    <div class="player is-soon" data-yt="opu-Xa2xl2w" data-release="2027-01-11T14:00:00Z">
+      <button type="button" class="player__btn" aria-label="Play lesson 28: Your Trading Plan &amp; Journal: The Whole Series on Two Pages" disabled>
+        <img src="/assets/course/ep28.webp" alt="" width="960" height="540" fetchpriority="high">
+        <span class="player__play" aria-hidden="true"></span>
+      </button>
+      <div class="player__soon" aria-live="polite">
+        <strong>Out <span data-local-time="2027-01-11T14:00:00Z">11 Jan 2027, 14:00 UTC</span></strong>
+        <span data-countdown="2027-01-11T14:00:00Z"></span>
+        <a class="btn btn--primary" href="/course/lesson-27-turn-your-trading-rules-into-an-ea-and-why-it-needs-a-vps/">Meanwhile: lesson 27</a>
+      </div>
+    </div>
+
+    <div class="lesson-actions">
+      <button type="button" class="btn btn--ghost lesson-done" data-done="28" aria-pressed="false"><span class="lesson-done__box" aria-hidden="true"></span><span class="lesson-done__label">Mark lesson complete</span></button>
+      <div class="lesson-nav">
+        <a class="btn btn--ghost" href="/course/lesson-27-turn-your-trading-rules-into-an-ea-and-why-it-needs-a-vps/" rel="prev">← Previous</a>
+        <a class="btn btn--primary" href="/course/">Back to the course</a>
+      </div>
+    </div>
+    <p class="dim small">Your progress is saved on this device only. <a href="https://www.youtube.com/watch?v=opu-Xa2xl2w&list=PLajZtH4r5A90" target="_blank" rel="noopener">Watch on YouTube</a> for comments and full-screen on TV.</p>
+
+    <section class="lesson-sec">
+      <h2>What this lesson covers</h2>
+      <p>The capstone of the 28-episode series: a one-page trading plan (markets, setups, risk, costs, limits, news rules, if-then rules, review), a one-line-per-trade journal in R, how to read expectancy and the rules-followed column, and a 15-minute weekly review.</p>
+      <ol class="chapters"><li><button type="button" class="chap" data-t="0"><span class="num">0:00</span> Trading your mood</button></li><li><button type="button" class="chap" data-t="45"><span class="num">0:45</span> Why write it down</button></li><li><button type="button" class="chap" data-t="78"><span class="num">1:18</span> Page one: the plan</button></li><li><button type="button" class="chap" data-t="166"><span class="num">2:46</span> Page two: the journal</button></li><li><button type="button" class="chap" data-t="227"><span class="num">3:47</span> What the journal tells you</button></li><li><button type="button" class="chap" data-t="316"><span class="num">5:16</span> The weekly review</button></li><li><button type="button" class="chap" data-t="370"><span class="num">6:10</span> The series on two pages</button></li></ol>
+      <p class="dim small">Tap a chapter to jump to it.</p>
+    </section>
+
+    <section class="lesson-sec">
+      <h2>Key takeaways</h2>
+      <ul class="takeaways"><li>Write page one, your plan, on a single page, and date it.</li><li>Start page two today, one line per trade, including the rules-followed column.</li><li>Book fifteen minutes in your calendar for this weekend's first review.</li></ul>
+      
+    </section>
+
+    <section class="lesson-sec">
+      <h2>Tools used in this lesson</h2>
+      <p class="dim small">The author’s own MetaTrader 5 / 4 tools on the MQL5 Market. You do not need them to follow the lesson.</p>
+      <ul class="course-tools">
+          <li class="course-tool">
+            <div><strong>Vitals</strong> <span class="pill pill--free">free</span>
+            <p>Equity, margin, floating drawdown and risk at your stops.</p></div>
+            <div class="course-tool__links"><a href="/tools/vitals-mt5/">Details</a><a href="https://www.mql5.com/en/market/product/205865" target="_blank" rel="noopener">MT5</a><a href="https://www.mql5.com/en/market/product/194597" target="_blank" rel="noopener">MT4</a></div>
+          </li>
+          <li class="course-tool">
+            <div><strong>EA Health Monitor</strong> <span class="pill pill--free">free</span>
+            <p>One row and result curve per EA, by magic number.</p></div>
+            <div class="course-tool__links"><a href="/tools/ea-health-monitor/">Details</a><a href="https://www.mql5.com/en/market/product/201797" target="_blank" rel="noopener">MT5</a><a href="https://www.mql5.com/en/market/product/202428" target="_blank" rel="noopener">MT4</a></div>
+          </li>
+          <li class="course-tool">
+            <div><strong>Risk Position Tool</strong> <span class="pill pill--free">free</span>
+            <p>Drag entry and stop, read the lot for your risk.</p></div>
+            <div class="course-tool__links"><a href="/tools/risk-position-tool/">Details</a><a href="https://www.mql5.com/en/market/product/201865" target="_blank" rel="noopener">MT5</a><a href="https://www.mql5.com/en/market/product/211717" target="_blank" rel="noopener">MT4</a></div>
+          </li>
+      </ul>
+    </section>
+
+    
+
+    <div class="action-card"><span class="eyebrow">You finished the course</span><p>Thank you for learning with us. Keep your two pages next to your platform, and come back to any lesson when a rule needs a refresh. The <a href="/">daily setups</a> show the same process applied to live charts.</p></div>
+
+    <p class="risk-note">Education only, not financial advice. Trading CFDs and forex carries a high risk of losing money. Charts marked “illustration” in the videos are not real sessions. The voice-over is AI-generated; the visuals are made with code.</p>
+  </div>
+
+  <aside class="course-side" aria-label="Course outline">
+    <div class="course-side__head">
+      <a href="/course/"><strong>Trading Class</strong></a>
+      <div class="progress" data-progress><span class="progress__bar"><span></span></span><span class="progress__text">0 of 28 done</span></div>
+    </div>
+    
+      <details class="outline-week">
+        <summary>Week 1 · Foundations</summary>
+        <ol class="lesson-list">
+        <li class="lesson-row" data-lesson="1" data-release="2026-12-15T14:00:00Z">
+          <a href="/course/lesson-01-pips-lots-and-leverage-how-a-1-gold-move-becomes-100/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">1</span>
+            <span class="lesson-row__title">Pips, Lots &amp; Leverage: How a $1 Gold Move Becomes $100</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="2" data-release="2026-12-16T14:00:00Z">
+          <a href="/course/lesson-02-every-trade-starts-negative-3-hidden-costs-explained/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">2</span>
+            <span class="lesson-row__title">Every Trade Starts Negative: 3 Hidden Costs Explained</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-16T14:00:00Z">Out 16 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="3" data-release="2026-12-17T14:00:00Z">
+          <a href="/course/lesson-03-the-1-rule-position-sizing-that-survives-10-losses/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">3</span>
+            <span class="lesson-row__title">The 1% Rule: Position Sizing That Survives 10 Losses</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-17T14:00:00Z">Out 17 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="4" data-release="2026-12-18T14:00:00Z">
+          <a href="/course/lesson-04-a-70-win-rate-that-still-loses-money-the-maths/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">4</span>
+            <span class="lesson-row__title">A 70% Win Rate That Still Loses Money (The Maths)</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-18T14:00:00Z">Out 18 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="5" data-release="2026-12-19T14:00:00Z">
+          <a href="/course/lesson-05-when-gold-really-moves-sessions-and-the-london-auction/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">5</span>
+            <span class="lesson-row__title">When Gold Really Moves: Sessions &amp; the London Auction</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-19T14:00:00Z">Out 19 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="6" data-release="2026-12-20T14:00:00Z">
+          <a href="/course/lesson-06-your-stop-loss-is-not-a-price-order-types-explained/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">6</span>
+            <span class="lesson-row__title">Your Stop-Loss Is Not a Price: Order Types Explained</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-20T14:00:00Z">Out 20 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="7" data-release="2026-12-21T14:00:00Z">
+          <a href="/course/lesson-07-when-stop-losses-failed-3-days-that-broke-traders/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">7</span>
+            <span class="lesson-row__title">When Stop-Losses Failed: 3 Days That Broke Traders</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-21T14:00:00Z">Out 21 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        </ol>
+      </details>
+      <details class="outline-week">
+        <summary>Week 2 · Reading price</summary>
+        <ol class="lesson-list">
+        <li class="lesson-row" data-lesson="8" data-release="2026-12-22T14:00:00Z">
+          <a href="/course/lesson-08-candlestick-patterns-what-the-research-actually-says/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">8</span>
+            <span class="lesson-row__title">Candlestick Patterns: What the Research Actually Says</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-22T14:00:00Z">Out 22 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="9" data-release="2026-12-23T14:00:00Z">
+          <a href="/course/lesson-09-market-structure-one-gold-chart-two-opposite-trends/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">9</span>
+            <span class="lesson-row__title">Market Structure: One Gold Chart, Two Opposite Trends</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-23T14:00:00Z">Out 23 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="10" data-release="2026-12-24T14:00:00Z">
+          <a href="/course/lesson-10-support-and-resistance-where-traders-really-put-stops/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">10</span>
+            <span class="lesson-row__title">Support &amp; Resistance: Where Traders Really Put Stops</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-24T14:00:00Z">Out 24 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="11" data-release="2026-12-25T14:00:00Z">
+          <a href="/course/lesson-11-breakout-or-fakeout-tell-them-apart-before-you-enter/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">11</span>
+            <span class="lesson-row__title">Breakout or Fakeout? Tell Them Apart Before You Enter</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-25T14:00:00Z">Out 25 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="12" data-release="2026-12-26T14:00:00Z">
+          <a href="/course/lesson-12-buy-the-dip-pullback-entries-that-respect-the-trend/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">12</span>
+            <span class="lesson-row__title">Buy the Dip? Pullback Entries That Respect the Trend</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-26T14:00:00Z">Out 26 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="13" data-release="2026-12-27T14:00:00Z">
+          <a href="/course/lesson-13-liquidity-sweeps-and-stop-hunts-smc-without-the-hype/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">13</span>
+            <span class="lesson-row__title">Liquidity Sweeps &amp; Stop Hunts: SMC Without the Hype</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-27T14:00:00Z">Out 27 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="14" data-release="2026-12-28T14:00:00Z">
+          <a href="/course/lesson-14-soros-vs-livermore-why-being-right-isnt-enough/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">14</span>
+            <span class="lesson-row__title">Soros vs Livermore: Why Being Right Isn't Enough</span>
+            <span class="lesson-row__len">7 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-28T14:00:00Z">Out 28 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        </ol>
+      </details>
+      <details class="outline-week">
+        <summary>Week 3 · Indicators, tested</summary>
+        <ol class="lesson-list">
+        <li class="lesson-row" data-lesson="15" data-release="2026-12-29T14:00:00Z">
+          <a href="/course/lesson-15-we-tested-moving-average-crossovers-on-12-years-of-gold/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">15</span>
+            <span class="lesson-row__title">We Tested Moving Average Crossovers on 12 Years of Gold</span>
+            <span class="lesson-row__len">9 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-29T14:00:00Z">Out 29 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="16" data-release="2026-12-30T14:00:00Z">
+          <a href="/course/lesson-16-we-tested-rsi-overbought-on-12-years-of-gold/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">16</span>
+            <span class="lesson-row__title">We Tested RSI Overbought on 12 Years of Gold</span>
+            <span class="lesson-row__len">9 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-30T14:00:00Z">Out 30 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="17" data-release="2026-12-31T14:00:00Z">
+          <a href="/course/lesson-17-we-tested-the-macd-two-timeframe-filter-on-12-years-of-gold/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">17</span>
+            <span class="lesson-row__title">We Tested the MACD Two-Timeframe Filter on 12 Years of Gold</span>
+            <span class="lesson-row__len">9 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2026-12-31T14:00:00Z">Out 31 Dec 2026, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="18" data-release="2027-01-01T14:00:00Z">
+          <a href="/course/lesson-18-we-tested-654-bollinger-squeezes-on-gold-coin-flip/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">18</span>
+            <span class="lesson-row__title">We Tested 654 Bollinger Squeezes on Gold: Coin Flip?</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-01T14:00:00Z">Out 1 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="19" data-release="2027-01-02T14:00:00Z">
+          <a href="/course/lesson-19-we-tested-the-fibonacci-golden-zone-on-435-gold-swings/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">19</span>
+            <span class="lesson-row__title">We Tested the Fibonacci Golden Zone on 435 Gold Swings</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-02T14:00:00Z">Out 2 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="20" data-release="2027-01-03T14:00:00Z">
+          <a href="/course/lesson-20-we-tested-4-trailing-stops-on-12-years-of-gold/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">20</span>
+            <span class="lesson-row__title">We Tested 4 Trailing Stops on 12 Years of Gold</span>
+            <span class="lesson-row__len">9 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-03T14:00:00Z">Out 3 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="21" data-release="2027-01-04T14:00:00Z">
+          <a href="/course/lesson-21-repainting-91-wins-on-history-48-live-gold-test/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">21</span>
+            <span class="lesson-row__title">Repainting: 91% Wins on History, 48% Live (Gold Test)</span>
+            <span class="lesson-row__len">9 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-04T14:00:00Z">Out 4 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        </ol>
+      </details>
+      <details class="outline-week" open>
+        <summary>Week 4 · Process &amp; automation</summary>
+        <ol class="lesson-list">
+        <li class="lesson-row" data-lesson="22" data-release="2027-01-05T14:00:00Z">
+          <a href="/course/lesson-22-why-your-brain-loses-trades-fear-greed-fomo-revenge/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">22</span>
+            <span class="lesson-row__title">Why Your Brain Loses Trades: Fear, Greed, FOMO, Revenge</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-05T14:00:00Z">Out 5 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="23" data-release="2027-01-06T14:00:00Z">
+          <a href="/course/lesson-23-why-50-needs-100-losing-streaks-and-drawdown-maths/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">23</span>
+            <span class="lesson-row__title">Why −50% Needs +100%: Losing Streaks &amp; Drawdown Maths</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-06T14:00:00Z">Out 6 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="24" data-release="2027-01-07T14:00:00Z">
+          <a href="/course/lesson-24-your-perfect-backtest-is-lying-test-in-mt5-honestly/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">24</span>
+            <span class="lesson-row__title">Your Perfect Backtest Is Lying: Test in MT5 Honestly</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-07T14:00:00Z">Out 7 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="25" data-release="2027-01-08T14:00:00Z">
+          <a href="/course/lesson-25-prop-firm-challenges-the-rules-maths-that-fails-most-traders/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">25</span>
+            <span class="lesson-row__title">Prop-Firm Challenges: The Rules Maths That Fails Most Traders</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-08T14:00:00Z">Out 8 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="26" data-release="2027-01-09T14:00:00Z">
+          <a href="/course/lesson-26-trading-the-news-cpi-nfp-fomc-and-what-really-moves-gold/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">26</span>
+            <span class="lesson-row__title">Trading the News: CPI, NFP, FOMC and What Really Moves Gold</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-09T14:00:00Z">Out 9 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row" data-lesson="27" data-release="2027-01-10T14:00:00Z">
+          <a href="/course/lesson-27-turn-your-trading-rules-into-an-ea-and-why-it-needs-a-vps/">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">27</span>
+            <span class="lesson-row__title">Turn Your Trading Rules Into an EA (and Why It Needs a VPS)</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-10T14:00:00Z">Out 10 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        <li class="lesson-row is-current" data-lesson="28" data-release="2027-01-11T14:00:00Z">
+          <a href="/course/lesson-28-your-trading-plan-and-journal-the-whole-series-on-two-pages/" aria-current="page">
+            <span class="lesson-row__check" aria-hidden="true"></span>
+            <span class="lesson-row__n">28</span>
+            <span class="lesson-row__title">Your Trading Plan &amp; Journal: The Whole Series on Two Pages</span>
+            <span class="lesson-row__len">8 min</span>
+            <span class="lesson-row__status" data-status><span class="pill pill--soon" data-release="2027-01-11T14:00:00Z">Out 11 Jan 2027, 14:00 UTC</span></span>
+          </a>
+        </li>
+        </ol>
+      </details>
+  </aside>
+</div>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Tue, 15 Dec 2026 22:17:57 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+<script src="/js/course.js" defer></script>
+</body>
+</html>

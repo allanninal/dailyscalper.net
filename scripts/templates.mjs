@@ -111,6 +111,7 @@ const HIRE = 'https://www.allanninal.dev/hire/';
 const NAV = [
   ['/', 'Setups', 'home'],
   ['/setups/', 'Results', 'setups'],
+  ['/course/', 'Free course', 'course'],  // 16 Dec 2026: the 28-lesson YouTube course
   ['/guides/', 'Guides', 'guides'],  // published 8 Dec 2026
   ['/tools/', 'EAs &amp; Indicators', 'tools'],
   [HIRE, 'Hire a developer', 'hire'],
@@ -192,6 +193,13 @@ export function footer(generatedAt) {
           <li><a href="/">Open setups</a></li>
           <li><a href="/setups/">All setups &amp; results</a></li>
           <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
         </ul>
       </div>
       <div>

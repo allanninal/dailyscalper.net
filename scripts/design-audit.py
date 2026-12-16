@@ -18,7 +18,7 @@ from playwright.sync_api import sync_playwright
 BASE = (sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8899").rstrip("/")
 OUT = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else ".logs/audit"); OUT.mkdir(parents=True, exist_ok=True)
 PAGES = ["/", "/setups/", "/setups/2026-12-07-weekly-xauusd/", "/tools/", "/rankings/", "/rankings/weekly/",
-         "/methodology/", "/partners/", "/privacy/", "/terms/", "/404.html"]
+         "/methodology/", "/partners/", "/privacy/", "/terms/", "/404.html", "/course/"]
 PAGES += [p for p in sys.argv[3:]]
 WIDTHS = [(360, 780), (390, 844), (768, 1024), (820, 1180), (1024, 768), (1440, 900)]
 
