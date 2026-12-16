@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-16T10:20:46.354Z",
- "feedAt": "2026-12-16T10:00",
+ "generatedAt": "2026-12-16T10:36:30.227Z",
+ "feedAt": "2026-12-16T10:10",
  "setups": [
+  {
+   "id": "884170384769932_122163329841083453",
+   "folder": "2026-12-16-daily-s1",
+   "key": "bac",
+   "kind": "daily",
+   "session": "s1",
+   "sym": "BAC",
+   "title": "BANK OF AMERICA · BAC",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    44.45,
+    44.58
+   ],
+   "sl": 44.9,
+   "tp1": 43.6,
+   "tp2": 43.36,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T10:05",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163329841083453",
+   "video": {
+    "id": "wYWxzl7WQIo",
+    "title": "Where I'm wrong on Bank Of America today"
+   }
+  },
   {
    "id": "884170384769932_122163328599083453",
    "folder": "2026-12-16-daily-s1",
