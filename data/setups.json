@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T18:58:37.797Z",
- "feedAt": "2026-12-16T18:45",
+ "generatedAt": "2026-12-16T19:05:07.630Z",
+ "feedAt": "2026-12-16T19:00",
  "setups": [
   {
    "id": "884170384769932_122163376767083453",
@@ -23,7 +23,7 @@
    "from_utc": "2026-12-15T12:00",
    "to_utc": "2026-12-16T21:00",
    "posted_utc": "2026-12-16T18:40",
-   "state": "pending",
+   "state": "triggered",
    "result_r": null,
    "usd": null,
    "exit": null,
@@ -56,7 +56,7 @@
    "from_utc": "2026-12-15T12:00",
    "to_utc": "2026-12-16T21:00",
    "posted_utc": "2026-12-16T18:02",
-   "state": "pending",
+   "state": "triggered",
    "result_r": null,
    "usd": null,
    "exit": null,
@@ -89,7 +89,7 @@
    "from_utc": "2026-12-15T12:00",
    "to_utc": "2026-12-16T21:00",
    "posted_utc": "2026-12-16T15:02",
-   "state": "pending",
+   "state": "triggered",
    "result_r": null,
    "usd": null,
    "exit": null,
