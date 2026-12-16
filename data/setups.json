@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-16T07:44:50.974Z",
- "feedAt": "2026-12-16T07:25",
+ "generatedAt": "2026-12-16T08:11:34.199Z",
+ "feedAt": "2026-12-16T07:50",
  "setups": [
+  {
+   "id": "884170384769932_122163316809083453",
+   "folder": "2026-12-16-daily-x3",
+   "key": "gbpcad",
+   "kind": "daily",
+   "session": "x3",
+   "sym": "GBPCAD",
+   "title": "GBP/CAD",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 5,
+   "entry": [
+    1.84763,
+    1.8481
+   ],
+   "sl": 1.8496,
+   "tp1": 1.845,
+   "tp2": 1.8425,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T07:45",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163316809083453",
+   "video": {
+    "id": "CKMzXS5fY7M",
+    "title": "Where I'm wrong on GBP/CAD today"
+   }
+  },
   {
    "id": "884170384769932_122163315147083453",
    "folder": "2026-12-16-daily-x1",
