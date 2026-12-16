@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T08:24:50.823Z",
- "feedAt": "2026-12-16T08:15",
+ "generatedAt": "2026-12-16T08:40:03.774Z",
+ "feedAt": "2026-12-16T08:30",
  "setups": [
   {
    "id": "884170384769932_122163318327083453",
@@ -30,7 +30,10 @@
    "how": "tp1_first",
    "closed_utc": "2026-12-16T08:00",
    "fb_url": "https://www.facebook.com/884170384769932_122163318327083453",
-   "video": null
+   "video": {
+    "id": "57bzlibA9B4",
+    "title": "USD/CHF buy: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122163317643083453",
@@ -86,12 +89,12 @@
    "from_utc": "2026-12-15T12:00",
    "to_utc": "2026-12-16T21:00",
    "posted_utc": "2026-12-16T07:45",
-   "state": "pending",
+   "state": "cancelled",
    "result_r": null,
    "usd": null,
    "exit": null,
-   "how": null,
-   "closed_utc": null,
+   "how": "tp1_first",
+   "closed_utc": "2026-12-16T08:15",
    "fb_url": "https://www.facebook.com/884170384769932_122163316809083453",
    "video": {
     "id": "CKMzXS5fY7M",
