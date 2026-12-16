@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-16T15:00:10.431Z",
- "feedAt": "2026-12-16T14:55",
+ "generatedAt": "2026-12-16T15:31:28.449Z",
+ "feedAt": "2026-12-16T15:05",
  "setups": [
+  {
+   "id": "884170384769932_122163355665083453",
+   "folder": "2026-12-16-daily-s1-re1450-aapl",
+   "key": "aapl",
+   "kind": "daily",
+   "session": "s1-re1450-aapl",
+   "sym": "AAPL",
+   "title": "APPLE · AAPL",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    327.6,
+    328.4
+   ],
+   "sl": 331.5,
+   "tp1": 322.5,
+   "tp2": 317.5,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T15:02",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163355665083453",
+   "video": {
+    "id": "HKgXpm9cr8Q",
+    "title": "Where I'm wrong on Apple today"
+   }
+  },
   {
    "id": "884170384769932_122163353793083453",
    "folder": "2026-12-16-daily-london-re1440-gbpusd",
@@ -30,7 +63,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163353793083453",
-   "video": null
+   "video": {
+    "id": "u9D4rlPK1J8",
+    "title": "Where I'm wrong on GBP/USD today"
+   }
   },
   {
    "id": "884170384769932_122163338835083453",
@@ -119,12 +155,12 @@
    "from_utc": "2026-12-15T12:00",
    "to_utc": "2026-12-16T21:00",
    "posted_utc": "2026-12-16T10:05",
-   "state": "pending",
+   "state": "cancelled",
    "result_r": null,
    "usd": null,
    "exit": null,
-   "how": null,
-   "closed_utc": null,
+   "how": "tp1_first",
+   "closed_utc": "2026-12-16T14:45",
    "fb_url": "https://www.facebook.com/884170384769932_122163329841083453",
    "video": {
     "id": "wYWxzl7WQIo",
