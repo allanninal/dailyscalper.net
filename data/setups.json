@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-16T14:50:07.904Z",
- "feedAt": "2026-12-16T14:45",
+ "generatedAt": "2026-12-16T15:00:10.431Z",
+ "feedAt": "2026-12-16T14:55",
  "setups": [
+  {
+   "id": "884170384769932_122163353793083453",
+   "folder": "2026-12-16-daily-london-re1440-gbpusd",
+   "key": "gbpusd",
+   "kind": "daily",
+   "session": "london-re1440-gbpusd",
+   "sym": "GBPUSD",
+   "title": "GBP/USD",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 5,
+   "entry": [
+    1.2778,
+    1.2788
+   ],
+   "sl": 1.2798,
+   "tp1": 1.27356,
+   "tp2": 1.2723,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T14:50",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163353793083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163338835083453",
    "folder": "2026-12-16-daily-s5",
