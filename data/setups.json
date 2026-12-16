@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-16T10:36:30.227Z",
- "feedAt": "2026-12-16T10:10",
+ "generatedAt": "2026-12-16T11:30:09.434Z",
+ "feedAt": "2026-12-16T11:25",
  "setups": [
+  {
+   "id": "884170384769932_122163336735083453",
+   "folder": "2026-12-16-daily-s4",
+   "key": "mmm",
+   "kind": "daily",
+   "session": "s4",
+   "sym": "MMM",
+   "title": "3M · MMM",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    178.9,
+    179.2
+   ],
+   "sl": 180.6,
+   "tp1": 176,
+   "tp2": 174,
+   "from_utc": "2026-12-15T12:00",
+   "to_utc": "2026-12-16T21:00",
+   "posted_utc": "2026-12-16T11:22",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163336735083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163329841083453",
    "folder": "2026-12-16-daily-s1",
