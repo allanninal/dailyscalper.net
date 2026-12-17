@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-17T07:32:54.363Z",
- "feedAt": "2026-12-17T07:15",
+ "generatedAt": "2026-12-17T07:50:22.315Z",
+ "feedAt": "2026-12-17T07:25",
  "setups": [
+  {
+   "id": "884170384769932_122163435219083453",
+   "folder": "2026-12-17-daily-x1",
+   "key": "audjpy",
+   "kind": "daily",
+   "session": "x1",
+   "sym": "AUDJPY",
+   "title": "AUD/JPY",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 3,
+   "entry": [
+    103.97,
+    104.01
+   ],
+   "sl": 104.115,
+   "tp1": 103.633,
+   "tp2": 103.583,
+   "from_utc": "2026-12-16T12:00",
+   "to_utc": "2026-12-17T21:00",
+   "posted_utc": "2026-12-17T07:20",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163435219083453",
+   "video": {
+    "id": "M10ufkr3Mes",
+    "title": "Why I'm selling AUD/JPY today"
+   }
+  },
   {
    "id": "884170384769932_122163434343083453",
    "folder": "2026-12-17-daily-x1",
