@@ -73,7 +73,7 @@ if ! node --test test/unit/ >/dev/null 2>>"$LOG"; then
   exit 1
 fi
 
-git add data index.html 404.html rankings methodology partners tools journal blog setups sitemap.xml llms.txt
+git add data index.html 404.html rankings methodology partners tools journal blog setups sitemap.xml llms.txt course guides
 
 if git diff --staged --quiet; then
   log "OK no changes this run"

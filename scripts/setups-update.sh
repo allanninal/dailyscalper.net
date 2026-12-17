@@ -46,7 +46,7 @@ ok() {  # a run that ended well: clear the streak, say so if an alert went out
 
 # one run at a time, and never alongside the rankings or journal jobs (they also build and push)
 if [ -f "$LOG_DIR/setups.pid" ] && kill -0 "$(cat "$LOG_DIR/setups.pid")" 2>/dev/null; then exit 0; fi
-for f in update.pid journal.pid; do
+for f in update.pid journal.pid course.pid; do
   [ -f "$LOG_DIR/$f" ] && kill -0 "$(cat "$LOG_DIR/$f")" 2>/dev/null && { log "SKIP $f running"; exit 0; }
 done
 echo $$ >"$LOG_DIR/setups.pid"; trap 'rm -f "$LOG_DIR/setups.pid"' EXIT
@@ -61,7 +61,7 @@ if [ "${NEW:-0}" = 0 ] && [ -f "$STAMP" ] && [ -z "$(find "$STAMP" -mmin +15)" ]
 if ! node scripts/build-site.mjs >/dev/null 2>>"$LOG"; then fail "build-site"; fi
 if ! node --test test/unit/templates.test.mjs >/dev/null 2>>"$LOG"; then fail "template tests, nothing committed"; fi
 
-PATHS=(data/setups.json index.html setups sitemap.xml)
+PATHS=(data/setups.json index.html setups sitemap.xml course llms.txt)  # course/: 17 Dec 2026
 git add -- "${PATHS[@]}"
 if git diff --cached --quiet; then ok "Nothing to commit."; fi
 git commit -q -m "Setups: $(printf '%s' "$OUT" | sed -n 's/.*"setups":\([0-9]*\).*"videos":\([0-9]*\).*/\1 setups, \2 videos/p')" -- "${PATHS[@]}" \
