@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-17T10:40:17.500Z",
- "feedAt": "2026-12-17T10:25",
+ "generatedAt": "2026-12-17T11:05:14.181Z",
+ "feedAt": "2026-12-17T11:00",
  "setups": [
+  {
+   "id": "884170384769932_122163477183083453",
+   "folder": "2026-12-17-daily-s3",
+   "key": "jnj",
+   "kind": "daily",
+   "session": "s3",
+   "sym": "JNJ",
+   "title": "JOHNSON & JOHNSON · JNJ",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    255.7,
+    256.4
+   ],
+   "sl": 258.15,
+   "tp1": 251.3,
+   "tp2": 249.75,
+   "from_utc": "2026-12-16T12:00",
+   "to_utc": "2026-12-17T21:00",
+   "posted_utc": "2026-12-17T10:56",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163477183083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163474645083453",
    "folder": "2026-12-17-daily-s2",
