@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-17T07:50:22.315Z",
- "feedAt": "2026-12-17T07:25",
+ "generatedAt": "2026-12-17T08:09:03.536Z",
+ "feedAt": "2026-12-17T07:40",
  "setups": [
+  {
+   "id": "884170384769932_122163435981083453",
+   "folder": "2026-12-17-daily-x2",
+   "key": "audusd",
+   "kind": "daily",
+   "session": "x2",
+   "sym": "AUDUSD",
+   "title": "AUD/USD",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 5,
+   "entry": [
+    0.64125,
+    0.6416
+   ],
+   "sl": 0.64225,
+   "tp1": 0.63992,
+   "tp2": 0.63896,
+   "from_utc": "2026-12-16T12:00",
+   "to_utc": "2026-12-17T21:00",
+   "posted_utc": "2026-12-17T07:36",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163435981083453",
+   "video": {
+    "id": "7u2M1a8Hxu8",
+    "title": "Why I'm selling AUD/USD today"
+   }
+  },
   {
    "id": "884170384769932_122163435219083453",
    "folder": "2026-12-17-daily-x1",
