@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T10:30:09.537Z",
+ "generatedAt": "2026-12-17T10:40:17.500Z",
  "feedAt": "2026-12-17T10:25",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163474645083453",
-   "video": null
+   "video": {
+    "id": "n8f7HuJwAWE",
+    "title": "Why I'm selling Chevron today"
+   }
   },
   {
    "id": "884170384769932_122163468033083453",
