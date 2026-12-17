@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-17T09:35:15.741Z",
- "feedAt": "2026-12-17T09:30",
+ "generatedAt": "2026-12-17T10:00:10.127Z",
+ "feedAt": "2026-12-17T09:55",
  "setups": [
+  {
+   "id": "884170384769932_122163468033083453",
+   "folder": "2026-12-17-daily-s1",
+   "key": "aapl",
+   "kind": "daily",
+   "session": "s1",
+   "sym": "AAPL",
+   "title": "APPLE · AAPL",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    327.9,
+    328.41
+   ],
+   "sl": 331,
+   "tp1": 323.14,
+   "tp2": 320,
+   "from_utc": "2026-12-16T12:00",
+   "to_utc": "2026-12-17T21:00",
+   "posted_utc": "2026-12-17T09:50",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163468033083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163437391083453",
    "folder": "2026-12-17-daily-x3",
