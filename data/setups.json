@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T10:00:10.127Z",
+ "generatedAt": "2026-12-17T10:08:01.191Z",
  "feedAt": "2026-12-17T09:55",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163468033083453",
-   "video": null
+   "video": {
+    "id": "bUVcWMbdTx4",
+    "title": "Why I'm selling Apple today"
+   }
   },
   {
    "id": "884170384769932_122163437391083453",
