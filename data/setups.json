@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-17T05:32:58.777Z",
- "feedAt": "2026-12-17T05:15",
+ "generatedAt": "2026-12-17T07:20:09.350Z",
+ "feedAt": "2026-12-17T07:15",
  "setups": [
+  {
+   "id": "884170384769932_122163434343083453",
+   "folder": "2026-12-17-daily-x1",
+   "key": "audcad",
+   "kind": "daily",
+   "session": "x1",
+   "sym": "AUDCAD",
+   "title": "AUD/CAD",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 5,
+   "entry": [
+    0.9276,
+    0.928
+   ],
+   "sl": 0.929,
+   "tp1": 0.92538,
+   "tp2": 0.92304,
+   "from_utc": "2026-12-16T12:00",
+   "to_utc": "2026-12-17T21:00",
+   "posted_utc": "2026-12-17T07:11",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163434343083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163419511083453",
    "folder": "2026-12-17-daily-london",
