@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T05:21:22.895Z",
+ "generatedAt": "2026-12-17T05:32:58.777Z",
  "feedAt": "2026-12-17T05:15",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163419511083453",
-   "video": null
+   "video": {
+    "id": "YlBOyJKs8SI",
+    "title": "Why I'm selling GBP/USD today"
+   }
   },
   {
    "id": "884170384769932_122163376767083453",
