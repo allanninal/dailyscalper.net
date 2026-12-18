@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-18T10:30:10.206Z",
- "feedAt": "2026-12-18T10:25",
+ "generatedAt": "2026-12-18T10:50:25.260Z",
+ "feedAt": "2026-12-18T10:35",
  "setups": [
+  {
+   "id": "884170384769932_122163584037083453",
+   "folder": "2026-12-18-daily-s2",
+   "key": "cvx",
+   "kind": "daily",
+   "session": "s2",
+   "sym": "CVX",
+   "title": "CHEVRON · CVX",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    196.89,
+    197.34
+   ],
+   "sl": 198.75,
+   "tp1": 193.99,
+   "tp2": 192.21,
+   "from_utc": "2026-12-17T12:00",
+   "to_utc": "2026-12-18T21:00",
+   "posted_utc": "2026-12-18T10:33",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163584037083453",
+   "video": {
+    "id": "vPw4fNV16Lk",
+    "title": "Chevron sell: 1 zone, 1 stop, 2 targets"
+   }
+  },
   {
    "id": "884170384769932_122163582681083453",
    "folder": "2026-12-18-daily-s2",
@@ -30,7 +63,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163582681083453",
-   "video": null
+   "video": {
+    "id": "5yKgSM8-pTI",
+    "title": "Where I'm wrong on Cisco today"
+   }
   },
   {
    "id": "884170384769932_122163480747083453",
