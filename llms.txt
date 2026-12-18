@@ -1,8 +1,8 @@
 # DailyScalper
 
 > Independent weekly screening of public copy-trading strategies on RoboForex and
-> LiteFinance. 545 strategies screened, 125 flagged as martingale,
-> 20 published. Last updated 2026-12-17.
+> LiteFinance. 546 strategies screened, 131 flagged as martingale,
+> 20 published. Last updated 2026-12-18.
 
 DailyScalper ranks copy-trading strategies by return per unit of drawdown
 (yield divided by maximum drawdown) rather than by headline profit, because
@@ -24,28 +24,28 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 ## Current rankings
 
 ### RoboForex (yield over a rolling 3-month window, broker-published drawdown)
-1. Forex Take e Stop — yield 33.96%, max drawdown 4.39%, 180 trades, 12 copiers, score 7.74
-2. Lucky Cat MT4 — yield 46.91%, max drawdown 6.46%, 122 trades, 4 copiers, score 7.26
-3. Axion XAUUSD — yield 26.29%, max drawdown 4.2%, 128 trades, 25 copiers, score 6.26
-4. Fimathe k4 pro — yield 54.62%, max drawdown 9.01%, 53 trades, 8 copiers, score 6.06
-5. OVFX Smart Wallet 1 — yield 50.15%, max drawdown 8.46%, 160 trades, 78 copiers, score 5.93
-6. LetsTry — yield 50.92%, max drawdown 10.9%, 5419 trades, 10 copiers, score 4.67
-7. ATFriends — yield 24.53%, max drawdown 5.92%, 292 trades, 10 copiers, score 4.14
-8. TradeWithEase — yield 70.05%, max drawdown 20.11%, 96 trades, 110 copiers, score 3.48
-9. Short Stop Is Law — yield 51.27%, max drawdown 14.87%, 52 trades, 33 copiers, score 3.45
-10. Bitcoin SET6 — yield 64.09%, max drawdown 25.14%, 156 trades, 4 copiers, score 2.55
+1. Forex Take e Stop — yield 40.27%, max drawdown 4.39%, 168 trades, 12 copiers, score 9.17
+2. OVFX Smart Wallet 1 — yield 56.6%, max drawdown 8.46%, 166 trades, 78 copiers, score 6.69
+3. Lucky Cat MT4 — yield 36.57%, max drawdown 6.46%, 116 trades, 4 copiers, score 5.66
+4. Garimpo Do Ouro AG — yield 27.74%, max drawdown 5.28%, 86 trades, 13 copiers, score 5.25
+5. Nasdaq — yield 59.21%, max drawdown 11.55%, 626 trades, 4 copiers, score 5.13
+6. LetsTry — yield 54.88%, max drawdown 10.9%, 5066 trades, 10 copiers, score 5.03
+7. Fimathe k4 pro — yield 44.44%, max drawdown 9.01%, 52 trades, 8 copiers, score 4.93
+8. Bitcoin SET3 — yield 23.46%, max drawdown 8.32%, 154 trades, 4 copiers, score 2.82
+9. Lone Wolf — yield 49.26%, max drawdown 17.7%, 120 trades, 9 copiers, score 2.78
+10. Bitcoin SET6 — yield 62.27%, max drawdown 25.14%, 154 trades, 4 copiers, score 2.48
 
 ### LiteFinance (yield all-time, drawdown derived from the published curve, lower bound)
-1. Nicolas_Pham — yield 1572.42%, drawdown at least 6.59%, risk 3/10, 3 copiers, score 238.61
-2. TradingSCapital — yield 612.08%, drawdown at least 1.06%, risk 3/10, 370 copiers, score 122.42
-3. TS_ISP — yield 1704.11%, drawdown at least 26.13%, risk 5/10, 7 copiers, score 65.22
-4. Blue_Dragon — yield 142.39%, drawdown at least 3.8%, risk 2/10, 24 copiers, score 28.48
-5. FXRobotEmpireH1 — yield 111.87%, drawdown at least 0.08%, risk 2/10, 26 copiers, score 22.37
-6. Golden_Eye — yield 167.95%, drawdown at least 9.87%, risk 2/10, 85 copiers, score 17.02
-7. World of EA — yield 62.94%, drawdown at least 4.38%, risk 2/10, 4 copiers, score 12.59
-8. Atlas_Capital — yield 45%, drawdown at least 4.31%, risk 3/10, 67 copiers, score 9
-9. QUANTA — yield 144.1%, drawdown at least 27.21%, risk 5/10, 14 copiers, score 5.3
-10. HungTranVan — yield 151.01%, drawdown at least 31.14%, risk 5/10, 9 copiers, score 4.85
+1. Nicolas_Pham — yield 1583.46%, drawdown at least 6.95%, risk 3/10, 4 copiers, score 227.84
+2. TradingSCapital — yield 611.77%, drawdown at least 1.08%, risk 3/10, 369 copiers, score 122.35
+3. TS_ISP — yield 1764.77%, drawdown at least 20.48%, risk 5/10, 7 copiers, score 86.17
+4. Blue_Dragon — yield 130.65%, drawdown at least 4.08%, risk 3/10, 21 copiers, score 26.13
+5. FXRobotEmpireH1 — yield 111.61%, drawdown at least 0%, risk 2/10, 26 copiers, score 22.32
+6. Golden_Eye — yield 167.95%, drawdown at least 10.12%, risk 2/10, 84 copiers, score 16.6
+7. Super_ProfitX2 — yield 74.64%, drawdown at least 0%, risk 3/10, 5 copiers, score 14.93
+8. World of EA — yield 63.04%, drawdown at least 4.38%, risk 2/10, 3 copiers, score 12.61
+9. Atlas_Capital — yield 44.67%, drawdown at least 4.43%, risk 3/10, 66 copiers, score 8.93
+10. QUANTA — yield 145.1%, drawdown at least 23.51%, risk 5/10, 14 copiers, score 6.17
 
 ## Limitations (please quote these alongside the rankings)
 
@@ -53,7 +53,7 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 - Figures are whatever the brokers publish; we check internal consistency, not truth.
 - Martingale detection removes obvious cases, not every case.
 - The two broker lists use different fields, windows and gates and are NOT comparable.
-- LiteFinance exposes only about 45 strategies publicly.
+- LiteFinance exposes only about 46 strategies publicly.
 - The site is funded by broker and VPS affiliate links. Gates are mechanical and identical
   for every strategy, but the incentive exists and should be weighed.
 - Most retail traders lose money. Copy trading does not remove that risk.

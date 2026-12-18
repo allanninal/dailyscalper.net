@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-18",
+  "entries": {
+    "roboforex:bbbb-77046491": {
+      "rank": 1,
+      "yieldPct": 40.27,
+      "score": 9.17
+    },
+    "roboforex:bbba-37352761": {
+      "rank": 2,
+      "yieldPct": 56.6,
+      "score": 6.69
+    },
+    "roboforex:aaao-46158149": {
+      "rank": 3,
+      "yieldPct": 36.57,
+      "score": 5.66
+    },
+    "roboforex:aaae-30283322": {
+      "rank": 4,
+      "yieldPct": 27.74,
+      "score": 5.25
+    },
+    "roboforex:bbbb-77052960": {
+      "rank": 5,
+      "yieldPct": 59.21,
+      "score": 5.13
+    },
+    "roboforex:bbba-37371398": {
+      "rank": 6,
+      "yieldPct": 54.88,
+      "score": 5.03
+    },
+    "roboforex:bbba-27448934": {
+      "rank": 7,
+      "yieldPct": 44.44,
+      "score": 4.93
+    },
+    "roboforex:bbba-37407934": {
+      "rank": 8,
+      "yieldPct": 23.46,
+      "score": 2.82
+    },
+    "roboforex:bbbb-77056003": {
+      "rank": 9,
+      "yieldPct": 49.26,
+      "score": 2.78
+    },
+    "roboforex:bbba-27486913": {
+      "rank": 10,
+      "yieldPct": 62.27,
+      "score": 2.48
+    },
+    "litefinance:1018499": {
+      "rank": 1,
+      "yieldPct": 1583.46,
+      "score": 227.84
+    },
+    "litefinance:1143035": {
+      "rank": 2,
+      "yieldPct": 611.77,
+      "score": 122.35
+    },
+    "litefinance:2692560": {
+      "rank": 3,
+      "yieldPct": 1764.77,
+      "score": 86.17
+    },
+    "litefinance:1216727": {
+      "rank": 4,
+      "yieldPct": 130.65,
+      "score": 26.13
+    },
+    "litefinance:2338900": {
+      "rank": 5,
+      "yieldPct": 111.61,
+      "score": 22.32
+    },
+    "litefinance:2129983": {
+      "rank": 6,
+      "yieldPct": 167.95,
+      "score": 16.6
+    },
+    "litefinance:2595669": {
+      "rank": 7,
+      "yieldPct": 74.64,
+      "score": 14.93
+    },
+    "litefinance:2537031": {
+      "rank": 8,
+      "yieldPct": 63.04,
+      "score": 12.61
+    },
+    "litefinance:1720071": {
+      "rank": 9,
+      "yieldPct": 44.67,
+      "score": 8.93
+    },
+    "litefinance:4369732": {
+      "rank": 10,
+      "yieldPct": 145.1,
+      "score": 6.17
+    }
+  }
+}
