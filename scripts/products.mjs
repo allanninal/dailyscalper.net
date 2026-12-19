@@ -3,11 +3,12 @@
  * the mql5 link when buying"). Content comes from data/products.json, which scripts/import-products.py builds from the
  * LOCAL listing bundles (never from mql5.com). Every buy/download button goes to the product on the MQL5 Market.
  *
- * A catalogue entry (config.mjs TOOLS) without a local bundle has no page: its card links straight to MQL5.
+ * A catalogue entry (scripts/catalog.mjs TOOLS, from the allanninal.dev catalogue) without a local bundle has no page: its
+ * card links straight to its store (MQL5 Market, or Gumroad for TradingView products).
  */
 import { readFile } from 'node:fs/promises';
 import { head, masthead, footer, esc } from './templates.mjs';
-import { LINKS, TOOLS } from './config.mjs';
+import { TOOLS } from './catalog.mjs';
 
 export const GROUPS = [
   { key: 'ea', title: 'Expert Advisors', test: (t) => /expert advisor/i.test(t.kind) },
@@ -15,9 +16,17 @@ export const GROUPS = [
   { key: 'utility', title: 'Utilities', test: (t) => /utility/i.test(t.kind) },
 ];
 
-const platform = (t) => (t.kind.startsWith('MT4') || / MT4$/.test(t.name) ? 'MT4' : 'MT5');
+const platform = (t) => (t.platform === 'TV' ? 'TradingView' : t.platform);
 const family = (t) => t.name.replace(/ (MT4|MT5)$/, '');
-const buyLabel = (t) => (t.price === 'Free' ? 'Download free on MQL5' : 'Buy on MQL5');
+const absLogo = (SITE, t) => (t.logoSrc.startsWith('http') ? t.logoSrc : `${SITE}${t.logoSrc}`);
+const priceLabel = (t) => (t.amount ? `${t.amount} USD` : 'Free');
+const storeName = (t) => (t.store === 'Gumroad' ? 'Gumroad' : 'MQL5');
+const buyLabel = (t) => (t.price === 'Free' ? `Download free on ${storeName(t)}` : `Buy on ${storeName(t)}`);
+
+/** data-* attributes the /tools/ filters read (js/tools-filter.js). */
+const attrs = (t) =>
+  ` data-platform="${t.platform === 'TV' ? 'tradingview' : t.platform.toLowerCase()}" data-kind="${t.kindKey}" data-price="${t.amount}"` +
+  ` data-types="${esc(t.types.map((x) => x.toLowerCase()).join('|'))}" data-seq="${t.seq}" data-name="${esc(t.name.toLowerCase())}"`;
 
 export async function loadProducts() {
   try {
@@ -34,18 +43,20 @@ export function productCard(products, t) {
   const url = pageUrl(products, t);
   const name = url ? `<a href="${url}">${esc(t.name)}</a>` : esc(t.name);
   return `
-      <article class="product">
+      <article class="product"${attrs(t)}>
         <div style="display:flex;gap:0.9rem;align-items:center">
-          <img src="/assets/tools/${esc(t.logo)}" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <img src="${esc(t.logoSrc)}" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
           <div>
             <h3 style="margin:0;font-size:1.05rem">${name}</h3>
-            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">${platform(t)}</span><span class="tag${t.price === 'Free' ? ' tag--buy' : ''}">${esc(t.price)}</span></div>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">${platform(t)}</span><span class="tag${t.price === 'Free' ? ' tag--buy' : ''}">${esc(priceLabel(t))}</span>${t.types
+              .map((x) => `<span class="tag tag--type">${esc(x)}</span>`)
+              .join('')}</div>
           </div>
         </div>
         <p style="margin:0">${esc(t.text)}</p>
         <div class="btn-row" style="margin-top:auto">${
           url ? `<a class="btn btn--primary" href="${url}">Details</a>` : ''
-        }<a class="btn btn--ghost" href="${esc(LINKS.mql5Product(t.id))}" target="_blank" rel="noopener">${buyLabel(t)}</a></div>
+        }<a class="btn btn--ghost" href="${esc(t.url)}" target="_blank" rel="noopener">${buyLabel(t)}</a></div>
       </article>`;
 }
 
@@ -62,7 +73,7 @@ export function productPages(products, ctx) {
       (o) => o.id !== t.id && !twins.includes(o) && o.logo.replace(/-mt[45]/, '') === t.logo.replace(/-mt[45]/, '')
     );
     const others = [...twins, ...siblings].slice(0, 4);
-    const buy = `<a class="btn btn--primary" href="${esc(LINKS.mql5Product(t.id))}" target="_blank" rel="noopener">${buyLabel(t)}</a>`;
+    const buy = `<a class="btn btn--primary" href="${esc(t.url)}" target="_blank" rel="noopener">${buyLabel(t)}</a>`;
     const shots = p.shots.length
       ? `
 <section class="block rule-top" aria-label="Screenshots">
@@ -100,10 +111,10 @@ export function productPages(products, ctx) {
             applicationCategory: 'FinanceApplication',
             operatingSystem: `MetaTrader ${platform(t).slice(2)}`,
             ...(p.version ? { softwareVersion: p.version } : {}),
-            image: `${SITE}/assets/tools/${t.logo}`,
+            image: absLogo(SITE, t),
             ...(p.shots[0] ? { screenshot: `${SITE}${p.shots[0].src}` } : {}),
             url: `${SITE}${url}`,
-            sameAs: LINKS.mql5Product(t.id),
+            sameAs: t.url,
           }
         ),
       ],
@@ -114,12 +125,12 @@ ${masthead('tools')}
   <div class="wrap">
     <p class="eyebrow"><a href="/tools/">Tools</a> · ${esc(t.kind)}</p>
     <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
-      <img src="/assets/tools/${esc(t.logo)}" alt="${esc(t.name)} logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <img src="${esc(t.logoSrc)}" alt="${esc(t.name)} logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
       <h1 style="margin:0">${esc(t.name)}</h1>
     </div>
     <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader ${platform(t).slice(2)}</span><span class="tag${
       t.price === 'Free' ? ' tag--buy' : ''
-    }">${esc(t.price)}</span>${p.version ? `<span class="tag">Version ${esc(p.version)}</span>` : ''}</div>
+    }">${esc(priceLabel(t))}</span>${p.version ? `<span class="tag">Version ${esc(p.version)}</span>` : ''}</div>
     <p class="lede" style="margin-top:1rem">${esc(t.text)}</p>
     <div class="btn-row">${buy}${
       twins.length

@@ -11,7 +11,8 @@ import { journalPage, journalTeaser } from './build-journal.mjs';
 import { loadProducts, productCard, productPages, GROUPS } from './products.mjs';
 import { guidePages, GUIDES } from './guides.mjs';
 import { coursePages } from './course.mjs';
-import { GATES, LINKS, AFFILIATE, MARTINGALE, BOARDS, TOOLS, AUTHOR_STRATEGY, PARTNERS } from './config.mjs';
+import { GATES, LINKS, AFFILIATE, MARTINGALE, BOARDS, AUTHOR_STRATEGY, PARTNERS } from './config.mjs';
+import { TOOLS, TYPE_COUNTS, CATALOG_SOURCE } from './catalog.mjs';
 
 const SITE = 'https://www.dailyscalper.net';
 const data = JSON.parse(await readFile('data/rankings.json', 'utf8'));
@@ -833,6 +834,40 @@ ${footer(data.generatedAt)}`;
 /* ------------------------------------------------------------ tools page */
 
 const products = await loadProducts();
+console.log(`  catalogue: ${TOOLS.length} products from ${CATALOG_SOURCE}`);
+const nFree = TOOLS.filter((t) => t.price === 'Free').length;
+const nPlat = (p) => TOOLS.filter((t) => t.platform === p).length;
+const check = (name, value, label, count) =>
+  `<label class="cat-opt"><input type="checkbox" name="${name}" value="${value}"> ${label}${count === undefined ? '' : ` <span class="dim">(${count})</span>`}</label>`;
+const catalogFilters = `
+    <form class="cat-filters" id="cat-form" role="search" aria-label="Filter the products" hidden>
+      <div class="cat-search">
+        <label for="cat-q">Search</label>
+        <input id="cat-q" name="q" type="search" placeholder="Name, family or category" autocomplete="off">
+      </div>
+      <button type="button" class="btn btn--ghost cat-toggle" aria-expanded="false" aria-controls="cat-panel">Filters</button>
+      <div class="cat-panel" id="cat-panel">
+        <fieldset><legend>Platform</legend>${check('platform', 'mt5', 'MetaTrader 5', nPlat('MT5'))}${check('platform', 'mt4', 'MetaTrader 4', nPlat('MT4'))}${check('platform', 'tradingview', 'TradingView', nPlat('TV'))}</fieldset>
+        <fieldset><legend>Product type</legend>${GROUPS.map((g) => check('kind', g.key, g.title, TOOLS.filter(g.test).length)).join('')}</fieldset>
+        <fieldset><legend>Price</legend>
+          <label class="cat-opt"><input type="radio" name="price" value="" checked> Any</label>
+          <label class="cat-opt"><input type="radio" name="price" value="free"> Free <span class="dim">(${nFree})</span></label>
+          <label class="cat-opt"><input type="radio" name="price" value="paid"> Paid <span class="dim">(${TOOLS.length - nFree})</span></label>
+          ${check('band', 'lt40', 'Under 40 USD')}${check('band', '40-59', '40–59 USD')}${check('band', '60plus', '60 USD and up')}
+        </fieldset>
+        <fieldset><legend>Indicator category</legend>${TYPE_COUNTS.map(([ty, n]) => check('type', ty.toLowerCase(), esc(ty), n)).join('')}</fieldset>
+      </div>
+      <div class="cat-bar">
+        <label for="cat-sort">Sort</label>
+        <select id="cat-sort" name="sort">
+          <option value="">Featured</option><option value="new">Newest</option><option value="price-asc">Price, low to high</option>
+          <option value="price-desc">Price, high to low</option><option value="az">Name, A–Z</option>
+        </select>
+        <p id="cat-count" aria-live="polite" role="status">${TOOLS.length} products</p>
+        <button type="button" class="btn btn--ghost" id="cat-reset">Reset</button>
+      </div>
+    </form>
+    <p id="cat-empty" class="panel" hidden>No product matches these filters. <a href="/tools/#catalog">Reset the filters</a>.</p>`;
 
 
 
@@ -888,7 +923,7 @@ const authorSection = !author
 const toolsPage = `${head({
   title: 'MetaTrader tools and forex VPS from the author | DailyScalper',
   description:
-    'Expert Advisors and indicators for MetaTrader 5 and 4 by the author of DailyScalper, four of them free, and the VPS options that keep an EA running 24/7.',
+    `${TOOLS.length} Expert Advisors, indicators and utilities for MetaTrader 5, MetaTrader 4 and TradingView by the author of DailyScalper, ${nFree} of them free, with filters, and the VPS options that keep an EA running 24/7.`,
   canonical: `${SITE}/tools/`,
   jsonLd: [
     graph(
@@ -909,8 +944,9 @@ const toolsPage = `${head({
             '@type': 'SoftwareApplication',
             name: t.name,
             applicationCategory: 'FinanceApplication',
-            operatingSystem: t.kind.startsWith('MT4') ? 'MetaTrader 4' : 'MetaTrader 5',
-            url: products[String(t.id)] ? `${SITE}/tools/${products[String(t.id)].slug}/` : LINKS.mql5Product(t.id),
+            operatingSystem: { MT5: 'MetaTrader 5', MT4: 'MetaTrader 4', TV: 'TradingView' }[t.platform],
+            offers: { '@type': 'Offer', price: String(t.amount), priceCurrency: 'USD', url: t.url },
+            url: products[String(t.id)] ? `${SITE}/tools/${products[String(t.id)].slug}/` : t.url,
           },
         })),
       }
@@ -927,7 +963,8 @@ ${masthead('tools')}
       The same rule this site applies to copy-trading strategies applies to these: show the risk, show
       the bad years, and never hide a loss behind averaging down. Every Expert Advisor puts a stop loss
       on every trade; every indicator signals on closed bars only and is checked bar by bar against an
-      independent calculation. They are published on the MQL5 Market, MetaTrader's own store.
+      independent calculation. The MetaTrader editions are on the MQL5 Market, MetaTrader's own store; the
+      TradingView scripts are on Gumroad.
     </p>
     <div class="btn-row">
       <a class="btn btn--primary" href="${esc(LINKS.authorTools())}" target="_blank" rel="noopener">Details and backtests</a>
@@ -936,27 +973,30 @@ ${masthead('tools')}
   </div>
 </section>
 
-<section class="block rule-top">
+<section class="block rule-top" id="catalog">
   <div class="wrap">
-    <p class="eyebrow">On the MQL5 Market</p>
-    <h2>${TOOLS.length} tools, ${TOOLS.filter((t) => t.price === 'Free').length} of them free</h2>
+    <p class="eyebrow">MetaTrader 5, MetaTrader 4 and TradingView</p>
+    <h2>${TOOLS.length} tools, ${nFree} of them free</h2>${catalogFilters}
     <nav class="chips" aria-label="Tool types" style="margin-top:1rem">${GROUPS.map(
       (g) => `<a href="#${g.key}">${g.title} (${TOOLS.filter(g.test).length})</a>`
     ).join('')}</nav>${GROUPS.map(
       (g) => `
+    <div class="cat-group" data-group="${g.key}">
     <h3 id="${g.key}" style="margin-top:2.5rem;font-size:1.35rem">${g.title}</h3>
     <div class="product-grid" style="margin-top:1rem">${TOOLS.filter(g.test)
       .map((t) => productCard(products, t))
       .join('')}
+    </div>
     </div>`
     ).join('')}
     <p class="risk-note" style="margin-top:2rem">
-      These are the author's own products: buying a paid one pays the author through MQL5. Backtests
+      These are the author's own products: buying a paid one pays the author through MQL5 or Gumroad. Backtests
       describe the past on broker history, weak years included, and do not predict the future.
     </p>
   </div>
 </section>
 
+<script src="/js/tools-filter.js" defer></script>
 ${authorSection}
 
 <section class="block rule-top" id="vps">
@@ -1315,8 +1355,9 @@ ${lf.ranked
     : ''
 }
 - [Partners](${SITE}/partners/): RoboForex and LiteFinance affiliate programmes compared.
-- [Tools](${SITE}/tools/): the author's own MetaTrader Expert Advisors and indicators on the MQL5 Market
-  (${TOOLS.length}, ${TOOLS.filter((t) => t.price === 'Free').length} free; details at ${LINKS.authorTools()}) and forex VPS options.
+- [Tools](${SITE}/tools/): the author's own MetaTrader Expert Advisors, indicators and utilities on the MQL5 Market
+  and TradingView scripts on Gumroad (${TOOLS.length}, ${TOOLS.filter((t) => t.price === 'Free').length} free, filterable by platform, type, price
+  and indicator category; details at ${LINKS.authorTools()}; data ${CATALOG_SOURCE.startsWith('http') ? CATALOG_SOURCE : 'https://www.allanninal.dev/mql5/catalog.json'}) and forex VPS options.
   The page also shows the author's own RoboForex strategy, screened with the same gates; it is never ranked by hand${
     data.author ? (data.author.eligible ? ' (it currently passes every gate)' : ` and currently fails: ${data.author.rejections.join(', ')}`) : ''
   }.

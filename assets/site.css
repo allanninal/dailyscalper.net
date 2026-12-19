@@ -731,3 +731,30 @@ h1 + p, h2 + p, h2 + .lede, h3 + p { margin-top: 0.6rem; }
   .course-banner__go { grid-column: auto; width: auto; white-space: nowrap; }
   .course-banner__text .dim { display: block; }
 }
+
+/* /tools/ catalogue filters (js/tools-filter.js). Mobile first: the filter panel folds behind a button. */
+[hidden] { display: none !important; }
+.cat-filters { margin-top: 1.25rem; display: grid; gap: 0.75rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 16px; padding: 1rem; box-shadow: var(--shadow); }
+.cat-search { display: grid; gap: 0.3rem; }
+.cat-search label, .cat-bar label { font-weight: 600; font-size: 0.9375rem; }
+.cat-search input, .cat-bar select { min-height: 44px; padding: 0.4rem 0.75rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; width: 100%; }
+.cat-toggle { width: 100%; }
+.cat-panel { display: none; gap: 0.75rem; }
+.cat-panel.open { display: grid; }
+.cat-panel fieldset { border: 1px solid var(--hairline); border-radius: 12px; margin: 0; padding: 0.5rem 0.75rem 0.75rem; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 0.1rem 0.9rem; min-width: 0; }
+.cat-panel legend { font-weight: 700; font-size: 0.875rem; color: var(--accent); padding: 0 0.25rem; }
+.cat-opt { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 36px; font-size: 0.9375rem; cursor: pointer; white-space: nowrap; }
+.cat-opt input { width: 18px; height: 18px; accent-color: var(--accent); }
+.cat-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.9rem; }
+.cat-bar select { width: auto; }
+.cat-bar #cat-count { margin: 0 auto 0 0; font-weight: 600; }
+.cat-bar .btn { min-height: 40px; }
+#cat-empty { margin-top: 1.5rem; }
+.tag--type { background: var(--neutral-bg); color: var(--neutral); }
+@media (min-width: 900px) {
+  .cat-toggle { display: none; }
+  .cat-panel, .cat-panel.open { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  .cat-panel, .cat-panel.open { grid-template-columns: 1fr 1fr 1.2fr 2fr; }
+}

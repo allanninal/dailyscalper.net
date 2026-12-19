@@ -11,8 +11,8 @@ Per MQL5 product id (from title.txt "MQL5 ID: n"):
                MQL5 freelance-job links become https://www.allanninal.dev/hire/
   screenshots  newest copy of each screenshot name across that product's bundles, up to 8, resized to 1200 px wide WebP
   version      "Version:" from title.txt
-The site's catalogue (scripts/config.mjs TOOLS: name, price, kind, logo, short text) stays the source of which products
-are listed; ids found locally but missing from TOOLS are reported, not published.
+The site's catalogue (data/catalog.json, the allanninal.dev catalogue that scripts/catalog.mjs fetches) stays the source
+of which products are listed; ids found locally but missing from it are reported, not published.
 """
 import json, re, pathlib, subprocess, html, sys
 from html.parser import HTMLParser
@@ -23,8 +23,7 @@ OUT_IMG = SITE / "assets" / "products"
 HIRE = "https://www.allanninal.dev/hire/"
 MAX_SHOTS = 8
 
-cfg = (SITE / "scripts" / "config.mjs").read_text()
-catalogue = [int(x) for x in re.findall(r"\bid: (\d+),", cfg)]
+catalogue = [int(e["id"]) for e in json.loads((SITE / "data" / "catalog.json").read_text())["editions"] if e["platform"] != "TV"]
 
 
 def slugify(s):
