@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T11:35:11.251Z",
+ "generatedAt": "2026-12-20T11:44:00.099Z",
  "feedAt": "2026-12-20T11:25",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163793869083453",
-   "video": null
+   "video": {
+    "id": "EovfFk9YNHI",
+    "title": "Why I'm selling EUR/USD this week"
+   }
   },
   {
    "id": "884170384769932_122163618273083453",
