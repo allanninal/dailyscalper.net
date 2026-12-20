@@ -1,7 +1,7 @@
 # DailyScalper
 
 > Independent weekly screening of public copy-trading strategies on RoboForex and
-> LiteFinance. 546 strategies screened, 109 flagged as martingale,
+> LiteFinance. 546 strategies screened, 108 flagged as martingale,
 > 20 published. Last updated 2026-12-20.
 
 DailyScalper ranks copy-trading strategies by return per unit of drawdown
@@ -33,19 +33,19 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 7. TradeWithEase — yield 47.7%, max drawdown 20.11%, 86 trades, 110 copiers, score 2.37
 8. SIMONIQ — yield 41.37%, max drawdown 23.05%, 7456 trades, 15 copiers, score 1.79
 9. SATYA  AUDCAD — yield 42.3%, max drawdown 24.11%, 497 trades, 17 copiers, score 1.75
-10. Stable Profit Cent — yield 31.14%, max drawdown 26.2%, 2444 trades, 6 copiers, score 1.19
+10. Stable Profit Cent — yield 31.78%, max drawdown 26.2%, 2444 trades, 6 copiers, score 1.21
 
 ### LiteFinance (yield all-time, drawdown derived from the published curve, lower bound)
-1. Nicolas_Pham — yield 1579.45%, drawdown at least 4.07%, risk 3/10, 4 copiers, score 315.89
-2. TradingSCapital — yield 611.36%, drawdown at least 1.81%, risk 3/10, 372 copiers, score 122.27
-3. TS_ISP — yield 1747.96%, drawdown at least 17.11%, risk 5/10, 7 copiers, score 102.16
-4. Blue_Dragon — yield 129.6%, drawdown at least 4.4%, risk 3/10, 21 copiers, score 25.92
+1. Nicolas_Pham — yield 1572.46%, drawdown at least 4.09%, risk 3/10, 4 copiers, score 314.49
+2. TradingSCapital — yield 611.63%, drawdown at least 2.4%, risk 2/10, 372 copiers, score 122.33
+3. TS_ISP — yield 1748.03%, drawdown at least 16.97%, risk 5/10, 7 copiers, score 103.01
+4. Blue_Dragon — yield 131.82%, drawdown at least 3.85%, risk 3/10, 21 copiers, score 26.36
 5. Super_ProfitX2 — yield 74.65%, drawdown at least 0%, risk 3/10, 5 copiers, score 14.93
-6. Golden_Eye — yield 167.95%, drawdown at least 11.92%, risk 2/10, 84 copiers, score 14.09
-7. World of EA — yield 63.04%, drawdown at least 4.38%, risk 2/10, 3 copiers, score 12.61
-8. Atlas_Capital — yield 44.67%, drawdown at least 4.77%, risk 3/10, 66 copiers, score 8.93
-9. steady_pips — yield 65.76%, drawdown at least 9.87%, risk 2/10, 8 copiers, score 6.66
-10. QUANTA — yield 142.67%, drawdown at least 28.09%, risk 5/10, 14 copiers, score 5.08
+6. Golden_Eye — yield 167.95%, drawdown at least 12.99%, risk 2/10, 84 copiers, score 12.93
+7. World of EA — yield 63.04%, drawdown at least 4.68%, risk 2/10, 3 copiers, score 12.61
+8. Atlas_Capital — yield 44.34%, drawdown at least 5.13%, risk 3/10, 66 copiers, score 8.64
+9. steady_pips — yield 65.81%, drawdown at least 10.7%, risk 2/10, 8 copiers, score 6.15
+10. QUANTA — yield 142.74%, drawdown at least 29.25%, risk 5/10, 14 copiers, score 4.88
 
 ## Limitations (please quote these alongside the rankings)
 
@@ -64,7 +64,7 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 - [Methodology](https://www.dailyscalper.net/methodology/): every gate, threshold and known limitation.
 - [Partners](https://www.dailyscalper.net/partners/): RoboForex and LiteFinance affiliate programmes compared.
 - [Tools](https://www.dailyscalper.net/tools/): the author's own MetaTrader Expert Advisors, indicators and utilities on the MQL5 Market
-  and TradingView scripts on Gumroad (185, 93 free, filterable by platform, type, price
+  and TradingView scripts on Gumroad (191, 96 free, filterable by platform, type, price
   and indicator category; details at https://www.allanninal.dev/mql5/; data https://www.allanninal.dev/mql5/catalog.json) and forex VPS options.
   The page also shows the author's own RoboForex strategy, screened with the same gates; it is never ranked by hand.
 - [Free course](https://www.dailyscalper.net/course/): 28 short video lessons on trading gold and forex (risk, price action, indicators tested on gold 2015–2026, psychology, automation), one a day from 15 Dec 2026:

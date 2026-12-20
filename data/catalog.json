@@ -4482,6 +4482,145 @@
    "seq": 217139
   },
   {
+   "id": "tv-htf-candle-sweep-pine",
+   "name": "HTF Candle Sweep for TradingView",
+   "family": "htf-candle-sweep-signals",
+   "family_name": "HTF Candle Sweep Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/htf-candle-sweep-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "htf-candle-sweep-signals",
+   "text": "Higher-timeframe candles drawn on the chart with the previous high and low, and an arrow when a candle sweeps one and closes back inside. Closed bars only.",
+   "page": null,
+   "seq": 217139
+  },
+  {
+   "id": "tv-htf-candle-sweep-pro-pine",
+   "name": "HTF Candle Sweep Pro for TradingView",
+   "family": "htf-candle-sweep-signals",
+   "family_name": "HTF Candle Sweep Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 59,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/htf-candle-sweep-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "htf-candle-sweep-signals-pro",
+   "text": "Up to three higher-timeframe candle sets, phase labels, change of delivery (CISD) with entry, stop and three targets, a statistics panel against random entries and a multi-symbol scanner.",
+   "page": null,
+   "seq": 217139
+  },
+  {
+   "id": "tv-opening-range-pine",
+   "name": "Opening Range Levels for TradingView",
+   "family": "opening-range-levels",
+   "family_name": "Opening Range Levels",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/opening-range-pine",
+   "store": "Gumroad",
+   "types": [
+    "Levels"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "opening-range-levels",
+   "text": "The opening range of a session you pick (London, New York, Frankfurt, Tokyo or custom) as a box with high, low, mid and target lines, and marks for break, target and failed break.",
+   "page": null,
+   "seq": 217139
+  },
+  {
+   "id": "tv-opening-range-pro-pine",
+   "name": "Opening Range Pro for TradingView",
+   "family": "opening-range-levels",
+   "family_name": "Opening Range Levels",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 45,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/opening-range-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Levels",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "opening-range-scanner",
+   "text": "Up to three sessions with a ladder of target multiples, a per-session history panel compared with the same rules at other hours, and an 8-symbol scanner.",
+   "page": null,
+   "seq": 217139
+  },
+  {
+   "id": "tv-reach-odds-pine",
+   "name": "Reach Odds for TradingView",
+   "family": "reach-odds",
+   "family_name": "Reach Odds",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/reach-odds-pine",
+   "store": "Gumroad",
+   "types": [
+    "Levels",
+    "Patterns"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "reach-odds",
+   "text": "A ladder of levels around the prior bar's high and low, with how often past bars reached each one and the base rate beside it. History of the chart, not a forecast.",
+   "page": null,
+   "seq": 217139
+  },
+  {
+   "id": "tv-reach-odds-pro-pine",
+   "name": "Reach Odds Pro for TradingView",
+   "family": "reach-odds",
+   "family_name": "Reach Odds",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/reach-odds-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Levels",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "reach-odds-scanner",
+   "text": "Reach odds from a higher-timeframe source bar, filtered by condition, with a verdict per level against the base rate and an 8-symbol scanner over four timeframes.",
+   "page": null,
+   "seq": 217139
+  },
+  {
    "id": "tv-risk-position-tool-pine",
    "name": "Risk Position Tool for TradingView",
    "family": "risk-position-tool",
@@ -4525,14 +4664,14 @@
   }
  ],
  "counts": {
-  "editions": 185,
-  "free": 93,
-  "paid": 92,
+  "editions": 191,
+  "free": 96,
+  "paid": 95,
   "platform:MT5": 87,
   "platform:MT4": 84,
-  "platform:TV": 14,
+  "platform:TV": 20,
   "kind:ea": 21,
-  "kind:indicator": 149,
+  "kind:indicator": 155,
   "kind:utility": 15
  }
 }
