@@ -1,7 +1,7 @@
 # DailyScalper
 
 > Independent weekly screening of public copy-trading strategies on RoboForex and
-> LiteFinance. 546 strategies screened, 119 flagged as martingale,
+> LiteFinance. 546 strategies screened, 109 flagged as martingale,
 > 20 published. Last updated 2026-12-20.
 
 DailyScalper ranks copy-trading strategies by return per unit of drawdown
@@ -24,16 +24,16 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 ## Current rankings
 
 ### RoboForex (yield over a rolling 3-month window, broker-published drawdown)
-1. Nasdaq — yield 74.31%, max drawdown 9.12%, 592 trades, 4 copiers, score 8.15
-2. Forex Take e Stop — yield 35.25%, max drawdown 4.39%, 164 trades, 12 copiers, score 8.03
-3. OVFX Smart Wallet 1 — yield 49.56%, max drawdown 8.46%, 170 trades, 79 copiers, score 5.86
-4. Lucky Cat MT4 — yield 36.09%, max drawdown 6.46%, 113 trades, 4 copiers, score 5.59
+1. Forex Take e Stop — yield 35.2%, max drawdown 4.39%, 162 trades, 12 copiers, score 8.02
+2. Nasdaq — yield 66.68%, max drawdown 9.12%, 580 trades, 4 copiers, score 7.31
+3. Lucky Cat MT4 — yield 36%, max drawdown 6.46%, 112 trades, 4 copiers, score 5.57
+4. OVFX Smart Wallet 1 — yield 45.25%, max drawdown 8.46%, 162 trades, 79 copiers, score 5.35
 5. Bitcoin SET6 — yield 90.9%, max drawdown 25.14%, 176 trades, 5 copiers, score 3.62
-6. Lone Wolf — yield 47.81%, max drawdown 17.7%, 118 trades, 9 copiers, score 2.7
+6. Lone Wolf — yield 45.39%, max drawdown 17.7%, 108 trades, 9 copiers, score 2.56
 7. TradeWithEase — yield 47.7%, max drawdown 20.11%, 86 trades, 110 copiers, score 2.37
-8. IgnisFX — yield 27.66%, max drawdown 13.74%, 9807 trades, 11 copiers, score 2.01
-9. SIMONIQ — yield 46.02%, max drawdown 23.05%, 7462 trades, 15 copiers, score 2
-10. NoSarujaMrDam — yield 32.57%, max drawdown 16.78%, 417 trades, 141 copiers, score 1.94
+8. SIMONIQ — yield 41.37%, max drawdown 23.05%, 7456 trades, 15 copiers, score 1.79
+9. SATYA  AUDCAD — yield 42.3%, max drawdown 24.11%, 497 trades, 17 copiers, score 1.75
+10. Stable Profit Cent — yield 31.14%, max drawdown 26.2%, 2444 trades, 6 copiers, score 1.19
 
 ### LiteFinance (yield all-time, drawdown derived from the published curve, lower bound)
 1. Nicolas_Pham — yield 1579.45%, drawdown at least 4.07%, risk 3/10, 4 copiers, score 315.89
