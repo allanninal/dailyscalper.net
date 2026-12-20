@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-20T11:44:00.099Z",
- "feedAt": "2026-12-20T11:25",
+ "generatedAt": "2026-12-20T12:00:11.242Z",
+ "feedAt": "2026-12-20T11:55",
  "setups": [
+  {
+   "id": "884170384769932_122163797607083453",
+   "folder": "2026-12-21-weekly",
+   "key": "us30",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "US30",
+   "title": "DOW JONES · US30",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 1,
+   "entry": [
+    49900,
+    50150
+   ],
+   "sl": 50450,
+   "tp1": 49350,
+   "tp2": 48600,
+   "from_utc": "2026-12-14T00:00",
+   "to_utc": "2026-12-26T00:00",
+   "posted_utc": "2026-12-20T11:52",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163797607083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163793869083453",
    "folder": "2026-12-21-weekly",
