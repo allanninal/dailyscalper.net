@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:00:11.242Z",
+ "generatedAt": "2026-12-20T12:17:27.705Z",
  "feedAt": "2026-12-20T11:55",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163797607083453",
-   "video": null
+   "video": {
+    "id": "qBHF0eSRlZ4",
+    "title": "Where I'm wrong on Dow Jones this week"
+   }
   },
   {
    "id": "884170384769932_122163793869083453",
