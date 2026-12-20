@@ -352,6 +352,14 @@
    "logo": "vitals-mt5",
    "page": null,
    "text": "Your whole MetaTrader 5 account on one card: equity and margin, a floating drawdown journal, open positions, risk at the stops, currency exposure, results by period and statistics. Read-only: it never trades."
+  },
+  {
+   "id": "connors-rsi",
+   "name": "Connors RSI",
+   "kind": "indicator",
+   "logo": "connors-rsi",
+   "page": null,
+   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…"
   }
  ],
  "editions": [
@@ -4104,6 +4112,98 @@
    "seq": 194597
   },
   {
+   "id": "218978",
+   "name": "Connors RSI Signals",
+   "family": "connors-rsi",
+   "family_name": "Connors RSI",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT5",
+   "platform_label": "MetaTrader 5",
+   "price": 0,
+   "free": true,
+   "url": "https://www.mql5.com/en/market/product/218978",
+   "store": "MQL5 Market",
+   "types": [
+    "Oscillators"
+   ],
+   "types_source": "title.txt",
+   "logo": "connors-rsi",
+   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…",
+   "page": null,
+   "seq": 218978
+  },
+  {
+   "id": "218984",
+   "name": "Connors RSI Scanner",
+   "family": "connors-rsi",
+   "family_name": "Connors RSI",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT5",
+   "platform_label": "MetaTrader 5",
+   "price": 39,
+   "free": false,
+   "url": "https://www.mql5.com/en/market/product/218984",
+   "store": "MQL5 Market",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "title.txt",
+   "logo": "connors-rsi-scanner",
+   "text": "Pro adds a scanner for many symbols and timeframes, bars for the three components, a higher-timeframe agreement mark and a descriptive what-followed block with its sample size and no win rate.",
+   "page": null,
+   "seq": 218984
+  },
+  {
+   "id": "218981",
+   "name": "Connors RSI Signals MT4",
+   "family": "connors-rsi",
+   "family_name": "Connors RSI",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT4",
+   "platform_label": "MetaTrader 4",
+   "price": 0,
+   "free": true,
+   "url": "https://www.mql5.com/en/market/product/218981",
+   "store": "MQL5 Market",
+   "types": [
+    "Oscillators"
+   ],
+   "types_source": "title.txt",
+   "logo": "connors-rsi",
+   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…",
+   "page": null,
+   "seq": 218981
+  },
+  {
+   "id": "218985",
+   "name": "Connors RSI Scanner MT4",
+   "family": "connors-rsi",
+   "family_name": "Connors RSI",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT4",
+   "platform_label": "MetaTrader 4",
+   "price": 39,
+   "free": false,
+   "url": "https://www.mql5.com/en/market/product/218985",
+   "store": "MQL5 Market",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "title.txt",
+   "logo": "connors-rsi-scanner",
+   "text": "Pro adds a scanner for many symbols and timeframes, bars for the three components, a higher-timeframe agreement mark and a descriptive what-followed block with its sample size and no win rate.",
+   "page": null,
+   "seq": 218985
+  },
+  {
    "id": "tv-candlestick-pro-pine",
    "name": "Candlestick Pro for TradingView",
    "family": "candlestick-signal-alerts",
@@ -4335,17 +4435,104 @@
    "text": "Order blocks, fair value gaps, BOS / CHoCH structure breaks and optional liquidity sweeps, decided on closed bars.",
    "page": null,
    "seq": 217116
+  },
+  {
+   "id": "tv-gann-hilo-swing-pine",
+   "name": "Gann HiLo Swing for TradingView",
+   "family": "gann-hilo-swing",
+   "family_name": "Gann HiLo Swing",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/gann-hilo-swing-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Levels"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "gann-hilo-swing",
+   "text": "The HiLo Activator line and a 2-bar swing line through confirmed swing highs and lows, on closed bars.",
+   "page": null,
+   "seq": 217139
+  },
+  {
+   "id": "tv-harmonic-signal-alerts-pine",
+   "name": "Harmonic Signal Alerts for TradingView",
+   "family": "harmonic-signal-alerts",
+   "family_name": "Harmonic Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/harmonic-signal-alerts-pine",
+   "store": "Gumroad",
+   "types": [
+    "Patterns"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "harmonic-signal-alerts",
+   "text": "ABCD, Gartley and Bat patterns from confirmed swing points, drawn with their reversal zone.",
+   "page": null,
+   "seq": 217139
+  },
+  {
+   "id": "tv-risk-position-tool-pine",
+   "name": "Risk Position Tool for TradingView",
+   "family": "risk-position-tool",
+   "family_name": "Risk Position Tool",
+   "kind": "utility",
+   "kind_label": "Utility",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/risk-position-tool-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "MT5 twin",
+   "logo": "risk-position-tool",
+   "text": "Click an entry, a stop and a target: the lot size for your risk, the money at the stop and target, and the reward:risk.",
+   "page": null,
+   "seq": 217139
+  },
+  {
+   "id": "tv-sequential-countdown-pine",
+   "name": "Sequential Countdown for TradingView",
+   "family": "sequential-countdown",
+   "family_name": "Sequential Countdown",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/sequential-countdown-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "sequential-countdown",
+   "text": "The 9-13 sequential count on closed bars: setup numbers 1-9 and countdown numbers 1-13.",
+   "page": null,
+   "seq": 217139
   }
  ],
  "counts": {
-  "editions": 177,
-  "free": 87,
-  "paid": 90,
-  "platform:MT5": 85,
-  "platform:MT4": 82,
-  "platform:TV": 10,
+  "editions": 185,
+  "free": 93,
+  "paid": 92,
+  "platform:MT5": 87,
+  "platform:MT4": 84,
+  "platform:TV": 14,
   "kind:ea": 21,
-  "kind:indicator": 142,
-  "kind:utility": 14
+  "kind:indicator": 149,
+  "kind:utility": 15
  }
 }
