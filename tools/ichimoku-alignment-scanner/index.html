@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Ichimoku Alignment Scanner: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Ichimoku Alignment Scanner is a paid indicator for MetaTrader 5. It draws Ichimoku on the chart and counts how many of its five facts agree, from -5 to +5. A ">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/ichimoku-alignment-scanner/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ichimoku Alignment Scanner: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Ichimoku Alignment Scanner is a paid indicator for MetaTrader 5. It draws Ichimoku on the chart and counts how many of its five facts agree, from -5 to +5. A ">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/ichimoku-alignment-scanner/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DailyScalper: free trade setups, explained step by step. Example sell setup with zone, stop and two targets.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Ichimoku Alignment Scanner","item":"https://www.dailyscalper.net/tools/ichimoku-alignment-scanner/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/ichimoku-alignment-scanner/#app","name":"Ichimoku Alignment Scanner","description":"Ichimoku Alignment Scanner is a paid indicator for MetaTrader 5. It draws Ichimoku on the chart and counts how many of its five facts agree, from -5 to +5. A scanner panel shows that score for up to…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","softwareVersion":"1.0","image":"https://www.allanninal.dev/mql5/assets/ichimoku-alignment-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/219608/01-xauusd-h1-dark.webp","url":"https://www.dailyscalper.net/tools/ichimoku-alignment-scanner/","sameAs":"https://www.mql5.com/en/market/product/219608"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="https://www.allanninal.dev/mql5/assets/ichimoku-alignment-scanner.png" alt="Ichimoku Alignment Scanner logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Ichimoku Alignment Scanner</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">65 USD</span><span class="tag">Version 1.0</span></div>
+    <p class="lede" style="margin-top:1rem">Pro adds a scanner panel with the score for up to 40 symbols on four timeframes, the five facts as dots under each number, a higher-timeframe Kijun and a facts panel for the chart you are on.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/219608" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/ichimoku-alignment-scanner-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/219608/01-xauusd-h1-dark.webp"><img src="/assets/products/219608/01-xauusd-h1-dark.webp" alt="Xauusd h1 dark" width="1200" height="623" loading="eager"></a><figcaption>Xauusd h1 dark</figcaption></figure>
+      <figure><a href="/assets/products/219608/02-xauusd-h1-light.webp"><img src="/assets/products/219608/02-xauusd-h1-light.webp" alt="Xauusd h1 light" width="1200" height="623" loading="lazy"></a><figcaption>Xauusd h1 light</figcaption></figure>
+      <figure><a href="/assets/products/219608/03-eurusd-h1-dark.webp"><img src="/assets/products/219608/03-eurusd-h1-dark.webp" alt="Eurusd h1 dark" width="1200" height="623" loading="lazy"></a><figcaption>Eurusd h1 dark</figcaption></figure>
+      <figure><a href="/assets/products/219608/04-btcusd-h4-light.webp"><img src="/assets/products/219608/04-btcusd-h4-light.webp" alt="Btcusd h4 light" width="1200" height="625" loading="lazy"></a><figcaption>Btcusd h4 light</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Ichimoku Alignment Scanner</b> is a paid indicator for MetaTrader 5. It draws Ichimoku on the chart and counts how many of its five facts agree, from -5 to +5. A scanner panel shows that score for up to 40 symbols on four timeframes, with the five facts as dots under each number. It also draws the Kijun of a higher timeframe and keeps a panel with the five facts of the chart you are on.</p>
+<p>Every value belongs to a closed bar and does not move afterwards. Run the free edition in the Strategy Tester on your own symbol before you decide.</p>
+<div class="callout"><p><b>It draws, marks and alerts. It does not trade.</b> The score describes how aligned the picture is. It is not a signal to buy or sell. I make no win-rate or profit claim. In my own test, bars where all five facts agree did only slightly better than random bars, and only on some symbols (see How it was checked).</p></div>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+<h2>In plain words</h2>
+<p>Ichimoku draws five things on the chart. Tenkan and Kijun are two midpoint lines, a fast one and a slow one. The cloud is the area between two more lines, drawn 26 bars ahead. Chikou is the close, drawn 26 bars back.</p>
+<p>Traders read them as separate facts. Is price above the cloud? Is Tenkan above Kijun? This indicator asks five such questions on every closed bar. Each answer is bullish (+1), bearish (-1) or neutral (0). The sum is the score.</p>
+<p>+5 means all five facts are bullish. -5 means all five are bearish. A score near 0 means the facts disagree. The score is a count of facts, nothing more. It does not say what price does next.</p>
+<p>Only facts of the Ichimoku system are counted. There is no extra filter, no moving average and no volume.</p>
+<h2>The five facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>#</th><th>Fact</th><th>Bullish (+1)</th><th>Bearish (-1)</th></tr>
+<tr><td>1</td><td>Price vs cloud</td><td>Close above the top of the cloud</td><td>Close below the bottom of the cloud</td></tr>
+<tr><td>2</td><td>Tenkan vs Kijun</td><td>Tenkan above Kijun</td><td>Tenkan below Kijun</td></tr>
+<tr><td>3</td><td>Chikou clear</td><td>Close above the high 26 bars back</td><td>Close below the low 26 bars back</td></tr>
+<tr><td>4</td><td>Cloud ahead</td><td>Senkou A above Senkou B</td><td>Senkou A below Senkou B</td></tr>
+<tr><td>5</td><td>Price vs Kijun</td><td>Close above Kijun</td><td>Close below Kijun</td></tr>
+</table></div>
+<p>A fact is neutral (0) when price is inside the cloud, when Chikou sits inside the old bars, or when two values are equal.</p>
+<h2>What you see on the chart</h2>
+<ol>
+<li><b>Tenkan</b> in blue and <b>Kijun</b> in amber.</li>
+<li><b>The cloud</b> between Senkou A and Senkou B, drawn 26 bars ahead of the last bar. It is green where A is above B and red where A is below B. It is one soft fill, so candles stay clear.</li>
+<li><b>Chikou</b>, thin and dotted, 26 bars back.</li>
+<li><b>Marks</b> on closed bars: a triangle where Tenkan crosses Kijun, a circle where the close leaves the cloud, and a 5/5 label where all five facts begin to agree.</li>
+<li><b>A status pill</b> at the top left, for example Ichi 9/26/52 | score +5/5 | cloud up | TK bull | 23 bars. It shows the periods, the score, the side of the cloud ahead, the Tenkan/Kijun side and how many bars the score has stayed the same.</li>
+<li><b>Five dots</b> next to the pill, one per fact: green bullish, red bearish, grey neutral. Hover for the name.</li>
+<li><b>The Kijun of a higher timeframe</b> (off by default), dashed and amber, built from that timeframe's closed bars.</li>
+<li><b>The scanner panel</b>: one row per symbol and one column per timeframe. A cell shows the score, with the five facts as dots under it. The tint shows the side, and it is stronger at +5 and -5 and at +4 and -4. A click on a cell opens that chart.</li>
+<li><b>The fact panel</b> under the scanner: the five facts of this chart with their side, the cloud thickness in ATR, and how many bars ago the score last changed.</li>
+</ol>
+<h3>Worked example with round numbers</h3>
+<p>These numbers are made up to show the rule; they are not a quote. Price closes at 2,030. The top of the cloud under price is 2,020, so price is above it (+1). Tenkan is 2,025 and Kijun is 2,018, so Tenkan is above (+1). The high 26 bars back was 2,022, and the close is above it, so Chikou is clear (+1). Senkou A is 2,028 and Senkou B is 2,019, so the cloud ahead is bullish (+1). The close is above Kijun (+1). The score is +5 and the label 5/5 is drawn on the first bar where this happens.</p>
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Type</td><td>Indicator for MetaTrader 5, on the price chart, with a scanner panel and a fact panel</td></tr>
+<tr><td>Default</td><td>Standard periods 9 / 26 / 52, cloud, Chikou, marks and pill on</td></tr>
+<tr><td>Presets</td><td>Standard 9/26/52, Crypto 10/30/60, Slow 20/60/120, or your own three periods</td></tr>
+<tr><td>When a value is final</td><td>When the bar that holds it has closed. The forming bar shows nothing.</td></tr>
+<tr><td>After a reload or timeframe change</td><td>The same closed bars give the same values and marks. Old marks send no alerts.</td></tr>
+<tr><td>Warm-up</td><td>The first 77 bars at 9/26/52 (the Kijun period plus the longest period, minus 1) have no score. The lines start earlier.</td></tr>
+<tr><td>Alerts</td><td>Tenkan/Kijun cross, close leaves the cloud, all five agree or stop agreeing, in any mix. Default: all. Pop-up, sound, push, e-mail. Optional alerts from the scanner cells.</td></tr>
+<tr><td>Trades</td><td>No. It places no orders.</td></tr>
+<tr><td>Other products needed</td><td>None</td></tr>
+<tr><td>Tested on</td><td>EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4 (values); EURUSD, XAUUSD, GBPJPY and BTCUSD (every real tick, six runs)</td></tr>
+</table></div>
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart. The defaults are the classic 9, 26 and 52 periods.</li>
+<li>Read the pill first: the score, then the dots to see which facts agree.</li>
+<li>On crypto, try the Crypto preset (10/30/60). On slow charts, try Slow (20/60/120).</li>
+<li>Type your scanner symbols, or leave the list empty to use Market Watch. The timeframes are M15, H1, H4 and D1 by default.</li>
+<li>Symbols whose name starts with BTCUSD or ETHUSD use the crypto periods in the scanner. Change the list in the inputs.</li>
+<li>Set a higher timeframe if you want its Kijun on this chart too.</li>
+<li>Pop-up, sound and push alerts are on. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+</ol>
+<h2>Who it is for</h2>
+<p>Traders who read Ichimoku and want the five usual checks counted for them, on every closed bar. Also anyone building an Expert Advisor on it, who needs values that do not change. The paid edition also suits traders who watch many symbols and timeframes from one chart. Forex, gold, indices and crypto. Not for anyone who wants an automatic strategy or a promised hit rate.</p>
+<h2>How it works under the hood</h2>
+<p>Ichimoku is published maths. This is my own implementation. Everything is computed on closed bars:</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Step</th><th>Rule</th><th>Default</th></tr>
+<tr><td>Mid</td><td>(highest high + lowest low) over n bars, ending at the bar.</td><td></td></tr>
+<tr><td>Tenkan, Kijun</td><td>Mid over the Tenkan period and over the Kijun period.</td><td>9, 26</td></tr>
+<tr><td>Senkou A, B</td><td>A is (Tenkan + Kijun) / 2. B is the mid over the Senkou B period. Both are drawn k bars ahead (k is the Kijun period).</td><td>52</td></tr>
+<tr><td>Cloud under price</td><td>The values of A and B computed k bars earlier. Top and bottom are the larger and the smaller.</td><td></td></tr>
+<tr><td>Chikou</td><td>The close, drawn k bars back. Fact 3 compares the close with the high or low k bars back.</td><td></td></tr>
+<tr><td>Score</td><td>The sum of the five facts, from -5 to +5. All five agree when the score is +5 or -5.</td><td></td></tr>
+<tr><td>Thickness</td><td>|Senkou A - Senkou B| divided by ATR(14), on the cloud ahead.</td><td></td></tr>
+<tr><td>Ties</td><td>Values within 1e-9 of each other count as equal, that is neutral.</td><td></td></tr>
+</table></div>
+<p>Each value belongs to the closed bar where it is computed and is never moved. The cloud and Chikou are drawn displaced by the chart, but their values do not change.</p>
+<h3>Scanner</h3>
+<p>Up to 40 symbols (12 by default) times up to 4 timeframes. Each cell runs the same engine on that chart's last 1,500 bars (an input). A cell is recalculated when its chart closes a bar, a few cells at a time. A dash means the symbol does not have enough bars. Cell alerts are on by default. They fire when a cell reaches a score of 4 or more, flips from one side to the other, or sees its cloud twist, at most 5 per pass. The wording is a reading, such as score reached +4, never buy or sell.</p>
+<h3>Crypto set and higher timeframe</h3>
+<p>In the scanner, a symbol whose name starts with an entry of the crypto list uses 10/30/60. All other cells use the periods of the chart. The higher-timeframe Kijun uses that timeframe's closed bars only. It is drawn when its history has loaded, and it never moves back.</p>
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Periods</td><td>Standard</td><td>Standard, Crypto, Slow or Custom.</td></tr>
+<tr><td>Custom: Tenkan, Kijun, Senkou B</td><td>9, 26, 52</td><td>Used when Periods is Custom. They must rise (2 up to 300).</td></tr>
+<tr><td>Cloud; Chikou; marks; pill</td><td>on; on; on; on</td><td>Display.</td></tr>
+<tr><td>Higher timeframe Kijun</td><td>current (off)</td><td>Any timeframe above the chart's.</td></tr>
+<tr><td>Scanner panel; symbols; most symbols</td><td>on; Market Watch; 12</td><td>Comma-separated list; empty uses Market Watch. Most 40.</td></tr>
+<tr><td>Crypto list</td><td>BTCUSD, ETHUSD</td><td>Names that start with an entry use 10/30/60 in the scanner.</td></tr>
+<tr><td>Scanner timeframes 1 to 4; bars per cell</td><td>M15, H1, H4, D1; 1500</td><td>Current means none, for timeframes 3 and 4.</td></tr>
+<tr><td>Cell alerts; minimum score; cloud twist</td><td>on; 4; on</td><td>Alert from the cells.</td></tr>
+<tr><td>Panel corner; fact panel</td><td>top right; on</td><td></td></tr>
+<tr><td>Alert when</td><td>all</td><td>Tenkan/Kijun cross, close leaves the cloud, all five agree, or all of them.</td></tr>
+<tr><td>Pop-up; sound; sound file; push; e-mail</td><td>on; on; alert.wav; on; off</td><td>Push needs your MetaQuotes ID.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts</b> use closed bars. An example text is: all five Ichimoku facts agree, bullish (9/26/52). The product name, symbol and timeframe come first. Other texts: Tenkan crossed above Kijun; closed above the cloud; score left 5 (now +3). Nothing is sent while the history loads, or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors</b> (iCustom). Empty means no value. Read from shift 1, the last closed bar. Buffers 7 to 10 are set only on the bar where the event happens and never change after that. Buffers 2 to 6 are drawn displaced: the cloud 26 bars ahead and Chikou 26 bars back. A read at shift 1 does not return that bar's own cloud or Chikou value. An Expert Advisor should use buffers 0, 1 and 7 to 18, which are not displaced.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0</td><td>Tenkan</td></tr>
+<tr><td>1</td><td>Kijun</td></tr>
+<tr><td>2, 3</td><td>Cloud fill: Senkou A, Senkou B</td></tr>
+<tr><td>4, 5</td><td>Senkou A line, Senkou B line</td></tr>
+<tr><td>6</td><td>Chikou (the close)</td></tr>
+<tr><td>7</td><td>Tenkan crossed above Kijun (at the low)</td></tr>
+<tr><td>8</td><td>Tenkan crossed below Kijun (at the high)</td></tr>
+<tr><td>9</td><td>Closed above the cloud (at the high)</td></tr>
+<tr><td>10</td><td>Closed below the cloud (at the low)</td></tr>
+<tr><td>11</td><td>Score, -5 to +5</td></tr>
+<tr><td>12</td><td>Cloud thickness in ATR</td></tr>
+<tr><td>13</td><td>Bars since the score changed</td></tr>
+<tr><td>14 to 18</td><td>The five facts: +1, 0 or -1</td></tr>
+</table></div>
+<h2>How it was checked</h2>
+<ul>
+<li><b>Values:</b> I compared it with an independent Python version of the rules, on broker history. MetaTrader 5 build: 48 files (the same symbols and timeframes, four settings), 70,274,392 values and 333,646 marks, 0 mismatches.</li>
+<li><b>Scanner cells:</b> 36 cell files (EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4, standard, crypto and slow periods): 0 differences from the Python version.</li>
+<li><b>Repaint:</b> I ran it on every real tick in the Strategy Tester. The runs were EURUSD H1 (10,411,052 ticks), XAUUSD H4 (162,652,946 ticks), EURUSD M15 and GBPJPY M30. They read every value that an Expert Advisor can use. The marks alone were also checked on EURUSD H1 and BTCUSD H4. No value or mark of a closed bar changed, and the forming bar showed nothing.</li>
+<li><b>Error check and validator:</b> 10 runs, on EURUSD H1, XAUUSD D1, GBPUSD M30, EURUSD M1 and GBPJPY H4. Deposits were 100 and 1,000. There were 0 error lines, and memory stayed at or below 786 MB.</li>
+</ul>
+<p><b>Does a high score make money?</b> Not as a trading rule: in my own test it did only slightly better than chance, and not everywhere. I took the first bar where all five facts agreed on EURUSD, GBPUSD, USDJPY, AUDUSD, XAUUSD and BTCUSD. I used H1, H4 and D1, from 2014 to 2026, with the standard and the crypto periods. I entered on the next open, measured the result in ATR units after spread, and compared it with random bars. After 20 bars the difference was about +0.10 ATR for longs (t about 2.7) and for shorts (t about 2.5). It came from BTCUSD, XAUUSD and USDJPY. BTCUSD history has no spread on most bars. It also came from the slower timeframes: on D1 the difference was +0.50 ATR, on H1 only +0.05. EURUSD and AUDUSD longs were negative. I tested many settings, so about one in twenty of these differences appears by chance. So the score describes how aligned the picture is. It is not a signal, and I make no claim that it makes money.</p>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts), and the scanner on a live account with many symbols loading at once.</p>
+<h2>Limits</h2>
+<ul>
+<li>The score counts facts. It does not say what price does next.</li>
+<li>Ichimoku lags by design. Kijun, the cloud and Chikou all look back 26 bars or more.</li>
+<li>The cloud ahead is computed from past bars. It is not a forecast.</li>
+<li>The scanner reads each symbol's own history from the broker. A symbol without enough bars shows a dash.</li>
+<li>In a range, the facts flip often and the score moves around 0.</li>
+<li>The first bars of a chart have no score until every line has its history.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Every value and mark belongs to a closed bar and never changes. The cloud and Chikou are drawn shifted by design, with the same values.</p>
+<p><b>Why is the left of my chart empty?</b> The warm-up needs every line to have its history. Scroll the chart or load more history.</p>
+<p><b>Is 5/5 a buy signal?</b> No. It says that the five facts agree on that bar. It is a description of the picture.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers above from shift 1.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i>Ichimoku Alignment Scanner MT4</i></b>, with the same rules.</p>
+<h2>Try it first</h2>
+<p>Run the free edition in the Strategy Tester in visual mode on history, on your own symbol. <b><i>Ichimoku Alignment Signals</i></b> has the same lines, cloud, score, pill, marks and alerts for one chart.</p>
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/confluence-dashboard/">Confluence Dashboard</a></i></b></td><td>Keep it open on a second chart.</td><td>Shows the readings of several indicators side by side, next to the Ichimoku score.</td></tr>
+<tr><td><b><i><a href="/tools/ma-ribbon-clouds-scanner/">MA Ribbon Clouds Scanner</a></i></b></td><td>Add it to the same chart.</td><td>Moving-average clouds next to the Ichimoku cloud.</td></tr>
+<tr><td><b><i><a href="/tools/supertrend-adaptive-scanner/">SuperTrend Adaptive Scanner</a></i></b></td><td>Add it to the same chart.</td><td>A trailing line next to Kijun and the cloud.</td></tr>
+</table></div>
+<h2>Related products</h2>
+<ul>
+<li><b><i>Ichimoku Alignment Scanner MT4</i></b>: the same indicator for MetaTrader 4.</li>
+<li><b><i>Ichimoku Alignment Signals</i></b>: the free edition with the lines, cloud, score, pill, marks and alerts.</li>
+<li><b><i><a href="/tools/confluence-dashboard/">Confluence Dashboard</a></i></b>: a table of several indicator readings on one chart.</li>
+<li><b><i><a href="/tools/ma-ribbon-clouds-scanner/">MA Ribbon Clouds Scanner</a></i></b>: moving-average clouds with a scanner.</li>
+<li><b><i><a href="/tools/supertrend-adaptive-scanner/">SuperTrend Adaptive Scanner</a></i></b>: SuperTrend with three modes and a scanner.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+<h2>Custom work</h2>
+<p>Want an EA that reads this indicator, or a custom version of it? I can also combine several of my tools into one, build an EA for another indicator you use, or make a new indicator or EA of your own. Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>Trading involves risk of loss. An indicator does not predict price, and past behaviour does not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Ichimoku Alignment Scanner</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/219608" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="65" data-types="trend|multi-timeframe|multicurrency" data-seq="219609" data-name="ichimoku alignment scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/ichimoku-alignment-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/ichimoku-alignment-scanner-mt4/">Ichimoku Alignment Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">65 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds a scanner panel with the score for up to 40 symbols on four timeframes, the five facts as dots under each number, a higher-timeframe Kijun and a facts panel for the chart you are on.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/ichimoku-alignment-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/219609" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Sun, 20 Dec 2026 22:37:36 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

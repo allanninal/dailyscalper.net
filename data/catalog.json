@@ -368,6 +368,14 @@
    "logo": "oscillator-zone-map",
    "page": null,
    "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar…"
+  },
+  {
+   "id": "ichimoku-alignment-signals",
+   "name": "Ichimoku Alignment",
+   "kind": "indicator",
+   "logo": "ichimoku-alignment-signals",
+   "page": null,
+   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every…"
   }
  ],
  "editions": [
@@ -4308,6 +4316,98 @@
    "seq": 219602
   },
   {
+   "id": "219605",
+   "name": "Ichimoku Alignment Signals",
+   "family": "ichimoku-alignment-signals",
+   "family_name": "Ichimoku Alignment",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT5",
+   "platform_label": "MetaTrader 5",
+   "price": 0,
+   "free": true,
+   "url": "https://www.mql5.com/en/market/product/219605",
+   "store": "MQL5 Market",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "title.txt",
+   "logo": "ichimoku-alignment-signals",
+   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every…",
+   "page": null,
+   "seq": 219605
+  },
+  {
+   "id": "219608",
+   "name": "Ichimoku Alignment Scanner",
+   "family": "ichimoku-alignment-signals",
+   "family_name": "Ichimoku Alignment",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT5",
+   "platform_label": "MetaTrader 5",
+   "price": 65,
+   "free": false,
+   "url": "https://www.mql5.com/en/market/product/219608",
+   "store": "MQL5 Market",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "title.txt",
+   "logo": "ichimoku-alignment-scanner",
+   "text": "Pro adds a scanner panel with the score for up to 40 symbols on four timeframes, the five facts as dots under each number, a higher-timeframe Kijun and a facts panel for the chart you are on.",
+   "page": null,
+   "seq": 219608
+  },
+  {
+   "id": "219607",
+   "name": "Ichimoku Alignment Signals MT4",
+   "family": "ichimoku-alignment-signals",
+   "family_name": "Ichimoku Alignment",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT4",
+   "platform_label": "MetaTrader 4",
+   "price": 0,
+   "free": true,
+   "url": "https://www.mql5.com/en/market/product/219607",
+   "store": "MQL5 Market",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "title.txt",
+   "logo": "ichimoku-alignment-signals",
+   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every…",
+   "page": null,
+   "seq": 219607
+  },
+  {
+   "id": "219609",
+   "name": "Ichimoku Alignment Scanner MT4",
+   "family": "ichimoku-alignment-signals",
+   "family_name": "Ichimoku Alignment",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT4",
+   "platform_label": "MetaTrader 4",
+   "price": 65,
+   "free": false,
+   "url": "https://www.mql5.com/en/market/product/219609",
+   "store": "MQL5 Market",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "title.txt",
+   "logo": "ichimoku-alignment-scanner",
+   "text": "Pro adds a scanner panel with the score for up to 40 symbols on four timeframes, the five facts as dots under each number, a higher-timeframe Kijun and a facts panel for the chart you are on.",
+   "page": null,
+   "seq": 219609
+  },
+  {
    "id": "tv-candlestick-pro-pine",
    "name": "Candlestick Pro for TradingView",
    "family": "candlestick-signal-alerts",
@@ -4769,14 +4869,14 @@
   }
  ],
  "counts": {
-  "editions": 195,
-  "free": 98,
-  "paid": 97,
-  "platform:MT5": 89,
-  "platform:MT4": 86,
+  "editions": 199,
+  "free": 100,
+  "paid": 99,
+  "platform:MT5": 91,
+  "platform:MT4": 88,
   "platform:TV": 20,
   "kind:ea": 21,
-  "kind:indicator": 159,
+  "kind:indicator": 163,
   "kind:utility": 15
  }
 }
