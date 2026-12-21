@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T12:00:56.419Z",
+ "generatedAt": "2026-12-21T12:06:10.846Z",
  "feedAt": "2026-12-21T11:55",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163895371083453",
-   "video": null
+   "video": {
+    "id": "g-XfrdWedQs",
+    "title": "NIKE sell: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122163889317083453",
