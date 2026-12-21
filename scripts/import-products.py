@@ -30,8 +30,9 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-names = dict((int(i), n) for n, i in re.findall(r"name: '((?:[^'\\]|\\.)*)', id: (\d+)", cfg))
-slugs = {i: slugify(n.replace("\\'", "")) for i, n in names.items()}
+# names come from the same catalogue (config.mjs no longer lists products since the allanninal.dev catalogue)
+names = {int(e["id"]): e["name"] for e in json.loads((SITE / "data" / "catalog.json").read_text())["editions"] if e["platform"] != "TV"}
+slugs = {i: slugify(n.replace("'", "")) for i, n in names.items()}
 
 # ------------------------------------------------------------------ bundles
 bundles = {}
@@ -39,7 +40,10 @@ for t in HOME.glob("*/dist/*/*/title.txt"):
     txt = t.read_text(errors="ignore"); m = re.search(r"MQL5 ID:?\s*(\d+)", txt)
     if not m: continue
     d = t.parent; date = (re.search(r"(\d{4}-\d{2}-\d{2})", d.parent.name) or [None, "0000-00-00"])[1]
-    ver = (re.search(r"(?:Live )?[Vv]ersion:?\s*([\d.]+)", txt) or [None, None])[1]
+    # the version being published: "new version X" / "update to X" beat "Live version: <old>" lines
+    ver = next((m2.group(1) for pat in (r"new version:?\s*([\d.]*\d)", r"update to\s*([\d.]*\d)", r"^Version:?\s*([\d.]*\d)",
+                                        r"(?:Live )?[Vv]ersion:?\s*([\d.]*\d)")
+                for m2 in [re.search(pat, txt, re.M)] if m2), None)
     bundles.setdefault(int(m.group(1)), []).append({"dir": d, "date": date, "version": ver})
 
 

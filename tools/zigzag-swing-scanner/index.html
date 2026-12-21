@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>ZigZag Swing Scanner: Indicator for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="ZigZag Swing Scanner is a paid indicator for MetaTrader 5 that draws a ZigZag through confirmed swings, tags each swing HH, HL, LH or LL, and shows the market">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/zigzag-swing-scanner/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ZigZag Swing Scanner: Indicator for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="ZigZag Swing Scanner is a paid indicator for MetaTrader 5 that draws a ZigZag through confirmed swings, tags each swing HH, HL, LH or LL, and shows the market">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/zigzag-swing-scanner/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DailyScalper: free trade setups, explained step by step. Example sell setup with zone, stop and two targets.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"ZigZag Swing Scanner","item":"https://www.dailyscalper.net/tools/zigzag-swing-scanner/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/zigzag-swing-scanner/#app","name":"ZigZag Swing Scanner","description":"ZigZag Swing Scanner is a paid indicator for MetaTrader 5 that draws a ZigZag through confirmed swings, tags each swing HH, HL, LH or LL, and shows the market structure. It adds swing statistics, the…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","softwareVersion":"1.1","image":"https://www.dailyscalper.net/assets/tools/zigzag-swing-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/216040/01-eurusd-h1-dark.webp","url":"https://www.dailyscalper.net/tools/zigzag-swing-scanner/","sameAs":"https://www.mql5.com/en/market/product/216040"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/zigzag-swing-scanner.png" alt="ZigZag Swing Scanner logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">ZigZag Swing Scanner</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag">35 USD</span><span class="tag">Version 1.1</span></div>
+    <p class="lede" style="margin-top:1rem">Pro adds swing statistics (how big the legs usually are and how far the forming leg has come back), the swings of a higher timeframe, Fibonacci levels of the last leg, and a scanner of the newest swing across symbols…</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/216040" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/zigzag-swing-scanner-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/216040/01-eurusd-h1-dark.webp"><img src="/assets/products/216040/01-eurusd-h1-dark.webp" alt="Eurusd h1 dark" width="1200" height="623" loading="eager"></a><figcaption>Eurusd h1 dark</figcaption></figure>
+      <figure><a href="/assets/products/216040/02-xauusd-h1-light.webp"><img src="/assets/products/216040/02-xauusd-h1-light.webp" alt="Xauusd h1 light" width="1200" height="623" loading="lazy"></a><figcaption>Xauusd h1 light</figcaption></figure>
+      <figure><a href="/assets/products/216040/03-gbpjpy-h4-dark.webp"><img src="/assets/products/216040/03-gbpjpy-h4-dark.webp" alt="Gbpjpy h4 dark" width="1200" height="623" loading="lazy"></a><figcaption>Gbpjpy h4 dark</figcaption></figure>
+      <figure><a href="/assets/products/216040/04-usdjpy-m15-light.webp"><img src="/assets/products/216040/04-usdjpy-m15-light.webp" alt="Usdjpy m15 light" width="1200" height="623" loading="lazy"></a><figcaption>Usdjpy m15 light</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>ZigZag Swing Scanner</b> is a paid indicator for MetaTrader 5 that draws a ZigZag through confirmed swings, tags each swing HH, HL, LH or LL, and shows the market structure. It adds swing statistics, the swings of a higher timeframe, automatic Fibonacci levels with the OTE pocket of the last leg, and a scanner of the newest swing across symbols and timeframes.</p>
+<p>A swing is drawn when a closed bar confirms it and is final after that. Run the free edition in the Strategy Tester on your own symbol before you decide.</p>
+<div class="callout"><p><b>It draws, tags and alerts. It does not trade.</b> The labels and the structure describe what price has already done. I make no win-rate claim, and the statistics rows describe the history of your chart, not the future.</p></div>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+<h2>What's new in 1.1</h2>
+<ul>
+<li>Auto Fibonacci with the OTE pocket (0.62 to 0.79 of the last confirmed leg) as one box, with a 0.705 line and Fibonacci levels you can type.</li>
+<li>OTE states on closed bars: waiting, in zone, failed. Alerts when price enters the pocket, when it held and when it failed (on by default).</li>
+<li>The pocket of the higher-timeframe leg as a dotted outline, and an OTE column in the scanner.</li>
+<li>Earlier pockets with the word held or failed, and three statistics rows: how this chart's pockets held against pockets at other depths.</li>
+<li>An optional sensitive leg rule (ATR 1.5 x) for the pocket. Buffers 7 to 11 for Expert Advisors. The new inputs are in the group OTE pocket.</li>
+</ul>
+<h2>In plain words</h2>
+<p>Price moves in waves. A <b>swing</b> is a turning point: a swing high where an up wave ends, or a swing low where a down wave ends. A <b>ZigZag</b> joins these turning points with straight lines, so the waves are easy to see.</p>
+<p>This indicator names each swing by comparing it with the one before. A <b>HH</b> is a higher high, a <b>LH</b> a lower high, a <b>HL</b> a higher low and a <b>LL</b> a lower low. The very first high and low have no earlier swing to compare with, so they are tagged <b>H</b> and <b>L</b>.</p>
+<p>The <b>structure</b> is up when the newest swings are HH and HL, and down when they are LH and LL. Anything else is mixed. Many ZigZag lines move their last leg after the fact. Here a swing is shown only after a closed bar has confirmed it, so the tags do not jump around.</p>
+<p>The Pro edition adds the numbers behind the waves: how big the legs usually are on this chart, how far the forming leg has come back, the structure of a higher timeframe, automatic Fibonacci levels and a scanner panel.</p>
+<p>It also marks the <b>OTE pocket</b>. After an up leg, price often gives part of it back. Many traders watch the zone between 62% and 79% of that leg, the optimal trade entry area. The indicator draws that zone for the last confirmed leg and tells you whether price is waiting for it, inside it, or has closed through it. It is a way to read the chart. It is not a signal (see the numbers further down).</p>
+<h2>What you see on the chart</h2>
+<ol>
+<li><b>The ZigZag line</b> in a quiet grey-blue, joining the confirmed swings.</li>
+<li><b>A tag at each swing</b>, above highs and below lows: HH and HL in the rising colour, LH and LL in the falling colour, H and L in grey. Point at a tag to see its price and when it was confirmed.</li>
+<li><b>The forming leg</b> as a dashed line from the last confirmed swing to the running high or low. It moves until the next swing is confirmed.</li>
+<li><b>Optional detail</b> next to a tag: the size of the leg into the swing in ATR and its length in bars, for example 3.2 ATR, 14b.</li>
+<li><b>A small arrow</b> at the end of the forming leg, pointing the way it runs.</li>
+<li><b>Higher-timeframe swings</b> as wider dotted lines with a fainter tag, for example H4 HH.</li>
+<li><b>Fibonacci levels</b> of the last confirmed leg: thin dotted lines at the levels you type (0.382 and 0.5 show by default, because 0.618 and 0.786 sit on the pocket edges), with the price on the right. The 1.272 and 1.618 extensions are optional.</li>
+<li><b>The OTE box</b> of the last confirmed leg: one tinted box from the 0.62 to the 0.79 retracement, a thin line at 0.705, the prices on the right, and a state text beside it: OTE WAITING, OTE IN ZONE with how deep price is, or OTE FAILED. The last 4 earlier pockets stay as faint outlines with the word held or failed.</li>
+<li><b>The higher-timeframe pocket</b> as a dotted outline with its own tag at the right end, for example H4 OTE 3721.95-3747.07.</li>
+<li><b>The statistics panel</b> (bottom left): completed legs, the median leg, up and down legs, how far the forming leg has come back, and the current run of HH-HL or LH-LL swings.</li>
+<li><b>The scanner panel</b> (top left): one row per symbol and one column per timeframe. Each cell shows the newest swing tag and how many closed bars ago it was confirmed, for example HL 3. The colour follows the structure, and a click opens that chart. A last column, OTE H1, shows wait, IN with the depth, or fail for the first timeframe's last leg.</li>
+</ol>
+<h3>Worked example with round numbers</h3>
+<p>These numbers are made up to show the rule; they are not a quote. EURUSD H1 with the default rule: ATR is 0.0010 and the reversal is 2.5 ATR, so 0.0025. Price runs up and the highest high so far is 1.1050. The last confirmed high was 1.1040. A closed bar has a low of 1.1025, which is 0.0025 below 1.1050. That confirms a swing high at 1.1050 on that bar. 1.1050 is above 1.1040, so it is tagged HH. If the last low was also higher than the one before it, the structure is up. The ZigZag point and the HH tag are placed on the bar where the high was made, and the alert is sent when the confirming bar closes.</p>
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Type</td><td>Indicator for MetaTrader 5, in the chart window, with a statistics panel and a multi-symbol scanner panel</td></tr>
+<tr><td>Swing rules</td><td>ATR reversal (default), pivot bars, or depth / deviation / backstep</td></tr>
+<tr><td>Tags</td><td>HH, HL, LH, LL; H and L for the first high and low</td></tr>
+<tr><td>When a swing is final</td><td>When the closed bar that confirms it has closed. Nothing is confirmed on the forming bar.</td></tr>
+<tr><td>What moves</td><td>The dashed forming leg moves until the swing is confirmed. A confirmed swing never changes.</td></tr>
+<tr><td>After a reload or timeframe change</td><td>The same closed bars give the same swings, tags and structure. Old events send no alerts.</td></tr>
+<tr><td>Alerts</td><td>A new confirmed swing; a structure change; the OTE pocket entered, held or failed; optionally a new swing in any scanner cell. Pop-up, sound, push, e-mail.</td></tr>
+<tr><td>Trades</td><td>No. It places no orders.</td></tr>
+<tr><td>Other products needed</td><td>None</td></tr>
+<tr><td>Tested on</td><td>EURUSD and XAUUSD, H1 and H4 (values); EURUSD, GBPJPY, XAUUSD and BTCUSD (every real tick, six runs)</td></tr>
+</table></div>
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart. M15 to D1 shows clear waves with the defaults.</li>
+<li>Leave the swing rule on ATR reversal. The reversal of 2.5 ATR adapts to each symbol and timeframe.</li>
+<li>Raise the ATR multiple for fewer, bigger swings, or lower it for more, smaller ones.</li>
+<li>Switch the tag detail on if you want each leg's size and length next to its tag.</li>
+<li>Type your scanner symbols, or leave the list empty to use Market Watch. The timeframes are H1, H4 and D1 by default.</li>
+<li>The higher timeframe is automatic: one step up from the chart. You can choose it.</li>
+<li>Pop-up and push alerts are on. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+</ol>
+<h2>Who it is for</h2>
+<p>Traders who read price as waves and want the swings named the same way every time, with the structure and the alerts, without the last leg jumping. Also anyone building an Expert Advisor on swings, who needs buffers that do not change. Forex, gold, indices and crypto. Not for anyone who wants an automatic strategy or a promised hit rate.</p>
+<h2>How it works under the hood</h2>
+<p>Every swing has a <b>bar</b>, where its high or low sits, and a <b>confirm bar</b>, the closed bar on which it became known. Swings alternate high, low, high, low. The indicator works on closed bars only.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Swing rule</th><th>How a swing is confirmed</th><th>Default inputs</th></tr>
+<tr><td>ATR reversal</td><td>A closed bar whose low is at least the multiple times ATR below the running high (mirrored for lows). A bar that makes a new extreme only moves the extreme.</td><td>ATR 14, 2.5 x ATR</td></tr>
+<tr><td>Pivot bars</td><td>A high above the bars on its left and not below the bars on its right. It is known after the right-hand bars have closed. A same-side pivot that is more extreme inserts the lowest low between the two as a low swing.</td><td>10 left, 5 right</td></tr>
+<tr><td>Depth / deviation / backstep</td><td>A closed bar whose low is the lowest of the last depth bars, at least the deviation below the running high, and at least the backstep bars after it.</td><td>12, 5 points, 3</td></tr>
+</table></div>
+<p>The depth rule uses the same three inputs as the classic MT4 ZigZag, but it never redraws: a swing appears only once it is confirmed. ATR is Wilder's average true range, seeded with the simple average of the first 14 true ranges.</p>
+<ul>
+<li><b>Labels:</b> a high is HH if it is above the previous confirmed high, otherwise LH. A low is LL if it is below the previous low, otherwise HL. The first high and low are H and L.</li>
+<li><b>Structure:</b> up when the latest high is HH and the latest low is HL; down when LH and LL; otherwise mixed. A structure change fires on the confirm bar where it becomes up or down from anything else.</li>
+<li><b>Placement:</b> the ZigZag point and the tag sit on the swing bar, written when the swing is confirmed, like every ZigZag. The confirm-bar buffers (below) are written on the confirm bar and never change.</li>
+<li><b>Forming leg:</b> from the last confirmed swing to the running extreme. It is a chart object, not a buffer.</li>
+</ul>
+<h3>Statistics panel</h3>
+<p>Over the last 2,000 bars (an input), the panel counts the completed legs between confirmed swings. It shows the median leg in ATR (ATR at the confirm bar) and in bars, the median up and down legs, and how far the forming leg has come back as a share of the last confirmed leg. It also ranks that share among this chart's past legs, as a percentile with its count n. The last row is the current run of HH-HL or LH-LL swings. The panel describes history; it predicts nothing.</p>
+<h3>Higher timeframe</h3>
+<p>The same swing engine runs on the closed bars of the higher timeframe. Auto picks one step up: M1 to M15, M5 to M30, M15 to H1, M30 to H4, H1 to H4, H4 to D1, D1 to W1, W1 to MN1. Its swings are drawn fainter, and its structure is a buffer. The forming higher-timeframe bar is never used.</p>
+<h3>Fibonacci</h3>
+<p>The levels you type (default 0.382, 0.5, 0.618 and 0.786) are measured back from the end of the last confirmed leg. A level within 0.01 of a pocket edge is not drawn twice. They move only when a new swing is confirmed. 1.272 and 1.618 can be added.</p>
+<h3>OTE pocket</h3>
+<p>A <b>leg</b> is the pair of consecutive confirmed swings. It is armed on the closed bar that confirms its end, and it lives until the next swing is confirmed. <b>Depth</b> is how much of the leg price has given back: for an up leg, (end high - price) / leg size; for a down leg, (price - end low) / leg size. The pocket is depth 0.62 to 0.79 (inputs). An up leg gives the long pocket, a down leg the short one.</p>
+<p><b>Waiting:</b> armed, and the wick has not reached 0.62. <b>In zone:</b> the wick reached 0.62 on the arm bar or later, and no close is beyond 0.79. <b>Failed:</b> a bar closed beyond 0.79 (a wick does not count). <b>Held:</b> known when the next swing is confirmed: the pocket was entered and no close went beyond it; one alert, then the box becomes an earlier pocket. A close beyond 0.79 before the arm bar means the leg was dead on arrival: no box, no alert.</p>
+<p>With the default swing rule the leg is confirmed only after price has already given back 2.5 ATR, so the box is often armed with price already inside it. That is why the state is <b>in zone</b> from the arm bar. The optional <b>sensitive rule</b> builds the pocket's leg with an ATR reversal of 1.5, so the zone has more time to be waiting. The swings you see do not change.</p>
+<p>The statistics panel gets three rows: <b>OTE now</b>, <b>OTE hold rate</b> (of the legs whose wick reached the pocket, the share with no close beyond it) and <b>Other depths</b>: the same test on pockets of the same width at other depths of the same legs, with a verdict from a two-proportion z test (holds more or less at z of 2 or more, otherwise no clear difference, n too small under 20 touches).</p>
+<h3>What a test of the pocket says</h3>
+<p>I measured the pocket on 57,341 legs from six symbols (EURUSD, GBPUSD, USDJPY, GBPJPY, XAUUSD and BTCUSD; H1, H4 and D1 legs; 2013 to 2026; default swing rule). Hold means the wick reached the pocket and no close went beyond it before the next swing. On H1 legs the OTE pocket held 44.2% of 20,381 touches. Pockets of the same width at other depths held 44.7%. H4 legs: 41.2% against 42.3%. D1 legs: 40.7% against 40.2%. The hold rate falls slowly with depth, from about 46% at 0.30 to 38% at 0.90, with no step at 0.62 to 0.79.</p>
+<p>I also tested a limit entry at 0.705 with the stop at the leg start and the target at the leg end. It lost 0.05 R on average after spread (hit rate 27.9%, a random walk would give 29.5%). No edge was found, and nothing was tuned on these results. So the pocket is a reading tool: it tells you where price is in the leg. It does not tell you which way price will go.</p>
+<h3>Scanner</h3>
+<p>Up to 12 symbols (an input) times up to 3 timeframes. Each cell runs the same engine on that chart's last 1,500 closed bars (an input). A cell shows the newest confirmed swing tag and its age in closed bars. It is brighter for the first 2 bars. A cell is recalculated when its chart closes a bar, a few cells at a time. Alerts for a new swing in any cell are off by default.</p>
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Swing rule</td><td>ATR reversal</td><td>ATR reversal, pivot bars, or depth / deviation / backstep.</td></tr>
+<tr><td>ATR reversal: ATR period; multiple</td><td>14; 2.5</td><td>The reversal that confirms a swing, in ATR.</td></tr>
+<tr><td>Pivot bars: left; right</td><td>10; 5</td><td>Bars on each side. The right side is the confirmation delay.</td></tr>
+<tr><td>Depth mode: depth; deviation (points); backstep</td><td>12; 5; 3</td><td>As in the classic ZigZag.</td></tr>
+<tr><td>Draw the zigzag; draw the forming leg</td><td>on; on</td><td>Display.</td></tr>
+<tr><td>Tag the swings</td><td>on</td><td>HH, HL, LH, LL.</td></tr>
+<tr><td>Tag detail</td><td>Size and bars</td><td>Label only, leg size in ATR, leg length in bars, or both.</td></tr>
+<tr><td>Swings tagged (newest); tag font size</td><td>100; 8</td><td>How many tags are drawn.</td></tr>
+<tr><td>Higher-timeframe swings; timeframe; draw them</td><td>on; auto; on</td><td>Auto is one step up from the chart.</td></tr>
+<tr><td>OTE pocket; leg rule</td><td>on; chart rule</td><td>The leg rule is the chart swing rule, or sensitive (ATR reversal 1.5 x).</td></tr>
+<tr><td>Pocket start; end; middle line</td><td>0.62; 0.79; 0.705</td><td>Retracement of the leg; start below the middle line, which is below the end.</td></tr>
+<tr><td>Pocket of the higher-timeframe leg; earlier pockets shown</td><td>on; 4</td><td>The dotted outline and the held / failed words.</td></tr>
+<tr><td>Fibonacci; extensions; levels</td><td>on; off; 0.382,0.5,0.618,0.786</td><td>Levels of the last confirmed leg; add 1.272 and 1.618; the levels you type (any within 0.01 of a pocket edge are not repeated).</td></tr>
+<tr><td>Statistics panel; bars counted; corner</td><td>on; 2000; bottom left</td><td>Completed legs in the bars counted.</td></tr>
+<tr><td>Scanner; symbols; most symbols</td><td>on; Market Watch; 12</td><td>Comma-separated symbol list; empty uses Market Watch.</td></tr>
+<tr><td>Scanner timeframes 1, 2, 3</td><td>H1, H4, D1</td><td>Current means none.</td></tr>
+<tr><td>Bars each cell loads; corner</td><td>1500; top left</td><td></td></tr>
+<tr><td>Alert on a new swing in any cell</td><td>off</td><td>Closed bars only.</td></tr>
+<tr><td>Alert on a new confirmed swing; a structure change</td><td>on; on</td><td>Closed bars only.</td></tr>
+<tr><td>Only swings that agree with the higher-timeframe structure</td><td>off</td><td>Filters the swing alert.</td></tr>
+<tr><td>Alert on OTE pocket entered; held; failed</td><td>on; on; on</td><td>Closed bars only; once per leg and event.</td></tr>
+<tr><td>Pop-up; sound; sound file; push; e-mail</td><td>on; off; alert.wav; on; off</td><td>Push needs your MetaQuotes ID.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts</b> use closed bars, for example: ZigZag Swing Scanner EURUSD H1: new swing HH at 1.10500 (2026.01.12 15:00). Nothing is sent while the history loads, or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors</b> (iCustom). Empty means not defined. Read the confirm-bar buffers from shift 1, the last closed bar. Buffers 2 to 5 and 6 are written on the confirm bar and never change. Buffers 7 to 11 are written on closed bars only; the forming bar is empty.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0</td><td>ZigZag: swing price on the swing bar, written when the swing is confirmed</td></tr>
+<tr><td>1</td><td>Swing type on the swing bar: HH 2, LH 1, H 3, HL -1, LL -2, L -3</td></tr>
+<tr><td>2</td><td>Swing type on the confirm bar (same codes)</td></tr>
+<tr><td>3</td><td>Structure on every closed bar: 1 up, -1 down, 0 mixed</td></tr>
+<tr><td>4</td><td>Confirmed swing price on the confirm bar</td></tr>
+<tr><td>5</td><td>Structure change on the confirm bar: 1 turned up, -1 turned down</td></tr>
+<tr><td>6</td><td>Higher-timeframe structure: 1 up, -1 down, 0 mixed; empty when it is off</td></tr>
+<tr><td>7</td><td>OTE state on every closed bar: 1 waiting, 2 in zone, 3 failed, 0 no leg yet</td></tr>
+<tr><td>8</td><td>OTE event on the closed bar: 1 entered, 2 held (the previous leg), 3 failed; if there are several, the newest</td></tr>
+<tr><td>9</td><td>Leg direction while a leg is live: 1 up leg (long pocket), -1 down leg</td></tr>
+<tr><td>10</td><td>Deepest retracement since the leg's end, as a fraction of the leg</td></tr>
+<tr><td>11</td><td>OTE state of the higher-timeframe leg seen by this bar; empty when the higher timeframe is off</td></tr>
+</table></div>
+<p>Buffers 0 and 1 are on the swing bar, which can be many bars back, so the value appears there only after the swing is confirmed. An Expert Advisor that must not look back should use buffers 2 to 5.</p>
+<h2>How it was checked</h2>
+<ul>
+<li><b>Values:</b> compared with an independent Python version of the rules, on broker history (EURUSD and XAUUSD, H1 and H4, 8 input settings covering the three swing rules, a daily higher timeframe, the higher timeframe off, the sensitive OTE leg rule (with and without a daily higher timeframe) and a different pocket). The OTE states, events, direction, depth and higher-timeframe state were compared with an independent Python version of the OTE rules as well. 32 files held 26,032,800 buffer values and 160,558 swings. There were 0 differences. This was run on the MetaTrader 5 build.</li>
+<li><b>Repaint:</b> I ran the MT5 Strategy Tester with every real tick. An expert read the buffers on every tick and compared each closed bar's values with what it saw later, on EURUSD H1, EURUSD M15 and XAUUSD H4. 186 million ticks in all. The confirm-bar buffers (2 to 5, 6 and the OTE event 8) changed 0 times after their bar closed, and 0 marks appeared on the forming bar. The only values that changed were the ZigZag point and the swing-bar tag, which are placed back on the swing bar when it is confirmed. That is by design.</li>
+<li><b>Error check:</b> Strategy Tester runs with the default inputs, every tick, on EURUSD H1, XAUUSD D1, GBPUSD M30, EURUSD M1 and GBPJPY H4, with deposits of 100 and 1000: 0 error lines in the log, at most 784 MB of memory. I also ran the checks the MQL5 Market validator makes on the MT5 build.</li>
+</ul>
+<p><b>Does trading swing labels work?</b> I did not test the tags as a trading rule and make no claim about it. The tags describe what price has done; they are not a forecast.</p>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts), the MQL5 Market validator itself on the MT4 build, the OTE alerts on a live chart, and the scanner's numbers (including the OTE column) against the Python version (the scanner is switched off in the value tests).</p>
+<h2>Limits</h2>
+<ul>
+<li>A swing is confirmed late by design. With the default rule, price must reverse 2.5 ATR first. The ZigZag always trails price.</li>
+<li>The ZigZag point and the tag are put back on the swing bar when it is confirmed. A chart you are looking at live shows them appear some bars after the turn.</li>
+<li>The dashed forming leg is not final. It moves until the next swing is confirmed.</li>
+<li>A smaller multiple gives more swings, with more noise. A larger one gives fewer swings, confirmed later.</li>
+<li>The scanner reads each symbol's own history from the broker. A symbol without enough bars shows a dash.</li>
+<li>The statistics count only this chart's history. Few legs give wide error bars, so look at n.</li>
+<li>The OTE state follows the last confirmed leg, which is confirmed late. With the default rule price is often already in the pocket when the box appears.</li>
+<li>Labels and structure describe the past. They do not say what price will do next.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> A swing is never moved or removed once it is confirmed, and every signal buffer is final when its bar closes. Like every ZigZag, the line point and the tag are placed on the swing bar at the time of confirmation, so they appear some bars late. The dashed forming leg moves until then. I checked this tick by tick.</p>
+<p><b>Why does a swing appear late?</b> It cannot be known earlier without guessing. Lower the ATR multiple, or the right-hand bars in pivot mode, to see swings sooner, with more noise.</p>
+<p><b>Is the OTE pocket a buy or sell signal?</b> No. It marks a zone and reports what price did there, on closed bars. The test above found no edge in it, so use it as a map, not as a rule.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers above from shift 1.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i><a href="/tools/zigzag-swing-scanner-mt4/">ZigZag Swing Scanner MT4</a></i></b>, with the same rules.</p>
+<h2>Try it first</h2>
+<p>Run the free edition in the Strategy Tester in visual mode on history, on your own symbol. <b><i><a href="/tools/zigzag-swing-labels/">ZigZag Swing Labels</a></i></b> has the ZigZag, the tags, the structure and the alerts.</p>
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/touch-strength-zones/">Touch Strength Zones</a></i></b></td><td>Add it to the same chart.</td><td>Horizontal zones with their touch counts, next to the swings that made them.</td></tr>
+<tr><td><b><i><a href="/tools/session-levels/">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>The previous day and week high and low and the session boxes beside the swing tags.</td></tr>
+<tr><td><b><i><a href="/tools/trendline-break-targets/">Trendline Break Targets</a></i></b></td><td>Add it to the same chart.</td><td>Trend lines drawn from swing points, with breaks and targets, over the labelled waves.</td></tr>
+</table></div>
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/zigzag-swing-scanner-mt4/">ZigZag Swing Scanner MT4</a></i></b>: the same indicator for MetaTrader 4.</li>
+<li><b><i><a href="/tools/zigzag-swing-labels/">ZigZag Swing Labels</a></i></b>: the free edition with the ZigZag, the swing tags, the structure and the alerts.</li>
+<li><b><i><a href="/tools/touch-strength-zones/">Touch Strength Zones</a></i></b>: support and resistance zones with touch counts.</li>
+<li><b><i><a href="/tools/trendline-break-targets/">Trendline Break Targets</a></i></b>: trend lines, breaks and targets.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+<h2>Custom work</h2>
+<p>Want an EA that trades these swings, a custom version of this indicator, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>Trading involves risk of loss. An indicator does not predict price, and past behaviour does not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get ZigZag Swing Scanner</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/216040" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="35" data-types="trend|multi-timeframe|multicurrency" data-seq="216046" data-name="zigzag swing scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/zigzag-swing-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/zigzag-swing-scanner-mt4/">ZigZag Swing Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">35 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds swing statistics (how big the legs usually are and how far the forming leg has come back), the swings of a higher timeframe, Fibonacci levels of the last leg, and a scanner of the newest swing across symbols…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/zigzag-swing-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/216046" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Sun, 20 Dec 2026 22:37:36 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

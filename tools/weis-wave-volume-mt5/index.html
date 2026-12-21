@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Weis Wave Volume MT5: Indicator, free for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Weis Wave Volume MT5 is a free indicator for MetaTrader 5 that adds up the tick volume of each price wave: a volume histogram in its own window, a wave line o">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/weis-wave-volume-mt5/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Weis Wave Volume MT5: Indicator, free for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Weis Wave Volume MT5 is a free indicator for MetaTrader 5 that adds up the tick volume of each price wave: a volume histogram in its own window, a wave line o">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/weis-wave-volume-mt5/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DailyScalper: free trade setups, explained step by step. Example sell setup with zone, stop and two targets.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Weis Wave Volume MT5","item":"https://www.dailyscalper.net/tools/weis-wave-volume-mt5/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/weis-wave-volume-mt5/#app","name":"Weis Wave Volume MT5","description":"Weis Wave Volume MT5 is a free indicator for MetaTrader 5 that adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart, and a label with the volume…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","softwareVersion":"1.0","image":"https://www.dailyscalper.net/assets/tools/weis-wave-volume.png","screenshot":"https://www.dailyscalper.net/assets/products/217021/01-eurusd-h1-dark.webp","url":"https://www.dailyscalper.net/tools/weis-wave-volume-mt5/","sameAs":"https://www.mql5.com/en/market/product/217021"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/weis-wave-volume.png" alt="Weis Wave Volume MT5 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Weis Wave Volume MT5</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag tag--buy">Free</span><span class="tag">Version 1.0</span></div>
+    <p class="lede" style="margin-top:1rem">Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose…</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/217021" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/weis-wave-volume-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/217021/01-eurusd-h1-dark.webp"><img src="/assets/products/217021/01-eurusd-h1-dark.webp" alt="Eurusd h1 dark" width="1200" height="623" loading="eager"></a><figcaption>Eurusd h1 dark</figcaption></figure>
+      <figure><a href="/assets/products/217021/02-xauusd-h4-light.webp"><img src="/assets/products/217021/02-xauusd-h4-light.webp" alt="Xauusd h4 light" width="1200" height="623" loading="lazy"></a><figcaption>Xauusd h4 light</figcaption></figure>
+      <figure><a href="/assets/products/217021/03-gbpusd-m15-dark.webp"><img src="/assets/products/217021/03-gbpusd-m15-dark.webp" alt="Gbpusd m15 dark" width="1200" height="623" loading="lazy"></a><figcaption>Gbpusd m15 dark</figcaption></figure>
+      <figure><a href="/assets/products/217021/04-eurusd-h1-light.webp"><img src="/assets/products/217021/04-eurusd-h1-light.webp" alt="Eurusd h1 light" width="1200" height="623" loading="lazy"></a><figcaption>Eurusd h1 light</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Weis Wave Volume MT5</b> is a free indicator for MetaTrader 5 that adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart, and a label with the volume and the move of every wave.</p>
+<p>A wave is confirmed only after price has reversed by a size you choose, and a confirmed wave never changes afterwards. The wave in progress is shown in grey and is never counted before it is confirmed.</p>
+<p>Attach it to a chart, or watch it on history in the Strategy Tester's visual mode.</p>
+<div class="callout"><p><b>It measures, draws and alerts. It does not trade.</b> It is a way to read how much activity each swing took. It shows no signals, win rates or reversal odds: on my own tests no common reading of wave volume predicted reversals better than random bars did.</p></div>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+<h2>In plain words</h2>
+<p>Price moves in swings: up, then down, then up again. A <b>Weis wave</b> (after the trader David Weis, who adapted Richard Wyckoff's ideas) is one such swing, and its <b>wave volume</b> is the sum of the volume of every bar in it. Comparing the volume of one wave with the one before it shows whether a swing took a lot of activity or very little.</p>
+<p>A swing needs a rule for where it ends. Here a wave ends when the close reverses by a fixed size from its extreme. The size is a multiple of ATR (the average bar range) by default, or a number of points, or a percent of price. It is set when the wave starts and does not move.</p>
+<p><b>Tick volume.</b> On forex and CFD symbols MetaTrader has no traded volume, only the number of price changes per bar. That is what is summed here. It is a common stand-in, not the real size traded. If a symbol has no tick volume (some crypto history), the indicator can fall back to the bar's range and says so in its status line.</p>
+<p><b>What I measured:</b> I tested three common ways of reading wave volume against random bars, on broker history for EURUSD, GBPUSD, USDJPY, XAUUSD and BTCUSD (M15, H1 and H4; 2015-2020 and 2021 onwards; BTCUSD from 2026 only, because its tick volume is zero before that). None of them predicted a reversal better than random bars did. Of 110 symbol, timeframe and period cells with at least 30 signals, 9 were nominally significant where about 5.5 are expected by chance, and none survived the correction for running 110 tests; the two periods did not agree with each other. So this indicator shows measurements and makes no claim about direction.</p>
+<h2>What you see on the chart</h2>
+<ol>
+<li><b>A histogram</b> in a separate window: the volume of the wave in progress, building up bar by bar. Up waves and down waves have their own colours; the bar still forming is grey.</li>
+<li><b>A wave line</b> on the chart through the confirmed swing extremes, with a dashed grey segment for the wave in progress.</li>
+<li><b>A label</b> at the end of every confirmed wave: its volume (for example 12.4K) and its price move. The largest wave of the last 20 gets a small "largest of 20" tag.</li>
+<li><b>A dotted average line</b> in the histogram window: the mean volume of the last 10 confirmed waves.</li>
+<li><b>Status lines</b> (top right): the wave size in force, the volume source (tick volume or range) and the wave in progress.</li>
+</ol>
+<h3>Why the colour changes after the price extreme</h3>
+<p>A swing top is only known to be a top once price has fallen back by the wave size. So the histogram bars between the extreme and that moment still carry the old wave's colour, and the colour changes on the <b>confirm bar</b>, where the new wave starts to count from the extreme. Nothing is redrawn later: a confirmed wave never repaints. The price of that is a delay: a label appears at least two bars after the extreme it marks.</p>
+<h3>Worked example with round numbers</h3>
+<p>These numbers are made up to show the rule; they are not a quote. ATR is 0.0020 and the size is 2 x ATR = 0.0040. Price closes up from 1.1000 to a highest close of 1.1080, the bars along the way carrying 12,400 ticks. Then a bar closes at 1.1040, which is 0.0040 below the high: the up wave is confirmed on that bar. Its label reads 12.4K and +80 pips, and the histogram restarts from the ticks since the high, in the down colour.</p>
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Type</td><td>Indicator for MetaTrader 5: histogram in a separate window, wave line and labels on the price chart</td></tr>
+<tr><td>Waves</td><td>Close-based swings; size = ATR(14) x 2 (default), or points, or percent of price; frozen when the wave starts</td></tr>
+<tr><td>Volume</td><td>Tick volume (sum of the bars after the pivot up to the extreme); automatic fallback to the bar range when most bars have none</td></tr>
+<tr><td>When the numbers are final</td><td>A wave and its volume are final when it is confirmed, on a closed bar. The histogram value of a closed bar never changes. Only the forming bar and the wave in progress change.</td></tr>
+<tr><td>After a reload or timeframe change</td><td>The same closed bars give the same waves. Old waves send no alerts.</td></tr>
+<tr><td>Chart periods</td><td>Any</td></tr>
+<tr><td>Alerts</td><td>A wave is confirmed (on by default); pop-up, sound, push, e-mail</td></tr>
+<tr><td>Trades</td><td>No. It places no orders.</td></tr>
+<tr><td>Other products needed</td><td>None</td></tr>
+<tr><td>Tested on</td><td>EURUSD, XAUUSD, GBPJPY and BTCUSD, M15 to D1, see How it was checked</td></tr>
+</table></div>
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart. The defaults draw waves of 2 x ATR with labels and the histogram.</li>
+<li>If you see too many or too few waves, change "Wave size, x ATR": a smaller number gives more, shorter waves.</li>
+<li>Read each label against the one before it on the same side: did this swing take more or less volume?</li>
+<li>The wave alert and pop-up are on. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+</ol>
+<h2>Who it is for</h2>
+<p>Traders who read volume by swing (Wyckoff and Weis style), people who want a clean, non-repainting Weis wave histogram with alerts, and Expert Advisor builders who need wave volume in buffers that do not change. Not for anyone who wants buy and sell signals or a promised hit rate.</p>
+<h2>How it works under the hood</h2>
+<p>Everything is computed on closed bars. A price is above another only when it is more than 1e-9 x that price higher, so ties count the same on every platform.</p>
+<h3>The wave rule</h3>
+<p>At the start the indicator tracks the lowest and highest close. When a close is one size above the lowest, an up wave begins at that low; one size below the highest, a down wave begins. While an up wave runs, each higher close moves its extreme up. When a close falls one size or more below the extreme, the wave is confirmed on that bar, and a down wave starts at the extreme. The size is taken at the bar that starts the wave and kept until the wave is confirmed. ATR is Wilder's, 14 bars by default.</p>
+<h3>Wave volume</h3>
+<p>The volume of a confirmed wave is the sum of the bar volumes after the pivot bar up to and including the extreme bar. The histogram shows the running sum from the pivot to the current bar, so after the extreme it keeps growing with the pullback bars; on the confirm bar it restarts from the extreme.</p>
+<h3>Volume source</h3>
+<p>Auto uses the bar's range (in points) instead of tick volume when more than half of the last 500 bars have no tick volume. Range always uses it; Tick never does. The status line names the source in use.</p>
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Wave size by</td><td>ATR</td><td>ATR multiple, points, or percent of price.</td></tr>
+<tr><td>ATR length; wave size x ATR</td><td>14; 2.0</td><td>Used in ATR mode.</td></tr>
+<tr><td>Wave size, points; percent</td><td>200; 0.25</td><td>Used in points or percent mode.</td></tr>
+<tr><td>Volume source</td><td>Auto</td><td>Auto, range, or tick volume.</td></tr>
+<tr><td>Average of the last ... waves</td><td>10</td><td>Length of the dotted average line.</td></tr>
+<tr><td>Mark the largest of the last ... waves</td><td>20</td><td>Tag on the largest wave.</td></tr>
+<tr><td>Bars calculated; waves drawn on the chart</td><td>5,000; 120</td><td>Newest bars and waves only; older objects are removed.</td></tr>
+<tr><td>Wave line; labels; average line; status lines</td><td>all on</td><td></td></tr>
+<tr><td>Alert: a wave is confirmed</td><td>on</td><td>Closed bars only.</td></tr>
+<tr><td>Pop-up; sound; sound file; push; e-mail</td><td>on; off; alert.wav; on; off</td><td>Push needs your MetaQuotes ID.</td></tr>
+<tr><td>Debug log for bug reports</td><td>off</td><td>See Found a problem?</td></tr>
+</table></div>
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts</b> use closed bars: one alert when a wave is confirmed, with its direction, volume and move in the text. Nothing is sent while the history loads, or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors</b> (iCustom). Empty means no value. Read from shift 1, the last closed bar.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0; 1</td><td>Wave volume so far (histogram value); its colour index (0 up, 1 down, 2 forming bar)</td></tr>
+<tr><td>2</td><td>Average volume of the last 10 confirmed waves</td></tr>
+<tr><td>3</td><td>Side of the wave in progress: +1 up, -1 down</td></tr>
+<tr><td>4</td><td>Wave confirmed: +1 up wave, -1 down wave, on the confirm bar</td></tr>
+<tr><td>5; 6</td><td>Confirmed wave volume; its price move (signed), on the confirm bar</td></tr>
+<tr><td>7</td><td>Largest of the last N waves: +1 / -1, on the confirm bar</td></tr>
+<tr><td>8</td><td>Wave size in price units in force after the bar</td></tr>
+</table></div>
+<h2>How it was checked</h2>
+<ul>
+<li><b>Values:</b> compared with an independent Python version of the rules, on broker history: 14.6 million values on EURUSD and XAUUSD, H1 and H4, with 6 input sets (ATR, points, percent, range volume, short settings, a 1,500-bar window), 138,296 confirmed waves, 0 differences on closed bars. Three values on the still-forming newest bar differed by 1 or 2 ticks, because ticks arrived between two reads of the test; those are not counted.</li>
+<li><b>Repaint:</b> I ran an MT5 probe with every tick (EURUSD H1, EURUSD M15, GBPJPY M30, XAUUSD H4, BTCUSD H4; 216 million ticks in 6 runs) that compares each closed bar's values with what it read later: 0 changed closed bars, 0 signals on the forming bar.</li>
+<li><b>Validator-style runs:</b> I ran the checks the MQL5 Market validator makes on the MT5 build: 5 runs on different symbols and timeframes with deposits of 100 and 1,000, 0 error lines, at most 781 MB of memory on the heaviest run (XAUUSD D1, 61 million ticks).</li>
+</ul>
+<p><b>Does wave volume make money?</b> I did not test it as a trading rule with costs and make no claim about it. My measurement above shows that common readings did not beat random bars at calling reversals.</p>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts); real traded volume (only tick volume was available).</p>
+<h2>Limits</h2>
+<ul>
+<li>Tick volume counts price changes, not traded size, and differs between brokers.</li>
+<li>A wave is known only after price reverses by the wave size, so labels come at least two bars after the extreme.</li>
+<li>The wave size is your choice. A different size gives different waves and different volumes; there is no single correct size.</li>
+<li>Only the newest 5,000 bars are calculated by default, and only the newest 120 waves get chart objects.</li>
+<li>Results depend on the broker's history.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. A wave is written when it is confirmed on a closed bar and never changes. The wave in progress is drawn in grey and changes until it is confirmed; it is never counted.</p>
+<p><b>Why did the histogram change colour after the high?</b> See "Why the colour changes after the price extreme" above. The colour changes on the confirm bar, after the extreme.</p>
+<p><b>Is it real volume?</b> On forex and CFDs it is tick volume. On symbols with real volume in your terminal's history, the figures follow that history.</p>
+<p><b>Which wave size should I use?</b> Start with the default and adjust until the waves match the swings you would draw by hand on that timeframe.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers above from shift 1.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i>Weis Wave Volume MT4</i></b>, with the same rules.</p>
+<h2>Try it first</h2>
+<p>It is free. Attach it to a chart on a demo account, or run it in the Strategy Tester in visual mode on history.</p>
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/zigzag-swing-labels/">ZigZag Swing Labels</a></i></b></td><td>Add it to the same chart.</td><td>Price-based swing labels next to the volume of each wave.</td></tr>
+<tr><td><b><i><a href="/tools/session-value-area-profile/">Session Value Area Profile</a></i></b></td><td>Add it to the same chart.</td><td>Volume by price level, where this shows volume by swing.</td></tr>
+<tr><td><b><i><a href="/tools/touch-strength-zones/">Touch Strength Zones</a></i></b></td><td>Add it to the same chart.</td><td>Support and resistance zones to read each wave against.</td></tr>
+</table></div>
+<h2>Related products</h2>
+<ul>
+<li><b><i>Weis Wave Volume MT4</i></b>: the same indicator for MetaTrader 4.</li>
+<li><b><i><a href="/tools/zigzag-swing-labels/">ZigZag Swing Labels</a></i></b>: swing labels by price structure.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+<h2>Custom work</h2>
+<p>Want an EA that trades with this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>Trading involves risk of loss. An indicator does not predict price, and past behaviour does not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Weis Wave Volume MT5</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/217021" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="0" data-types="volumes|levels" data-seq="217019" data-name="weis wave volume mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/weis-wave-volume.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/weis-wave-volume-mt4/">Weis Wave Volume MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Volumes</span><span class="tag tag--type">Levels</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/weis-wave-volume-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/217019" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Sun, 20 Dec 2026 22:37:36 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

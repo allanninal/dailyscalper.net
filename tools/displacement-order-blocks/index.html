@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Displacement Order Blocks: Indicator, free for MetaTrader 5 | DailyScalper</title>
+    <meta name="description" content="Displacement Order Blocks is a free indicator for MetaTrader 5 that draws demand and supply zones in three modes: displacement order blocks, supply &amp; demand (">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/displacement-order-blocks/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Displacement Order Blocks: Indicator, free for MetaTrader 5 | DailyScalper">
+    <meta property="og:description" content="Displacement Order Blocks is a free indicator for MetaTrader 5 that draws demand and supply zones in three modes: displacement order blocks, supply &amp; demand (">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/displacement-order-blocks/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DailyScalper: free trade setups, explained step by step. Example sell setup with zone, stop and two targets.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Displacement Order Blocks","item":"https://www.dailyscalper.net/tools/displacement-order-blocks/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/displacement-order-blocks/#app","name":"Displacement Order Blocks","description":"Displacement Order Blocks is a free indicator for MetaTrader 5 that draws demand and supply zones in three modes: displacement order blocks, supply & demand (base and leg) and breakers, where a…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5","softwareVersion":"1.3","image":"https://www.dailyscalper.net/assets/tools/displacement-order-blocks.png","screenshot":"https://www.dailyscalper.net/assets/products/215002/01-eurusd-h1-dark.webp","url":"https://www.dailyscalper.net/tools/displacement-order-blocks/","sameAs":"https://www.mql5.com/en/market/product/215002"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/displacement-order-blocks.png" alt="Displacement Order Blocks logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Displacement Order Blocks</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 5</span><span class="tag tag--buy">Free</span><span class="tag">Version 1.3</span></div>
+    <p class="lede" style="margin-top:1rem">Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars…</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/215002" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/displacement-order-blocks-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/215002/01-eurusd-h1-dark.webp"><img src="/assets/products/215002/01-eurusd-h1-dark.webp" alt="Eurusd h1 dark" width="1200" height="652" loading="eager"></a><figcaption>Eurusd h1 dark</figcaption></figure>
+      <figure><a href="/assets/products/215002/02-xauusd-h1-light.webp"><img src="/assets/products/215002/02-xauusd-h1-light.webp" alt="Xauusd h1 light" width="1200" height="652" loading="lazy"></a><figcaption>Xauusd h1 light</figcaption></figure>
+      <figure><a href="/assets/products/215002/03-gbpjpy-h4-dark.webp"><img src="/assets/products/215002/03-gbpjpy-h4-dark.webp" alt="Gbpjpy h4 dark" width="1200" height="652" loading="lazy"></a><figcaption>Gbpjpy h4 dark</figcaption></figure>
+      <figure><a href="/assets/products/215002/04-btcusd-h1-light.webp"><img src="/assets/products/215002/04-btcusd-h1-light.webp" alt="Btcusd h1 light" width="1200" height="652" loading="lazy"></a><figcaption>Btcusd h1 light</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Displacement Order Blocks</b> is a free indicator for MetaTrader 5 that draws demand and supply zones in three modes: displacement order blocks, supply &amp; demand (base and leg) and breakers, where a broken zone flips role. Each zone is fresh, tested or broken, decided on closed bars, with alerts. Attach it to a chart, or watch it on history in the Strategy Tester's visual mode.</p>
+<div class="callout"><p><b>It draws and alerts. It does not trade.</b> A zone is an area from written rules, not a forecast. Tested against zones placed at random distances on 11 years of eight markets, the zones held about as often as the random ones: no edge was found. The section How it was checked shows the numbers.</p></div>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+<h2>In plain words</h2>
+<p>When price leaves an area fast, traders mark the area it left: a <b>demand</b> zone below price, a <b>supply</b> zone above it. The idea is that orders may be left there. When price comes back the zone is <b>tested</b>; when a bar closes through it, it is <b>broken</b>.</p>
+<p>The three modes find the area in three common ways. <b>Order blocks:</b> a strong candle closes through the last swing, and the zone is the candle against the move just before it. <b>Supply &amp; demand:</b> one to three small candles (the base) and then a leg that closes at least 2 ATR away; the four patterns are rally-base-rally, drop-base-rally, rally-base-drop and drop-base-drop. <b>Breakers:</b> an order block that breaks becomes a zone of the other side, so old support is drawn as resistance and the other way round.</p>
+<h2>What you see on the chart</h2>
+<ol>
+<li>Live zones as soft filled boxes, green demand and red supply, lighter once tested. By default the 4 nearest on each side of price.</li>
+<li>A small label at each zone: the pattern (RBR, DBR, RBD, DBD) or OB, how far price left it in ATR, the tests so far and its age in bars, for example RBR 2.4x T1 35b.</li>
+<li>Breakers as dotted outlines in the colour of their new side, with a faint dotted stub where the original zone was.</li>
+<li>The newest broken zones as grey dashed outlines that end at the bar that broke them.</li>
+<li>A status pill at the bottom right: mode, live zones, the nearest one in ATR.</li>
+</ol>
+<h3>Worked example</h3>
+<p>EURUSD H1, supply &amp; demand mode, default inputs, from the test data of this indicator (broker history, server time). The base was 1 candle(s) from 2026-11-24 09:00, 0.95 ATR tall (the limit is 1.0). The leg closed at 1.09424 on 2026-11-24 12:00, 2.8 ATR above the base's high, so a DBR demand zone was drawn from 1.08958 to 1.09052 (body top to the lowest wick). Price came back to 1.09052 on 2026-11-30 04:00 (tested, first alert) and price then moved 1 ATR above the zone before any close below it: held.</p>
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Type</td><td>Indicator for MetaTrader 5, in the chart window</td></tr>
+<tr><td>Modes</td><td>Displacement order blocks (default), supply &amp; demand, breakers</td></tr>
+<tr><td>When a zone is final</td><td>When its bar has closed. The forming bar is never used.</td></tr>
+<tr><td>After a reload or timeframe change</td><td>The same closed bars give the same zones. Old events send no alerts.</td></tr>
+<tr><td>Alerts</td><td>New zone, first test, new breaker (on); zone broken (off). Pop-up, sound, push, e-mail.</td></tr>
+<tr><td>Trades</td><td>No. It places no orders.</td></tr>
+<tr><td>Other products needed</td><td>None</td></tr>
+<tr><td>Tested on</td><td>EURUSD, XAUUSD on H1, H4 charts, plus the repaint and error runs below</td></tr>
+</table></div>
+<h2>Quick start</h2>
+<ol>
+<li>Attach it to any chart and timeframe. Pick the mode in the first input; the defaults work as they are.</li>
+<li>Order blocks mode: raise the swing strength for fewer, larger zones. Supply &amp; demand mode: raise the leg distance (2.0 ATR) for fewer, stronger zones.</li>
+<li>Set how many zones you want per side (4 by default).</li>
+<li>Pop-up and push alerts are on. Push needs your MetaQuotes ID under Tools, Options, Notifications.</li>
+</ol>
+<h2>Who it is for</h2>
+<p>Traders who mark supply and demand, order blocks or breakers by hand and want the same written rules applied every time, on any symbol: forex, gold, indices, crypto. Not for anyone who wants buy or sell signals or an automatic strategy.</p>
+<h2>How it works under the hood</h2>
+<ul>
+<li><b>ATR:</b> Wilder's, 14 bars, as it was before the bar being decided.</li>
+<li><b>Order block:</b> a bar closes beyond the newest swing (3 bars each side); its range is at least 1.0 ATR and its body at least 55 % of the range. The zone is the nearest candle of the other colour among the 12 bars before it (or, as an option, where the move began).</li>
+<li><b>Supply &amp; demand:</b> after each closed bar, a leg of 1 to 3 candles all closing the same way; before it a base of up to 3 candles, at most 1.0 ATR from highest high to lowest low; the leg's close at least 2.0 ATR beyond the base. The zone runs from the base's body to its far wick (options: wick to wick, body to body). The pattern comes from the candle before the base.</li>
+<li><b>States:</b> fresh until price reaches the near edge (tested; each new entry after a bar outside counts), broken when a bar closes beyond the far edge (or a wick, as an option).</li>
+<li><b>Breaker:</b> a broken order block becomes a zone with the same edges and the other role, from the break bar on, with the same states; a broken breaker ends. 6 live per side by default.</li>
+</ul>
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Zones (mode)</td><td>Displacement order blocks</td><td>Or supply &amp; demand, or breakers.</td></tr>
+<tr><td>Swing strength; ATR period</td><td>3; 14</td><td>Order blocks: bars on each side of a swing.</td></tr>
+<tr><td>Candle range at least; body at least</td><td>1.0 x ATR; 55 %</td><td>The displacement candle.</td></tr>
+<tr><td>Bars searched back; base candle; zone covers</td><td>12; nearest; whole candle</td><td>Order block base and edges.</td></tr>
+<tr><td>Tested when; broken when</td><td>near edge; a close</td><td>Middle or far edge; a wick.</td></tr>
+<tr><td>Live zones kept per side</td><td>12</td><td>The oldest one leaves (0 = no limit).</td></tr>
+<tr><td>Base candles at most; base height at most; base body at most</td><td>3; 1.0 x ATR; any</td><td>Supply &amp; demand base.</td></tr>
+<tr><td>Leg closes beyond the base by; leg candles at most; zone covers</td><td>2.0 x ATR; 3; body plus far wick</td><td>Supply &amp; demand leg and edges.</td></tr>
+<tr><td>Live breakers kept per side</td><td>6</td><td>Breaker mode.</td></tr>
+<tr><td>Only zones in the validated trend; minimum reward-to-risk</td><td>false; 0</td><td>Optional analysis filters (off).</td></tr>
+<tr><td>Zones drawn per side; draw tested; broken kept; labels; status pill</td><td>4; true; 3; true; true</td><td>The chart.</td></tr>
+<tr><td>Demand / supply colour</td><td>None (Soft Desk)</td><td>Soft tones that follow your chart background.</td></tr>
+<tr><td>Pop-up alert</td><td>true</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>false</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>true</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>false</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Alert: new zone / first test / broken / new breaker</td><td>true / true / false / true</td><td>Switches.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+</table></div>
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> One message per closed bar, sent when the next bar opens, for example: Displacement Order Blocks EURUSD H1: new demand zone 1.08210-1.08345. Nothing is sent while the history loads, twice for the same bar, or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors</b> (iCustom), for this chart. The forming bar stays empty: read from shift 1.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0-3</td><td>New zone on this bar: demand top / bottom, supply top / bottom</td></tr>
+<tr><td>4 / 5</td><td>Swing high / low closed through on this bar (price)</td></tr>
+<tr><td>6 / 7 / 8</td><td>Zones tested for the first time / retests / zones broken on this bar</td></tr>
+<tr><td>9 / 10</td><td>Live demand / supply zones</td></tr>
+<tr><td>11 / 12</td><td>New demand / supply zone: bars back to its base</td></tr>
+<tr><td>13</td><td>Validated trend (+1 up, -1 down)</td></tr>
+<tr><td>14</td><td>New breaker: 1 support, 2 resistance, 3 both</td></tr>
+<tr><td>15</td><td>New supply &amp; demand zone: 1 RBR, 2 DBR, 3 RBD, 4 DBD</td></tr>
+</table></div>
+<h2>How it was checked</h2>
+<ul>
+<li><b>Values:</b> compared with an independent Python version of the rules, on broker history. 28 files (EURUSD, XAUUSD; H1, H4; 7 input settings across the three modes) held 11,734,353 buffer values. There were 0 differences.</li>
+<li><b>Repaint:</b> 6 Strategy Tester runs with every tick (216,418,581 ticks). 31,674 closed bars were compared with the values read when they closed. 0 changed after the close, and 0 events appeared on the forming bar.</li>
+<li><b>Error check:</b> Strategy Tester runs on the 5 symbol and timeframe pairs of the Market validator (EURUSD H1, XAUUSD D1, GBPUSD M30, EURUSD M1, GBPJPY H4), with 100 and 1,000 USD deposits: 10 runs, 0 error lines, highest memory use 787 MB.</li>
+</ul>
+<p><b>Do the zones hold?</b> On RoboForex history of EURUSD, GBPUSD, USDJPY, AUDUSD, GBPJPY, gold, silver and Bitcoin, H1 and H4, 2021 to 2026, every zone was followed after its first test: held when price moved 1 ATR away before it broke, failed when it broke first. The same zones moved to the distance of another zone (500 shuffles) give the rate of a randomly placed zone. Averaged over the 16 market and timeframe pairs: order blocks held 56% against 56% for random ones (9 of 16 ahead); supply &amp; demand zones held 50% against 50% for random ones (7 of 16 ahead); breakers held 55% against 55% for random ones (6 of 16 ahead). That is chance level: I found no edge, and the indicator makes no claim about what price does at a zone.</p>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts) and the MQL5 Market validator itself.</p>
+<h2>Limits</h2>
+<ul>
+<li>A swing is known 3 bars after it, so order blocks appear a few bars after the move by design.</li>
+<li>Zones did not hold better than randomly placed ones in the test above: use them as areas to watch, not as entries.</li>
+<li>It gives no entry, stop loss, target or lot size.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+</ul>
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. A zone, its tests, its break and a breaker are all fixed once their bar has closed.</p>
+<p><b>Which mode should I use?</b> The one you already trade. Order blocks need a strong candle through a swing, supply &amp; demand needs a quiet base and a strong leg, breakers follow order blocks that failed.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers above from shift 1.</p>
+<p><b>Is there a MetaTrader 4 version?</b> Yes, <b><i><a href="/tools/displacement-order-blocks-mt4/">Displacement Order Blocks MT4</a></i></b>, with the same rules.</p>
+<h2>Try it first</h2>
+<p>It is free. Attach it to a chart on a demo account, or run it in the Strategy Tester in visual mode on history.</p>
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/session-levels/">Session Levels</a></i></b></td><td>Add it to the same chart.</td><td>Session boxes and the previous day and week levels around the zones.</td></tr>
+<tr><td><b><i><a href="/tools/smc-zones/">SMC Zones</a></i></b></td><td>Add it to the same chart.</td><td>Structure, fair value gaps and liquidity sweeps beside the zones.</td></tr>
+<tr><td><b><i><a href="/tools/risk-position-tool/">Risk Position Tool</a></i></b></td><td>Drag the entry and stop lines to a zone's edges.</td><td>It gives the lot for your risk. The tool places no orders.</td></tr>
+</table></div>
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/displacement-order-blocks-mt4/">Displacement Order Blocks MT4</a></i></b>: the same indicator for MetaTrader 4.</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+<h2>Custom work</h2>
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>Trading involves risk of loss. Past behaviour of an indicator does not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Displacement Order Blocks</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/215002" target="_blank" rel="noopener">Download free on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="0" data-types="levels|patterns" data-seq="215007" data-name="displacement order blocks mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/displacement-order-blocks.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/displacement-order-blocks-mt4/">Displacement Order Blocks MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Patterns</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/displacement-order-blocks-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/215007" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Sun, 20 Dec 2026 22:37:36 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

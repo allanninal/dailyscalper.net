@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>MA Ribbon Clouds Scanner MT4: MT4 indicator for MetaTrader 4 | DailyScalper</title>
+    <meta name="description" content="MA Ribbon Clouds Scanner MT4 is a paid indicator for MetaTrader 4. It draws a ribbon of moving averages with up to five filled clouds, graded so a cloud shows">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/ma-ribbon-clouds-scanner-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MA Ribbon Clouds Scanner MT4: MT4 indicator for MetaTrader 4 | DailyScalper">
+    <meta property="og:description" content="MA Ribbon Clouds Scanner MT4 is a paid indicator for MetaTrader 4. It draws a ribbon of moving averages with up to five filled clouds, graded so a cloud shows">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/ma-ribbon-clouds-scanner-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DailyScalper: free trade setups, explained step by step. Example sell setup with zone, stop and two targets.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/og-image.png?v=20261208">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"MA Ribbon Clouds Scanner MT4","item":"https://www.dailyscalper.net/tools/ma-ribbon-clouds-scanner-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/ma-ribbon-clouds-scanner-mt4/#app","name":"MA Ribbon Clouds Scanner MT4","description":"MA Ribbon Clouds Scanner MT4 is a paid indicator for MetaTrader 4. It draws a ribbon of moving averages with up to five filled clouds, graded so a cloud shows a stronger core band as it widens, plus…","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 4","softwareVersion":"1.1","image":"https://www.dailyscalper.net/assets/tools/ma-ribbon-clouds-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/214293/01-chart-c1.webp","url":"https://www.dailyscalper.net/tools/ma-ribbon-clouds-scanner-mt4/","sameAs":"https://www.mql5.com/en/market/product/214293"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 indicator</p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/ma-ribbon-clouds-scanner.png" alt="MA Ribbon Clouds Scanner MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">MA Ribbon Clouds Scanner MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">39 USD</span><span class="tag">Version 1.1</span></div>
+    <p class="lede" style="margin-top:1rem">Pro draws up to five graded clouds and adds a width score, the slowest cloud of a higher timeframe, pullback and squeeze-to-expansion marks, and a scanner of the same ribbon state on other symbols and timeframes.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/214293" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/ma-ribbon-clouds-scanner/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/214293/01-chart-c1.webp"><img src="/assets/products/214293/01-chart-c1.webp" alt="Chart c1" width="1200" height="541" loading="eager"></a><figcaption>Chart c1</figcaption></figure>
+      <figure><a href="/assets/products/214293/02-trend-pullback.webp"><img src="/assets/products/214293/02-trend-pullback.webp" alt="Trend pullback" width="1200" height="675" loading="lazy"></a><figcaption>Trend pullback</figcaption></figure>
+      <figure><a href="/assets/products/214293/03-chart-c2.webp"><img src="/assets/products/214293/03-chart-c2.webp" alt="Chart c2" width="1200" height="541" loading="lazy"></a><figcaption>Chart c2</figcaption></figure>
+      <figure><a href="/assets/products/214293/04-chart-b1.webp"><img src="/assets/products/214293/04-chart-b1.webp" alt="Chart b1" width="1200" height="987" loading="lazy"></a><figcaption>Chart b1</figcaption></figure>
+      <figure><a href="/assets/products/214293/05-chart-c3.webp"><img src="/assets/products/214293/05-chart-c3.webp" alt="Chart c3" width="1200" height="541" loading="lazy"></a><figcaption>Chart c3</figcaption></figure>
+      <figure><a href="/assets/products/214293/06-what-pro-adds.webp"><img src="/assets/products/214293/06-what-pro-adds.webp" alt="What pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What pro adds</figcaption></figure>
+      <figure><a href="/assets/products/214293/07-chart-c4.webp"><img src="/assets/products/214293/07-chart-c4.webp" alt="Chart c4" width="1200" height="541" loading="lazy"></a><figcaption>Chart c4</figcaption></figure>
+      <figure><a href="/assets/products/214293/08-chart-b2.webp"><img src="/assets/products/214293/08-chart-b2.webp" alt="Chart b2" width="1200" height="987" loading="lazy"></a><figcaption>Chart b2</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>MA Ribbon Clouds Scanner MT4</b> is a paid indicator for MetaTrader 4. It draws a ribbon of moving averages with up to five filled clouds, graded so a cloud shows a stronger core band as it widens, plus a width score, the slowest cloud of a higher timeframe, pullback and squeeze-to-expansion marks, a <b>trend pullback</b> (an EMA 50/200 trend with a pullback into the EMA 10/20 zone) and an <b>EMA pullback scanner</b>, and a scanner of the same ribbon state on other symbols and timeframes. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+<div class="callout"><p><b>It draws, marks and alerts. It does not trade.</b> It shows how a set of moving averages is ordered. It is not a signal system and it promises no profit. The section How it was checked shows what was tested and what was not.</p></div>
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page.</p>
+<h2>What's new in 1.1</h2>
+<ul>
+<li><b>Trend pullback (off by default).</b> A second pullback mark next to the ribbon pullback mark: an EMA 50 above or below EMA 200 trend with a slope filter, a pullback of price into the EMA 10/20 zone, a big-bar filter and a cooldown. The chart draws a zone box and an arrow per signal, on closed bars only.</li>
+<li><b>EMA pullback scanner:</b> a "PB" column per timeframe in the scanner shows, for every symbol, whether a trend pullback happened now or how many bars ago.</li>
+<li>A dashboard row ("Trend pullback: up trend, 3 bars ago") and an alert on the signal.</li>
+<li>New inputs sit at the end of the list and five new buffers after the old ones (MT5 134 to 138, MT4 114 to 118); every 1.0 input and buffer keeps its place.</li>
+</ul>
+<p>With the switch off, the default, everything works as in 1.0.</p>
+<h2>In plain words</h2>
+<p>A <b>moving average</b> is the average close of the last few bars. A short one (5 bars) follows price closely; a long one (50 bars) moves slowly. A <b>ribbon</b> is several of them on one chart, from fast to slow.</p>
+<p>When every faster line sits above the next slower one, the ribbon is <b>aligned up</b>: recent prices are above older ones at every length. Aligned down is the mirror. When the lines cross each other the ribbon is <b>tangled</b>, and when they bunch close together it is <b>compressed</b>.</p>
+<p>A <b>cloud</b> is the space between two of the lines, filled in. It is green when the faster line of the pair is above the slower one and red when it is below. Two clouds, 5/12 and 34/50, are a popular way to read a short-term and a longer-term direction at a glance.</p>
+<p>The ribbon describes the trend that has already happened. It does not say what price will do next.</p>
+<h2>What you see on the chart</h2>
+<ol>
+<li>The lines of the chosen set, each coloured by its direction: green while it is at or above the slowest line, red below it, and paler while it moves against that side.</li>
+<li>The clouds between the pairs of the set, up to five. The candles stay in front of the clouds, so the bars are never hidden. A cloud grows a stronger core band as it widens: none below half an ATR, the largest at about two ATRs. On a dark chart the fills switch to quieter tones by themselves. In MetaTrader 4 a cloud is drawn as vertical bars, one per chart bar, so at wide zoom it looks striped.</li>
+<li>A small dot where the slowest cloud changes colour.</li>
+<li>The name of each line at its right end. A long ribbon (more than six lines) names only its fastest and slowest line.</li>
+<li>The slowest cloud of a higher timeframe as two dotted lines (one step up by default: H1 shows H4, H4 shows D1).</li>
+<li>An arrow where a pullback ends and a diamond where a compressed ribbon becomes aligned (squeeze to expansion).</li>
+<li>Trend pullback (switch it on in the last input group): an outline box over the EMA 10/20 zone and an arrow below (up) or above (down) the signal bar, and one more dashboard row.</li>
+<li>Dashboard rows at the bottom right: the state with the width score, whether the higher-timeframe cloud agrees, how many bars ago the last squeeze to expansion and the last pullback were, and the set in use.</li>
+<li>A scanner panel (top right by default): the ribbon state and width score of each symbol and timeframe, and with the trend pullback on a PB column per timeframe (pullback now, or bars ago). Click a cell to open that chart. The chart's right margin widens so the panel, the line names and the rows sit past the last bar and never cover it. The margin goes back when you remove the indicator.</li>
+</ol>
+<h3>Worked example</h3>
+<p>EURUSD H1, default inputs, from the test data of this indicator (broker history, server time). On the bar of 2026-10-09 10:00 the ribbon was tangled one bar before; at this close (1.12308) the lines were EMA 5 1.12277, EMA 12 1.12218, EMA 34 1.12122, EMA 50 1.12121. Every line is above the next slower one, so the state becomes Aligned up and the alignment alert fires when the next bar opens. The ribbon was 2.02 ATRs wide. Note how close EMA 34 and EMA 50 are: aligned only needs each line above the next, however small the gap.</p>
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Type</td><td>Indicator for MetaTrader 4, in the chart window</td></tr>
+<tr><td>Line sets</td><td>Clouds 5/12 + 34/50 (default), GMMA 3-15 and 30-60, Madrid ribbon 5 to 100, 20/50/100/200, five clouds 8/9, 5/12, 34/50, 72/89, 180/200, or your own 2-20 lines with up to 5 clouds</td></tr>
+<tr><td>Moving averages</td><td>SMA, EMA, SMMA, LWMA, HMA, DEMA and TEMA</td></tr>
+<tr><td>State</td><td>Aligned up, aligned down, compressed (narrower than 0.5 ATR by default) or tangled</td></tr>
+<tr><td>When a value is final</td><td>When its bar has closed. Data on the forming bar stays empty.</td></tr>
+<tr><td>After a reload or timeframe change</td><td>The same closed bars give the same values. Old events send no alerts.</td></tr>
+<tr><td>Alerts</td><td>The ribbon becomes aligned; the slowest cloud flips; squeeze to expansion; pullback mark; trend pullback signal (when switched on); the higher-timeframe cloud starts or stops agreeing (off by default); a scanner cell becomes aligned or shows a new trend pullback. Pop-up, sound, push, e-mail. Closed bars only.</td></tr>
+<tr><td>Trades</td><td>No. It places no orders.</td></tr>
+<tr><td>Other products needed</td><td>None</td></tr>
+<tr><td>Tested on</td><td>EURUSD, GBPJPY, XAUUSD and BTCUSD, H1, H4 and D1 (plus 223 tester runs of the harness)</td></tr>
+</table></div>
+<h2>Quick start</h2>
+<ol>
+<li>Attach the indicator to any chart. The defaults work without optimising.</li>
+<li>Read the dashboard rows: state and width score, the higher-timeframe cloud, the last squeeze and pullback.</li>
+<li>Choose another set or moving-average type in the Ribbon group. Five clouds and HMA are there for traders who use them.</li>
+<li>Set the scanner symbols (Market Watch or your own list) and timeframes. Click a cell to open that chart.</li>
+<li>For the trend pullback, switch it on in the last input group. The defaults are a starting point, not tuned values.</li>
+<li>Switch on the alerts you want in the Alert events group.</li>
+</ol>
+<h2>Who it is for</h2>
+<p>Traders who read trend direction from moving averages: the EMA-cloud style with 5/12 and 34/50, GMMA users, and anyone who wants to see at once whether short and long averages agree. It is a reading tool. It is not for someone who wants an automatic buy and sell signal.</p>
+<h2>How it works under the hood</h2>
+<h3>Lines</h3>
+<p>Each line is a moving average of the close (SMA, EMA, SMMA, LWMA, HMA, DEMA and TEMA). EMA and SMMA start from the simple average of their first bars, then run recursively. A line is <b>rising</b> when its value is above its value one bar before (equal counts as falling). Its colour: rising and at or above the slowest line = up; falling and at or above it = up, fading; rising below it = down, recovering; falling below it = down. The slowest line itself is up while rising and down while falling.</p>
+<h3>State</h3>
+<p>On each closed bar: <b>aligned up</b> when every line is above the next slower one, <b>aligned down</b> when every line is below it. Otherwise <b>compressed</b> when the width is below the "Compressed" input, else <b>tangled</b>. The width is (highest line - lowest line) / ATR(14), the ATR being the simple average of the true range. Two values count as equal within a relative 1e-10, so a tie is never aligned.</p>
+<h3>Clouds</h3>
+<p>A cloud is a pair (fast, slow) of the set. It is up when the fast line is above the slow one, otherwise down. The trend cloud is the last (slowest) pair: the dot and the cloud alert follow it. Where clouds overlap, the faster cloud is drawn on top.</p>
+<h3>Graded clouds and the width score</h3>
+<p>The core band of a cloud covers a share of the cloud's height: (|fast - slow| / ATR - 0.5) / 2, from 0 up to 70 %, centred in the cloud. The <b>width score</b> (0-100) is the share of the last 100 bars, this one included, whose ribbon width was not larger than this bar's. 100 means the widest ribbon of the last 100 bars.</p>
+<h3>Pullback, squeeze to expansion, higher timeframe</h3>
+<p><b>Pullback mark:</b> the lines are split into a fast half and a slow half. An up mark prints when the slow half is aligned up, the fast half is aligned up and entirely above the slow half, and within the previous 10 bars the lowest fast line had touched the slow half while the slow half stayed aligned up. Down is the mirror.</p>
+<p><b>Squeeze to expansion:</b> the state was compressed on the bar before and is aligned now.</p>
+<p><b>Higher-timeframe cloud:</b> the slowest pair computed on the closes of the higher timeframe. A chart bar shows the value of the last higher-timeframe bar that closed at or before the chart bar opened, so it never changes afterwards. It <b>agrees</b> when it points the same way as this chart's slowest cloud.</p>
+<h3>Trend pullback (1.1)</h3>
+<p>It runs on its own, apart from the ribbon lines, with five numbers you can change: the <b>trend</b> EMAs (50 and 200), the <b>zone</b> EMAs (10 and 20), the slope bars, the smallest slope and the big-bar limit. On each closed bar it needs all of these: (1) <b>trend up</b>: EMA 50 above EMA 200, and the slope of EMA 50, (EMA 50 now - EMA 50 five bars ago) / (5 x ATR), above 0.03 ATR per bar; (2) the bar's <b>low reached the zone</b> (the low is at or below the higher of EMA 10 and EMA 20); (3) its <b>close held</b> (at or above the lower of the two) and stayed above EMA 50; (4) the bar before did <b>not</b> touch the zone, so price comes into it; (5) the bar is not a <b>big bar</b>: its range is at most 2 ATR; (6) at least 10 bars have passed since the previous signal. Down is the mirror. EMAs start from the simple average of their first bars, as the ribbon lines do; the ATR is the 14-bar simple average of the true range. The zone box spans the EMA 10/20 band on the signal bar and is drawn as an outline for 6 bars. The signal never changes after its bar has closed.</p>
+<h3>Scanner</h3>
+<p>For each symbol and timeframe the scanner reads the last "Closed bars the scan reads" bars (500 by default) and runs the same rules. A cell shows the state of the last closed bar as a mark (+ aligned up, – aligned down, • compressed, · tangled) with the width score, tinted green, red, amber or grey. A cell that became aligned in the last two bars is drawn stronger. With the trend pullback on, each timeframe gets a second column, PB: the newest trend pullback of the same bars, as a mark and "now" (on the last closed bar) or the number of closed bars ago, up to 99; a dash means none in the last 99 bars.</p>
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Input</th><th>Default</th><th>What it does</th></tr>
+<tr><td>Lines</td><td>Clouds 5/12 + 34/50</td><td>GMMA, Madrid ribbon, 20/50/100/200, five clouds or My lines.</td></tr>
+<tr><td>Moving average type</td><td>EMA</td><td>SMA, EMA, SMMA, LWMA, HMA, DEMA and TEMA.</td></tr>
+<tr><td>My lines</td><td>8,21,50,200</td><td>Periods, comma separated (2-20 lines, 2-500 bars).</td></tr>
+<tr><td>My clouds</td><td>8/21,50/200</td><td>Fast/slow pairs of my lines (up to 5).</td></tr>
+<tr><td>Compressed</td><td>0.5</td><td>The ribbon is compressed when narrower than this many ATRs (0.1-3).</td></tr>
+<tr><td>Higher-timeframe cloud</td><td>true</td><td>The slowest pair on a higher timeframe.</td></tr>
+<tr><td>Its timeframe</td><td>current</td><td>Current = one step up (M15, H1, H4, D1 or W1). On W1 and above there is none.</td></tr>
+<tr><td>Fill the clouds</td><td>true</td><td>Draw the cloud fills.</td></tr>
+<tr><td>Graded clouds</td><td>true</td><td>A stronger core band as the cloud widens.</td></tr>
+<tr><td>Candles in front of the clouds</td><td>true</td><td>Sets the chart to draw candles in front. Your setting comes back when you remove the indicator.</td></tr>
+<tr><td>Line names at the right end</td><td>true</td><td>Labels.</td></tr>
+<tr><td>Dot where the slowest cloud flips</td><td>true</td><td>Switch.</td></tr>
+<tr><td>Pullback marks / Squeeze-to-expansion marks</td><td>true / true</td><td>Switches.</td></tr>
+<tr><td>Marks kept per kind</td><td>40</td><td>1-200, the newest are kept.</td></tr>
+<tr><td>Dashboard rows</td><td>true</td><td>The rows at the bottom right.</td></tr>
+<tr><td>Show the scanner</td><td>true</td><td>Switch.</td></tr>
+<tr><td>Which symbols, my list, suffix, most symbols</td><td>Market Watch, 5 names, none, 10</td><td>Market Watch or your list (1-60). A broker suffix is found automatically.</td></tr>
+<tr><td>Timeframes</td><td>M15,H1,H4</td><td>Comma separated.</td></tr>
+<tr><td>Closed bars the scan reads per cell</td><td>500</td><td>300-5000.</td></tr>
+<tr><td>Corner, distances, font size</td><td>top right, 10, 24, 9</td><td>Panel layout.</td></tr>
+<tr><td>Clicking a cell opens that chart, template</td><td>true, none</td><td>Optional template for the opened chart.</td></tr>
+<tr><td>Panel, text and muted colours</td><td>Soft Desk</td><td>Scanner colours.</td></tr>
+<tr><td>Debug log for bug reports</td><td>false</td><td>See Found a problem?</td></tr>
+<tr><td>Pop-up alert</td><td>true</td><td>Alert window in the terminal.</td></tr>
+<tr><td>Play a sound</td><td>false</td><td>Plays the sound file below.</td></tr>
+<tr><td>Sound file</td><td>alert.wav</td><td>File from the terminal Sounds folder.</td></tr>
+<tr><td>Push notification</td><td>true</td><td>Needs your MetaQuotes ID.</td></tr>
+<tr><td>E-mail</td><td>false</td><td>Needs e-mail set up in the terminal options.</td></tr>
+<tr><td>Alert: the ribbon becomes aligned</td><td>true</td><td>Switch.</td></tr>
+<tr><td>Alert: the slowest cloud flips</td><td>true</td><td>Switch.</td></tr>
+<tr><td>Alert: squeeze to expansion / pullback mark</td><td>true / true</td><td>Switches.</td></tr>
+<tr><td>Alert: the higher-timeframe cloud starts or stops agreeing</td><td>false</td><td>Switch.</td></tr>
+<tr><td>Alert: a scanner cell becomes aligned</td><td>true</td><td>Switch. It also covers a new trend pullback in a cell when that alert is on.</td></tr>
+<tr><td>Trend pullback</td><td>false</td><td>The switch for everything new in 1.1. Wrong values switch it off with a message in the Experts tab.</td></tr>
+<tr><td>Trend: fast EMA / slow EMA</td><td>50 / 200</td><td>The trend is up when the fast one is above the slow one (down when below) and its slope is above the limit below.</td></tr>
+<tr><td>Zone: fast EMA / slow EMA</td><td>10 / 20</td><td>The band price must come into. Both must be below the trend's fast EMA.</td></tr>
+<tr><td>Slope bars / smallest slope</td><td>5 / 0.03</td><td>Slope of the trend's fast EMA over that many bars, in ATRs per bar (0 to 1). Flatter means no trend and no signal.</td></tr>
+<tr><td>Skip a bar wider than (ATRs)</td><td>2.0</td><td>Big-bar filter, 0.5 to 10.</td></tr>
+<tr><td>Bars between two signals</td><td>10</td><td>Cooldown, 0 to 200.</td></tr>
+<tr><td>Scanner: pullback column / Alert: trend pullback signal</td><td>true / true</td><td>Switches.</td></tr>
+</table></div>
+<h2>Alerts and Expert Advisor use</h2>
+<p><b>Alerts.</b> One message per closed bar, sent when the next bar opens, listing every event of that bar, for example: the ribbon is aligned up (clouds 5/12 + 34/50 EMA). Nothing is sent while the history loads, twice for the same bar, or in the Strategy Tester.</p>
+<p><b>Buffers for Expert Advisors</b> (iCustom). The data buffers come first. The forming bar stays empty: read from shift 1.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Buffer</th><th>Content</th></tr>
+<tr><td>0</td><td>State: 1 aligned up, -1 aligned down, 2 compressed, 0 tangled</td></tr>
+<tr><td>1</td><td>Width in ATRs</td></tr>
+<tr><td>2</td><td>Slowest cloud: 1 up, -1 down</td></tr>
+<tr><td>3</td><td>Became aligned on this bar: 1 up, -1 down</td></tr>
+<tr><td>4</td><td>Slowest cloud flipped on this bar: 1 up, -1 down</td></tr>
+<tr><td>5</td><td>Line colours, packed: sum of colour(k) x 4^k (0 up, 1 up fading, 2 down recovering, 3 down; k = 0 the fastest line)</td></tr>
+<tr><td>6</td><td>Clouds, packed: sum of d(j) x 6^j, d = (3 if up else 0) + tier - 1, tier 1-3 by width in ATRs (below 0.5, below 1.5, above)</td></tr>
+<tr><td>7</td><td>Width score 0-100</td></tr>
+<tr><td>8</td><td>Squeeze to expansion on this bar: 1 up, -1 down</td></tr>
+<tr><td>9</td><td>Pullback mark on this bar: 1 up, -1 down</td></tr>
+<tr><td>10 / 11</td><td>Higher-timeframe fast / slow line</td></tr>
+<tr><td>12</td><td>Higher-timeframe cloud agrees: 1 yes, 0 no</td></tr>
+<tr><td>13</td><td>Agreement changed on this bar (the new value)</td></tr>
+<tr><td>MT5 134 / MT4 114</td><td>1.1 trend pullback signal on this bar: 1 up, -1 down (empty when the switch is off)</td></tr>
+<tr><td>MT5 135 / MT4 115</td><td>1.1 trend filter: 1 up, -1 down, 0 none</td></tr>
+<tr><td>MT5 136, 137 / MT4 116, 117</td><td>1.1 zone high and zone low (EMA 10/20 by default)</td></tr>
+<tr><td>MT5 138 / MT4 118</td><td>1.1 slope of the trend EMA, ATRs per bar</td></tr>
+</table></div>
+<h2>How it was checked</h2>
+<ul>
+<li><b>Values:</b> compared with an independent Python version of the rules, on broker history. 55 files (EURUSD, GBPJPY, XAUUSD; H1, H4; 7 input settings, which cover every line set and moving-average type) held 7,377,757 buffer values and 27,343 events. There were 0 differences.</li>
+<li><b>Trend pullback:</b> its signal, trend filter, zone and slope were compared bar by bar with a second Python version of the same rules, with the default inputs and two other settings (EMA 30/100 with a 8/21 zone, and EMA 21/55 with a 5/13 zone), in the same files.</li>
+<li><b>Repaint:</b> 55 Strategy Tester runs (1 with every tick, 54 with open prices only). 365,739 closed bars were compared with the values read when they closed. 0 changed after the close, and 0 values appeared on the forming bar.</li>
+<li><b>Error check:</b> 55 finished MT4 Strategy Tester runs of the test harness, 0 error lines in the tester log. Same indicator source as the MT5 edition, compiled with the MT4 compiler.</li>
+</ul>
+<p><b>Trading-rule test:</b> I have not tested the ribbon state, the cloud flips, the marks or the trend pullback as a trading rule, and I make no claim about what price does after them.</p>
+<p><b>Not tested:</b> alerts on a live chart (the tester is silent for alerts), the scanner cells against the same rules (they use the same engine, but no cell test was run on this platform), and the MQL5 Market validator itself.</p>
+<h2>Limits</h2>
+<ul>
+<li>Moving averages lag by design. Alignment and cloud flips come after the move has started.</li>
+<li>Aligned needs every line in order. With many lines, or with the fast HMA, it is rare: on the five-cloud set with HMA about 2 % of bars were aligned in my data, against about 31 % with EMA.</li>
+<li>A line needs as many bars as its period before it has a value, so a long line (200) starts late on a short history.</li>
+<li>The higher-timeframe cloud needs that timeframe's history. Until it has loaded, the row says loading history; the indicator keeps trying for about 8 minutes, and if the history is still missing after that, reload the chart.</li>
+<li>It gives no stop loss, target or lot size.</li>
+<li>Alerts need the terminal to be running with the chart open.</li>
+<li>The trend pullback is a mark, not a tested entry. Its defaults (EMA 50/200, zone 10/20, slope 0.03 ATR per bar, big bar 2 ATR, cooldown 10 bars) are common starting values, not optimised ones, and the pullback is only known when the bar closes.</li>
+</ul>
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No value changes after its bar has closed. The lines and clouds are also drawn on the forming bar, as any moving average is, but the state, the events and the alerts use closed bars only.</p>
+<p><b>What happens if I change the timeframe or reload the chart?</b> The indicator reads the closed bars again and gives the same values for the same history and inputs.</p>
+<p><b>How is the trend pullback different from the pullback mark?</b> The pullback mark reads the ribbon lines (fast half stacked above the slow half after touching it). The trend pullback ignores the ribbon: it needs an EMA 50/200 trend, a pullback into the EMA 10/20 zone, a calm bar and a cooldown. They can agree or not; each has its own switch and alert.</p>
+<p><b>Why are my candles in front of the clouds?</b> So the clouds never hide a bar. Switch "Candles in front of the clouds" off to keep your own chart setting.</p>
+<p><b>Can I use my own periods?</b> Yes: choose My lines, type the periods, and pair them into clouds as fast/slow.</p>
+<p><b>Can an Expert Advisor read it?</b> Yes. Read the buffers listed under Alerts and Expert Advisor use, from shift 1.</p>
+<p><b>Is there a MetaTrader 5 version?</b> Yes, <b><i>MA Ribbon Clouds Scanner</i></b>, with the same rules.</p>
+<h2>Try it first</h2>
+<p>Run the free demo in the Strategy Tester in visual mode on your own symbol and timeframe. Check the clouds, the marks and the dashboard rows against the candles before you buy. The scanner needs live symbols, so it shows less in the tester.</p>
+<h2>Works well with</h2>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Product</th><th>How to use them together</th><th>Why</th></tr>
+<tr><td><b><i><a href="/tools/anchored-vwap-bands-signals-mt4/">Anchored VWAP Bands Signals MT4</a></i></b></td><td>Add it to the same chart.</td><td>EMA-cloud traders often read the clouds together with a VWAP. It draws the VWAP from the last swing and the day open.</td></tr>
+<tr><td><b><i><a href="/tools/session-levels-mt4/">Session Levels MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws session boxes and the previous day and week levels, for where a trend meets a level.</td></tr>
+<tr><td><b><i><a href="/tools/htf-candle-sweep-signals-mt4/">HTF Candle Sweep MT4</a></i></b></td><td>Add it to the same chart.</td><td>It draws the candles of a higher timeframe on this chart, the same idea as the higher-timeframe view of the ribbon.</td></tr>
+</table></div>
+<h2>Related products</h2>
+<ul>
+<li><b><i><a href="/tools/ma-ribbon-clouds-scanner/">MA Ribbon Clouds Scanner</a></i></b>: the same indicator for MetaTrader 5.</li>
+<li><b><i><a href="https://www.mql5.com/en/market/product/214291" target="_blank" rel="noopener">MA Ribbon Clouds Signals MT4</a></i></b>: the free edition (two clouds, four moving-average types, no score, marks, higher timeframe or scanner).</li>
+<li><b><i><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></i></b></li>
+</ul>
+<h2>Custom work</h2>
+<p>Want an EA that trades this indicator, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Repeat what went wrong.</li>
+<li>Open the Experts tab in the Toolbox. Copy the lines that start with "DBG" and paste them in a comment on this page, with the symbol and timeframe.</li>
+<li>Set the debug log back to false.</li>
+</ol>
+<p>The debug lines never contain your account number, name, server, balance or equity.</p>
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+<p><i>Trading involves risk of loss. Past behaviour of an indicator does not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get MA Ribbon Clouds Scanner MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/214293" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="49" data-types="trend|multi-timeframe|multicurrency" data-seq="214292" data-name="ma ribbon clouds scanner">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/ma-ribbon-clouds-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/ma-ribbon-clouds-scanner/">MA Ribbon Clouds Scanner</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">49 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro draws up to five graded clouds and adds a width score, the slowest cloud of a higher timeframe, pullback and squeeze-to-expansion marks, and a scanner of the same ribbon state on other symbols and timeframes.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/ma-ribbon-clouds-scanner/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/214292" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Sun, 20 Dec 2026 22:37:36 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
