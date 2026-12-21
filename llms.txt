@@ -1,8 +1,8 @@
 # DailyScalper
 
 > Independent weekly screening of public copy-trading strategies on RoboForex and
-> LiteFinance. 546 strategies screened, 108 flagged as martingale,
-> 20 published. Last updated 2026-12-20.
+> LiteFinance. 546 strategies screened, 109 flagged as martingale,
+> 19 published. Last updated 2026-12-21.
 
 DailyScalper ranks copy-trading strategies by return per unit of drawdown
 (yield divided by maximum drawdown) rather than by headline profit, because
@@ -24,28 +24,27 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 ## Current rankings
 
 ### RoboForex (yield over a rolling 3-month window, broker-published drawdown)
-1. Forex Take e Stop — yield 35.2%, max drawdown 4.39%, 162 trades, 12 copiers, score 8.02
-2. Nasdaq — yield 66.68%, max drawdown 9.12%, 580 trades, 4 copiers, score 7.31
-3. Lucky Cat MT4 — yield 36%, max drawdown 6.46%, 112 trades, 4 copiers, score 5.57
-4. OVFX Smart Wallet 1 — yield 45.25%, max drawdown 8.46%, 162 trades, 79 copiers, score 5.35
-5. Bitcoin SET6 — yield 90.9%, max drawdown 25.14%, 176 trades, 5 copiers, score 3.62
-6. Lone Wolf — yield 45.39%, max drawdown 17.7%, 108 trades, 9 copiers, score 2.56
-7. TradeWithEase — yield 47.7%, max drawdown 20.11%, 86 trades, 110 copiers, score 2.37
-8. SIMONIQ — yield 41.37%, max drawdown 23.05%, 7456 trades, 15 copiers, score 1.79
-9. SATYA  AUDCAD — yield 42.3%, max drawdown 24.11%, 497 trades, 17 copiers, score 1.75
-10. Stable Profit Cent — yield 31.78%, max drawdown 26.2%, 2444 trades, 6 copiers, score 1.21
+1. Nasdaq — yield 72.72%, max drawdown 9.12%, 603 trades, 4 copiers, score 7.97
+2. Forex Take e Stop — yield 32.11%, max drawdown 4.39%, 182 trades, 12 copiers, score 7.31
+3. OVFX Smart Wallet 1 — yield 43.36%, max drawdown 8.46%, 169 trades, 82 copiers, score 5.13
+4. Fimathe k4 pro — yield 42.99%, max drawdown 9.01%, 52 trades, 9 copiers, score 4.77
+5. Bitcoin SET6 — yield 87.48%, max drawdown 25.14%, 174 trades, 5 copiers, score 3.48
+6. Lone Wolf — yield 43.97%, max drawdown 17.7%, 121 trades, 9 copiers, score 2.48
+7. SATYA  AUDCAD — yield 42.4%, max drawdown 24.11%, 512 trades, 17 copiers, score 1.76
+8. SIMONIQ — yield 39.54%, max drawdown 23.05%, 8149 trades, 15 copiers, score 1.72
+9. Hannes 2 — yield 34.51%, max drawdown 34.51%, 65 trades, 4 copiers, score 1
 
 ### LiteFinance (yield all-time, drawdown derived from the published curve, lower bound)
-1. Nicolas_Pham — yield 1572.46%, drawdown at least 4.09%, risk 3/10, 4 copiers, score 314.49
-2. TradingSCapital — yield 611.63%, drawdown at least 2.4%, risk 2/10, 372 copiers, score 122.33
-3. TS_ISP — yield 1748.03%, drawdown at least 16.97%, risk 5/10, 7 copiers, score 103.01
-4. Blue_Dragon — yield 131.82%, drawdown at least 3.85%, risk 3/10, 21 copiers, score 26.36
-5. Super_ProfitX2 — yield 74.65%, drawdown at least 0%, risk 3/10, 5 copiers, score 14.93
-6. Golden_Eye — yield 167.95%, drawdown at least 12.99%, risk 2/10, 84 copiers, score 12.93
-7. World of EA — yield 63.04%, drawdown at least 4.68%, risk 2/10, 3 copiers, score 12.61
-8. Atlas_Capital — yield 44.34%, drawdown at least 5.13%, risk 3/10, 66 copiers, score 8.64
-9. steady_pips — yield 65.81%, drawdown at least 10.7%, risk 2/10, 8 copiers, score 6.15
-10. QUANTA — yield 142.74%, drawdown at least 29.25%, risk 5/10, 14 copiers, score 4.88
+1. Nicolas_Pham — yield 1600.84%, drawdown at least 4.09%, risk 3/10, 5 copiers, score 320.17
+2. TS_ISP — yield 1895.14%, drawdown at least 15.42%, risk 5/10, 7 copiers, score 122.9
+3. TradingSCapital — yield 611.44%, drawdown at least 2.4%, risk 2/10, 372 copiers, score 122.29
+4. Blue_Dragon — yield 139.5%, drawdown at least 3.04%, risk 3/10, 22 copiers, score 27.9
+5. FXRobotEmpireH1 — yield 112.15%, drawdown at least 0%, risk 2/10, 26 copiers, score 22.43
+6. World of EA — yield 63.04%, drawdown at least 4.68%, risk 2/10, 3 copiers, score 12.61
+7. Golden_Eye — yield 155.02%, drawdown at least 12.99%, risk 2/10, 84 copiers, score 11.93
+8. Atlas_Capital — yield 44.94%, drawdown at least 5.1%, risk 3/10, 66 copiers, score 8.81
+9. steady_pips — yield 66.34%, drawdown at least 10.7%, risk 2/10, 8 copiers, score 6.2
+10. QUANTA — yield 154.89%, drawdown at least 29.25%, risk 5/10, 14 copiers, score 5.3
 
 ## Limitations (please quote these alongside the rankings)
 

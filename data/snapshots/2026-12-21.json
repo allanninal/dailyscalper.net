@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-21",
+  "entries": {
+    "roboforex:bbbb-77052960": {
+      "rank": 1,
+      "yieldPct": 72.72,
+      "score": 7.97
+    },
+    "roboforex:bbbb-77046491": {
+      "rank": 2,
+      "yieldPct": 32.11,
+      "score": 7.31
+    },
+    "roboforex:bbba-37352761": {
+      "rank": 3,
+      "yieldPct": 43.36,
+      "score": 5.13
+    },
+    "roboforex:bbba-27448934": {
+      "rank": 4,
+      "yieldPct": 42.99,
+      "score": 4.77
+    },
+    "roboforex:bbba-27486913": {
+      "rank": 5,
+      "yieldPct": 87.48,
+      "score": 3.48
+    },
+    "roboforex:bbbb-77056003": {
+      "rank": 6,
+      "yieldPct": 43.97,
+      "score": 2.48
+    },
+    "roboforex:bbba-37200368": {
+      "rank": 7,
+      "yieldPct": 42.4,
+      "score": 1.76
+    },
+    "roboforex:bbba-37389684": {
+      "rank": 8,
+      "yieldPct": 39.54,
+      "score": 1.72
+    },
+    "roboforex:bbba-37302698": {
+      "rank": 9,
+      "yieldPct": 34.51,
+      "score": 1
+    },
+    "litefinance:1018499": {
+      "rank": 1,
+      "yieldPct": 1600.84,
+      "score": 320.17
+    },
+    "litefinance:2692560": {
+      "rank": 2,
+      "yieldPct": 1895.14,
+      "score": 122.9
+    },
+    "litefinance:1143035": {
+      "rank": 3,
+      "yieldPct": 611.44,
+      "score": 122.29
+    },
+    "litefinance:1216727": {
+      "rank": 4,
+      "yieldPct": 139.5,
+      "score": 27.9
+    },
+    "litefinance:2338900": {
+      "rank": 5,
+      "yieldPct": 112.15,
+      "score": 22.43
+    },
+    "litefinance:2537031": {
+      "rank": 6,
+      "yieldPct": 63.04,
+      "score": 12.61
+    },
+    "litefinance:2129983": {
+      "rank": 7,
+      "yieldPct": 155.02,
+      "score": 11.93
+    },
+    "litefinance:1720071": {
+      "rank": 8,
+      "yieldPct": 44.94,
+      "score": 8.81
+    },
+    "litefinance:843190": {
+      "rank": 9,
+      "yieldPct": 66.34,
+      "score": 6.2
+    },
+    "litefinance:4369732": {
+      "rank": 10,
+      "yieldPct": 154.89,
+      "score": 5.3
+    }
+  }
+}
