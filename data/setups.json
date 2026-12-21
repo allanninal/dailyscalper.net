@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:05:11.979Z",
+ "generatedAt": "2026-12-21T10:11:13.305Z",
  "feedAt": "2026-12-21T10:00",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163887769083453",
-   "video": null
+   "video": {
+    "id": "fdt3jdt4I5k",
+    "title": "Amazon buy: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122163797607083453",
