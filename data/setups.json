@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:20:10.376Z",
+ "generatedAt": "2026-12-21T16:25:24.080Z",
  "feedAt": "2026-12-21T16:15",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163918105083453",
-   "video": null
+   "video": {
+    "id": "w-UoqoMUNIY",
+    "title": "Why I'm buying Comcast today"
+   }
   },
   {
    "id": "884170384769932_122163895371083453",
