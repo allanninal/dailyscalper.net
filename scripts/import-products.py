@@ -9,7 +9,8 @@ Per MQL5 product id (from title.txt "MQL5 ID: n"):
   description  the newest bundle's listing-description.html (bundle folder names start upload-YYYY-MM-DD), reduced to
                safe tags; links to the author's other products point at their page on this site when it has one;
                MQL5 freelance-job links become https://www.allanninal.dev/hire/
-  screenshots  newest copy of each screenshot name across that product's bundles, up to 8, resized to 1200 px wide WebP
+  screenshots  newest copy of each screenshot name across that product's bundles, up to 8, resized to 1200 px wide WebP;
+               a bundle whose screenshots/ holds a ".replace" file (media refresh) drops all older screenshots
   version      "Version:" from title.txt
 The site's catalogue (data/catalog.json, the allanninal.dev catalogue that scripts/catalog.mjs fetches) stays the source
 of which products are listed; ids found locally but missing from it are reported, not published.
@@ -116,6 +117,7 @@ for pid in catalogue:
     for b in bl:  # oldest first, newer copies overwrite by file name
         sd = b["dir"] / "screenshots"
         if sd.is_dir():
+            if (sd / ".replace").exists(): shots = {}  # a media refresh bundle replaces every older screenshot
             for f in sorted(sd.iterdir()):
                 if f.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp"): shots[f.name] = f
     picked = [shots[k] for k in sorted(shots)][:MAX_SHOTS]
@@ -128,6 +130,8 @@ for pid in catalogue:
         w, h = subprocess.run(["magick", "identify", "-format", "%w %h", str(o)], capture_output=True, text=True).stdout.split()
         outs.append({"src": f"/assets/products/{pid}/{o.name}", "w": int(w), "h": int(h),
                      "alt": re.sub(r"^\d+[-_ ]*", "", f.stem).replace("-", " ").replace("_", " ").strip().capitalize()})
+    for stale in d.glob("*.webp"):  # drop images no longer shown (e.g. replaced by a media refresh)
+        if stale.name not in {o["src"].rsplit("/", 1)[1] for o in outs}: stale.unlink()
     products[str(pid)] = {"id": pid, "slug": slugs.get(pid) or str(pid), "version": newest["version"],
                           "listed": newest["date"], "lead": first_text(desc), "html": desc, "shots": outs}
 
