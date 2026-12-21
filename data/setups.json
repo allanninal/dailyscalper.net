@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-21T10:42:32.892Z",
- "feedAt": "2026-12-21T10:25",
+ "generatedAt": "2026-12-21T12:00:56.419Z",
+ "feedAt": "2026-12-21T11:55",
  "setups": [
+  {
+   "id": "884170384769932_122163895371083453",
+   "folder": "2026-12-21-daily-s5",
+   "key": "nke",
+   "kind": "daily",
+   "session": "s5",
+   "sym": "NKE",
+   "title": "NIKE · NKE",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    31.95,
+    32.12
+   ],
+   "sl": 32.35,
+   "tp1": 31.5,
+   "tp2": 31,
+   "from_utc": "2026-12-18T12:00",
+   "to_utc": "2026-12-21T21:00",
+   "posted_utc": "2026-12-21T11:50",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163895371083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163889317083453",
    "folder": "2026-12-21-daily-s2",
