@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T16:25:24.080Z",
- "feedAt": "2026-12-21T16:15",
+ "generatedAt": "2026-12-21T17:05:05.925Z",
+ "feedAt": "2026-12-21T17:00",
  "setups": [
   {
    "id": "884170384769932_122163918105083453",
@@ -23,7 +23,7 @@
    "from_utc": "2026-12-18T12:00",
    "to_utc": "2026-12-21T21:00",
    "posted_utc": "2026-12-21T16:11",
-   "state": "pending",
+   "state": "triggered",
    "result_r": null,
    "usd": null,
    "exit": null,
