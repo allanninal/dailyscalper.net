@@ -376,6 +376,14 @@
    "logo": "ichimoku-alignment-signals",
    "page": null,
    "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every…"
+  },
+  {
+   "id": "linear-regression-channel-signals",
+   "name": "Linear Regression Channel",
+   "kind": "indicator",
+   "logo": "linear-regression-channel-signals",
+   "page": null,
+   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R²), its slope and where the last close sits; the endpoint…"
   }
  ],
  "editions": [
@@ -4408,6 +4416,100 @@
    "seq": 219609
   },
   {
+   "id": "219611",
+   "name": "Linear Regression Channel Signals",
+   "family": "linear-regression-channel-signals",
+   "family_name": "Linear Regression Channel",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT5",
+   "platform_label": "MetaTrader 5",
+   "price": 0,
+   "free": true,
+   "url": "https://www.mql5.com/en/market/product/219611",
+   "store": "MQL5 Market",
+   "types": [
+    "Trend",
+    "Channels"
+   ],
+   "types_source": "title.txt",
+   "logo": "linear-regression-channel-signals",
+   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R²), its slope and where the last close sits; the endpoint…",
+   "page": null,
+   "seq": 219611
+  },
+  {
+   "id": "219613",
+   "name": "Linear Regression Scanner",
+   "family": "linear-regression-channel-signals",
+   "family_name": "Linear Regression Channel",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT5",
+   "platform_label": "MetaTrader 5",
+   "price": 35,
+   "free": false,
+   "url": "https://www.mql5.com/en/market/product/219613",
+   "store": "MQL5 Market",
+   "types": [
+    "Channels",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "title.txt",
+   "logo": "linear-regression-scanner",
+   "text": "Pro adds a best-fit length choice, lines at 1, 2 and 3 standard deviations, a dashed extension, the channel of a higher timeframe, a scanner panel for up to 40 symbols on four timeframes and a small position oscillator.",
+   "page": null,
+   "seq": 219613
+  },
+  {
+   "id": "219612",
+   "name": "Linear Regression Channel Signals MT4",
+   "family": "linear-regression-channel-signals",
+   "family_name": "Linear Regression Channel",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT4",
+   "platform_label": "MetaTrader 4",
+   "price": 0,
+   "free": true,
+   "url": "https://www.mql5.com/en/market/product/219612",
+   "store": "MQL5 Market",
+   "types": [
+    "Trend",
+    "Channels"
+   ],
+   "types_source": "title.txt",
+   "logo": "linear-regression-channel-signals",
+   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R²), its slope and where the last close sits; the endpoint…",
+   "page": null,
+   "seq": 219612
+  },
+  {
+   "id": "219615",
+   "name": "Linear Regression Scanner MT4",
+   "family": "linear-regression-channel-signals",
+   "family_name": "Linear Regression Channel",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT4",
+   "platform_label": "MetaTrader 4",
+   "price": 35,
+   "free": false,
+   "url": "https://www.mql5.com/en/market/product/219615",
+   "store": "MQL5 Market",
+   "types": [
+    "Channels",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "title.txt",
+   "logo": "linear-regression-scanner",
+   "text": "Pro adds a best-fit length choice, lines at 1, 2 and 3 standard deviations, a dashed extension, the channel of a higher timeframe, a scanner panel for up to 40 symbols on four timeframes and a small position oscillator.",
+   "page": null,
+   "seq": 219615
+  },
+  {
    "id": "tv-candlestick-pro-pine",
    "name": "Candlestick Pro for TradingView",
    "family": "candlestick-signal-alerts",
@@ -4869,14 +4971,14 @@
   }
  ],
  "counts": {
-  "editions": 199,
-  "free": 100,
-  "paid": 99,
-  "platform:MT5": 91,
-  "platform:MT4": 88,
+  "editions": 203,
+  "free": 102,
+  "paid": 101,
+  "platform:MT5": 93,
+  "platform:MT4": 90,
   "platform:TV": 20,
   "kind:ea": 21,
-  "kind:indicator": 163,
+  "kind:indicator": 167,
   "kind:utility": 15
  }
 }

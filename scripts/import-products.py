@@ -105,7 +105,9 @@ def first_text(src, n=200):
 products, missing, extra = {}, [], sorted(set(bundles) - set(catalogue))
 OUT_IMG.mkdir(parents=True, exist_ok=True)
 for pid in catalogue:
-    bl = sorted(bundles.get(pid, []), key=lambda b: (b["date"], b["dir"].parent.name))
+    # same-day bundles (upload-2026-12-20 and upload-1.1-2026-12-20): the higher version wins, then the folder name
+    vkey = lambda v: tuple(int(x) for x in re.findall(r"\d+", v or "")) or (0,)
+    bl = sorted(bundles.get(pid, []), key=lambda b: (b["date"], vkey(b["version"]), b["dir"].parent.name))
     if not bl: missing.append(pid); continue
     newest = next((b for b in reversed(bl) if (b["dir"] / "listing-description.html").exists()), None)
     if not newest: missing.append(pid); continue
