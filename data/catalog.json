@@ -360,6 +360,14 @@
    "logo": "connors-rsi",
    "page": null,
    "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…"
+  },
+  {
+   "id": "oscillator-zone-map",
+   "name": "Oscillator Zone",
+   "kind": "indicator",
+   "logo": "oscillator-zone-map",
+   "page": null,
+   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar…"
   }
  ],
  "editions": [
@@ -1396,9 +1404,9 @@
    "store": "MQL5 Market",
    "types": [
     "Trend",
-    "Levels"
+    "Channels"
    ],
-   "types_source": "family rule",
+   "types_source": "title.txt",
    "logo": "gann-hilo-swing",
    "text": "Two of W.D. Gann's tools on one chart: the HiLo Activator line (blue in an uptrend, red in a downtrend) and the 2-bar swing chart, with an arrow and an alert on the closed bar where a new trend starts.",
    "page": null,
@@ -1419,9 +1427,10 @@
    "store": "MQL5 Market",
    "types": [
     "Trend",
-    "Levels"
+    "Levels",
+    "Multicurrency"
    ],
-   "types_source": "family rule",
+   "types_source": "title.txt",
    "logo": "gann-toolkit-mt5",
    "text": "W.D. Gann's price and time tools anchored to confirmed swings: Square of 9 levels, Gann fan angles and the Gann box, plus the HiLo Activator and swing line, a multi-symbol HiLo trend table and alerts. Levels, not…",
    "page": null,
@@ -1442,9 +1451,9 @@
    "store": "MQL5 Market",
    "types": [
     "Trend",
-    "Levels"
+    "Channels"
    ],
-   "types_source": "family rule",
+   "types_source": "title.txt",
    "logo": "gann-hilo-swing",
    "text": "Two of W.D. Gann's tools on one chart: the HiLo Activator line (blue in an uptrend, red in a downtrend) and the 2-bar swing chart, with an arrow and an alert on the closed bar where a new trend starts.",
    "page": null,
@@ -1465,9 +1474,10 @@
    "store": "MQL5 Market",
    "types": [
     "Trend",
-    "Levels"
+    "Levels",
+    "Multicurrency"
    ],
-   "types_source": "family rule",
+   "types_source": "title.txt",
    "logo": "gann-toolkit-mt5",
    "text": "W.D. Gann's price and time tools anchored to confirmed swings: Square of 9 levels, Gann fan angles and the Gann box, plus the HiLo Activator and swing line, a multi-symbol HiLo trend table and alerts. Levels, not…",
    "page": null,
@@ -3073,7 +3083,7 @@
    "types": [
     "Trend"
    ],
-   "types_source": "family rule",
+   "types_source": "title.txt",
    "logo": "smooth-ma-signals",
    "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…",
    "page": null,
@@ -3097,7 +3107,7 @@
     "Multi-timeframe",
     "Multicurrency"
    ],
-   "types_source": "family rule",
+   "types_source": "title.txt",
    "logo": "smooth-ma-scanner",
    "text": "Pro draws up to three such lines, each on its own timeframe (closed higher-timeframe bars), with three strength shades and a grey flat zone measured in ATR, a Hull-Suite-style band, optional fill and candle colours…",
    "page": null,
@@ -3119,7 +3129,7 @@
    "types": [
     "Trend"
    ],
-   "types_source": "family rule",
+   "types_source": "title.txt",
    "logo": "smooth-ma-signals",
    "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…",
    "page": null,
@@ -3143,7 +3153,7 @@
     "Multi-timeframe",
     "Multicurrency"
    ],
-   "types_source": "family rule",
+   "types_source": "title.txt",
    "logo": "smooth-ma-scanner",
    "text": "Pro draws up to three such lines, each on its own timeframe (closed higher-timeframe bars), with three strength shades and a grey flat zone measured in ATR, a Hull-Suite-style band, optional fill and candle colours…",
    "page": null,
@@ -4204,6 +4214,100 @@
    "seq": 218985
   },
   {
+   "id": "219595",
+   "name": "Oscillator Zone Map",
+   "family": "oscillator-zone-map",
+   "family_name": "Oscillator Zone",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT5",
+   "platform_label": "MetaTrader 5",
+   "price": 0,
+   "free": true,
+   "url": "https://www.mql5.com/en/market/product/219595",
+   "store": "MQL5 Market",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe"
+   ],
+   "types_source": "title.txt",
+   "logo": "oscillator-zone-map",
+   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar…",
+   "page": null,
+   "seq": 219595
+  },
+  {
+   "id": "219599",
+   "name": "Oscillator Zone Scanner",
+   "family": "oscillator-zone-map",
+   "family_name": "Oscillator Zone",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT5",
+   "platform_label": "MetaTrader 5",
+   "price": 39,
+   "free": false,
+   "url": "https://www.mql5.com/en/market/product/219599",
+   "store": "MQL5 Market",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "title.txt",
+   "logo": "oscillator-zone-scanner",
+   "text": "Pro adds nine oscillators and a scanner panel for up to 40 symbols, 9 timeframes and 4 oscillators with an agreement column, plus a short history line for the chart you are on.",
+   "page": null,
+   "seq": 219599
+  },
+  {
+   "id": "219596",
+   "name": "Oscillator Zone Map MT4",
+   "family": "oscillator-zone-map",
+   "family_name": "Oscillator Zone",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT4",
+   "platform_label": "MetaTrader 4",
+   "price": 0,
+   "free": true,
+   "url": "https://www.mql5.com/en/market/product/219596",
+   "store": "MQL5 Market",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe"
+   ],
+   "types_source": "title.txt",
+   "logo": "oscillator-zone-map",
+   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar…",
+   "page": null,
+   "seq": 219596
+  },
+  {
+   "id": "219602",
+   "name": "Oscillator Zone Scanner MT4",
+   "family": "oscillator-zone-map",
+   "family_name": "Oscillator Zone",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "MT4",
+   "platform_label": "MetaTrader 4",
+   "price": 39,
+   "free": false,
+   "url": "https://www.mql5.com/en/market/product/219602",
+   "store": "MQL5 Market",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "title.txt",
+   "logo": "oscillator-zone-scanner",
+   "text": "Pro adds nine oscillators and a scanner panel for up to 40 symbols, 9 timeframes and 4 oscillators with an agreement column, plus a short history line for the chart you are on.",
+   "page": null,
+   "seq": 219602
+  },
+  {
    "id": "tv-candlestick-pro-pine",
    "name": "Candlestick Pro for TradingView",
    "family": "candlestick-signal-alerts",
@@ -4266,7 +4370,8 @@
    "store": "Gumroad",
    "types": [
     "Trend",
-    "Levels"
+    "Levels",
+    "Multicurrency"
    ],
    "types_source": "MT5 twin",
    "logo": "gann-toolkit-mt5",
@@ -4451,7 +4556,7 @@
    "store": "Gumroad",
    "types": [
     "Trend",
-    "Levels"
+    "Channels"
    ],
    "types_source": "MT5 twin",
    "logo": "gann-hilo-swing",
@@ -4664,14 +4769,14 @@
   }
  ],
  "counts": {
-  "editions": 191,
-  "free": 96,
-  "paid": 95,
-  "platform:MT5": 87,
-  "platform:MT4": 84,
+  "editions": 195,
+  "free": 98,
+  "paid": 97,
+  "platform:MT5": 89,
+  "platform:MT4": 86,
   "platform:TV": 20,
   "kind:ea": 21,
-  "kind:indicator": 155,
+  "kind:indicator": 159,
   "kind:utility": 15
  }
 }
