@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-21T15:05:09.915Z",
- "feedAt": "2026-12-21T15:00",
+ "generatedAt": "2026-12-21T16:20:10.376Z",
+ "feedAt": "2026-12-21T16:15",
  "setups": [
+  {
+   "id": "884170384769932_122163918105083453",
+   "folder": "2026-12-21-daily-s2-re1600-cmcsa",
+   "key": "cmcsa",
+   "kind": "daily",
+   "session": "s2-re1600-cmcsa",
+   "sym": "CMCSA",
+   "title": "COMCAST · CMCSA",
+   "side": "buy",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    26.36,
+    26.4
+   ],
+   "sl": 26.15,
+   "tp1": 26.8,
+   "tp2": 27.07,
+   "from_utc": "2026-12-18T12:00",
+   "to_utc": "2026-12-21T21:00",
+   "posted_utc": "2026-12-21T16:11",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163918105083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163895371083453",
    "folder": "2026-12-21-daily-s5",
