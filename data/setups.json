@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:50:06.140Z",
+ "generatedAt": "2026-12-22T16:55:15.073Z",
  "feedAt": "2026-12-22T16:45",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164019817083453",
-   "video": null
+   "video": {
+    "id": "acUu3Peaa1A",
+    "title": "Where I'm wrong on General Motors today"
+   }
   },
   {
    "id": "884170384769932_122164017909083453",
