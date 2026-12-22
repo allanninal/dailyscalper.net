@@ -1,0 +1,64 @@
+<p>A free TradingView indicator that works out the <strong>lot size for your risk</strong>. Click an entry, a stop loss and a take
+profit on the chart; a panel shows the lots, the money at the stop and at the target, and the reward:risk ratio, with
+red and green boxes drawn from the entry. Pine Script v6 source, a Python reference of the maths, and the test that
+checks the script against the reference.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source of Risk Position Tool (one .pine file), an install guide and the PolyForm Noncommercial licence. Free to download. It is added from source in the Pine Editor, so it works on every TradingView plan, including the free Basic plan.</p>
+<h3>What it is and who it is for</h3>
+<p><strong>What:</strong> a position-size calculator drawn on the chart. A stop below the entry is a buy, above it a sell. The panel:</p>
+<ul>
+<li>
+<strong>Lots:</strong> the size for your risk, rounded <strong>down</strong> to the lot step; or <code>min lot 0.01 risks 5.95</code> when even the minimum lot risks more than you asked</li>
+<li>
+<strong>Risk asked:</strong> balance x risk % (or the fixed money amount)</li>
+<li>
+<strong>At the stop:</strong> money lost at the stop with that size, and its % of the balance</li>
+<li>
+<strong>At the target:</strong> money won at the target with that size</li>
+<li>
+<strong>Reward:risk:</strong> target distance / stop distance</li>
+<li>
+<strong>Stop distance:</strong> in ticks of the symbol</li>
+<li>
+<strong>Units in one lot:</strong> the contract size used (see below)</li>
+</ul>
+<p><strong>For:</strong> traders who chart on TradingView and place the order on a broker platform, and want the size before they
+click.</p>
+<p><strong>Not for:</strong> placing or managing trades. Pine indicators cannot send orders.</p>
+<h3>Honest limits</h3>
+<ul>
+<li>
+<strong>TradingView is not your broker.</strong> Tick size, point value, the currency rate and the contract size come from
+  TradingView's symbol and your inputs, not from your broker's account. Check the first sizes against your platform's
+  own calculator, and set Custom units where the Auto rule does not fit.</li>
+<li>
+<strong>The balance is typed in.</strong> Update it as your account changes; there is no % of equity mode for that reason.</li>
+<li>
+<strong>No margin check.</strong> TradingView does not know your leverage, so the panel cannot say whether the size fits your
+  free margin.</li>
+<li>
+<strong>Daily currency rate.</strong> Conversion uses TradingView's daily rate, not the live rate your broker uses.</li>
+<li>
+<strong>Spread and slippage are not included:</strong> the risk is measured from the entry price you click to the stop.</li>
+<li>
+<strong>Scope of the tests.</strong> PineTS is a separate runtime from TradingView's; the script was compile-checked with
+  TradingView's compiler, and its values were matched in PineTS on the cases above with fixed symbol values.</li>
+</ul>
+<h3>How it was tested</h3>
+<p>Run on the release code:</p>
+<ul>
+<li>
+<strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li>
+<strong>Sizing parity: script vs <code>tests/reference.py</code>:</strong> 0 mismatches: 48 runs (4 symbols x 12 cases), 129,600 bar values</li>
+</ul>
+<h3>Also for MetaTrader 5 and MetaTrader 4</h3>
+<p>The free MetaTrader editions of Risk Position Tool are on the MQL5 Market:</p>
+<ul>
+<li><a href="https://www.mql5.com/en/market/product/201865">Risk Position Tool for MetaTrader 5</a></li>
+<li><a href="https://www.mql5.com/en/market/product/211717">Risk Position Tool for MetaTrader 4</a></li>
+</ul>
+<h3>Custom work</h3>
+<p>Need your own TradingView Pine Script, or an indicator, tool or Expert Advisor for MetaTrader 4 or MetaTrader 5? Hire me through MQL5 Freelance: <a href="https://www.mql5.com/en/job/new?prefered=allanninal">order custom work</a>.</p>
+<h3>Not financial advice</h3>
+<p>An analysis tool only: no profit, win rate or result is promised or implied. Trading involves risk of loss. Not affiliated with TradingView.</p>
+<p>Questions? Message me on <a href="https://www.mql5.com/en/users/allanninal">MQL5</a>.</p>

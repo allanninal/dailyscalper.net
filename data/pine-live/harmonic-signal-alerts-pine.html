@@ -1,0 +1,79 @@
+<p>A free TradingView indicator that finds <strong>ABCD, Gartley and Bat</strong> harmonic patterns from confirmed swing points, draws
+each one (XABCD lines, reversal zone, point labels) and marks the <strong>closed bar</strong> where price reached the reversal zone.
+It can send one alert per bar that names every pattern that completed. Pine Script v6 source, a Python reference of the
+rules, and the test that checks the script against the reference bar by bar.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source of Harmonic Signal Alerts (one .pine file), an install guide and the PolyForm Noncommercial licence. Free to download. It is added from source in the Pine Editor, so it works on every TradingView plan, including the free Basic plan.</p>
+<h3>What it is and who it is for</h3>
+<p><strong>What:</strong> three textbook harmonic patterns found by fixed ratio rules on confirmed swings. A bullish pattern ends at a
+low (D below C), a bearish one at a high. When a closed bar reaches the pattern's reversal zone, the script draws:</p>
+<ul>
+<li>the legs X-A, A-B, B-C, C-D as solid lines, and X-B and B-D dotted (ABCD: A-C and B-D dotted);</li>
+<li>the reversal zone as a dotted box from C to 10 bars past the completion bar;</li>
+<li>labels X, A, B, C at the swings and <code>D  Gartley</code> (every pattern that completed there) at D;</li>
+<li>an arrow on the completion bar.</li>
+</ul>
+<p><strong>For:</strong> traders who use harmonic patterns and want them found with a definition they can read and check.</p>
+<p><strong>Not for:</strong> anyone who expects a pattern to predict direction. A harmonic pattern is a set of ratios between swings.</p>
+<h3>Non-repainting</h3>
+<ul>
+<li>A swing is used only after the <code>right</code> bars that confirm it have <strong>closed</strong>; no swing is assumed in advance.</li>
+<li>Completion, drawings and alerts are gated by <code>barstate.isconfirmed</code>: nothing is decided on the forming bar.</li>
+<li>A completed pattern is drawn on the bar it became known and is never moved or removed. No <code>request.security</code>, no
+  future bars.</li>
+<li>Alerts use <code>alert.freq_once_per_bar_close</code>.</li>
+</ul>
+<p>The arrow therefore comes <code>right</code> bars or more after the swings it uses, by design. This was tested, not only reasoned
+about: see Tests.</p>
+<h3>Honest limits</h3>
+<ul>
+<li>
+<strong>A pattern is not a strategy.</strong> No stop-loss, position sizing or exit rules are provided or implied, and the ratios
+  were not optimised or back-tested for profit. No edge is claimed anywhere.</li>
+<li>
+<strong>The definitions are one reading.</strong> Harmonic ratios have several published variants, and other tools find swings
+  differently, so patterns will differ from other scripts.</li>
+<li>
+<strong>Late by design.</strong> A swing is confirmed <code>right</code> bars after it, and a pattern only counts once a closed bar reaches
+  the zone. Lower <code>right</code> gives earlier, noisier swings.</li>
+<li>
+<strong>Rare on higher timeframes:</strong> fewer than one pattern per symbol per month on H4 with the defaults.</li>
+<li>
+<strong>Drawing limits:</strong> see Inputs and alerts.</li>
+<li>
+<strong>Scope of the tests.</strong> PineTS is a separate runtime from TradingView's; the script was compile-checked with
+  TradingView's compiler and matched in PineTS on the 12 series above. Other symbols, timeframes and data feeds are not
+  covered by these numbers.</li>
+</ul>
+<h3>How it was tested</h3>
+<p>Run on the release code:</p>
+<ul>
+<li>
+<strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li>
+<strong>Parity: script vs <code>tests/reference.py</code>, every bar:</strong> 0 mismatches: 271 patterns (defaults) and 575 (swings 5/3, tolerance 3%, zone 5%), 12 series, 60,000 bars</li>
+<li>
+<strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 0 of 878,328 closed-bar values changed</li>
+</ul>
+<h3>Want more? Harmonic Pro</h3>
+<p>Harmonic Pro adds to this free script:</p>
+<ul>
+<li>
+<strong>Eight patterns</strong> instead of three: it adds Alternate Bat, Butterfly, Crab, Deep Crab and Cypher.</li>
+<li>
+<strong>Forming patterns</strong> drawn dashed near their zone, with an alert.</li>
+<li>An <strong>outcome statistics table</strong> for the chart's own history, with an adjustable stop (history, not a forecast).</li>
+<li>A <strong>scanner table</strong> of up to 8 symbols in 2 timeframes.</li>
+</ul>
+<p>Harmonic Pro: 59 USD one-time, 12 months of updates.</p>
+<p><a href="https://thecalmdeskco.gumroad.com/l/harmonic-pro-pine">See Harmonic Pro on Gumroad</a></p>
+<h3>Also for MetaTrader 5 and MetaTrader 4</h3>
+<p>The free MetaTrader editions of Harmonic Signal Alerts are on the MQL5 Market:</p>
+<ul>
+<li><a href="https://www.mql5.com/en/market/product/201811">Harmonic Signal Alerts for MetaTrader 5</a></li>
+<li><a href="https://www.mql5.com/en/market/product/202361">Harmonic Signal Alerts for MetaTrader 4</a></li>
+</ul>
+<h3>Custom work</h3>
+<p>Need your own TradingView Pine Script, or an indicator, tool or Expert Advisor for MetaTrader 4 or MetaTrader 5? Hire me through MQL5 Freelance: <a href="https://www.mql5.com/en/job/new?prefered=allanninal">order custom work</a>.</p>
+<h3>Not financial advice</h3>
+<p>An analysis tool only: no profit, win rate or result is promised or implied. Trading involves risk of loss. Not affiliated with TradingView.</p>
+<p>Questions? Message me on <a href="https://www.mql5.com/en/users/allanninal">MQL5</a>.</p>

@@ -23,7 +23,7 @@
    "kind": "ea",
    "logo": "prior-day-breakout",
    "page": null,
-   "text": "XAUEUR H1 and M15. It buys the first close above yesterday's high and sells the first close below yesterday's low (01:00-20:00 server time), with the stop at the other side of yesterday's range, a 1R or 2R target and a…"
+   "text": "XAUEUR H1 and M15. It buys the first close above yesterday's high and sells the first close below yesterday's low (01:00-20:00 server time), with the stop at the other side of yesterday's range, a 1R or 2R target and a\u2026"
   },
   {
    "id": "signal-trader",
@@ -31,7 +31,7 @@
    "kind": "ea",
    "logo": "signal-trader",
    "page": null,
-   "text": "Trades the closed-bar signals of my UT Bot, SuperTrend, Range Filter or Half Trend indicators, one source at a time, with an ATR stop and a fixed 0.01 lot. Of 444 symbol, timeframe and source combinations tested, one…"
+   "text": "Trades the closed-bar signals of my UT Bot, SuperTrend, Range Filter or Half Trend indicators, one source at a time, with an ATR stop and a fixed 0.01 lot. Of 444 symbol, timeframe and source combinations tested, one\u2026"
   },
   {
    "id": "breakout-atlas",
@@ -39,7 +39,7 @@
    "kind": "ea",
    "logo": "breakout-atlas",
    "page": null,
-   "text": "Three breakout entry models in one EA: pending stops beyond recent swing levels, a volatility candle much larger than the ATR, and a daily range breakout. Four built-in presets passed a Python backtest and the MT5…"
+   "text": "Three breakout entry models in one EA: pending stops beyond recent swing levels, a volatility candle much larger than the ATR, and a daily range breakout. Four built-in presets passed a Python backtest and the MT5\u2026"
   },
   {
    "id": "indicator-arrow-trader",
@@ -47,7 +47,7 @@
    "kind": "ea",
    "logo": "indicator-arrow-trader",
    "page": null,
-   "text": "Trades the buy and sell signals of an indicator you choose: you name the indicator file and its signal buffers (arrows, line cross, level cross or value change), and it reads them on the closed bar only, with a stop…"
+   "text": "Trades the buy and sell signals of an indicator you choose: you name the indicator file and its signal buffers (arrows, line cross, level cross or value change), and it reads them on the closed bar only, with a stop\u2026"
   },
   {
    "id": "ut-bot-signal-alerts",
@@ -63,7 +63,7 @@
    "kind": "indicator",
    "logo": "confluence-signal-alerts",
    "page": null,
-   "text": "Up to eight checks vote BUY or SELL on the chart you attach it to: EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend and Range Filter. A small card shows every vote and the verdict (BUY, SELL or WAIT), an arrow marks…"
+   "text": "Up to eight checks vote BUY or SELL on the chart you attach it to: EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend and Range Filter. A small card shows every vote and the verdict (BUY, SELL or WAIT), an arrow marks\u2026"
   },
   {
    "id": "half-trend-adx",
@@ -79,7 +79,7 @@
    "kind": "indicator",
    "logo": "supertrend-signal-alerts",
    "page": null,
-   "text": "The SuperTrend line in green while up and red while down, with a light fill, a buy or sell arrow on every trend change, a status pill and alerts, with optional EMA and RSI filters and an optional higher-timeframe…"
+   "text": "The SuperTrend line in green while up and red while down, with a light fill, a buy or sell arrow on every trend change, a status pill and alerts, with optional EMA and RSI filters and an optional higher-timeframe\u2026"
   },
   {
    "id": "displacement-order-blocks",
@@ -87,7 +87,7 @@
    "kind": "indicator",
    "logo": "displacement-order-blocks",
    "page": null,
-   "text": "Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars…"
+   "text": "Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars\u2026"
   },
   {
    "id": "candlestick-signal-alerts",
@@ -95,7 +95,7 @@
    "kind": "indicator",
    "logo": "candlestick-signal-alerts",
    "page": null,
-   "text": "Eighteen classic candlestick patterns on one chart (engulfing, hammer, shooting star, doji, morning and evening star, harami, piercing, dark cloud), each marked with an arrow and a short label on the closed bar that…"
+   "text": "Eighteen classic candlestick patterns on one chart (engulfing, hammer, shooting star, doji, morning and evening star, harami, piercing, dark cloud), each marked with an arrow and a short label on the closed bar that\u2026"
   },
   {
    "id": "divergence-signal-alerts",
@@ -103,7 +103,7 @@
    "kind": "indicator",
    "logo": "divergence-signal-alerts",
    "page": null,
-   "text": "Divergences between price and RSI, MACD, Stochastic, CCI, Awesome Oscillator and Momentum on one chart (RSI and MACD on by default, the other four to switch on), regular and hidden: a line between the two price pivots…"
+   "text": "Divergences between price and RSI, MACD, Stochastic, CCI, Awesome Oscillator and Momentum on one chart (RSI and MACD on by default, the other four to switch on), regular and hidden: a line between the two price pivots\u2026"
   },
   {
    "id": "gann-hilo-swing",
@@ -119,7 +119,7 @@
    "kind": "indicator",
    "logo": "harmonic-signal-alerts",
    "page": null,
-   "text": "ABCD, Gartley and Bat harmonic patterns on one chart: the XABCD lines, the reversal zone and an arrow on the closed bar where price reached the zone, with alerts. Built only from confirmed swings, so a pattern never…"
+   "text": "ABCD, Gartley and Bat harmonic patterns on one chart: the XABCD lines, the reversal zone and an arrow on the closed bar where price reached the zone, with alerts. Built only from confirmed swings, so a pattern never\u2026"
   },
   {
    "id": "range-filter-signals",
@@ -151,7 +151,7 @@
    "kind": "indicator",
    "logo": "trendline-break-targets",
    "page": null,
-   "text": "Trend lines drawn from swing points with fixed rules, a mark when a candle closes beyond a line, and two targets and a stop for each break from one of four target rules (measured move, channel width, R multiple, last…"
+   "text": "Trend lines drawn from swing points with fixed rules, a mark when a candle closes beyond a line, and two targets and a stop for each break from one of four target rules (measured move, channel width, R multiple, last\u2026"
   },
   {
    "id": "zigzag-swing-labels",
@@ -159,7 +159,7 @@
    "kind": "indicator",
    "logo": "zigzag-swing-labels",
    "page": null,
-   "text": "A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, and the market structure shown as up, down or mixed. Choose one of three swing rules (ATR reversal, pivot bars, or depth, deviation and backstep)…"
+   "text": "A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, and the market structure shown as up, down or mixed. Choose one of three swing rules (ATR reversal, pivot bars, or depth, deviation and backstep)\u2026"
   },
   {
    "id": "donchian-channel-signals",
@@ -167,7 +167,7 @@
    "kind": "indicator",
    "logo": "donchian-channel-signals",
    "page": null,
-   "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break…"
+   "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break\u2026"
   },
   {
    "id": "opening-range-levels",
@@ -175,7 +175,7 @@
    "kind": "indicator",
    "logo": "opening-range-levels",
    "page": null,
-   "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks…"
+   "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks\u2026"
   },
   {
    "id": "reach-odds",
@@ -183,7 +183,7 @@
    "kind": "indicator",
    "logo": "reach-odds",
    "page": null,
-   "text": "For the last closed bar, how often the next bar reached its high and its low, and each step beyond them (half an ATR by default). The odds are split by the prior bar's colour, shown against a base rate for all bars…"
+   "text": "For the last closed bar, how often the next bar reached its high and its low, and each step beyond them (half an ATR by default). The odds are split by the prior bar's colour, shown against a base rate for all bars\u2026"
   },
   {
    "id": "weis-wave-volume",
@@ -191,7 +191,7 @@
    "kind": "indicator",
    "logo": "weis-wave-volume",
    "page": null,
-   "text": "Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose…"
+   "text": "Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose\u2026"
   },
   {
    "id": "chart-pattern-signal-alerts",
@@ -199,7 +199,7 @@
    "kind": "indicator",
    "logo": "chart-pattern-signal-alerts",
    "page": null,
-   "text": "Nine classic chart patterns found from confirmed swing points: ascending, descending and symmetrical triangles, rising and falling wedges, head and shoulders, inverse head and shoulders, double top and double bottom.…"
+   "text": "Nine classic chart patterns found from confirmed swing points: ascending, descending and symmetrical triangles, rising and falling wedges, head and shoulders, inverse head and shoulders, double top and double bottom.\u2026"
   },
   {
    "id": "qqe-signals",
@@ -207,7 +207,7 @@
    "kind": "indicator",
    "logo": "qqe-signals",
    "page": null,
-   "text": "The QQE oscillator in its own sub-window: a fast line and its trailing slow line, with levels at 30, 50 and 70. An arrow marks each cross, in the sub-window and on the price chart, with an alert on every cross. Signals…"
+   "text": "The QQE oscillator in its own sub-window: a fast line and its trailing slow line, with levels at 30, 50 and 70. An arrow marks each cross, in the sub-window and on the price chart, with an alert on every cross. Signals\u2026"
   },
   {
    "id": "session-levels",
@@ -215,7 +215,7 @@
    "kind": "indicator",
    "logo": "session-levels",
    "page": null,
-   "text": "The Asia, London and New York session ranges, the London and New York killzones (each in its own city's daylight saving) and the previous day and week highs and lows on any intraday chart, with a 50% midline in every…"
+   "text": "The Asia, London and New York session ranges, the London and New York killzones (each in its own city's daylight saving) and the previous day and week highs and lows on any intraday chart, with a 50% midline in every\u2026"
   },
   {
    "id": "squeeze-momentum-signals",
@@ -223,7 +223,7 @@
    "kind": "indicator",
    "logo": "squeeze-momentum-signals",
    "page": null,
-   "text": "Shows when volatility is compressed (a squeeze) and when it releases: amber dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram, an arrow on the first closed bar after…"
+   "text": "Shows when volatility is compressed (a squeeze) and when it releases: amber dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram, an arrow on the first closed bar after\u2026"
   },
   {
    "id": "wavetrend-signals",
@@ -231,7 +231,7 @@
    "kind": "indicator",
    "logo": "wavetrend-signals",
    "page": null,
-   "text": "The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with…"
+   "text": "The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with\u2026"
   },
   {
    "id": "macd-multi-timeframe-signal-alerts",
@@ -239,7 +239,7 @@
    "kind": "indicator",
    "logo": "macd-multi-timeframe-signal-alerts",
    "page": null,
-   "text": "MACD from the chart's timeframe or any higher one, in its own window with a four-colour histogram. A BUY or SELL dot and a price arrow mark the closed bar where MACD crosses its signal line, a diamond marks zero-line…"
+   "text": "MACD from the chart's timeframe or any higher one, in its own window with a four-colour histogram. A BUY or SELL dot and a price arrow mark the closed bar where MACD crosses its signal line, a diamond marks zero-line\u2026"
   },
   {
    "id": "vix-fix-signal-alerts",
@@ -247,7 +247,7 @@
    "kind": "indicator",
    "logo": "vix-fix-signal-alerts",
    "page": null,
-   "text": "The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window, with its mirror for tops below zero. A spike is a bar at or above the Bollinger band or the range-high line; a BUY or…"
+   "text": "The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window, with its mirror for tops below zero. A spike is a bar at or above the Bollinger band or the range-high line; a BUY or\u2026"
   },
   {
    "id": "smooth-ma-signals",
@@ -255,7 +255,7 @@
    "kind": "indicator",
    "logo": "smooth-ma-signals",
    "page": null,
-   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…"
+   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it\u2026"
   },
   {
    "id": "chandelier-exit-signals",
@@ -263,7 +263,7 @@
    "kind": "indicator",
    "logo": "chandelier-exit-signals",
    "page": null,
-   "text": "Draws the Chandelier Exit: a trailing stop that hangs 3 ATRs below the highest close of the last 22 bars while the trend is up, and 3 ATRs above the lowest close while it is down. Green under price while long, red above…"
+   "text": "Draws the Chandelier Exit: a trailing stop that hangs 3 ATRs below the highest close of the last 22 bars while the trend is up, and 3 ATRs above the lowest close while it is down. Green under price while long, red above\u2026"
   },
   {
    "id": "ma-ribbon-clouds-signals",
@@ -271,7 +271,7 @@
    "kind": "indicator",
    "logo": "ma-ribbon-clouds-signals",
    "page": null,
-   "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or…"
+   "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or\u2026"
   },
   {
    "id": "anchored-vwap-bands-signals",
@@ -279,7 +279,7 @@
    "kind": "indicator",
    "logo": "anchored-vwap-bands-signals",
    "page": null,
-   "text": "Draws the volume-weighted average price (VWAP) from the last confirmed swing, from the day, week or month open and from a line you drag, with a band of standard deviations around each line. Every value is written when a…"
+   "text": "Draws the volume-weighted average price (VWAP) from the last confirmed swing, from the day, week or month open and from a line you drag, with a band of standard deviations around each line. Every value is written when a\u2026"
   },
   {
    "id": "session-value-area-profile",
@@ -287,7 +287,7 @@
    "kind": "indicator",
    "logo": "session-value-area-profile",
    "page": null,
-   "text": "Draws volume by price for each trading session and marks the point of control (POC) and the value area high and low (the band that holds 70% of the volume), with alerts. A session's profile is final when the session…"
+   "text": "Draws volume by price for each trading session and marks the point of control (POC) and the value area high and low (the band that holds 70% of the volume), with alerts. A session's profile is final when the session\u2026"
   },
   {
    "id": "htf-candle-sweep-signals",
@@ -295,7 +295,7 @@
    "kind": "indicator",
    "logo": "htf-candle-sweep-signals",
    "page": null,
-   "text": "Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the…"
+   "text": "Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the\u2026"
   },
   {
    "id": "touch-strength-zones",
@@ -303,7 +303,7 @@
    "kind": "indicator",
    "logo": "touch-strength-zones",
    "page": null,
-   "text": "Support and resistance zones from swing points, with the number of touches as each zone's strength; also horizontal levels and Reclaim, Retest and Rejection setups at them, with alerts. Closed bars only, no repaint; it…"
+   "text": "Support and resistance zones from swing points, with the number of touches as each zone's strength; also horizontal levels and Reclaim, Retest and Rejection setups at them, with alerts. Closed bars only, no repaint; it\u2026"
   },
   {
    "id": "character-band",
@@ -311,7 +311,7 @@
    "kind": "indicator",
    "logo": "character-band",
    "page": null,
-   "text": "Market structure (swing highs and lows, breaks of structure and changes of character) drawn with a volatility trend band. A buy or sell arrow marks every change of character, and pullbacks to the band are marked too…"
+   "text": "Market structure (swing highs and lows, breaks of structure and changes of character) drawn with a volatility trend band. A buy or sell arrow marks every change of character, and pullbacks to the band are marked too\u2026"
   },
   {
    "id": "repaint-and-signal-scorecard",
@@ -319,7 +319,7 @@
    "kind": "indicator",
    "logo": "repaint-and-signal-scorecard",
    "page": null,
-   "text": "Checks another indicator's buy and sell signals: you name the indicator and its signal buffers. It records each signal when its bar closes and marks any that appear, vanish or flip later, so you see whether the…"
+   "text": "Checks another indicator's buy and sell signals: you name the indicator and its signal buffers. It records each signal when its bar closes and marks any that appear, vanish or flip later, so you see whether the\u2026"
   },
   {
    "id": "ea-health-monitor",
@@ -327,7 +327,7 @@
    "kind": "utility",
    "logo": "ea-health-monitor",
    "page": null,
-   "text": "One row per Expert Advisor on your account, by magic number, plus manual trades and a total: closed trades, net result, win rate, profit factor, max drawdown of the realized result, today's result, open trades and…"
+   "text": "One row per Expert Advisor on your account, by magic number, plus manual trades and a total: closed trades, net result, win rate, profit factor, max drawdown of the realized result, today's result, open trades and\u2026"
   },
   {
    "id": "prop-rules-monitor",
@@ -335,7 +335,7 @@
    "kind": "utility",
    "logo": "prop-rules-monitor",
    "page": null,
-   "text": "A live view of a prop-firm account's daily loss limit and max loss, measured on equity the way the firm measures them, with the firm's reset time and time zone, and warning and breach alerts. It watches only and never…"
+   "text": "A live view of a prop-firm account's daily loss limit and max loss, measured on equity the way the firm measures them, with the firm's reset time and time zone, and warning and breach alerts. It watches only and never\u2026"
   },
   {
    "id": "risk-position-tool",
@@ -343,7 +343,7 @@
    "kind": "utility",
    "logo": "risk-position-tool",
    "page": null,
-   "text": "A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only…"
+   "text": "A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only\u2026"
   },
   {
    "id": "vitals",
@@ -359,7 +359,7 @@
    "kind": "indicator",
    "logo": "connors-rsi",
    "page": null,
-   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…"
+   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value\u2026"
   },
   {
    "id": "oscillator-zone-map",
@@ -367,7 +367,7 @@
    "kind": "indicator",
    "logo": "oscillator-zone-map",
    "page": null,
-   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar…"
+   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar\u2026"
   },
   {
    "id": "ichimoku-alignment-signals",
@@ -375,7 +375,7 @@
    "kind": "indicator",
    "logo": "ichimoku-alignment-signals",
    "page": null,
-   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every…"
+   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every\u2026"
   },
   {
    "id": "linear-regression-channel-signals",
@@ -383,30 +383,10 @@
    "kind": "indicator",
    "logo": "linear-regression-channel-signals",
    "page": null,
-   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R²), its slope and where the last close sits; the endpoint…"
+   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R\u00b2), its slope and where the last close sits; the endpoint\u2026"
   }
  ],
  "editions": [
-  {
-   "id": "200385",
-   "name": "Gold Breakout Sentinel",
-   "family": "gold-breakout-sentinel",
-   "family_name": "Gold Breakout Sentinel",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT5",
-   "platform_label": "MetaTrader 5",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/200385",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "gold-breakout-sentinel",
-   "text": "XAUUSD H1. Each day it waits at yesterday's high and low with a stop order, and enters only when a stochastic turn and a Bollinger Band filter agree. Fixed stop and target of 1.9%, one trade at a time.",
-   "page": "https://www.allanninal.dev/mql5/gold-breakout-sentinel/",
-   "seq": 200385
-  },
   {
    "id": "200903",
    "name": "Gold Breakout Sentinel Pro",
@@ -423,29 +403,10 @@
    "types": [],
    "types_source": "none",
    "logo": "gold-breakout-sentinel-pro",
-   "text": "Pro adds risk-based lot sizing, daily loss and profit limits, a max-drawdown stop, news and time filters, alerts and panel buttons.",
+   "text": "Risk-based lot sizing, daily loss and profit limits, a max-drawdown stop, news and time filters, alerts and panel buttons.",
    "page": "https://www.allanninal.dev/mql5/gold-breakout-sentinel/#pro",
-   "seq": 200903
-  },
-  {
-   "id": "211630",
-   "name": "Gold Breakout Sentinel MT4",
-   "family": "gold-breakout-sentinel",
-   "family_name": "Gold Breakout Sentinel",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT4",
-   "platform_label": "MetaTrader 4",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/211630",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "gold-breakout-sentinel",
-   "text": "XAUUSD H1. Each day it waits at yesterday's high and low with a stop order, and enters only when a stochastic turn and a Bollinger Band filter agree. Fixed stop and target of 1.9%, one trade at a time.",
-   "page": "/mql5/gold-breakout-sentinel/",
-   "seq": 211630
+   "seq": 200903,
+   "detail": "https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro/"
   },
   {
    "id": "211631",
@@ -463,29 +424,10 @@
    "types": [],
    "types_source": "none",
    "logo": "gold-breakout-sentinel-pro",
-   "text": "Pro adds risk-based lot sizing, daily loss and profit limits, a max-drawdown stop, news and time filters, alerts and panel buttons.",
+   "text": "Risk-based lot sizing, daily loss and profit limits, a max-drawdown stop, news and time filters, alerts and panel buttons.",
    "page": "/mql5/gold-breakout-sentinel/",
-   "seq": 211631
-  },
-  {
-   "id": "200427",
-   "name": "Gold Trend Sentinel",
-   "family": "gold-trend-sentinel",
-   "family_name": "Gold Trend Sentinel",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT5",
-   "platform_label": "MetaTrader 5",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/200427",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "gold-trend-sentinel",
-   "text": "XAUUSD H4 trend follower. It buys only when the daily trend, the H4 Supertrend and a UT Bot cross agree (sells mirror it), with a 3 x ATR stop that trails the best price. No fixed target: winners run.",
-   "page": "https://www.allanninal.dev/mql5/gold-trend-sentinel/",
-   "seq": 200427
+   "seq": 211631,
+   "detail": "https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro-mt4/"
   },
   {
    "id": "201334",
@@ -503,29 +445,10 @@
    "types": [],
    "types_source": "none",
    "logo": "gold-trend-sentinel-pro",
-   "text": "Pro adds risk-based lot sizing, daily loss and profit limits, a max-drawdown stop, break-even and partial close, news and time filters, alerts and panel buttons. Optional three trades per signal (TP1, TP2 and a trailing…",
+   "text": "Risk-based lot sizing, daily loss and profit limits, a max-drawdown stop, break-even and partial close, news and time filters, alerts and panel buttons. Optional three trades per signal (TP1, TP2 and a trailing third\u2026",
    "page": "https://www.allanninal.dev/mql5/gold-trend-sentinel/#pro",
-   "seq": 201334
-  },
-  {
-   "id": "211637",
-   "name": "Gold Trend Sentinel MT4",
-   "family": "gold-trend-sentinel",
-   "family_name": "Gold Trend Sentinel",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT4",
-   "platform_label": "MetaTrader 4",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/211637",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "gold-trend-sentinel",
-   "text": "XAUUSD H4 trend follower. It buys only when the daily trend, the H4 Supertrend and a UT Bot cross agree (sells mirror it), with a 3 x ATR stop that trails the best price. No fixed target: winners run.",
-   "page": "/mql5/gold-trend-sentinel/",
-   "seq": 211637
+   "seq": 201334,
+   "detail": "https://www.dailyscalper.net/tools/gold-trend-sentinel-pro/"
   },
   {
    "id": "211645",
@@ -543,29 +466,10 @@
    "types": [],
    "types_source": "none",
    "logo": "gold-trend-sentinel-pro",
-   "text": "Pro adds risk-based lot sizing, daily loss and profit limits, a max-drawdown stop, break-even and partial close, news and time filters, alerts and panel buttons. Optional three trades per signal (TP1, TP2 and a trailing…",
+   "text": "Risk-based lot sizing, daily loss and profit limits, a max-drawdown stop, break-even and partial close, news and time filters, alerts and panel buttons. Optional three trades per signal (TP1, TP2 and a trailing third\u2026",
    "page": "/mql5/gold-trend-sentinel/",
-   "seq": 211645
-  },
-  {
-   "id": "201959",
-   "name": "Prior Day Breakout",
-   "family": "prior-day-breakout",
-   "family_name": "Prior Day Breakout",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT5",
-   "platform_label": "MetaTrader 5",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/201959",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "prior-day-breakout",
-   "text": "XAUEUR H1 and M15. It buys the first close above yesterday's high and sells the first close below yesterday's low (01:00-20:00 server time), with the stop at the other side of yesterday's range, a 1R or 2R target and a…",
-   "page": null,
-   "seq": 201959
+   "seq": 211645,
+   "detail": "https://www.dailyscalper.net/tools/gold-trend-sentinel-pro-mt4/"
   },
   {
    "id": "201963",
@@ -583,29 +487,10 @@
    "types": [],
    "types_source": "none",
    "logo": "prior-day-breakout-pro",
-   "text": "Pro adds risk-based lot sizing, news pause modes, spread and Friday filters, break-even and the Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing third trade), off by default; it needs a…",
+   "text": "Risk-based lot sizing, news pause modes, spread and Friday filters, break-even and the Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing third trade), off by default; it needs a hedging\u2026",
    "page": null,
-   "seq": 201963
-  },
-  {
-   "id": "211652",
-   "name": "Prior Day Breakout MT4",
-   "family": "prior-day-breakout",
-   "family_name": "Prior Day Breakout",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT4",
-   "platform_label": "MetaTrader 4",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/211652",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "prior-day-breakout",
-   "text": "XAUEUR H1 and M15. It buys the first close above yesterday's high and sells the first close below yesterday's low (01:00-20:00 server time), with the stop at the other side of yesterday's range, a 1R or 2R target and a…",
-   "page": null,
-   "seq": 211652
+   "seq": 201963,
+   "detail": "https://www.dailyscalper.net/tools/prior-day-breakout-pro/"
   },
   {
    "id": "211671",
@@ -623,29 +508,10 @@
    "types": [],
    "types_source": "none",
    "logo": "prior-day-breakout-pro",
-   "text": "Pro adds risk-based lot sizing, news pause modes, spread and Friday filters, break-even and the Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing third trade), off by default; it needs a…",
+   "text": "Risk-based lot sizing, news pause modes, spread and Friday filters, break-even and the Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing third trade), off by default; it needs a hedging\u2026",
    "page": null,
-   "seq": 211671
-  },
-  {
-   "id": "201967",
-   "name": "Signal Trader",
-   "family": "signal-trader",
-   "family_name": "Signal Trader",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT5",
-   "platform_label": "MetaTrader 5",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/201967",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "signal-trader",
-   "text": "Trades the closed-bar signals of my UT Bot, SuperTrend, Range Filter or Half Trend indicators, one source at a time, with an ATR stop and a fixed 0.01 lot. Of 444 symbol, timeframe and source combinations tested, one…",
-   "page": null,
-   "seq": 201967
+   "seq": 211671,
+   "detail": "https://www.dailyscalper.net/tools/prior-day-breakout-pro-mt4/"
   },
   {
    "id": "201969",
@@ -663,29 +529,10 @@
    "types": [],
    "types_source": "none",
    "logo": "signal-trader-pro",
-   "text": "Pro adds risk-based lot sizing, a confirmation source, break-even, partial close and trailing, news, spread and time filters, and the Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing…",
+   "text": "Risk-based lot sizing, a confirmation source, break-even, partial close and trailing, news, spread and time filters, and the Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing third trade)\u2026",
    "page": null,
-   "seq": 201969
-  },
-  {
-   "id": "205343",
-   "name": "Signal Trader MT4",
-   "family": "signal-trader",
-   "family_name": "Signal Trader",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT4",
-   "platform_label": "MetaTrader 4",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/205343",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "signal-trader",
-   "text": "Trades the closed-bar signals of my UT Bot, SuperTrend, Range Filter or Half Trend indicators, one source at a time, with an ATR stop and a fixed 0.01 lot. Of 444 symbol, timeframe and source combinations tested, one…",
-   "page": null,
-   "seq": 205343
+   "seq": 201969,
+   "detail": "https://www.dailyscalper.net/tools/signal-trader-pro/"
   },
   {
    "id": "205541",
@@ -703,9 +550,10 @@
    "types": [],
    "types_source": "none",
    "logo": "signal-trader-pro",
-   "text": "Pro adds risk-based lot sizing, a confirmation source, break-even, partial close and trailing, news, spread and time filters, and the Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing…",
+   "text": "Risk-based lot sizing, a confirmation source, break-even, partial close and trailing, news, spread and time filters, and the Prop Rules Guard lock. Optional three trades per signal (TP1, TP2 and a trailing third trade)\u2026",
    "page": null,
-   "seq": 205541
+   "seq": 205541,
+   "detail": "https://www.dailyscalper.net/tools/signal-trader-pro-mt4/"
   },
   {
    "id": "209767",
@@ -723,29 +571,10 @@
    "types": [],
    "types_source": "none",
    "logo": "breakout-atlas",
-   "text": "Three breakout entry models in one EA: pending stops beyond recent swing levels, a volatility candle much larger than the ATR, and a daily range breakout. Four built-in presets passed a Python backtest and the MT5…",
+   "text": "Three breakout entry models in one EA: pending stops beyond recent swing levels, a volatility candle much larger than the ATR, and a daily range breakout. Four built-in presets passed a Python backtest and the MT5\u2026",
    "page": null,
-   "seq": 209767
-  },
-  {
-   "id": "212140",
-   "name": "Indicator Arrow Trader",
-   "family": "indicator-arrow-trader",
-   "family_name": "Indicator Arrow Trader",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT5",
-   "platform_label": "MetaTrader 5",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/212140",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "indicator-arrow-trader",
-   "text": "Trades the buy and sell signals of an indicator you choose: you name the indicator file and its signal buffers (arrows, line cross, level cross or value change), and it reads them on the closed bar only, with a stop…",
-   "page": null,
-   "seq": 212140
+   "seq": 209767,
+   "detail": "https://www.dailyscalper.net/tools/breakout-atlas/"
   },
   {
    "id": "212217",
@@ -763,29 +592,10 @@
    "types": [],
    "types_source": "none",
    "logo": "indicator-arrow-trader-pro",
-   "text": "Pro reads up to three indicators and trades only when they agree, and adds risk-based lot sizing, break-even, a trailing stop and a trading-hours filter.",
+   "text": "Reads up to three indicators and trades only when they agree, and adds risk-based lot sizing, break-even, a trailing stop and a trading-hours filter.",
    "page": null,
-   "seq": 212217
-  },
-  {
-   "id": "212218",
-   "name": "Indicator Arrow Trader MT4",
-   "family": "indicator-arrow-trader",
-   "family_name": "Indicator Arrow Trader",
-   "kind": "ea",
-   "kind_label": "Expert Advisor",
-   "platform": "MT4",
-   "platform_label": "MetaTrader 4",
-   "price": 0,
-   "free": true,
-   "url": "https://www.mql5.com/en/market/product/212218",
-   "store": "MQL5 Market",
-   "types": [],
-   "types_source": "none",
-   "logo": "indicator-arrow-trader",
-   "text": "Trades the buy and sell signals of an indicator you choose: you name the indicator file and its signal buffers (arrows, line cross, level cross or value change), and it reads them on the closed bar only, with a stop…",
-   "page": null,
-   "seq": 212218
+   "seq": 212217,
+   "detail": "https://www.dailyscalper.net/tools/indicator-arrow-trader-pro/"
   },
   {
    "id": "212220",
@@ -803,9 +613,10 @@
    "types": [],
    "types_source": "none",
    "logo": "indicator-arrow-trader-pro",
-   "text": "Pro reads up to three indicators and trades only when they agree, and adds risk-based lot sizing, break-even, a trailing stop and a trading-hours filter.",
+   "text": "Reads up to three indicators and trades only when they agree, and adds risk-based lot sizing, break-even, a trailing stop and a trading-hours filter.",
    "page": null,
-   "seq": 212220
+   "seq": 212220,
+   "detail": "https://www.dailyscalper.net/tools/indicator-arrow-trader-pro-mt4/"
   },
   {
    "id": "201607",
@@ -827,7 +638,8 @@
    "logo": "ut-bot-signal-alerts",
    "text": "The UT Bot ATR trailing-stop rule on one chart: a buy or sell arrow on the closed bar where price crosses the stop line, an optional EMA trend filter and Heikin Ashi source, and pop-up, sound, push and e-mail alerts.",
    "page": null,
-   "seq": 201607
+   "seq": 201607,
+   "detail": "https://www.dailyscalper.net/tools/ut-bot-signal-alerts/"
   },
   {
    "id": "201600",
@@ -851,7 +663,8 @@
    "logo": "ut-bot-scanner-mt5",
    "text": "The same UT Bot calculation across many symbols and timeframes in one panel: buy or sell side and how many closed bars ago the last signal came, one alert for new signals, and a click opens that chart.",
    "page": null,
-   "seq": 201600
+   "seq": 201600,
+   "detail": "https://www.dailyscalper.net/tools/ut-bot-scanner-mt5/"
   },
   {
    "id": "202304",
@@ -873,7 +686,8 @@
    "logo": "ut-bot-signal-alerts",
    "text": "The UT Bot ATR trailing-stop rule on one chart: a buy or sell arrow on the closed bar where price crosses the stop line, an optional EMA trend filter and Heikin Ashi source, and pop-up, sound, push and e-mail alerts.",
    "page": null,
-   "seq": 202304
+   "seq": 202304,
+   "detail": "https://www.dailyscalper.net/tools/ut-bot-signal-alerts-mt4/"
   },
   {
    "id": "202391",
@@ -897,7 +711,8 @@
    "logo": "ut-bot-scanner-mt5",
    "text": "The same UT Bot calculation across many symbols and timeframes in one panel: buy or sell side and how many closed bars ago the last signal came, one alert for new signals, and a click opens that chart.",
    "page": null,
-   "seq": 202391
+   "seq": 202391,
+   "detail": "https://www.dailyscalper.net/tools/ut-bot-scanner-pro-mt4/"
   },
   {
    "id": "211688",
@@ -917,9 +732,10 @@
    ],
    "types_source": "family rule",
    "logo": "confluence-signal-alerts",
-   "text": "Up to eight checks vote BUY or SELL on the chart you attach it to: EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend and Range Filter. A small card shows every vote and the verdict (BUY, SELL or WAIT), an arrow marks…",
+   "text": "Up to eight checks vote BUY or SELL on the chart you attach it to: EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend and Range Filter. A small card shows every vote and the verdict (BUY, SELL or WAIT), an arrow marks\u2026",
    "page": null,
-   "seq": 211688
+   "seq": 211688,
+   "detail": "https://www.dailyscalper.net/tools/confluence-signal-alerts/"
   },
   {
    "id": "201895",
@@ -941,9 +757,10 @@
    ],
    "types_source": "family rule",
    "logo": "confluence-dashboard",
-   "text": "One row per symbol with up to eight checks (EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend, Range Filter) and a BUY, SELL or WAIT verdict when enough of them agree, with alerts. You choose how many must agree.…",
+   "text": "One row per symbol with up to eight checks (EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend, Range Filter) and a BUY, SELL or WAIT verdict when enough of them agree, with alerts. You choose how many must agree.\u2026",
    "page": null,
-   "seq": 201895
+   "seq": 201895,
+   "detail": "https://www.dailyscalper.net/tools/confluence-dashboard/"
   },
   {
    "id": "211690",
@@ -963,9 +780,10 @@
    ],
    "types_source": "family rule",
    "logo": "confluence-signal-alerts",
-   "text": "Up to eight checks vote BUY or SELL on the chart you attach it to: EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend and Range Filter. A small card shows every vote and the verdict (BUY, SELL or WAIT), an arrow marks…",
+   "text": "Up to eight checks vote BUY or SELL on the chart you attach it to: EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend and Range Filter. A small card shows every vote and the verdict (BUY, SELL or WAIT), an arrow marks\u2026",
    "page": null,
-   "seq": 211690
+   "seq": 211690,
+   "detail": "https://www.dailyscalper.net/tools/confluence-signal-alerts-mt4/"
   },
   {
    "id": "202396",
@@ -987,9 +805,10 @@
    ],
    "types_source": "family rule",
    "logo": "confluence-dashboard",
-   "text": "One row per symbol with up to eight checks (EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend, Range Filter) and a BUY, SELL or WAIT verdict when enough of them agree, with alerts. You choose how many must agree.…",
+   "text": "One row per symbol with up to eight checks (EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend, Range Filter) and a BUY, SELL or WAIT verdict when enough of them agree, with alerts. You choose how many must agree.\u2026",
    "page": null,
-   "seq": 202396
+   "seq": 202396,
+   "detail": "https://www.dailyscalper.net/tools/confluence-dashboard-mt4/"
   },
   {
    "id": "201564",
@@ -1011,7 +830,8 @@
    "logo": "half-trend-adx",
    "text": "A Half Trend line with buy and sell arrows on the bar where the trend turns, an optional ATR channel, and an ADX filter that skips weak trends. Alerts on closed bars; starting settings for M15 to D1.",
    "page": null,
-   "seq": 201564
+   "seq": 201564,
+   "detail": "https://www.dailyscalper.net/tools/half-trend-adx/"
   },
   {
    "id": "202401",
@@ -1033,7 +853,8 @@
    "logo": "half-trend-adx",
    "text": "A Half Trend line with buy and sell arrows on the bar where the trend turns, an optional ATR channel, and an ADX filter that skips weak trends. Alerts on closed bars; starting settings for M15 to D1.",
    "page": null,
-   "seq": 202401
+   "seq": 202401,
+   "detail": "https://www.dailyscalper.net/tools/half-trend-adx-mt4/"
   },
   {
    "id": "201882",
@@ -1053,9 +874,10 @@
    ],
    "types_source": "title.txt",
    "logo": "supertrend-signal-alerts",
-   "text": "The SuperTrend line in green while up and red while down, with a light fill, a buy or sell arrow on every trend change, a status pill and alerts, with optional EMA and RSI filters and an optional higher-timeframe…",
+   "text": "The SuperTrend line in green while up and red while down, with a light fill, a buy or sell arrow on every trend change, a status pill and alerts, with optional EMA and RSI filters and an optional higher-timeframe\u2026",
    "page": null,
-   "seq": 201882
+   "seq": 201882,
+   "detail": "https://www.dailyscalper.net/tools/supertrend-signal-alerts/"
   },
   {
    "id": "214827",
@@ -1077,9 +899,10 @@
    ],
    "types_source": "title.txt",
    "logo": "supertrend-signal-alerts-pro",
-   "text": "Pro draws the SuperTrend in three modes (Classic, Adaptive with a multiplier that follows volatility, and Pivot), a second SuperTrend from a higher timeframe (closed bars), an amber warning when price comes near the…",
+   "text": "Pro draws the SuperTrend in three modes (Classic, Adaptive with a multiplier that follows volatility, and Pivot), a second SuperTrend from a higher timeframe (closed bars), an amber warning when price comes near the\u2026",
    "page": null,
-   "seq": 214827
+   "seq": 214827,
+   "detail": "https://www.dailyscalper.net/tools/supertrend-adaptive-scanner/"
   },
   {
    "id": "202324",
@@ -1099,9 +922,10 @@
    ],
    "types_source": "title.txt",
    "logo": "supertrend-signal-alerts",
-   "text": "The SuperTrend line in green while up and red while down, with a light fill, a buy or sell arrow on every trend change, a status pill and alerts, with optional EMA and RSI filters and an optional higher-timeframe…",
+   "text": "The SuperTrend line in green while up and red while down, with a light fill, a buy or sell arrow on every trend change, a status pill and alerts, with optional EMA and RSI filters and an optional higher-timeframe\u2026",
    "page": null,
-   "seq": 202324
+   "seq": 202324,
+   "detail": "https://www.dailyscalper.net/tools/supertrend-signal-alerts-mt4/"
   },
   {
    "id": "214828",
@@ -1123,9 +947,10 @@
    ],
    "types_source": "title.txt",
    "logo": "supertrend-signal-alerts-pro",
-   "text": "Pro draws the SuperTrend in three modes (Classic, Adaptive with a multiplier that follows volatility, and Pivot), a second SuperTrend from a higher timeframe (closed bars), an amber warning when price comes near the…",
+   "text": "Pro draws the SuperTrend in three modes (Classic, Adaptive with a multiplier that follows volatility, and Pivot), a second SuperTrend from a higher timeframe (closed bars), an amber warning when price comes near the\u2026",
    "page": null,
-   "seq": 214828
+   "seq": 214828,
+   "detail": "https://www.dailyscalper.net/tools/supertrend-adaptive-scanner-mt4/"
   },
   {
    "id": "215002",
@@ -1146,9 +971,10 @@
    ],
    "types_source": "title.txt",
    "logo": "displacement-order-blocks",
-   "text": "Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars…",
+   "text": "Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars\u2026",
    "page": null,
-   "seq": 215002
+   "seq": 215002,
+   "detail": "https://www.dailyscalper.net/tools/displacement-order-blocks/"
   },
   {
    "id": "215006",
@@ -1172,7 +998,8 @@
    "logo": "displacement-order-block-scanner",
    "text": "Pro adds a multi-symbol, multi-timeframe scanner of the zones, higher-timeframe zone bands, and the held rate shown next to the rate for randomly placed zones.",
    "page": null,
-   "seq": 215006
+   "seq": 215006,
+   "detail": "https://www.dailyscalper.net/tools/displacement-order-block-scanner/"
   },
   {
    "id": "215007",
@@ -1193,9 +1020,10 @@
    ],
    "types_source": "title.txt",
    "logo": "displacement-order-blocks",
-   "text": "Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars…",
+   "text": "Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars\u2026",
    "page": null,
-   "seq": 215007
+   "seq": 215007,
+   "detail": "https://www.dailyscalper.net/tools/displacement-order-blocks-mt4/"
   },
   {
    "id": "215008",
@@ -1219,7 +1047,8 @@
    "logo": "displacement-order-block-scanner",
    "text": "Pro adds a multi-symbol, multi-timeframe scanner of the zones, higher-timeframe zone bands, and the held rate shown next to the rate for randomly placed zones.",
    "page": null,
-   "seq": 215008
+   "seq": 215008,
+   "detail": "https://www.dailyscalper.net/tools/displacement-order-block-scanner-mt4/"
   },
   {
    "id": "201775",
@@ -1239,9 +1068,10 @@
    ],
    "types_source": "title.txt",
    "logo": "candlestick-signal-alerts",
-   "text": "Eighteen classic candlestick patterns on one chart (engulfing, hammer, shooting star, doji, morning and evening star, harami, piercing, dark cloud), each marked with an arrow and a short label on the closed bar that…",
+   "text": "Eighteen classic candlestick patterns on one chart (engulfing, hammer, shooting star, doji, morning and evening star, harami, piercing, dark cloud), each marked with an arrow and a short label on the closed bar that\u2026",
    "page": null,
-   "seq": 201775
+   "seq": 201775,
+   "detail": "https://www.dailyscalper.net/tools/candlestick-signal-alerts/"
   },
   {
    "id": "201779",
@@ -1263,9 +1093,10 @@
    ],
    "types_source": "title.txt",
    "logo": "candlestick-scanner-mt5",
-   "text": "Twenty-six candlestick patterns across many symbols and timeframes in one panel, an optional filter for patterns at a recent high or low, alerts, and a statistics table that compares each pattern's move with the same…",
+   "text": "Twenty-six candlestick patterns across many symbols and timeframes in one panel, an optional filter for patterns at a recent high or low, alerts, and a statistics table that compares each pattern's move with the same\u2026",
    "page": null,
-   "seq": 201779
+   "seq": 201779,
+   "detail": "https://www.dailyscalper.net/tools/candlestick-scanner-mt5/"
   },
   {
    "id": "202358",
@@ -1285,9 +1116,10 @@
    ],
    "types_source": "title.txt",
    "logo": "candlestick-signal-alerts",
-   "text": "Eighteen classic candlestick patterns on one chart (engulfing, hammer, shooting star, doji, morning and evening star, harami, piercing, dark cloud), each marked with an arrow and a short label on the closed bar that…",
+   "text": "Eighteen classic candlestick patterns on one chart (engulfing, hammer, shooting star, doji, morning and evening star, harami, piercing, dark cloud), each marked with an arrow and a short label on the closed bar that\u2026",
    "page": null,
-   "seq": 202358
+   "seq": 202358,
+   "detail": "https://www.dailyscalper.net/tools/candlestick-signal-alerts-mt4/"
   },
   {
    "id": "202406",
@@ -1309,9 +1141,10 @@
    ],
    "types_source": "title.txt",
    "logo": "candlestick-scanner-mt5",
-   "text": "Twenty-six candlestick patterns across many symbols and timeframes in one panel, an optional filter for patterns at a recent high or low, alerts, and a statistics table that compares each pattern's move with the same…",
+   "text": "Twenty-six candlestick patterns across many symbols and timeframes in one panel, an optional filter for patterns at a recent high or low, alerts, and a statistics table that compares each pattern's move with the same\u2026",
    "page": null,
-   "seq": 202406
+   "seq": 202406,
+   "detail": "https://www.dailyscalper.net/tools/candlestick-scanner-mt4/"
   },
   {
    "id": "201785",
@@ -1331,9 +1164,10 @@
    ],
    "types_source": "family rule",
    "logo": "divergence-signal-alerts",
-   "text": "Divergences between price and RSI, MACD, Stochastic, CCI, Awesome Oscillator and Momentum on one chart (RSI and MACD on by default, the other four to switch on), regular and hidden: a line between the two price pivots…",
+   "text": "Divergences between price and RSI, MACD, Stochastic, CCI, Awesome Oscillator and Momentum on one chart (RSI and MACD on by default, the other four to switch on), regular and hidden: a line between the two price pivots\u2026",
    "page": null,
-   "seq": 201785
+   "seq": 201785,
+   "detail": "https://www.dailyscalper.net/tools/divergence-signal-alerts/"
   },
   {
    "id": "201796",
@@ -1355,9 +1189,10 @@
    ],
    "types_source": "title.txt",
    "logo": "divergence-scanner-mt5",
-   "text": "Divergences on up to ten sources (RSI, MACD, Stochastic, CCI, OBV, Awesome Oscillator, Momentum, MFI, CMF and a volume-weighted MACD) across many symbols and timeframes in one panel: direction, regular or hidden, bars…",
+   "text": "Divergences on up to ten sources (RSI, MACD, Stochastic, CCI, OBV, Awesome Oscillator, Momentum, MFI, CMF and a volume-weighted MACD) across many symbols and timeframes in one panel: direction, regular or hidden, bars\u2026",
    "page": null,
-   "seq": 201796
+   "seq": 201796,
+   "detail": "https://www.dailyscalper.net/tools/divergence-scanner-mt5/"
   },
   {
    "id": "202356",
@@ -1377,9 +1212,10 @@
    ],
    "types_source": "family rule",
    "logo": "divergence-signal-alerts",
-   "text": "Divergences between price and RSI, MACD, Stochastic, CCI, Awesome Oscillator and Momentum on one chart (RSI and MACD on by default, the other four to switch on), regular and hidden: a line between the two price pivots…",
+   "text": "Divergences between price and RSI, MACD, Stochastic, CCI, Awesome Oscillator and Momentum on one chart (RSI and MACD on by default, the other four to switch on), regular and hidden: a line between the two price pivots\u2026",
    "page": null,
-   "seq": 202356
+   "seq": 202356,
+   "detail": "https://www.dailyscalper.net/tools/divergence-signal-alerts-mt4/"
   },
   {
    "id": "202403",
@@ -1401,9 +1237,10 @@
    ],
    "types_source": "title.txt",
    "logo": "divergence-scanner-mt5",
-   "text": "Divergences on up to ten sources (RSI, MACD, Stochastic, CCI, OBV, Awesome Oscillator, Momentum, MFI, CMF and a volume-weighted MACD) across many symbols and timeframes in one panel: direction, regular or hidden, bars…",
+   "text": "Divergences on up to ten sources (RSI, MACD, Stochastic, CCI, OBV, Awesome Oscillator, Momentum, MFI, CMF and a volume-weighted MACD) across many symbols and timeframes in one panel: direction, regular or hidden, bars\u2026",
    "page": null,
-   "seq": 202403
+   "seq": 202403,
+   "detail": "https://www.dailyscalper.net/tools/divergence-scanner-mt4/"
   },
   {
    "id": "201806",
@@ -1426,7 +1263,8 @@
    "logo": "gann-hilo-swing",
    "text": "Two of W.D. Gann's tools on one chart: the HiLo Activator line (blue in an uptrend, red in a downtrend) and the 2-bar swing chart, with an arrow and an alert on the closed bar where a new trend starts.",
    "page": null,
-   "seq": 201806
+   "seq": 201806,
+   "detail": "https://www.dailyscalper.net/tools/gann-hilo-swing/"
   },
   {
    "id": "201807",
@@ -1448,9 +1286,10 @@
    ],
    "types_source": "title.txt",
    "logo": "gann-toolkit-mt5",
-   "text": "W.D. Gann's price and time tools anchored to confirmed swings: Square of 9 levels, Gann fan angles and the Gann box, plus the HiLo Activator and swing line, a multi-symbol HiLo trend table and alerts. Levels, not…",
+   "text": "W.D. Gann's price and time tools anchored to confirmed swings: Square of 9 levels, Gann fan angles and the Gann box, plus the HiLo Activator and swing line, a multi-symbol HiLo trend table and alerts. Levels, not\u2026",
    "page": null,
-   "seq": 201807
+   "seq": 201807,
+   "detail": "https://www.dailyscalper.net/tools/gann-toolkit-mt5/"
   },
   {
    "id": "202367",
@@ -1473,7 +1312,8 @@
    "logo": "gann-hilo-swing",
    "text": "Two of W.D. Gann's tools on one chart: the HiLo Activator line (blue in an uptrend, red in a downtrend) and the 2-bar swing chart, with an arrow and an alert on the closed bar where a new trend starts.",
    "page": null,
-   "seq": 202367
+   "seq": 202367,
+   "detail": "https://www.dailyscalper.net/tools/gann-hilo-swing-mt4/"
   },
   {
    "id": "202424",
@@ -1495,9 +1335,10 @@
    ],
    "types_source": "title.txt",
    "logo": "gann-toolkit-mt5",
-   "text": "W.D. Gann's price and time tools anchored to confirmed swings: Square of 9 levels, Gann fan angles and the Gann box, plus the HiLo Activator and swing line, a multi-symbol HiLo trend table and alerts. Levels, not…",
+   "text": "W.D. Gann's price and time tools anchored to confirmed swings: Square of 9 levels, Gann fan angles and the Gann box, plus the HiLo Activator and swing line, a multi-symbol HiLo trend table and alerts. Levels, not\u2026",
    "page": null,
-   "seq": 202424
+   "seq": 202424,
+   "detail": "https://www.dailyscalper.net/tools/gann-toolkit-mt4/"
   },
   {
    "id": "201811",
@@ -1517,9 +1358,10 @@
    ],
    "types_source": "family rule",
    "logo": "harmonic-signal-alerts",
-   "text": "ABCD, Gartley and Bat harmonic patterns on one chart: the XABCD lines, the reversal zone and an arrow on the closed bar where price reached the zone, with alerts. Built only from confirmed swings, so a pattern never…",
+   "text": "ABCD, Gartley and Bat harmonic patterns on one chart: the XABCD lines, the reversal zone and an arrow on the closed bar where price reached the zone, with alerts. Built only from confirmed swings, so a pattern never\u2026",
    "page": null,
-   "seq": 201811
+   "seq": 201811,
+   "detail": "https://www.dailyscalper.net/tools/harmonic-signal-alerts/"
   },
   {
    "id": "201814",
@@ -1541,9 +1383,10 @@
    ],
    "types_source": "family rule",
    "logo": "harmonic-scanner-mt5",
-   "text": "Eight harmonic patterns (ABCD, Gartley, Bat, Alt Bat, Butterfly, Crab, Deep Crab, Cypher) across many symbols and timeframes in one panel: patterns that reached their reversal zone, ones forming near it, alerts before…",
+   "text": "Eight harmonic patterns (ABCD, Gartley, Bat, Alt Bat, Butterfly, Crab, Deep Crab, Cypher) across many symbols and timeframes in one panel: patterns that reached their reversal zone, ones forming near it, alerts before\u2026",
    "page": null,
-   "seq": 201814
+   "seq": 201814,
+   "detail": "https://www.dailyscalper.net/tools/harmonic-scanner-mt5/"
   },
   {
    "id": "202361",
@@ -1563,9 +1406,10 @@
    ],
    "types_source": "family rule",
    "logo": "harmonic-signal-alerts",
-   "text": "ABCD, Gartley and Bat harmonic patterns on one chart: the XABCD lines, the reversal zone and an arrow on the closed bar where price reached the zone, with alerts. Built only from confirmed swings, so a pattern never…",
+   "text": "ABCD, Gartley and Bat harmonic patterns on one chart: the XABCD lines, the reversal zone and an arrow on the closed bar where price reached the zone, with alerts. Built only from confirmed swings, so a pattern never\u2026",
    "page": null,
-   "seq": 202361
+   "seq": 202361,
+   "detail": "https://www.dailyscalper.net/tools/harmonic-signal-alerts-mt4/"
   },
   {
    "id": "202421",
@@ -1587,9 +1431,10 @@
    ],
    "types_source": "family rule",
    "logo": "harmonic-scanner-mt5",
-   "text": "Eight harmonic patterns (ABCD, Gartley, Bat, Alt Bat, Butterfly, Crab, Deep Crab, Cypher) across many symbols and timeframes in one panel: patterns that reached their reversal zone, ones forming near it, alerts before…",
+   "text": "Eight harmonic patterns (ABCD, Gartley, Bat, Alt Bat, Butterfly, Crab, Deep Crab, Cypher) across many symbols and timeframes in one panel: patterns that reached their reversal zone, ones forming near it, alerts before\u2026",
    "page": null,
-   "seq": 202421
+   "seq": 202421,
+   "detail": "https://www.dailyscalper.net/tools/harmonic-scanner-pro-mt4/"
   },
   {
    "id": "201871",
@@ -1611,7 +1456,8 @@
    "logo": "range-filter-signals",
    "text": "A range filter line that moves only when price travels further than its smoothed average range, so it stays flat through chop and follows real moves. Buy and sell arrows mark the turns, with alerts, all from closed bars.",
    "page": null,
-   "seq": 201871
+   "seq": 201871,
+   "detail": "https://www.dailyscalper.net/tools/range-filter-signals/"
   },
   {
    "id": "201873",
@@ -1633,9 +1479,10 @@
    ],
    "types_source": "family rule",
    "logo": "range-filter-scanner-mt5",
-   "text": "Runs the Range Filter Signals engine on many symbols and timeframes at once: one table shows each filter's direction, how many bars since it turned, and a + where the higher timeframe agrees. Alerts on new turns, all…",
+   "text": "Runs the Range Filter Signals engine on many symbols and timeframes at once: one table shows each filter's direction, how many bars since it turned, and a + where the higher timeframe agrees. Alerts on new turns, all\u2026",
    "page": null,
-   "seq": 201873
+   "seq": 201873,
+   "detail": "https://www.dailyscalper.net/tools/range-filter-scanner-mt5/"
   },
   {
    "id": "202329",
@@ -1657,7 +1504,8 @@
    "logo": "range-filter-signals",
    "text": "A range filter line that moves only when price travels further than its smoothed average range, so it stays flat through chop and follows real moves. Buy and sell arrows mark the turns, with alerts, all from closed bars.",
    "page": null,
-   "seq": 202329
+   "seq": 202329,
+   "detail": "https://www.dailyscalper.net/tools/range-filter-signals-mt4/"
   },
   {
    "id": "202402",
@@ -1679,9 +1527,10 @@
    ],
    "types_source": "family rule",
    "logo": "range-filter-scanner-mt5",
-   "text": "Runs the Range Filter Signals engine on many symbols and timeframes at once: one table shows each filter's direction, how many bars since it turned, and a + where the higher timeframe agrees. Alerts on new turns, all…",
+   "text": "Runs the Range Filter Signals engine on many symbols and timeframes at once: one table shows each filter's direction, how many bars since it turned, and a + where the higher timeframe agrees. Alerts on new turns, all\u2026",
    "page": null,
-   "seq": 202402
+   "seq": 202402,
+   "detail": "https://www.dailyscalper.net/tools/range-filter-scanner-mt4/"
   },
   {
    "id": "201875",
@@ -1703,7 +1552,8 @@
    "logo": "sequential-countdown",
    "text": "The 9-13 sequential count on the chart: setup numbers 1 to 9, countdown numbers 1 to 13, perfected 9s marked, with alerts on every 9 and 13. The rules are stated in full, and it counts closed bars only.",
    "page": null,
-   "seq": 201875
+   "seq": 201875,
+   "detail": "https://www.dailyscalper.net/tools/sequential-countdown/"
   },
   {
    "id": "201877",
@@ -1727,7 +1577,8 @@
    "logo": "sequential-scanner-mt5",
    "text": "The 9-13 sequential count of Sequential Countdown on many symbols and timeframes in one table: the current setup and countdown numbers, perfected 9s and fresh 13s, with alerts. Closed bars only; it places no orders.",
    "page": null,
-   "seq": 201877
+   "seq": 201877,
+   "detail": "https://www.dailyscalper.net/tools/sequential-scanner-mt5/"
   },
   {
    "id": "202363",
@@ -1749,7 +1600,8 @@
    "logo": "sequential-countdown",
    "text": "The 9-13 sequential count on the chart: setup numbers 1 to 9, countdown numbers 1 to 13, perfected 9s marked, with alerts on every 9 and 13. The rules are stated in full, and it counts closed bars only.",
    "page": null,
-   "seq": 202363
+   "seq": 202363,
+   "detail": "https://www.dailyscalper.net/tools/sequential-countdown-mt4/"
   },
   {
    "id": "202422",
@@ -1773,7 +1625,8 @@
    "logo": "sequential-scanner-mt5",
    "text": "The 9-13 sequential count of Sequential Countdown on many symbols and timeframes in one table: the current setup and countdown numbers, perfected 9s and fresh 13s, with alerts. Closed bars only; it places no orders.",
    "page": null,
-   "seq": 202422
+   "seq": 202422,
+   "detail": "https://www.dailyscalper.net/tools/sequential-scanner-mt4/"
   },
   {
    "id": "201880",
@@ -1797,7 +1650,8 @@
    "logo": "smc-zones",
    "text": "Smart-money structure on the chart: break of structure (BOS) and change of character (CHoCH), liquidity sweeps, order blocks and fair value gaps drawn as zones until price fills them, with alerts. Closed bars only.",
    "page": null,
-   "seq": 201880
+   "seq": 201880,
+   "detail": "https://www.dailyscalper.net/tools/smc-zones/"
   },
   {
    "id": "201879",
@@ -1819,9 +1673,10 @@
    ],
    "types_source": "title.txt",
    "logo": "smc-session-scanner-mt5",
-   "text": "Smart-money structure and session levels on many symbols and timeframes in one panel: fresh BOS and CHoCH, liquidity sweeps, price inside a live order block or fair value gap, and a Session column for previous-day and…",
+   "text": "Smart-money structure and session levels on many symbols and timeframes in one panel: fresh BOS and CHoCH, liquidity sweeps, price inside a live order block or fair value gap, and a Session column for previous-day and\u2026",
    "page": null,
-   "seq": 201879
+   "seq": 201879,
+   "detail": "https://www.dailyscalper.net/tools/smc-session-scanner-mt5/"
   },
   {
    "id": "202375",
@@ -1845,7 +1700,8 @@
    "logo": "smc-zones",
    "text": "Smart-money structure on the chart: break of structure (BOS) and change of character (CHoCH), liquidity sweeps, order blocks and fair value gaps drawn as zones until price fills them, with alerts. Closed bars only.",
    "page": null,
-   "seq": 202375
+   "seq": 202375,
+   "detail": "https://www.dailyscalper.net/tools/smc-zones-mt4/"
   },
   {
    "id": "202425",
@@ -1867,9 +1723,10 @@
    ],
    "types_source": "title.txt",
    "logo": "smc-session-scanner-mt5",
-   "text": "Smart-money structure and session levels on many symbols and timeframes in one panel: fresh BOS and CHoCH, liquidity sweeps, price inside a live order block or fair value gap, and a Session column for previous-day and…",
+   "text": "Smart-money structure and session levels on many symbols and timeframes in one panel: fresh BOS and CHoCH, liquidity sweeps, price inside a live order block or fair value gap, and a Session column for previous-day and\u2026",
    "page": null,
-   "seq": 202425
+   "seq": 202425,
+   "detail": "https://www.dailyscalper.net/tools/smc-session-scanner-mt4/"
   },
   {
    "id": "215399",
@@ -1890,9 +1747,10 @@
    ],
    "types_source": "title.txt",
    "logo": "trendline-break-targets",
-   "text": "Trend lines drawn from swing points with fixed rules, a mark when a candle closes beyond a line, and two targets and a stop for each break from one of four target rules (measured move, channel width, R multiple, last…",
+   "text": "Trend lines drawn from swing points with fixed rules, a mark when a candle closes beyond a line, and two targets and a stop for each break from one of four target rules (measured move, channel width, R multiple, last\u2026",
    "page": null,
-   "seq": 215399
+   "seq": 215399,
+   "detail": "https://www.dailyscalper.net/tools/trendline-break-targets/"
   },
   {
    "id": "215401",
@@ -1914,9 +1772,10 @@
    ],
    "types_source": "title.txt",
    "logo": "trendline-break-targets-pro",
-   "text": "Pro adds a third target, soft target and stop zones, the retest of the broken line followed through five states, the trend lines of a higher timeframe and their breaks, a grade for each break, statistics rows that…",
+   "text": "Pro adds a third target, soft target and stop zones, the retest of the broken line followed through five states, the trend lines of a higher timeframe and their breaks, a grade for each break, statistics rows that\u2026",
    "page": null,
-   "seq": 215401
+   "seq": 215401,
+   "detail": "https://www.dailyscalper.net/tools/trendline-break-targets-pro/"
   },
   {
    "id": "215398",
@@ -1937,9 +1796,10 @@
    ],
    "types_source": "title.txt",
    "logo": "trendline-break-targets",
-   "text": "Trend lines drawn from swing points with fixed rules, a mark when a candle closes beyond a line, and two targets and a stop for each break from one of four target rules (measured move, channel width, R multiple, last…",
+   "text": "Trend lines drawn from swing points with fixed rules, a mark when a candle closes beyond a line, and two targets and a stop for each break from one of four target rules (measured move, channel width, R multiple, last\u2026",
    "page": null,
-   "seq": 215398
+   "seq": 215398,
+   "detail": "https://www.dailyscalper.net/tools/trendline-break-targets-mt4/"
   },
   {
    "id": "215400",
@@ -1961,9 +1821,10 @@
    ],
    "types_source": "title.txt",
    "logo": "trendline-break-targets-pro",
-   "text": "Pro adds a third target, soft target and stop zones, the retest of the broken line followed through five states, the trend lines of a higher timeframe and their breaks, a grade for each break, statistics rows that…",
+   "text": "Pro adds a third target, soft target and stop zones, the retest of the broken line followed through five states, the trend lines of a higher timeframe and their breaks, a grade for each break, statistics rows that\u2026",
    "page": null,
-   "seq": 215400
+   "seq": 215400,
+   "detail": "https://www.dailyscalper.net/tools/trendline-break-targets-pro-mt4/"
   },
   {
    "id": "216036",
@@ -1984,9 +1845,10 @@
    ],
    "types_source": "title.txt",
    "logo": "zigzag-swing-labels",
-   "text": "A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, and the market structure shown as up, down or mixed. Choose one of three swing rules (ATR reversal, pivot bars, or depth, deviation and backstep)…",
+   "text": "A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, and the market structure shown as up, down or mixed. Choose one of three swing rules (ATR reversal, pivot bars, or depth, deviation and backstep)\u2026",
    "page": null,
-   "seq": 216036
+   "seq": 216036,
+   "detail": "https://www.dailyscalper.net/tools/zigzag-swing-labels/"
   },
   {
    "id": "216040",
@@ -1997,7 +1859,7 @@
    "kind_label": "Indicator",
    "platform": "MT5",
    "platform_label": "MetaTrader 5",
-   "price": 35,
+   "price": 49,
    "free": false,
    "url": "https://www.mql5.com/en/market/product/216040",
    "store": "MQL5 Market",
@@ -2008,9 +1870,10 @@
    ],
    "types_source": "title.txt",
    "logo": "zigzag-swing-scanner",
-   "text": "Pro adds swing statistics (how big the legs usually are and how far the forming leg has come back), the swings of a higher timeframe, Fibonacci levels of the last leg, and a scanner of the newest swing across symbols…",
+   "text": "Pro adds swing statistics (how big the legs usually are and how far the forming leg has come back), the swings of a higher timeframe, Fibonacci levels of the last leg, and a scanner of the newest swing across symbols\u2026",
    "page": null,
-   "seq": 216040
+   "seq": 216040,
+   "detail": "https://www.dailyscalper.net/tools/zigzag-swing-scanner/"
   },
   {
    "id": "216038",
@@ -2031,9 +1894,10 @@
    ],
    "types_source": "title.txt",
    "logo": "zigzag-swing-labels",
-   "text": "A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, and the market structure shown as up, down or mixed. Choose one of three swing rules (ATR reversal, pivot bars, or depth, deviation and backstep)…",
+   "text": "A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, and the market structure shown as up, down or mixed. Choose one of three swing rules (ATR reversal, pivot bars, or depth, deviation and backstep)\u2026",
    "page": null,
-   "seq": 216038
+   "seq": 216038,
+   "detail": "https://www.dailyscalper.net/tools/zigzag-swing-labels-mt4/"
   },
   {
    "id": "216046",
@@ -2044,7 +1908,7 @@
    "kind_label": "Indicator",
    "platform": "MT4",
    "platform_label": "MetaTrader 4",
-   "price": 35,
+   "price": 49,
    "free": false,
    "url": "https://www.mql5.com/en/market/product/216046",
    "store": "MQL5 Market",
@@ -2055,9 +1919,10 @@
    ],
    "types_source": "title.txt",
    "logo": "zigzag-swing-scanner",
-   "text": "Pro adds swing statistics (how big the legs usually are and how far the forming leg has come back), the swings of a higher timeframe, Fibonacci levels of the last leg, and a scanner of the newest swing across symbols…",
+   "text": "Pro adds swing statistics (how big the legs usually are and how far the forming leg has come back), the swings of a higher timeframe, Fibonacci levels of the last leg, and a scanner of the newest swing across symbols\u2026",
    "page": null,
-   "seq": 216046
+   "seq": 216046,
+   "detail": "https://www.dailyscalper.net/tools/zigzag-swing-scanner-mt4/"
   },
   {
    "id": "216707",
@@ -2078,9 +1943,10 @@
    ],
    "types_source": "family rule",
    "logo": "donchian-channel-signals",
-   "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break…",
+   "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break\u2026",
    "page": null,
-   "seq": 216707
+   "seq": 216707,
+   "detail": null
   },
   {
    "id": "216709",
@@ -2102,9 +1968,10 @@
    ],
    "types_source": "family rule",
    "logo": "donchian-channel-scanner",
-   "text": "Pro adds the Turtle rules: System 1 (20-bar entry, 10-bar exit, skipped after a winning breakout) and System 2 (55 / 20) as virtual trades with N, the 2N stop, the exit channel, +0.5N add levels and the unit size at…",
+   "text": "Pro adds the Turtle rules: System 1 (20-bar entry, 10-bar exit, skipped after a winning breakout) and System 2 (55 / 20) as virtual trades with N, the 2N stop, the exit channel, +0.5N add levels and the unit size at\u2026",
    "page": null,
-   "seq": 216709
+   "seq": 216709,
+   "detail": null
   },
   {
    "id": "216706",
@@ -2125,9 +1992,10 @@
    ],
    "types_source": "family rule",
    "logo": "donchian-channel-signals",
-   "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break…",
+   "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break\u2026",
    "page": null,
-   "seq": 216706
+   "seq": 216706,
+   "detail": null
   },
   {
    "id": "216708",
@@ -2149,9 +2017,10 @@
    ],
    "types_source": "family rule",
    "logo": "donchian-channel-scanner",
-   "text": "Pro adds the Turtle rules: System 1 (20-bar entry, 10-bar exit, skipped after a winning breakout) and System 2 (55 / 20) as virtual trades with N, the 2N stop, the exit channel, +0.5N add levels and the unit size at…",
+   "text": "Pro adds the Turtle rules: System 1 (20-bar entry, 10-bar exit, skipped after a winning breakout) and System 2 (55 / 20) as virtual trades with N, the 2N stop, the exit channel, +0.5N add levels and the unit size at\u2026",
    "page": null,
-   "seq": 216708
+   "seq": 216708,
+   "detail": null
   },
   {
    "id": "216713",
@@ -2171,9 +2040,10 @@
    ],
    "types_source": "title.txt",
    "logo": "opening-range-levels",
-   "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks…",
+   "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks\u2026",
    "page": null,
-   "seq": 216713
+   "seq": 216713,
+   "detail": "https://www.dailyscalper.net/tools/opening-range-levels/"
   },
   {
    "id": "216717",
@@ -2194,9 +2064,10 @@
    ],
    "types_source": "title.txt",
    "logo": "opening-range-scanner",
-   "text": "Pro adds the opening ranges of up to three sessions at once (London 08:00 and New York 08:00 by default), a target ladder, per-session statistics against the same rules started at every other hour with a computed…",
+   "text": "Pro adds the opening ranges of up to three sessions at once (London 08:00 and New York 08:00 by default), a target ladder, per-session statistics against the same rules started at every other hour with a computed\u2026",
    "page": null,
-   "seq": 216717
+   "seq": 216717,
+   "detail": "https://www.dailyscalper.net/tools/opening-range-scanner/"
   },
   {
    "id": "216712",
@@ -2216,9 +2087,10 @@
    ],
    "types_source": "title.txt",
    "logo": "opening-range-levels",
-   "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks…",
+   "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks\u2026",
    "page": null,
-   "seq": 216712
+   "seq": 216712,
+   "detail": "https://www.dailyscalper.net/tools/opening-range-levels-mt4/"
   },
   {
    "id": "216716",
@@ -2239,9 +2111,10 @@
    ],
    "types_source": "title.txt",
    "logo": "opening-range-scanner",
-   "text": "Pro adds the opening ranges of up to three sessions at once (London 08:00 and New York 08:00 by default), a target ladder, per-session statistics against the same rules started at every other hour with a computed…",
+   "text": "Pro adds the opening ranges of up to three sessions at once (London 08:00 and New York 08:00 by default), a target ladder, per-session statistics against the same rules started at every other hour with a computed\u2026",
    "page": null,
-   "seq": 216716
+   "seq": 216716,
+   "detail": "https://www.dailyscalper.net/tools/opening-range-scanner-mt4/"
   },
   {
    "id": "216720",
@@ -2262,9 +2135,10 @@
    ],
    "types_source": "title.txt",
    "logo": "reach-odds",
-   "text": "For the last closed bar, how often the next bar reached its high and its low, and each step beyond them (half an ATR by default). The odds are split by the prior bar's colour, shown against a base rate for all bars…",
+   "text": "For the last closed bar, how often the next bar reached its high and its low, and each step beyond them (half an ATR by default). The odds are split by the prior bar's colour, shown against a base rate for all bars\u2026",
    "page": null,
-   "seq": 216720
+   "seq": 216720,
+   "detail": "https://www.dailyscalper.net/tools/reach-odds/"
   },
   {
    "id": "216722",
@@ -2288,7 +2162,8 @@
    "logo": "reach-odds-scanner",
    "text": "Pro adds the odds from a higher timeframe such as the prior day or week, splits by close location or open position, tests each number against the base rate, and scans up to 40 symbols on four timeframes.",
    "page": null,
-   "seq": 216722
+   "seq": 216722,
+   "detail": "https://www.dailyscalper.net/tools/reach-odds-scanner/"
   },
   {
    "id": "216719",
@@ -2309,9 +2184,10 @@
    ],
    "types_source": "title.txt",
    "logo": "reach-odds",
-   "text": "For the last closed bar, how often the next bar reached its high and its low, and each step beyond them (half an ATR by default). The odds are split by the prior bar's colour, shown against a base rate for all bars…",
+   "text": "For the last closed bar, how often the next bar reached its high and its low, and each step beyond them (half an ATR by default). The odds are split by the prior bar's colour, shown against a base rate for all bars\u2026",
    "page": null,
-   "seq": 216719
+   "seq": 216719,
+   "detail": "https://www.dailyscalper.net/tools/reach-odds-mt4/"
   },
   {
    "id": "216721",
@@ -2335,7 +2211,8 @@
    "logo": "reach-odds-scanner",
    "text": "Pro adds the odds from a higher timeframe such as the prior day or week, splits by close location or open position, tests each number against the base rate, and scans up to 40 symbols on four timeframes.",
    "page": null,
-   "seq": 216721
+   "seq": 216721,
+   "detail": "https://www.dailyscalper.net/tools/reach-odds-scanner-mt4/"
   },
   {
    "id": "217021",
@@ -2356,9 +2233,10 @@
    ],
    "types_source": "title.txt",
    "logo": "weis-wave-volume",
-   "text": "Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose…",
+   "text": "Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose\u2026",
    "page": null,
-   "seq": 217021
+   "seq": 217021,
+   "detail": "https://www.dailyscalper.net/tools/weis-wave-volume-mt5/"
   },
   {
    "id": "217024",
@@ -2380,9 +2258,10 @@
    ],
    "types_source": "title.txt",
    "logo": "weis-wave-volume-scanner",
-   "text": "Pro adds Auto size, a histogram shaded by each wave's rank, three descriptive flags on the wave labels (effort above result, less volume at a new extreme, climax), higher-timeframe waves, a statistics panel that reports…",
+   "text": "Pro adds Auto size, a histogram shaded by each wave's rank, three descriptive flags on the wave labels (effort above result, less volume at a new extreme, climax), higher-timeframe waves, a statistics panel that reports\u2026",
    "page": null,
-   "seq": 217024
+   "seq": 217024,
+   "detail": "https://www.dailyscalper.net/tools/weis-wave-volume-scanner/"
   },
   {
    "id": "217019",
@@ -2403,9 +2282,10 @@
    ],
    "types_source": "title.txt",
    "logo": "weis-wave-volume",
-   "text": "Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose…",
+   "text": "Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose\u2026",
    "page": null,
-   "seq": 217019
+   "seq": 217019,
+   "detail": "https://www.dailyscalper.net/tools/weis-wave-volume-mt4/"
   },
   {
    "id": "217023",
@@ -2427,9 +2307,10 @@
    ],
    "types_source": "title.txt",
    "logo": "weis-wave-volume-scanner",
-   "text": "Pro adds Auto size, a histogram shaded by each wave's rank, three descriptive flags on the wave labels (effort above result, less volume at a new extreme, climax), higher-timeframe waves, a statistics panel that reports…",
+   "text": "Pro adds Auto size, a histogram shaded by each wave's rank, three descriptive flags on the wave labels (effort above result, less volume at a new extreme, climax), higher-timeframe waves, a statistics panel that reports\u2026",
    "page": null,
-   "seq": 217023
+   "seq": 217023,
+   "detail": "https://www.dailyscalper.net/tools/weis-wave-volume-scanner-mt4/"
   },
   {
    "id": "216320",
@@ -2450,9 +2331,10 @@
    ],
    "types_source": "title.txt",
    "logo": "chart-pattern-signal-alerts",
-   "text": "Nine classic chart patterns found from confirmed swing points: ascending, descending and symmetrical triangles, rising and falling wedges, head and shoulders, inverse head and shoulders, double top and double bottom.…",
+   "text": "Nine classic chart patterns found from confirmed swing points: ascending, descending and symmetrical triangles, rising and falling wedges, head and shoulders, inverse head and shoulders, double top and double bottom.\u2026",
    "page": null,
-   "seq": 216320
+   "seq": 216320,
+   "detail": "https://www.dailyscalper.net/tools/chart-pattern-signal-alerts/"
   },
   {
    "id": "216322",
@@ -2474,9 +2356,10 @@
    ],
    "types_source": "title.txt",
    "logo": "chart-pattern-scanner",
-   "text": "Pro finds 16 patterns, adding rectangles, channels, flags, pennants and triple tops and bottoms, grades each pattern A, B or C, shows whether the higher timeframe agrees, counts how often each pattern family reached its…",
+   "text": "Pro finds 16 patterns, adding rectangles, channels, flags, pennants and triple tops and bottoms, grades each pattern A, B or C, shows whether the higher timeframe agrees, counts how often each pattern family reached its\u2026",
    "page": null,
-   "seq": 216322
+   "seq": 216322,
+   "detail": "https://www.dailyscalper.net/tools/chart-pattern-scanner/"
   },
   {
    "id": "216321",
@@ -2497,9 +2380,10 @@
    ],
    "types_source": "title.txt",
    "logo": "chart-pattern-signal-alerts",
-   "text": "Nine classic chart patterns found from confirmed swing points: ascending, descending and symmetrical triangles, rising and falling wedges, head and shoulders, inverse head and shoulders, double top and double bottom.…",
+   "text": "Nine classic chart patterns found from confirmed swing points: ascending, descending and symmetrical triangles, rising and falling wedges, head and shoulders, inverse head and shoulders, double top and double bottom.\u2026",
    "page": null,
-   "seq": 216321
+   "seq": 216321,
+   "detail": "https://www.dailyscalper.net/tools/chart-pattern-signal-alerts-mt4/"
   },
   {
    "id": "216323",
@@ -2521,9 +2405,10 @@
    ],
    "types_source": "title.txt",
    "logo": "chart-pattern-scanner",
-   "text": "Pro finds 16 patterns, adding rectangles, channels, flags, pennants and triple tops and bottoms, grades each pattern A, B or C, shows whether the higher timeframe agrees, counts how often each pattern family reached its…",
+   "text": "Pro finds 16 patterns, adding rectangles, channels, flags, pennants and triple tops and bottoms, grades each pattern A, B or C, shows whether the higher timeframe agrees, counts how often each pattern family reached its\u2026",
    "page": null,
-   "seq": 216323
+   "seq": 216323,
+   "detail": "https://www.dailyscalper.net/tools/chart-pattern-scanner-mt4/"
   },
   {
    "id": "216248",
@@ -2544,9 +2429,10 @@
    ],
    "types_source": "title.txt",
    "logo": "qqe-signals",
-   "text": "The QQE oscillator in its own sub-window: a fast line and its trailing slow line, with levels at 30, 50 and 70. An arrow marks each cross, in the sub-window and on the price chart, with an alert on every cross. Signals…",
+   "text": "The QQE oscillator in its own sub-window: a fast line and its trailing slow line, with levels at 30, 50 and 70. An arrow marks each cross, in the sub-window and on the price chart, with an alert on every cross. Signals\u2026",
    "page": null,
-   "seq": 216248
+   "seq": 216248,
+   "detail": "https://www.dailyscalper.net/tools/qqe-signals/"
   },
   {
    "id": "216328",
@@ -2570,7 +2456,8 @@
    "logo": "qqe-scanner",
    "text": "Pro adds a histogram of the gap between the two lines, a range zone, a higher-timeframe trend, a statistics line, and a scanner panel showing the trend of up to 40 symbols on M15, H1, H4 and D1.",
    "page": null,
-   "seq": 216328
+   "seq": 216328,
+   "detail": "https://www.dailyscalper.net/tools/qqe-scanner/"
   },
   {
    "id": "216327",
@@ -2591,9 +2478,10 @@
    ],
    "types_source": "title.txt",
    "logo": "qqe-signals",
-   "text": "The QQE oscillator in its own sub-window: a fast line and its trailing slow line, with levels at 30, 50 and 70. An arrow marks each cross, in the sub-window and on the price chart, with an alert on every cross. Signals…",
+   "text": "The QQE oscillator in its own sub-window: a fast line and its trailing slow line, with levels at 30, 50 and 70. An arrow marks each cross, in the sub-window and on the price chart, with an alert on every cross. Signals\u2026",
    "page": null,
-   "seq": 216327
+   "seq": 216327,
+   "detail": "https://www.dailyscalper.net/tools/qqe-signals-mt4/"
   },
   {
    "id": "216330",
@@ -2617,7 +2505,8 @@
    "logo": "qqe-scanner",
    "text": "Pro adds a histogram of the gap between the two lines, a range zone, a higher-timeframe trend, a statistics line, and a scanner panel showing the trend of up to 40 symbols on M15, H1, H4 and D1.",
    "page": null,
-   "seq": 216330
+   "seq": 216330,
+   "detail": "https://www.dailyscalper.net/tools/qqe-scanner-mt4/"
   },
   {
    "id": "201881",
@@ -2637,9 +2526,10 @@
    ],
    "types_source": "title.txt",
    "logo": "session-levels",
-   "text": "The Asia, London and New York session ranges, the London and New York killzones (each in its own city's daylight saving) and the previous day and week highs and lows on any intraday chart, with a 50% midline in every…",
+   "text": "The Asia, London and New York session ranges, the London and New York killzones (each in its own city's daylight saving) and the previous day and week highs and lows on any intraday chart, with a 50% midline in every\u2026",
    "page": null,
-   "seq": 201881
+   "seq": 201881,
+   "detail": "https://www.dailyscalper.net/tools/session-levels/"
   },
   {
    "id": "215393",
@@ -2661,9 +2551,10 @@
    ],
    "types_source": "title.txt",
    "logo": "session-levels-pro",
-   "text": "Pro shows two pivot types at once, quarterly and yearly pivots, pivots price has not touched yet, the next period's pivots, a band where levels bunch up, and a scanner for up to 20 symbols. A status row compares how…",
+   "text": "Pro shows two pivot types at once, quarterly and yearly pivots, pivots price has not touched yet, the next period's pivots, a band where levels bunch up, and a scanner for up to 20 symbols. A status row compares how\u2026",
    "page": null,
-   "seq": 215393
+   "seq": 215393,
+   "detail": "https://www.dailyscalper.net/tools/session-and-pivot-levels-pro/"
   },
   {
    "id": "202384",
@@ -2683,9 +2574,10 @@
    ],
    "types_source": "title.txt",
    "logo": "session-levels",
-   "text": "The Asia, London and New York session ranges, the London and New York killzones (each in its own city's daylight saving) and the previous day and week highs and lows on any intraday chart, with a 50% midline in every…",
+   "text": "The Asia, London and New York session ranges, the London and New York killzones (each in its own city's daylight saving) and the previous day and week highs and lows on any intraday chart, with a 50% midline in every\u2026",
    "page": null,
-   "seq": 202384
+   "seq": 202384,
+   "detail": "https://www.dailyscalper.net/tools/session-levels-mt4/"
   },
   {
    "id": "215395",
@@ -2707,9 +2599,10 @@
    ],
    "types_source": "title.txt",
    "logo": "session-levels-pro",
-   "text": "Pro shows two pivot types at once, quarterly and yearly pivots, pivots price has not touched yet, the next period's pivots, a band where levels bunch up, and a scanner for up to 20 symbols. A status row compares how…",
+   "text": "Pro shows two pivot types at once, quarterly and yearly pivots, pivots price has not touched yet, the next period's pivots, a band where levels bunch up, and a scanner for up to 20 symbols. A status row compares how\u2026",
    "page": null,
-   "seq": 215395
+   "seq": 215395,
+   "detail": "https://www.dailyscalper.net/tools/session-and-pivot-levels-pro-mt4/"
   },
   {
    "id": "211681",
@@ -2730,9 +2623,10 @@
    ],
    "types_source": "title.txt",
    "logo": "squeeze-momentum-signals",
-   "text": "Shows when volatility is compressed (a squeeze) and when it releases: amber dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram, an arrow on the first closed bar after…",
+   "text": "Shows when volatility is compressed (a squeeze) and when it releases: amber dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram, an arrow on the first closed bar after\u2026",
    "page": null,
-   "seq": 211681
+   "seq": 211681,
+   "detail": "https://www.dailyscalper.net/tools/squeeze-momentum-signals/"
   },
   {
    "id": "211684",
@@ -2754,9 +2648,10 @@
    ],
    "types_source": "title.txt",
    "logo": "squeeze-momentum-scanner-mt5",
-   "text": "The squeeze of Squeeze Momentum Signals on many symbols and timeframes in one panel: each cell shows whether price is in a squeeze and for how many bars, or which way the latest squeeze fired and how many bars ago, with…",
+   "text": "The squeeze of Squeeze Momentum Signals on many symbols and timeframes in one panel: each cell shows whether price is in a squeeze and for how many bars, or which way the latest squeeze fired and how many bars ago, with\u2026",
    "page": null,
-   "seq": 211684
+   "seq": 211684,
+   "detail": "https://www.dailyscalper.net/tools/squeeze-momentum-scanner-mt5/"
   },
   {
    "id": "211682",
@@ -2777,9 +2672,10 @@
    ],
    "types_source": "title.txt",
    "logo": "squeeze-momentum-signals",
-   "text": "Shows when volatility is compressed (a squeeze) and when it releases: amber dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram, an arrow on the first closed bar after…",
+   "text": "Shows when volatility is compressed (a squeeze) and when it releases: amber dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram, an arrow on the first closed bar after\u2026",
    "page": null,
-   "seq": 211682
+   "seq": 211682,
+   "detail": "https://www.dailyscalper.net/tools/squeeze-momentum-signals-mt4/"
   },
   {
    "id": "211686",
@@ -2801,9 +2697,10 @@
    ],
    "types_source": "title.txt",
    "logo": "squeeze-momentum-scanner-mt5",
-   "text": "The squeeze of Squeeze Momentum Signals on many symbols and timeframes in one panel: each cell shows whether price is in a squeeze and for how many bars, or which way the latest squeeze fired and how many bars ago, with…",
+   "text": "The squeeze of Squeeze Momentum Signals on many symbols and timeframes in one panel: each cell shows whether price is in a squeeze and for how many bars, or which way the latest squeeze fired and how many bars ago, with\u2026",
    "page": null,
-   "seq": 211686
+   "seq": 211686,
+   "detail": "https://www.dailyscalper.net/tools/squeeze-momentum-scanner-pro-mt4/"
   },
   {
    "id": "211786",
@@ -2823,9 +2720,10 @@
    ],
    "types_source": "family rule",
    "logo": "wavetrend-signals",
-   "text": "The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with…",
+   "text": "The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with\u2026",
    "page": null,
-   "seq": 211786
+   "seq": 211786,
+   "detail": "https://www.dailyscalper.net/tools/wavetrend-signals/"
   },
   {
    "id": "211789",
@@ -2847,9 +2745,10 @@
    ],
    "types_source": "family rule",
    "logo": "wavetrend-scanner-mt5",
-   "text": "The WaveTrend signal of WaveTrend Signals on many symbols and timeframes in one panel: each cell shows the latest BUY or SELL and how many bars ago, the overbought or oversold zone, a '+' when the next timeframe agrees…",
+   "text": "The WaveTrend signal of WaveTrend Signals on many symbols and timeframes in one panel: each cell shows the latest BUY or SELL and how many bars ago, the overbought or oversold zone, a '+' when the next timeframe agrees\u2026",
    "page": null,
-   "seq": 211789
+   "seq": 211789,
+   "detail": "https://www.dailyscalper.net/tools/wavetrend-scanner-mt5/"
   },
   {
    "id": "211787",
@@ -2869,9 +2768,10 @@
    ],
    "types_source": "family rule",
    "logo": "wavetrend-signals",
-   "text": "The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with…",
+   "text": "The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with\u2026",
    "page": null,
-   "seq": 211787
+   "seq": 211787,
+   "detail": "https://www.dailyscalper.net/tools/wavetrend-signals-mt4/"
   },
   {
    "id": "211790",
@@ -2893,9 +2793,10 @@
    ],
    "types_source": "family rule",
    "logo": "wavetrend-scanner-mt5",
-   "text": "The WaveTrend signal of WaveTrend Signals on many symbols and timeframes in one panel: each cell shows the latest BUY or SELL and how many bars ago, the overbought or oversold zone, a '+' when the next timeframe agrees…",
+   "text": "The WaveTrend signal of WaveTrend Signals on many symbols and timeframes in one panel: each cell shows the latest BUY or SELL and how many bars ago, the overbought or oversold zone, a '+' when the next timeframe agrees\u2026",
    "page": null,
-   "seq": 211790
+   "seq": 211790,
+   "detail": "https://www.dailyscalper.net/tools/wavetrend-scanner-mt4/"
   },
   {
    "id": "212129",
@@ -2916,9 +2817,10 @@
    ],
    "types_source": "family rule",
    "logo": "macd-multi-timeframe-signal-alerts",
-   "text": "MACD from the chart's timeframe or any higher one, in its own window with a four-colour histogram. A BUY or SELL dot and a price arrow mark the closed bar where MACD crosses its signal line, a diamond marks zero-line…",
+   "text": "MACD from the chart's timeframe or any higher one, in its own window with a four-colour histogram. A BUY or SELL dot and a price arrow mark the closed bar where MACD crosses its signal line, a diamond marks zero-line\u2026",
    "page": null,
-   "seq": 212129
+   "seq": 212129,
+   "detail": "https://www.dailyscalper.net/tools/macd-multi-timeframe-signal-alerts/"
   },
   {
    "id": "212132",
@@ -2940,9 +2842,10 @@
    ],
    "types_source": "family rule",
    "logo": "macd-multi-timeframe-scanner-mt5",
-   "text": "The MACD signal of MACD Multi Timeframe Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest signal-line cross and how many bars ago, with a mark when the next timeframe agrees; on its…",
+   "text": "The MACD signal of MACD Multi Timeframe Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest signal-line cross and how many bars ago, with a mark when the next timeframe agrees; on its\u2026",
    "page": null,
-   "seq": 212132
+   "seq": 212132,
+   "detail": "https://www.dailyscalper.net/tools/macd-multi-timeframe-scanner-mt5/"
   },
   {
    "id": "212131",
@@ -2963,9 +2866,10 @@
    ],
    "types_source": "family rule",
    "logo": "macd-multi-timeframe-signal-alerts",
-   "text": "MACD from the chart's timeframe or any higher one, in its own window with a four-colour histogram. A BUY or SELL dot and a price arrow mark the closed bar where MACD crosses its signal line, a diamond marks zero-line…",
+   "text": "MACD from the chart's timeframe or any higher one, in its own window with a four-colour histogram. A BUY or SELL dot and a price arrow mark the closed bar where MACD crosses its signal line, a diamond marks zero-line\u2026",
    "page": null,
-   "seq": 212131
+   "seq": 212131,
+   "detail": "https://www.dailyscalper.net/tools/macd-multi-timeframe-signal-alerts-mt4/"
   },
   {
    "id": "212133",
@@ -2987,9 +2891,10 @@
    ],
    "types_source": "family rule",
    "logo": "macd-multi-timeframe-scanner-mt5",
-   "text": "The MACD signal of MACD Multi Timeframe Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest signal-line cross and how many bars ago, with a mark when the next timeframe agrees; on its…",
+   "text": "The MACD signal of MACD Multi Timeframe Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest signal-line cross and how many bars ago, with a mark when the next timeframe agrees; on its\u2026",
    "page": null,
-   "seq": 212133
+   "seq": 212133,
+   "detail": "https://www.dailyscalper.net/tools/macd-multi-timeframe-scanner-mt4/"
   },
   {
    "id": "212134",
@@ -3009,9 +2914,10 @@
    ],
    "types_source": "family rule",
    "logo": "vix-fix-signal-alerts",
-   "text": "The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window, with its mirror for tops below zero. A spike is a bar at or above the Bollinger band or the range-high line; a BUY or…",
+   "text": "The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window, with its mirror for tops below zero. A spike is a bar at or above the Bollinger band or the range-high line; a BUY or\u2026",
    "page": null,
-   "seq": 212134
+   "seq": 212134,
+   "detail": "https://www.dailyscalper.net/tools/vix-fix-signal-alerts/"
   },
   {
    "id": "212136",
@@ -3033,9 +2939,10 @@
    ],
    "types_source": "family rule",
    "logo": "vix-fix-scanner-mt5",
-   "text": "The Williams Vix Fix signal of Vix Fix Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest ended fear or top spike and how many bars ago, a '+' when the next timeframe agrees and a '!'…",
+   "text": "The Williams Vix Fix signal of Vix Fix Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest ended fear or top spike and how many bars ago, a '+' when the next timeframe agrees and a '!'\u2026",
    "page": null,
-   "seq": 212136
+   "seq": 212136,
+   "detail": "https://www.dailyscalper.net/tools/vix-fix-scanner-mt5/"
   },
   {
    "id": "212135",
@@ -3055,9 +2962,10 @@
    ],
    "types_source": "family rule",
    "logo": "vix-fix-signal-alerts",
-   "text": "The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window, with its mirror for tops below zero. A spike is a bar at or above the Bollinger band or the range-high line; a BUY or…",
+   "text": "The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window, with its mirror for tops below zero. A spike is a bar at or above the Bollinger band or the range-high line; a BUY or\u2026",
    "page": null,
-   "seq": 212135
+   "seq": 212135,
+   "detail": "https://www.dailyscalper.net/tools/vix-fix-signal-alerts-mt4/"
   },
   {
    "id": "212137",
@@ -3079,9 +2987,10 @@
    ],
    "types_source": "family rule",
    "logo": "vix-fix-scanner-mt5",
-   "text": "The Williams Vix Fix signal of Vix Fix Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest ended fear or top spike and how many bars ago, a '+' when the next timeframe agrees and a '!'…",
+   "text": "The Williams Vix Fix signal of Vix Fix Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest ended fear or top spike and how many bars ago, a '+' when the next timeframe agrees and a '!'\u2026",
    "page": null,
-   "seq": 212137
+   "seq": 212137,
+   "detail": "https://www.dailyscalper.net/tools/vix-fix-scanner-mt4/"
   },
   {
    "id": "214481",
@@ -3101,9 +3010,10 @@
    ],
    "types_source": "title.txt",
    "logo": "smooth-ma-signals",
-   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…",
+   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it\u2026",
    "page": null,
-   "seq": 214481
+   "seq": 214481,
+   "detail": "https://www.dailyscalper.net/tools/smooth-ma-signals/"
   },
   {
    "id": "214485",
@@ -3125,9 +3035,10 @@
    ],
    "types_source": "title.txt",
    "logo": "smooth-ma-scanner",
-   "text": "Pro draws up to three such lines, each on its own timeframe (closed higher-timeframe bars), with three strength shades and a grey flat zone measured in ATR, a Hull-Suite-style band, optional fill and candle colours…",
+   "text": "Pro draws up to three such lines, each on its own timeframe (closed higher-timeframe bars), with three strength shades and a grey flat zone measured in ATR, a Hull-Suite-style band, optional fill and candle colours\u2026",
    "page": null,
-   "seq": 214485
+   "seq": 214485,
+   "detail": "https://www.dailyscalper.net/tools/smooth-ma-scanner/"
   },
   {
    "id": "214482",
@@ -3147,9 +3058,10 @@
    ],
    "types_source": "title.txt",
    "logo": "smooth-ma-signals",
-   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…",
+   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it\u2026",
    "page": null,
-   "seq": 214482
+   "seq": 214482,
+   "detail": "https://www.dailyscalper.net/tools/smooth-ma-signals-mt4/"
   },
   {
    "id": "214486",
@@ -3171,9 +3083,10 @@
    ],
    "types_source": "title.txt",
    "logo": "smooth-ma-scanner",
-   "text": "Pro draws up to three such lines, each on its own timeframe (closed higher-timeframe bars), with three strength shades and a grey flat zone measured in ATR, a Hull-Suite-style band, optional fill and candle colours…",
+   "text": "Pro draws up to three such lines, each on its own timeframe (closed higher-timeframe bars), with three strength shades and a grey flat zone measured in ATR, a Hull-Suite-style band, optional fill and candle colours\u2026",
    "page": null,
-   "seq": 214486
+   "seq": 214486,
+   "detail": "https://www.dailyscalper.net/tools/smooth-ma-scanner-mt4/"
   },
   {
    "id": "214620",
@@ -3193,9 +3106,10 @@
    ],
    "types_source": "title.txt",
    "logo": "chandelier-exit-signals",
-   "text": "Draws the Chandelier Exit: a trailing stop that hangs 3 ATRs below the highest close of the last 22 bars while the trend is up, and 3 ATRs above the lowest close while it is down. Green under price while long, red above…",
+   "text": "Draws the Chandelier Exit: a trailing stop that hangs 3 ATRs below the highest close of the last 22 bars while the trend is up, and 3 ATRs above the lowest close while it is down. Green under price while long, red above\u2026",
    "page": null,
-   "seq": 214620
+   "seq": 214620,
+   "detail": "https://www.dailyscalper.net/tools/chandelier-exit-signals/"
   },
   {
    "id": "214626",
@@ -3217,9 +3131,10 @@
    ],
    "types_source": "title.txt",
    "logo": "chandelier-exit-scanner",
-   "text": "Pro adds a choice of ATR average, a second stop from a higher timeframe (closed bars) with an agreement row, an amber warning near the stop, an optional ZLSMA or EMA filter, candle colours, flip statistics shown next to…",
+   "text": "Pro adds a choice of ATR average, a second stop from a higher timeframe (closed bars) with an agreement row, an amber warning near the stop, an optional ZLSMA or EMA filter, candle colours, flip statistics shown next to\u2026",
    "page": null,
-   "seq": 214626
+   "seq": 214626,
+   "detail": "https://www.dailyscalper.net/tools/chandelier-exit-scanner/"
   },
   {
    "id": "214619",
@@ -3239,9 +3154,10 @@
    ],
    "types_source": "title.txt",
    "logo": "chandelier-exit-signals",
-   "text": "Draws the Chandelier Exit: a trailing stop that hangs 3 ATRs below the highest close of the last 22 bars while the trend is up, and 3 ATRs above the lowest close while it is down. Green under price while long, red above…",
+   "text": "Draws the Chandelier Exit: a trailing stop that hangs 3 ATRs below the highest close of the last 22 bars while the trend is up, and 3 ATRs above the lowest close while it is down. Green under price while long, red above\u2026",
    "page": null,
-   "seq": 214619
+   "seq": 214619,
+   "detail": "https://www.dailyscalper.net/tools/chandelier-exit-signals-mt4/"
   },
   {
    "id": "214622",
@@ -3263,9 +3179,10 @@
    ],
    "types_source": "title.txt",
    "logo": "chandelier-exit-scanner",
-   "text": "Pro adds a choice of ATR average, a second stop from a higher timeframe (closed bars) with an agreement row, an amber warning near the stop, an optional ZLSMA or EMA filter, candle colours, flip statistics shown next to…",
+   "text": "Pro adds a choice of ATR average, a second stop from a higher timeframe (closed bars) with an agreement row, an amber warning near the stop, an optional ZLSMA or EMA filter, candle colours, flip statistics shown next to\u2026",
    "page": null,
-   "seq": 214622
+   "seq": 214622,
+   "detail": "https://www.dailyscalper.net/tools/chandelier-exit-scanner-mt4/"
   },
   {
    "id": "214288",
@@ -3285,9 +3202,10 @@
    ],
    "types_source": "family rule",
    "logo": "ma-ribbon-clouds-signals",
-   "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or…",
+   "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or\u2026",
    "page": null,
-   "seq": 214288
+   "seq": 214288,
+   "detail": null
   },
   {
    "id": "214292",
@@ -3311,7 +3229,8 @@
    "logo": "ma-ribbon-clouds-scanner",
    "text": "Pro draws up to five graded clouds and adds a width score, the slowest cloud of a higher timeframe, pullback and squeeze-to-expansion marks, and a scanner of the same ribbon state on other symbols and timeframes.",
    "page": null,
-   "seq": 214292
+   "seq": 214292,
+   "detail": "https://www.dailyscalper.net/tools/ma-ribbon-clouds-scanner/"
   },
   {
    "id": "214291",
@@ -3331,9 +3250,10 @@
    ],
    "types_source": "family rule",
    "logo": "ma-ribbon-clouds-signals",
-   "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or…",
+   "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or\u2026",
    "page": null,
-   "seq": 214291
+   "seq": 214291,
+   "detail": null
   },
   {
    "id": "214293",
@@ -3357,7 +3277,8 @@
    "logo": "ma-ribbon-clouds-scanner",
    "text": "Pro draws up to five graded clouds and adds a width score, the slowest cloud of a higher timeframe, pullback and squeeze-to-expansion marks, and a scanner of the same ribbon state on other symbols and timeframes.",
    "page": null,
-   "seq": 214293
+   "seq": 214293,
+   "detail": "https://www.dailyscalper.net/tools/ma-ribbon-clouds-scanner-mt4/"
   },
   {
    "id": "213786",
@@ -3378,9 +3299,10 @@
    ],
    "types_source": "family rule",
    "logo": "anchored-vwap-bands-signals",
-   "text": "Draws the volume-weighted average price (VWAP) from the last confirmed swing, from the day, week or month open and from a line you drag, with a band of standard deviations around each line. Every value is written when a…",
+   "text": "Draws the volume-weighted average price (VWAP) from the last confirmed swing, from the day, week or month open and from a line you drag, with a band of standard deviations around each line. Every value is written when a\u2026",
    "page": null,
-   "seq": 213786
+   "seq": 213786,
+   "detail": "https://www.dailyscalper.net/tools/anchored-vwap-bands-signals/"
   },
   {
    "id": "213789",
@@ -3402,9 +3324,10 @@
    ],
    "types_source": "title.txt",
    "logo": "anchored-vwap-bands-scanner",
-   "text": "Pro draws the VWAP from up to nine anchors at once, with bands at 1, 2 and 3 standard deviations, and adds pinch and confluence detection, a stretch-and-return alert, a dashboard and a scanner of other symbols against…",
+   "text": "Pro draws the VWAP from up to nine anchors at once, with bands at 1, 2 and 3 standard deviations, and adds pinch and confluence detection, a stretch-and-return alert, a dashboard and a scanner of other symbols against\u2026",
    "page": null,
-   "seq": 213789
+   "seq": 213789,
+   "detail": "https://www.dailyscalper.net/tools/anchored-vwap-bands-scanner/"
   },
   {
    "id": "213787",
@@ -3425,9 +3348,10 @@
    ],
    "types_source": "family rule",
    "logo": "anchored-vwap-bands-signals",
-   "text": "Draws the volume-weighted average price (VWAP) from the last confirmed swing, from the day, week or month open and from a line you drag, with a band of standard deviations around each line. Every value is written when a…",
+   "text": "Draws the volume-weighted average price (VWAP) from the last confirmed swing, from the day, week or month open and from a line you drag, with a band of standard deviations around each line. Every value is written when a\u2026",
    "page": null,
-   "seq": 213787
+   "seq": 213787,
+   "detail": "https://www.dailyscalper.net/tools/anchored-vwap-bands-signals-mt4/"
   },
   {
    "id": "213791",
@@ -3449,9 +3373,10 @@
    ],
    "types_source": "title.txt",
    "logo": "anchored-vwap-bands-scanner",
-   "text": "Pro draws the VWAP from up to nine anchors at once, with bands at 1, 2 and 3 standard deviations, and adds pinch and confluence detection, a stretch-and-return alert, a dashboard and a scanner of other symbols against…",
+   "text": "Pro draws the VWAP from up to nine anchors at once, with bands at 1, 2 and 3 standard deviations, and adds pinch and confluence detection, a stretch-and-return alert, a dashboard and a scanner of other symbols against\u2026",
    "page": null,
-   "seq": 213791
+   "seq": 213791,
+   "detail": "https://www.dailyscalper.net/tools/anchored-vwap-bands-scanner-mt4/"
   },
   {
    "id": "212743",
@@ -3472,9 +3397,10 @@
    ],
    "types_source": "family rule",
    "logo": "session-value-area-profile",
-   "text": "Draws volume by price for each trading session and marks the point of control (POC) and the value area high and low (the band that holds 70% of the volume), with alerts. A session's profile is final when the session…",
+   "text": "Draws volume by price for each trading session and marks the point of control (POC) and the value area high and low (the band that holds 70% of the volume), with alerts. A session's profile is final when the session\u2026",
    "page": null,
-   "seq": 212743
+   "seq": 212743,
+   "detail": "https://www.dailyscalper.net/tools/session-value-area-profile/"
   },
   {
    "id": "212746",
@@ -3496,9 +3422,10 @@
    ],
    "types_source": "title.txt",
    "logo": "session-value-area-profile-pro",
-   "text": "Pro draws the profile for a session, a fixed range, a rolling window or the last sessions together, and adds the developing POC, untouched POCs, session statistics and a scanner that compares other symbols with their…",
+   "text": "Pro draws the profile for a session, a fixed range, a rolling window or the last sessions together, and adds the developing POC, untouched POCs, session statistics and a scanner that compares other symbols with their\u2026",
    "page": null,
-   "seq": 212746
+   "seq": 212746,
+   "detail": "https://www.dailyscalper.net/tools/session-value-area-profile-pro/"
   },
   {
    "id": "212744",
@@ -3519,9 +3446,10 @@
    ],
    "types_source": "family rule",
    "logo": "session-value-area-profile",
-   "text": "Draws volume by price for each trading session and marks the point of control (POC) and the value area high and low (the band that holds 70% of the volume), with alerts. A session's profile is final when the session…",
+   "text": "Draws volume by price for each trading session and marks the point of control (POC) and the value area high and low (the band that holds 70% of the volume), with alerts. A session's profile is final when the session\u2026",
    "page": null,
-   "seq": 212744
+   "seq": 212744,
+   "detail": "https://www.dailyscalper.net/tools/session-value-area-profile-mt4/"
   },
   {
    "id": "212748",
@@ -3543,9 +3471,10 @@
    ],
    "types_source": "title.txt",
    "logo": "session-value-area-profile-pro",
-   "text": "Pro draws the profile for a session, a fixed range, a rolling window or the last sessions together, and adds the developing POC, untouched POCs, session statistics and a scanner that compares other symbols with their…",
+   "text": "Pro draws the profile for a session, a fixed range, a rolling window or the last sessions together, and adds the developing POC, untouched POCs, session statistics and a scanner that compares other symbols with their\u2026",
    "page": null,
-   "seq": 212748
+   "seq": 212748,
+   "detail": "https://www.dailyscalper.net/tools/session-value-area-profile-pro-mt4/"
   },
   {
    "id": "212733",
@@ -3566,9 +3495,10 @@
    ],
    "types_source": "title.txt",
    "logo": "htf-candle-sweep-signals",
-   "text": "Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the…",
+   "text": "Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the\u2026",
    "page": null,
-   "seq": 212733
+   "seq": 212733,
+   "detail": "https://www.dailyscalper.net/tools/htf-candle-sweep-signals/"
   },
   {
    "id": "212739",
@@ -3592,7 +3522,8 @@
    "logo": "htf-candle-sweep-signals-pro",
    "text": "Pro draws candles and sweeps on up to three higher timeframes and adds a change-of-delivery mark, a candle statistics panel and a scanner that looks for sweeps on other symbols.",
    "page": null,
-   "seq": 212739
+   "seq": 212739,
+   "detail": "https://www.dailyscalper.net/tools/htf-candle-sweep-signals-pro/"
   },
   {
    "id": "212737",
@@ -3613,9 +3544,10 @@
    ],
    "types_source": "title.txt",
    "logo": "htf-candle-sweep-signals",
-   "text": "Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the…",
+   "text": "Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the\u2026",
    "page": null,
-   "seq": 212737
+   "seq": 212737,
+   "detail": "https://www.dailyscalper.net/tools/htf-candle-sweep-signals-mt4/"
   },
   {
    "id": "212742",
@@ -3639,7 +3571,8 @@
    "logo": "htf-candle-sweep-signals-pro",
    "text": "Pro draws candles and sweeps on up to three higher timeframes and adds a change-of-delivery mark, a candle statistics panel and a scanner that looks for sweeps on other symbols.",
    "page": null,
-   "seq": 212742
+   "seq": 212742,
+   "detail": "https://www.dailyscalper.net/tools/htf-candle-sweep-signals-pro-mt4/"
   },
   {
    "id": "212352",
@@ -3659,9 +3592,10 @@
    ],
    "types_source": "family rule",
    "logo": "touch-strength-zones",
-   "text": "Support and resistance zones from swing points, with the number of touches as each zone's strength; also horizontal levels and Reclaim, Retest and Rejection setups at them, with alerts. Closed bars only, no repaint; it…",
+   "text": "Support and resistance zones from swing points, with the number of touches as each zone's strength; also horizontal levels and Reclaim, Retest and Rejection setups at them, with alerts. Closed bars only, no repaint; it\u2026",
    "page": null,
-   "seq": 212352
+   "seq": 212352,
+   "detail": "https://www.dailyscalper.net/tools/touch-strength-zones/"
   },
   {
    "id": "212353",
@@ -3683,9 +3617,10 @@
    ],
    "types_source": "title.txt",
    "logo": "touch-strength-zones-pro",
-   "text": "Pro adds tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Version 1.1 (55 USD) adds a zone scanner: up to 12 symbols x 3…",
+   "text": "Pro adds tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Version 1.1 (55 USD) adds a zone scanner: up to 12 symbols x 3\u2026",
    "page": null,
-   "seq": 212353
+   "seq": 212353,
+   "detail": "https://www.dailyscalper.net/tools/touch-strength-zones-pro/"
   },
   {
    "id": "212354",
@@ -3705,9 +3640,10 @@
    ],
    "types_source": "family rule",
    "logo": "touch-strength-zones",
-   "text": "Support and resistance zones from swing points, with the number of touches as each zone's strength; also horizontal levels and Reclaim, Retest and Rejection setups at them, with alerts. Closed bars only, no repaint; it…",
+   "text": "Support and resistance zones from swing points, with the number of touches as each zone's strength; also horizontal levels and Reclaim, Retest and Rejection setups at them, with alerts. Closed bars only, no repaint; it\u2026",
    "page": null,
-   "seq": 212354
+   "seq": 212354,
+   "detail": "https://www.dailyscalper.net/tools/touch-strength-zones-mt4/"
   },
   {
    "id": "212356",
@@ -3729,9 +3665,10 @@
    ],
    "types_source": "title.txt",
    "logo": "touch-strength-zones-pro",
-   "text": "Pro adds tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Version 1.1 (55 USD) adds a zone scanner: up to 12 symbols x 3…",
+   "text": "Pro adds tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Version 1.1 (55 USD) adds a zone scanner: up to 12 symbols x 3\u2026",
    "page": null,
-   "seq": 212356
+   "seq": 212356,
+   "detail": "https://www.dailyscalper.net/tools/touch-strength-zones-pro-mt4/"
   },
   {
    "id": "208722",
@@ -3751,9 +3688,10 @@
    ],
    "types_source": "family rule",
    "logo": "character-band",
-   "text": "Market structure (swing highs and lows, breaks of structure and changes of character) drawn with a volatility trend band. A buy or sell arrow marks every change of character, and pullbacks to the band are marked too…",
+   "text": "Market structure (swing highs and lows, breaks of structure and changes of character) drawn with a volatility trend band. A buy or sell arrow marks every change of character, and pullbacks to the band are marked too\u2026",
    "page": null,
-   "seq": 208722
+   "seq": 208722,
+   "detail": "https://www.dailyscalper.net/tools/character-band/"
   },
   {
    "id": "208725",
@@ -3775,7 +3713,8 @@
    "logo": "character-band-pro",
    "text": "Pro filters the signals by higher timeframes, trend strength and volatility, scores each one from 0 to 10, draws its stop and three targets, and adds a panel for the chart and three higher timeframes.",
    "page": null,
-   "seq": 208725
+   "seq": 208725,
+   "detail": "https://www.dailyscalper.net/tools/character-band-pro/"
   },
   {
    "id": "212312",
@@ -3793,9 +3732,10 @@
    "types": [],
    "types_source": "family rule",
    "logo": "repaint-and-signal-scorecard",
-   "text": "Checks another indicator's buy and sell signals: you name the indicator and its signal buffers. It records each signal when its bar closes and marks any that appear, vanish or flip later, so you see whether the…",
+   "text": "Checks another indicator's buy and sell signals: you name the indicator and its signal buffers. It records each signal when its bar closes and marks any that appear, vanish or flip later, so you see whether the\u2026",
    "page": null,
-   "seq": 212312
+   "seq": 212312,
+   "detail": "https://www.dailyscalper.net/tools/repaint-and-signal-scorecard/"
   },
   {
    "id": "212316",
@@ -3815,7 +3755,8 @@
    "logo": "repaint-and-signal-scorecard-pro",
    "text": "Pro takes your own spread and commission off every result, compares the older and newer half of the signals, scores a list of other symbols and timeframes in one table, and exports every scored and changed signal to CSV.",
    "page": null,
-   "seq": 212316
+   "seq": 212316,
+   "detail": "https://www.dailyscalper.net/tools/repaint-and-signal-scorecard-pro/"
   },
   {
    "id": "212314",
@@ -3833,9 +3774,10 @@
    "types": [],
    "types_source": "family rule",
    "logo": "repaint-and-signal-scorecard",
-   "text": "Checks another indicator's buy and sell signals: you name the indicator and its signal buffers. It records each signal when its bar closes and marks any that appear, vanish or flip later, so you see whether the…",
+   "text": "Checks another indicator's buy and sell signals: you name the indicator and its signal buffers. It records each signal when its bar closes and marks any that appear, vanish or flip later, so you see whether the\u2026",
    "page": null,
-   "seq": 212314
+   "seq": 212314,
+   "detail": "https://www.dailyscalper.net/tools/repaint-and-signal-scorecard-mt4/"
   },
   {
    "id": "212317",
@@ -3855,7 +3797,8 @@
    "logo": "repaint-and-signal-scorecard-pro",
    "text": "Pro takes your own spread and commission off every result, compares the older and newer half of the signals, scores a list of other symbols and timeframes in one table, and exports every scored and changed signal to CSV.",
    "page": null,
-   "seq": 212317
+   "seq": 212317,
+   "detail": "https://www.dailyscalper.net/tools/repaint-and-signal-scorecard-pro-mt4/"
   },
   {
    "id": "201797",
@@ -3873,9 +3816,10 @@
    "types": [],
    "types_source": "none",
    "logo": "ea-health-monitor",
-   "text": "One row per Expert Advisor on your account, by magic number, plus manual trades and a total: closed trades, net result, win rate, profit factor, max drawdown of the realized result, today's result, open trades and…",
+   "text": "One row per Expert Advisor on your account, by magic number, plus manual trades and a total: closed trades, net result, win rate, profit factor, max drawdown of the realized result, today's result, open trades and\u2026",
    "page": null,
-   "seq": 201797
+   "seq": 201797,
+   "detail": "https://www.dailyscalper.net/tools/ea-health-monitor/"
   },
   {
    "id": "201799",
@@ -3893,9 +3837,10 @@
    "types": [],
    "types_source": "none",
    "logo": "ea-health-monitor-pro",
-   "text": "The free monitor's per-EA table plus a period choice (today, week, month, all), the worst floating loss each EA has shown, a result curve per EA, alarms for floating loss, drawdown, a silent EA, Algo Trading off or a…",
+   "text": "The free monitor's per-EA table plus a period choice (today, week, month, all), the worst floating loss each EA has shown, a result curve per EA, alarms for floating loss, drawdown, a silent EA, Algo Trading off or a\u2026",
    "page": null,
-   "seq": 201799
+   "seq": 201799,
+   "detail": "https://www.dailyscalper.net/tools/ea-health-monitor-pro/"
   },
   {
    "id": "202428",
@@ -3913,9 +3858,10 @@
    "types": [],
    "types_source": "none",
    "logo": "ea-health-monitor",
-   "text": "One row per Expert Advisor on your account, by magic number, plus manual trades and a total: closed trades, net result, win rate, profit factor, max drawdown of the realized result, today's result, open trades and…",
+   "text": "One row per Expert Advisor on your account, by magic number, plus manual trades and a total: closed trades, net result, win rate, profit factor, max drawdown of the realized result, today's result, open trades and\u2026",
    "page": null,
-   "seq": 202428
+   "seq": 202428,
+   "detail": "https://www.dailyscalper.net/tools/ea-health-monitor-mt4/"
   },
   {
    "id": "202431",
@@ -3933,9 +3879,10 @@
    "types": [],
    "types_source": "none",
    "logo": "ea-health-monitor-pro",
-   "text": "The free monitor's per-EA table plus a period choice (today, week, month, all), the worst floating loss each EA has shown, a result curve per EA, alarms for floating loss, drawdown, a silent EA, Algo Trading off or a…",
+   "text": "The free monitor's per-EA table plus a period choice (today, week, month, all), the worst floating loss each EA has shown, a result curve per EA, alarms for floating loss, drawdown, a silent EA, Algo Trading off or a\u2026",
    "page": null,
-   "seq": 202431
+   "seq": 202431,
+   "detail": "https://www.dailyscalper.net/tools/ea-health-monitor-pro-mt4/"
   },
   {
    "id": "201817",
@@ -3953,9 +3900,10 @@
    "types": [],
    "types_source": "none",
    "logo": "prop-rules-monitor",
-   "text": "A live view of a prop-firm account's daily loss limit and max loss, measured on equity the way the firm measures them, with the firm's reset time and time zone, and warning and breach alerts. It watches only and never…",
+   "text": "A live view of a prop-firm account's daily loss limit and max loss, measured on equity the way the firm measures them, with the firm's reset time and time zone, and warning and breach alerts. It watches only and never\u2026",
    "page": null,
-   "seq": 201817
+   "seq": 201817,
+   "detail": "https://www.dailyscalper.net/tools/prop-rules-monitor/"
   },
   {
    "id": "201823",
@@ -3973,9 +3921,10 @@
    "types": [],
    "types_source": "none",
    "logo": "prop-rules-guard-mt5",
-   "text": "Keeps a prop-firm account inside its rules: daily loss limit and max loss measured on equity the way the firm measures them, 22 dated firm presets, and at a safety buffer before a limit it closes your trades and keeps…",
+   "text": "Keeps a prop-firm account inside its rules: daily loss limit and max loss measured on equity the way the firm measures them, 22 dated firm presets, and at a safety buffer before a limit it closes your trades and keeps\u2026",
    "page": null,
-   "seq": 201823
+   "seq": 201823,
+   "detail": "https://www.dailyscalper.net/tools/prop-rules-guard-mt5/"
   },
   {
    "id": "202433",
@@ -3993,9 +3942,10 @@
    "types": [],
    "types_source": "none",
    "logo": "prop-rules-monitor",
-   "text": "A live view of a prop-firm account's daily loss limit and max loss, measured on equity the way the firm measures them, with the firm's reset time and time zone, and warning and breach alerts. It watches only and never…",
+   "text": "A live view of a prop-firm account's daily loss limit and max loss, measured on equity the way the firm measures them, with the firm's reset time and time zone, and warning and breach alerts. It watches only and never\u2026",
    "page": null,
-   "seq": 202433
+   "seq": 202433,
+   "detail": "https://www.dailyscalper.net/tools/prop-rules-monitor-mt4/"
   },
   {
    "id": "202436",
@@ -4013,9 +3963,10 @@
    "types": [],
    "types_source": "none",
    "logo": "prop-rules-guard-mt5",
-   "text": "Keeps a prop-firm account inside its rules: daily loss limit and max loss measured on equity the way the firm measures them, 22 dated firm presets, and at a safety buffer before a limit it closes your trades and keeps…",
+   "text": "Keeps a prop-firm account inside its rules: daily loss limit and max loss measured on equity the way the firm measures them, 22 dated firm presets, and at a safety buffer before a limit it closes your trades and keeps\u2026",
    "page": null,
-   "seq": 202436
+   "seq": 202436,
+   "detail": "https://www.dailyscalper.net/tools/prop-rules-guard-mt4/"
   },
   {
    "id": "201865",
@@ -4033,9 +3984,10 @@
    "types": [],
    "types_source": "none",
    "logo": "risk-position-tool",
-   "text": "A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only…",
+   "text": "A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only\u2026",
    "page": null,
-   "seq": 201865
+   "seq": 201865,
+   "detail": "https://www.dailyscalper.net/tools/risk-position-tool/"
   },
   {
    "id": "201867",
@@ -4053,9 +4005,10 @@
    "types": [],
    "types_source": "none",
    "logo": "risk-trade-manager-mt5",
-   "text": "Turns three lines on the chart into a correctly sized order, then manages the trade: lot from your risk and stop, one-click market or pending orders with checks before sending, partial close, break-even, trailing stop…",
+   "text": "Turns three lines on the chart into a correctly sized order, then manages the trade: lot from your risk and stop, one-click market or pending orders with checks before sending, partial close, break-even, trailing stop\u2026",
    "page": null,
-   "seq": 201867
+   "seq": 201867,
+   "detail": "https://www.dailyscalper.net/tools/risk-trade-manager-mt5/"
   },
   {
    "id": "211717",
@@ -4073,9 +4026,10 @@
    "types": [],
    "types_source": "none",
    "logo": "risk-position-tool",
-   "text": "A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only…",
+   "text": "A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only\u2026",
    "page": null,
-   "seq": 211717
+   "seq": 211717,
+   "detail": "https://www.dailyscalper.net/tools/risk-position-tool-mt4/"
   },
   {
    "id": "211719",
@@ -4093,9 +4047,10 @@
    "types": [],
    "types_source": "none",
    "logo": "risk-trade-manager-mt5",
-   "text": "Turns three lines on the chart into a correctly sized order, then manages the trade: lot from your risk and stop, one-click market or pending orders with checks before sending, partial close, break-even, trailing stop…",
+   "text": "Turns three lines on the chart into a correctly sized order, then manages the trade: lot from your risk and stop, one-click market or pending orders with checks before sending, partial close, break-even, trailing stop\u2026",
    "page": null,
-   "seq": 211719
+   "seq": 211719,
+   "detail": "https://www.dailyscalper.net/tools/risk-trade-manager-mt4/"
   },
   {
    "id": "205865",
@@ -4115,7 +4070,8 @@
    "logo": "vitals-mt5",
    "text": "Your whole MetaTrader 5 account on one card: equity and margin, a floating drawdown journal, open positions, risk at the stops, currency exposure, results by period and statistics. Read-only: it never trades.",
    "page": null,
-   "seq": 205865
+   "seq": 205865,
+   "detail": "https://www.dailyscalper.net/tools/vitals-mt5/"
   },
   {
    "id": "194597",
@@ -4135,7 +4091,8 @@
    "logo": "vitals-mt5",
    "text": "Your whole MetaTrader 5 account on one card: equity and margin, a floating drawdown journal, open positions, risk at the stops, currency exposure, results by period and statistics. Read-only: it never trades.",
    "page": null,
-   "seq": 194597
+   "seq": 194597,
+   "detail": "https://www.dailyscalper.net/tools/vitals/"
   },
   {
    "id": "218978",
@@ -4155,9 +4112,10 @@
    ],
    "types_source": "title.txt",
    "logo": "connors-rsi",
-   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…",
+   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value\u2026",
    "page": null,
-   "seq": 218978
+   "seq": 218978,
+   "detail": "https://www.dailyscalper.net/tools/connors-rsi-signals/"
   },
   {
    "id": "218984",
@@ -4181,7 +4139,8 @@
    "logo": "connors-rsi-scanner",
    "text": "Pro adds a scanner for many symbols and timeframes, bars for the three components, a higher-timeframe agreement mark and a descriptive what-followed block with its sample size and no win rate.",
    "page": null,
-   "seq": 218984
+   "seq": 218984,
+   "detail": "https://www.dailyscalper.net/tools/connors-rsi-scanner/"
   },
   {
    "id": "218981",
@@ -4201,9 +4160,10 @@
    ],
    "types_source": "title.txt",
    "logo": "connors-rsi",
-   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…",
+   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value\u2026",
    "page": null,
-   "seq": 218981
+   "seq": 218981,
+   "detail": "https://www.dailyscalper.net/tools/connors-rsi-signals-mt4/"
   },
   {
    "id": "218985",
@@ -4227,7 +4187,8 @@
    "logo": "connors-rsi-scanner",
    "text": "Pro adds a scanner for many symbols and timeframes, bars for the three components, a higher-timeframe agreement mark and a descriptive what-followed block with its sample size and no win rate.",
    "page": null,
-   "seq": 218985
+   "seq": 218985,
+   "detail": "https://www.dailyscalper.net/tools/connors-rsi-scanner-mt4/"
   },
   {
    "id": "219595",
@@ -4248,9 +4209,10 @@
    ],
    "types_source": "title.txt",
    "logo": "oscillator-zone-map",
-   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar…",
+   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar\u2026",
    "page": null,
-   "seq": 219595
+   "seq": 219595,
+   "detail": "https://www.dailyscalper.net/tools/oscillator-zone-map/"
   },
   {
    "id": "219599",
@@ -4274,7 +4236,8 @@
    "logo": "oscillator-zone-scanner",
    "text": "Pro adds nine oscillators and a scanner panel for up to 40 symbols, 9 timeframes and 4 oscillators with an agreement column, plus a short history line for the chart you are on.",
    "page": null,
-   "seq": 219599
+   "seq": 219599,
+   "detail": "https://www.dailyscalper.net/tools/oscillator-zone-scanner/"
   },
   {
    "id": "219596",
@@ -4295,9 +4258,10 @@
    ],
    "types_source": "title.txt",
    "logo": "oscillator-zone-map",
-   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar…",
+   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar\u2026",
    "page": null,
-   "seq": 219596
+   "seq": 219596,
+   "detail": "https://www.dailyscalper.net/tools/oscillator-zone-map-mt4/"
   },
   {
    "id": "219602",
@@ -4321,7 +4285,8 @@
    "logo": "oscillator-zone-scanner",
    "text": "Pro adds nine oscillators and a scanner panel for up to 40 symbols, 9 timeframes and 4 oscillators with an agreement column, plus a short history line for the chart you are on.",
    "page": null,
-   "seq": 219602
+   "seq": 219602,
+   "detail": "https://www.dailyscalper.net/tools/oscillator-zone-scanner-mt4/"
   },
   {
    "id": "219605",
@@ -4341,9 +4306,10 @@
    ],
    "types_source": "title.txt",
    "logo": "ichimoku-alignment-signals",
-   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every…",
+   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every\u2026",
    "page": null,
-   "seq": 219605
+   "seq": 219605,
+   "detail": "https://www.dailyscalper.net/tools/ichimoku-alignment-signals/"
   },
   {
    "id": "219608",
@@ -4367,7 +4333,8 @@
    "logo": "ichimoku-alignment-scanner",
    "text": "Pro adds a scanner panel with the score for up to 40 symbols on four timeframes, the five facts as dots under each number, a higher-timeframe Kijun and a facts panel for the chart you are on.",
    "page": null,
-   "seq": 219608
+   "seq": 219608,
+   "detail": "https://www.dailyscalper.net/tools/ichimoku-alignment-scanner/"
   },
   {
    "id": "219607",
@@ -4387,9 +4354,10 @@
    ],
    "types_source": "title.txt",
    "logo": "ichimoku-alignment-signals",
-   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every…",
+   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every\u2026",
    "page": null,
-   "seq": 219607
+   "seq": 219607,
+   "detail": "https://www.dailyscalper.net/tools/ichimoku-alignment-signals-mt4/"
   },
   {
    "id": "219609",
@@ -4413,7 +4381,8 @@
    "logo": "ichimoku-alignment-scanner",
    "text": "Pro adds a scanner panel with the score for up to 40 symbols on four timeframes, the five facts as dots under each number, a higher-timeframe Kijun and a facts panel for the chart you are on.",
    "page": null,
-   "seq": 219609
+   "seq": 219609,
+   "detail": "https://www.dailyscalper.net/tools/ichimoku-alignment-scanner-mt4/"
   },
   {
    "id": "219611",
@@ -4434,9 +4403,10 @@
    ],
    "types_source": "title.txt",
    "logo": "linear-regression-channel-signals",
-   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R²), its slope and where the last close sits; the endpoint…",
+   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R\u00b2), its slope and where the last close sits; the endpoint\u2026",
    "page": null,
-   "seq": 219611
+   "seq": 219611,
+   "detail": "https://www.dailyscalper.net/tools/linear-regression-channel-signals/"
   },
   {
    "id": "219613",
@@ -4460,7 +4430,8 @@
    "logo": "linear-regression-scanner",
    "text": "Pro adds a best-fit length choice, lines at 1, 2 and 3 standard deviations, a dashed extension, the channel of a higher timeframe, a scanner panel for up to 40 symbols on four timeframes and a small position oscillator.",
    "page": null,
-   "seq": 219613
+   "seq": 219613,
+   "detail": "https://www.dailyscalper.net/tools/linear-regression-scanner/"
   },
   {
    "id": "219612",
@@ -4481,9 +4452,10 @@
    ],
    "types_source": "title.txt",
    "logo": "linear-regression-channel-signals",
-   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R²), its slope and where the last close sits; the endpoint…",
+   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R\u00b2), its slope and where the last close sits; the endpoint\u2026",
    "page": null,
-   "seq": 219612
+   "seq": 219612,
+   "detail": "https://www.dailyscalper.net/tools/linear-regression-channel-signals-mt4/"
   },
   {
    "id": "219615",
@@ -4507,7 +4479,8 @@
    "logo": "linear-regression-scanner",
    "text": "Pro adds a best-fit length choice, lines at 1, 2 and 3 standard deviations, a dashed extension, the channel of a higher timeframe, a scanner panel for up to 40 symbols on four timeframes and a small position oscillator.",
    "page": null,
-   "seq": 219615
+   "seq": 219615,
+   "detail": "https://www.dailyscalper.net/tools/linear-regression-scanner-mt4/"
   },
   {
    "id": "tv-candlestick-pro-pine",
@@ -4529,9 +4502,10 @@
    ],
    "types_source": "MT5 twin",
    "logo": "candlestick-scanner-mt5",
-   "text": "21 candlestick patterns, an optional filter for patterns at a recent low or high, a statistics table and a scanner table.",
+   "text": "26 candlestick patterns, an optional filter for patterns at a recent low or high, a statistics table and a scanner table.",
    "page": null,
-   "seq": 202417
+   "seq": 202417,
+   "detail": "https://www.dailyscalper.net/tools/candlestick-pro-pine/"
   },
   {
    "id": "tv-divergence-pro-pine",
@@ -4555,7 +4529,8 @@
    "logo": "divergence-scanner-mt5",
    "text": "Regular and hidden divergence on five oscillators, how many agree, and a scanner table of up to 8 symbols in 2 timeframes.",
    "page": null,
-   "seq": 202417
+   "seq": 202417,
+   "detail": "https://www.dailyscalper.net/tools/divergence-pro-pine/"
   },
   {
    "id": "tv-gann-toolkit-pro-pine",
@@ -4579,7 +4554,8 @@
    "logo": "gann-toolkit-mt5",
    "text": "Square of 9 levels, a Gann fan, a Gann box, the HiLo Activator and a trend table.",
    "page": null,
-   "seq": 202417
+   "seq": 202417,
+   "detail": "https://www.dailyscalper.net/tools/gann-toolkit-pro-pine/"
   },
   {
    "id": "tv-harmonic-pro-pine",
@@ -4603,7 +4579,8 @@
    "logo": "harmonic-scanner-mt5",
    "text": "Eight harmonic patterns, forming ones near their zone, outcome statistics and a scanner of up to 8 symbols in 2 timeframes.",
    "page": null,
-   "seq": 202417
+   "seq": 202417,
+   "detail": "https://www.dailyscalper.net/tools/harmonic-pro-pine/"
   },
   {
    "id": "tv-sequential-pro-pine",
@@ -4627,7 +4604,8 @@
    "logo": "sequential-scanner-mt5",
    "text": "The 9-13 sequential count, setup resistance and support, an early alert and a scanner of up to 8 symbols in 2 timeframes.",
    "page": null,
-   "seq": 202417
+   "seq": 202417,
+   "detail": "https://www.dailyscalper.net/tools/sequential-pro-pine/"
   },
   {
    "id": "tv-smc-session-pro-pine",
@@ -4651,7 +4629,8 @@
    "logo": "smc-session-scanner-mt5",
    "text": "Smart-money-concepts zones on your chart plus a scanner table for up to 8 symbols in 3 timeframes, with a session column.",
    "page": null,
-   "seq": 202417
+   "seq": 202417,
+   "detail": "https://www.dailyscalper.net/tools/smc-session-pro-pine/"
   },
   {
    "id": "tv-candlestick-signal-alerts-pine",
@@ -4671,9 +4650,10 @@
    ],
    "types_source": "MT5 twin",
    "logo": "candlestick-signal-alerts",
-   "text": "13 classic candlestick patterns, each found by a fixed rule, marked on the bar that completes it, with alerts.",
+   "text": "18 candlestick patterns (13 classic and 5 price-action bars), each found by a fixed rule, marked on the bar that completes it, with alerts.",
    "page": null,
-   "seq": 217116
+   "seq": 217116,
+   "detail": "https://www.dailyscalper.net/tools/candlestick-signal-alerts-pine/"
   },
   {
    "id": "tv-divergence-signal-alerts-pine",
@@ -4695,7 +4675,8 @@
    "logo": "divergence-signal-alerts",
    "text": "RSI and MACD-histogram divergence, regular and hidden, between two confirmed price pivots, with a line and an alert.",
    "page": null,
-   "seq": 217116
+   "seq": 217116,
+   "detail": "https://www.dailyscalper.net/tools/divergence-signal-alerts-pine/"
   },
   {
    "id": "tv-session-levels-pine",
@@ -4717,7 +4698,8 @@
    "logo": "session-levels",
    "text": "Asia, London and New York session boxes, plus the previous day and week high/low and today's open.",
    "page": null,
-   "seq": 217116
+   "seq": 217116,
+   "detail": "https://www.dailyscalper.net/tools/session-levels-pine/"
   },
   {
    "id": "tv-smc-zones-pine",
@@ -4741,7 +4723,8 @@
    "logo": "smc-zones",
    "text": "Order blocks, fair value gaps, BOS / CHoCH structure breaks and optional liquidity sweeps, decided on closed bars.",
    "page": null,
-   "seq": 217116
+   "seq": 217116,
+   "detail": "https://www.dailyscalper.net/tools/smc-zones-pine/"
   },
   {
    "id": "tv-gann-hilo-swing-pine",
@@ -4764,7 +4747,8 @@
    "logo": "gann-hilo-swing",
    "text": "The HiLo Activator line and a 2-bar swing line through confirmed swing highs and lows, on closed bars.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/gann-hilo-swing-pine/"
   },
   {
    "id": "tv-harmonic-signal-alerts-pine",
@@ -4786,7 +4770,8 @@
    "logo": "harmonic-signal-alerts",
    "text": "ABCD, Gartley and Bat patterns from confirmed swing points, drawn with their reversal zone.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/harmonic-signal-alerts-pine/"
   },
   {
    "id": "tv-htf-candle-sweep-pine",
@@ -4809,7 +4794,8 @@
    "logo": "htf-candle-sweep-signals",
    "text": "Higher-timeframe candles drawn on the chart with the previous high and low, and an arrow when a candle sweeps one and closes back inside. Closed bars only.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/htf-candle-sweep-pine/"
   },
   {
    "id": "tv-htf-candle-sweep-pro-pine",
@@ -4833,7 +4819,8 @@
    "logo": "htf-candle-sweep-signals-pro",
    "text": "Up to three higher-timeframe candle sets, phase labels, change of delivery (CISD) with entry, stop and three targets, a statistics panel against random entries and a multi-symbol scanner.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/htf-candle-sweep-pro-pine/"
   },
   {
    "id": "tv-opening-range-pine",
@@ -4855,7 +4842,8 @@
    "logo": "opening-range-levels",
    "text": "The opening range of a session you pick (London, New York, Frankfurt, Tokyo or custom) as a box with high, low, mid and target lines, and marks for break, target and failed break.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/opening-range-pine/"
   },
   {
    "id": "tv-opening-range-pro-pine",
@@ -4878,7 +4866,8 @@
    "logo": "opening-range-scanner",
    "text": "Up to three sessions with a ladder of target multiples, a per-session history panel compared with the same rules at other hours, and an 8-symbol scanner.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/opening-range-pro-pine/"
   },
   {
    "id": "tv-reach-odds-pine",
@@ -4901,7 +4890,8 @@
    "logo": "reach-odds",
    "text": "A ladder of levels around the prior bar's high and low, with how often past bars reached each one and the base rate beside it. History of the chart, not a forecast.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/reach-odds-pine/"
   },
   {
    "id": "tv-reach-odds-pro-pine",
@@ -4925,7 +4915,8 @@
    "logo": "reach-odds-scanner",
    "text": "Reach odds from a higher-timeframe source bar, filtered by condition, with a verdict per level against the base rate and an 8-symbol scanner over four timeframes.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/reach-odds-pro-pine/"
   },
   {
    "id": "tv-risk-position-tool-pine",
@@ -4945,7 +4936,8 @@
    "logo": "risk-position-tool",
    "text": "Click an entry, a stop and a target: the lot size for your risk, the money at the stop and target, and the reward:risk.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/risk-position-tool-pine/"
   },
   {
    "id": "tv-sequential-countdown-pine",
@@ -4967,7 +4959,8 @@
    "logo": "sequential-countdown",
    "text": "The 9-13 sequential count on closed bars: setup numbers 1-9 and countdown numbers 1-13.",
    "page": null,
-   "seq": 217139
+   "seq": 217139,
+   "detail": "https://www.dailyscalper.net/tools/sequential-countdown-pine/"
   },
   {
    "id": "tv-ichimoku-alignment-pine",
@@ -4989,7 +4982,8 @@
    "logo": "ichimoku-alignment-signals",
    "text": "Ichimoku drawn on the chart with a score from -5 to +5 for how many of its five facts agree, and marks for the Tenkan/Kijun cross, the close leaving the cloud and 5/5. Closed bars only.",
    "page": null,
-   "seq": 217187
+   "seq": 217187,
+   "detail": "https://www.dailyscalper.net/tools/ichimoku-alignment-pine/"
   },
   {
    "id": "tv-ichimoku-alignment-pro-pine",
@@ -5013,7 +5007,8 @@
    "logo": "ichimoku-alignment-scanner",
    "text": "The five-fact Ichimoku score for up to 6 symbols in 4 timeframes in a scanner table, with the Kijun of a higher timeframe on the chart and cell alerts. Runs the same rules itself: no free script needed.",
    "page": null,
-   "seq": 217187
+   "seq": 217187,
+   "detail": "https://www.dailyscalper.net/tools/ichimoku-alignment-pro-pine/"
   },
   {
    "id": "tv-oscillator-zone-pine",
@@ -5036,7 +5031,8 @@
    "logo": "oscillator-zone-map",
    "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in a sub-window with its overbought and oversold zones shaded, entry and exit marks, and a strip of higher timeframes.",
    "page": null,
-   "seq": 217187
+   "seq": 217187,
+   "detail": "https://www.dailyscalper.net/tools/oscillator-zone-pine/"
   },
   {
    "id": "tv-oscillator-zone-pro-pine",
@@ -5060,17 +5056,18 @@
    "logo": "oscillator-zone-scanner",
    "text": "One of twelve oscillators with zones, a scanner table for up to 6 symbols in 4 timeframes with an optional volume-flow row, and a 'what followed' history block. A zone map, not a signal.",
    "page": null,
-   "seq": 217187
+   "seq": 217187,
+   "detail": "https://www.dailyscalper.net/tools/oscillator-zone-pro-pine/"
   }
  ],
  "counts": {
-  "editions": 207,
-  "free": 104,
+  "editions": 197,
+  "free": 94,
   "paid": 103,
-  "platform:MT5": 93,
-  "platform:MT4": 90,
+  "platform:MT5": 88,
+  "platform:MT4": 85,
   "platform:TV": 24,
-  "kind:ea": 21,
+  "kind:ea": 11,
   "kind:indicator": 171,
   "kind:utility": 15
  }

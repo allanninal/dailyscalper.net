@@ -37,7 +37,11 @@ export const CONSENT_HEAD = `    <!-- Google Consent Mode v2 (7 Dec 2026): denie
       if (choice === 'denied') gtag('consent', 'update', DENY);
     </script>`;
 
-export function head({ title, description, canonical, jsonLd = [] }) {
+export function head({ title, description, canonical, jsonLd = [], image = null, noindex = false }) {
+  // image: { src (site path), width, height, alt } for a per-page link preview; default is the shared og-image.png
+  const og = image
+    ? { src: `https://www.dailyscalper.net${image.src}`, w: image.width, h: image.height, alt: image.alt }
+    : { src: `https://www.dailyscalper.net/og-image.png?v=${OG_VERSION}`, w: 1200, h: 630, alt: 'DailyScalper: free trade setups, explained step by step. Example sell setup with zone, stop and two targets.' };
   const ld = jsonLd.length
     ? `\n    <script type="application/ld+json">${JSON.stringify(
         jsonLd.length === 1 ? jsonLd[0] : jsonLd
@@ -82,12 +86,12 @@ export function head({ title, description, canonical, jsonLd = [] }) {
     <meta property="og:title" content="${esc(title)}">
     <meta property="og:description" content="${esc(description)}">
     <meta property="og:url" content="${esc(canonical)}">
-    <meta property="og:image" content="https://www.dailyscalper.net/og-image.png?v=${OG_VERSION}">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="DailyScalper: free trade setups, explained step by step. Example sell setup with zone, stop and two targets.">
+    <meta property="og:image" content="${esc(og.src)}">
+    <meta property="og:image:width" content="${og.w}">
+    <meta property="og:image:height" content="${og.h}">
+    <meta property="og:image:alt" content="${esc(og.alt)}">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://www.dailyscalper.net/og-image.png?v=${OG_VERSION}">
+    <meta name="twitter:image" content="${esc(og.src)}">${noindex ? '\n    <meta name="robots" content="noindex, follow">' : ''}
 
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}" crossorigin="anonymous"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>

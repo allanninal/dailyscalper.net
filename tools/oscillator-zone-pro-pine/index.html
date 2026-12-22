@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Oscillator Zone Pro indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Oscillator Zone Pro is a TradingView indicator (Pine Script v6) that draws one of twelve oscillators in a sub-window with its zones shaded and its…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/oscillator-zone-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Oscillator Zone Pro indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Oscillator Zone Pro is a TradingView indicator (Pine Script v6) that draws one of twelve oscillators in a sub-window with its zones shaded and its…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/oscillator-zone-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/oscillator-zone-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Oscillator Zone Pro for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/oscillator-zone-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Oscillator Zone Pro for TradingView","item":"https://www.dailyscalper.net/tools/oscillator-zone-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/oscillator-zone-pro-pine/#app","name":"Oscillator Zone Pro for TradingView","description":"Oscillator Zone Pro is a TradingView indicator (Pine Script v6) that draws one of twelve oscillators in a sub-window with its zones shaded and its entries and exits marked, and scans up to 6 symbols on 4 timeframes in a table on the price chart: one price oscillator row and an optional volume-flow","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-22","dateModified":"2026-12-22","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/oscillator-zone-pro-pine","offers":{"@type":"Offer","price":"39","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/oscillator-zone-pro-pine"},"image":"https://www.allanninal.dev/mql5/assets/oscillator-zone-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/oscillator-zone-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/oscillator-zone-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#oscillator-zone-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="https://www.allanninal.dev/mql5/assets/oscillator-zone-scanner.png" alt="Oscillator Zone Pro for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Oscillator Zone Pro for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">39 USD</span><span class="tag">Updated 2026-12-22</span></div>
+    <p class="lede" style="margin-top:1rem">One of twelve oscillators with zones, a scanner table for up to 6 symbols in 4 timeframes with an optional volume-flow row, and a 'what followed' history block. A zone map, not a signal.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/oscillator-zone-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/oscillator-zone-pine/">Free edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/oscillator-zone-pro-pine/cover-01.webp"><img src="/assets/products/oscillator-zone-pro-pine/cover-01.webp" alt="Oscillator Zone Pro for TradingView: Zones for 6 symbols x 4 timeframes" width="1200" height="675" loading="eager"></a><figcaption>Zones for 6 symbols x 4 timeframes</figcaption></figure>
+      <figure><a href="/assets/products/oscillator-zone-pro-pine/cover-02.webp"><img src="/assets/products/oscillator-zone-pro-pine/cover-02.webp" alt="Oscillator Zone Pro for TradingView: Price row and volume-flow row" width="1200" height="675" loading="lazy"></a><figcaption>Price row and volume-flow row</figcaption></figure>
+      <figure><a href="/assets/products/oscillator-zone-pro-pine/cover-03.webp"><img src="/assets/products/oscillator-zone-pro-pine/cover-03.webp" alt="Oscillator Zone Pro for TradingView: Zone state and bars in it, per cell" width="1200" height="675" loading="lazy"></a><figcaption>Zone state and bars in it, per cell</figcaption></figure>
+      <figure><a href="/assets/products/oscillator-zone-pro-pine/cover-04.webp"><img src="/assets/products/oscillator-zone-pro-pine/cover-04.webp" alt="Oscillator Zone Pro for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/oscillator-zone-pro-pine/cover-05.webp"><img src="/assets/products/oscillator-zone-pro-pine/cover-05.webp" alt="Oscillator Zone Pro for TradingView: The twelve oscillators" width="1200" height="675" loading="lazy"></a><figcaption>The twelve oscillators</figcaption></figure>
+      <figure><a href="/assets/products/oscillator-zone-pro-pine/cover-06.webp"><img src="/assets/products/oscillator-zone-pro-pine/cover-06.webp" alt="Oscillator Zone Pro for TradingView: Settings to start from" width="1200" height="675" loading="lazy"></a><figcaption>Settings to start from</figcaption></figure>
+      <figure><a href="/assets/products/oscillator-zone-pro-pine/cover-07.webp"><img src="/assets/products/oscillator-zone-pro-pine/cover-07.webp" alt="Oscillator Zone Pro for TradingView: Alerts you can set" width="1200" height="675" loading="lazy"></a><figcaption>Alerts you can set</figcaption></figure>
+      <figure><a href="/assets/products/oscillator-zone-pro-pine/cover-08.webp"><img src="/assets/products/oscillator-zone-pro-pine/cover-08.webp" alt="Oscillator Zone Pro for TradingView: Settings explained" width="1200" height="675" loading="lazy"></a><figcaption>Settings explained</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Oscillator Zone Pro</strong> is a TradingView indicator (Pine Script v6) that draws <strong>one of twelve oscillators</strong> in a sub-window with its zones shaded and its entries and exits marked, and scans up to <strong>6 symbols on 4 timeframes</strong> in a table on the price chart: one price oscillator row and an optional volume-flow row for each symbol, with an agreement column.</p>
+<p>It also keeps a "what followed" block: after the first closed bar in each zone, how many events there were and the median move of the next bars, next to the median for every bar. It is history of the loaded data, not a forecast, and it is a zone map, not a signal.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and a personal-use licence. It is added from source in the Pine Editor, so it works on every TradingView plan, including the free Basic plan. One-time price, 12 months of updates.</p>
+<h3>In plain words</h3>
+<p>An oscillator near the top of its range is "overbought", near the bottom "oversold". This indicator shows that state, counts how long it has lasted and marks where it began and ended. The scanner then shows the same state for your list of symbols and timeframes, so you can see where several timeframes sit in the same zone without opening ten charts.</p>
+<p>The volume-flow group (CMF, VFI and Force Index) uses ACCUMULATION and DISTRIBUTION as its states. An oscillator can stay in a zone for many bars in a strong move: a zone is a state, not a turning point.</p>
+<h3>What you see</h3>
+<ol>
+<li>In a sub-window: the oscillator line, dashed zone levels, soft green and red bands, dots on the closed bar that enters a zone and arrows on the closed bar that leaves it, and a status pill such as <code>RSI(14) 24.8 | oversold for 4 bars</code>.</li>
+<li>A <strong>scanner table</strong> on the price chart (right side by default, or left): symbols down, timeframes across. One price row per symbol (any of nine price oscillators) and an optional flow row (CMF, VFI or Force Index) with the bars in the state. A <code>+</code> marks where the next column is in the same zone, an <strong>agreement</strong> column counts the cells that share a zone, and the symbols can be sorted by agreement or by time in a zone. A <strong>Vol</strong> column says whether that symbol's volume is usable.</li>
+<li>A <strong>notes table</strong> with the "what followed" block for the chart oscillator: events, and the median move of the next N bars in ATR(14) units, next to the median for every bar, with "not a signal" under it.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Oscillators (12):</strong> RSI, Stochastic, Stochastic RSI, Williams %R, CCI, MFI, Ultimate Oscillator, RVI, Laguerre RSI, and the volume-flow group CMF, VFI and Force Index</li>
+<li><strong>Scanner:</strong> up to 6 symbols x 4 timeframes (24 request.security calls; TradingView allows 40), the script runs on the last 2,000 chart bars and each cell loads just enough bars of its own timeframe to cover them</li>
+<li><strong>When a mark or a cell is final:</strong> when its bar closes; it never moves afterwards</li>
+<li><strong>Alerts:</strong> yes: the chart oscillator entering or leaving a zone, one combined scanner message per chart bar for cells that entered a zone (at most 5 per message), an optional flow-cell and agreement alert, plus four single conditions</li>
+<li><strong>Trades:</strong> no, it only draws, scans and alerts</li>
+<li><strong>Tested on:</strong> EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open OscillatorZonePro.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>, then <strong>Add to chart</strong>.</li>
+<li>Pick the oscillator in the settings. The defaults work as they are (RSI 14 on the chart; the scanner lists six symbols on 15 minutes, 1 hour, 4 hours and 1 day with a CMF flow row).</li>
+<li>For the scanner, type your own symbols in the Scanner group and use symbols from your chart's own data source if a row shows "-".</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who read oscillators and want to see their zones across a short list of symbols and timeframes, with the history of what followed each zone entry next to a plain "not a signal".</p>
+<p>It is not for anyone who wants a trading system or a promise of results.</p>
+<h3>How it works under the hood</h3>
+<ul>
+<li><strong>Price oscillators:</strong> the five of the free edition (RSI, Stochastic, Stochastic RSI, Williams %R, CCI) and MFI, Ultimate Oscillator, RVI and Laguerre RSI (gamma input). All are my own implementation of published maths, computed on closed bars.</li>
+<li><strong>Volume-flow group:</strong> CMF, VFI and Force Index. States: ACCUMULATION, DISTRIBUTION, NEUTRAL (the lower zone is DISTRIBUTION in red, the upper zone ACCUMULATION in green). CMF and Force Index use a neutral band (5 % each side of zero by default); VFI has its own cut-off and volume cap inputs.</li>
+<li><strong>Zone and events:</strong> lower when the value is at or below the lower level, upper when at or above the upper level; a tie within 1e-9 counts as inside. A dot is the first closed bar in a zone, an arrow the first closed bar out of it.</li>
+<li><strong>Scanner cell:</strong> the same rules run on the symbol's own bars at the cell's timeframe, reported as of the last closed bar. A cell uses the standard length and levels unless it is the chart's oscillator (then it uses the chart's length, smoothing and own levels). A timeframe below the chart's shows n/a.</li>
+<li><strong>What followed:</strong> over the last 1,000 bars by default (up to 1,500), after the first closed bar in each zone (or state), the number of events and the median move of the next N bars (5 by default) in ATR(14) units, next to the median for every bar. A number prints only with at least 30 events (an input).</li>
+<li><strong>Volume check:</strong> the script looks at the volume of the last 250 closed bars. "Flat" means at least 20 % of the bars have volume 0 or 1, or no volume at all, or a volume that hardly varies. Flat flow cells are greyed and the pill says <code>volume flat here</code>.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Oscillator:</strong> which of the 12, length, smoothing, Laguerre gamma, your own zone levels</li>
+<li><strong>Flow:</strong> neutral band, VFI coefficient and volume cap, volume-flat threshold</li>
+<li><strong>Display:</strong> shade the zones, dots and arrows, pill, colours, scanner and notes side</li>
+<li><strong>Statistics:</strong> on or off, bars looked back (1,000), bars after the event (5), events needed (30)</li>
+<li><strong>Scanner:</strong> on or off, 6 symbols, 4 timeframes, the price oscillator, the flow row, "+" markers, sorting, scanner and flow-cell alerts, agreement alert</li>
+<li><strong>Alert when the value:</strong> enters, leaves or both</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick Oscillator Zone Pro as the condition, then:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per closed chart bar for the chart oscillator and the scanner cells</li>
+<li><strong>Single conditions</strong> (4): entered the lower zone, entered the upper zone, left the lower zone, left the upper zone</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once.</p>
+<h3>How it was tested</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime (not TradingView's own engine). Data: 6,000 closed bars of EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (9 series, broker history, tick volume).</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Eighteen settings (each of the 12 oscillators at its standard settings, then six with changed inputs), plotted values, volume-quality values and the "what followed" numbers:</strong> 0 mismatches in 13,536,000 values (101,512 zone entries and exits)</li>
+<li><strong>Scanner cell (the first of the 24, run on the chart's own bars), 12 values per bar, six price-plus-flow pairs:</strong> 0 mismatches in 3,384,000 values</li>
+<li><strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 0 of 2,295,820 values changed</li>
+</ul>
+<p>Not covered by these numbers: the other 23 scanner cells (same function, other symbols), the table text, colours and sorting, the drawings, alerts firing, and other symbols, timeframes and data feeds.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>Zones describe, they do not predict.</strong> No edge is claimed. In my own test, tick volume added no measurable information over the price path (0 of 56 cells real against shifted volume), so the flow group describes where volume-weighted flow sits and is not a signal. The "what followed" numbers are history of the loaded data.</li>
+<li><strong>Volume comes from the TradingView feed.</strong> MFI, CMF, VFI and Force Index read the chart's volume. On forex and most CFD symbols that is tick volume (a different count from any one broker's), on crypto and stocks traded volume, and on some indices and CFDs nothing. The same bar can give a different reading than in another platform, and a reading is only as good as the feed. Flat volume greys the flow cells.</li>
+<li><strong>Scanner size:</strong> 6 symbols x 4 timeframes, one price oscillator and one flow reading at a time. TradingView Basic allows 40 request.* calls and a limited calculation time for the whole script. A cell cannot open a chart when clicked; type each symbol in its input.</li>
+<li><strong>Scanner alerts:</strong> a Pine alert() fires once per bar, so one combined message lists up to 5 cells. Statistics are for the chart oscillator only.</li>
+<li><strong>The script runs on the last 2,000 chart bars</strong>, so the line, zones, marks and cells start there; this keeps it inside the free plan's time limit. A timeframe below the chart's is not scanned and shows n/a. CCI and RVI are not autoscaled; the sub-window includes their whole nominal range.</li>
+<li><strong>The chart must be time-based</strong> (no Renko, range or tick charts).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. Values, marks, cells and alerts use closed bars only. The forming bar shows nothing.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes, from source in the Pine Editor. The script runs on the last 2,000 chart bars to keep the calculation short; we tested it on the Basic plan on XAUUSD 15m, BTCUSD 15m and BTCUSD 4h. If TradingView still reports that it takes too long, set the flow row to Off or use fewer symbols.</li>
+<li><strong>Why is a flow cell grey?</strong> The volume of that symbol on your feed is flat (many zero or one-tick bars, or none). Try another symbol or another feed.</li>
+<li><strong>Is there a free version?</strong> Yes: <a href="/tools/oscillator-zone-pine/">Oscillator Zone Map</a> has five oscillators, the zones, the marks, the pill, the four-timeframe strip and the alerts.</li>
+<li><strong>Can I share or republish it?</strong> No. It is licensed for your personal use (see the EULA in the download). You may change it for your own private use.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free): session boxes and the previous day and week levels as context.</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro</a>: order blocks and sessions with a scanner, for the structure around a zone entry.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/oscillator-zone-pine/">Oscillator Zone Map for TradingView</a> (free)</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro</a></li>
+<li><a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free)</li>
+</ul>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Oscillator Zone Pro for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/oscillator-zone-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="oscillators|multi-timeframe" data-seq="217187" data-name="oscillator zone map for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/oscillator-zone-map.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/oscillator-zone-pine/">Oscillator Zone Map for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Multi-timeframe</span></div>
+          </div>
+        </div>
+        <p style="margin:0">One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in a sub-window with its overbought and oversold zones shaded, entry and exit marks, and a strip of higher timeframes.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/oscillator-zone-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/oscillator-zone-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="39" data-types="oscillators|multi-timeframe|multicurrency" data-seq="219599" data-name="oscillator zone scanner">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/oscillator-zone-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/oscillator-zone-scanner/">Oscillator Zone Scanner</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">39 USD</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds nine oscillators and a scanner panel for up to 40 symbols, 9 timeframes and 4 oscillators with an agreement column, plus a short history line for the chart you are on.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/oscillator-zone-scanner/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/219599" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="39" data-types="oscillators|multi-timeframe|multicurrency" data-seq="219602" data-name="oscillator zone scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/oscillator-zone-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/oscillator-zone-scanner-mt4/">Oscillator Zone Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">39 USD</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds nine oscillators and a scanner panel for up to 40 symbols, 9 timeframes and 4 oscillators with an agreement column, plus a short history line for the chart you are on.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/oscillator-zone-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/219602" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

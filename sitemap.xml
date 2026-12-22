@@ -139,26 +139,16 @@
   <url><loc>https://www.dailyscalper.net/methodology/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.dailyscalper.net/partners/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/gold-breakout-sentinel/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/gold-breakout-sentinel-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/gold-trend-sentinel/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/gold-trend-sentinel-pro/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/gold-trend-sentinel-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/gold-trend-sentinel-pro-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/prior-day-breakout/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/prior-day-breakout-pro/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/prior-day-breakout-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/prior-day-breakout-pro-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/signal-trader/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/signal-trader-pro/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/signal-trader-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/signal-trader-pro-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/breakout-atlas/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/indicator-arrow-trader/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/indicator-arrow-trader-pro/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/indicator-arrow-trader-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/indicator-arrow-trader-pro-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/ut-bot-signal-alerts/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/ut-bot-scanner-mt5/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -316,6 +306,30 @@
   <url><loc>https://www.dailyscalper.net/tools/linear-regression-scanner/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/linear-regression-channel-signals-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/linear-regression-scanner-mt4/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/candlestick-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/divergence-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/gann-toolkit-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/harmonic-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/sequential-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/smc-session-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/candlestick-signal-alerts-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/divergence-signal-alerts-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/session-levels-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/smc-zones-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/gann-hilo-swing-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/harmonic-signal-alerts-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/htf-candle-sweep-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/htf-candle-sweep-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/opening-range-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/opening-range-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/reach-odds-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/reach-odds-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/risk-position-tool-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/sequential-countdown-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/ichimoku-alignment-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/ichimoku-alignment-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/oscillator-zone-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/oscillator-zone-pro-pine/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/guides/follow-our-setups/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.dailyscalper.net/guides/copy-a-trader-on-roboforex/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.dailyscalper.net/guides/copy-a-trader-on-litefinance/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Free Sequential Countdown indicator for… | DailyScalper</title>
+    <meta name="description" content="A free TradingView indicator that writes the 9-13 sequential count on the chart: setup numbers 1-9 (a perfected 9 shows as 9 , one that is not as 9' )…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/sequential-countdown-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Free Sequential Countdown indicator for… | DailyScalper">
+    <meta property="og:description" content="A free TradingView indicator that writes the 9-13 sequential count on the chart: setup numbers 1-9 (a perfected 9 shows as 9 , one that is not as 9' )…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/sequential-countdown-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/sequential-countdown-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Sequential Countdown for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/sequential-countdown-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Sequential Countdown for TradingView","item":"https://www.dailyscalper.net/tools/sequential-countdown-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/sequential-countdown-pine/#app","name":"Sequential Countdown for TradingView","description":"A free TradingView indicator that writes the 9-13 sequential count on the chart: setup numbers 1-9 (a perfected 9 shows as 9 , one that is not as 9' ) and countdown numbers 1-13 ( + for a bar deferred at 12), on closed bars only , with alerts on a completed 9 and a 13.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-20","dateModified":"2026-12-20","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/sequential-countdown-pine","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/sequential-countdown-pine"},"image":"https://www.dailyscalper.net/assets/tools/sequential-countdown.png","screenshot":"https://www.dailyscalper.net/assets/products/sequential-countdown-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/sequential-countdown-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#sequential-countdown">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/sequential-countdown.png" alt="Sequential Countdown for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Sequential Countdown for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag">Updated 2026-12-20</span></div>
+    <p class="lede" style="margin-top:1rem">The 9-13 sequential count on closed bars: setup numbers 1-9 and countdown numbers 1-13.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/sequential-countdown-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/sequential-pro-pine/">Pro edition</a><a class="btn btn--ghost" href="/tools/sequential-countdown/">MT5 edition</a><a class="btn btn--ghost" href="/tools/sequential-countdown-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/sequential-countdown-pine/cover-01.webp"><img src="/assets/products/sequential-countdown-pine/cover-01.webp" alt="Sequential Countdown for TradingView: The 9-13 count, on the chart" width="1200" height="675" loading="eager"></a><figcaption>The 9-13 count, on the chart</figcaption></figure>
+      <figure><a href="/assets/products/sequential-countdown-pine/cover-02.webp"><img src="/assets/products/sequential-countdown-pine/cover-02.webp" alt="Sequential Countdown for TradingView on a light chart: Works in theme too" width="1200" height="675" loading="lazy"></a><figcaption>Works in light theme too</figcaption></figure>
+      <figure><a href="/assets/products/sequential-countdown-pine/cover-03.webp"><img src="/assets/products/sequential-countdown-pine/cover-03.webp" alt="Sequential Countdown for TradingView: Gold: XAUUSD 1h" width="1200" height="675" loading="lazy"></a><figcaption>Gold: XAUUSD 1h</figcaption></figure>
+      <figure><a href="/assets/products/sequential-countdown-pine/cover-04.webp"><img src="/assets/products/sequential-countdown-pine/cover-04.webp" alt="Sequential Countdown for TradingView: Forex: EURUSD 1h" width="1200" height="675" loading="lazy"></a><figcaption>Forex: EURUSD 1h</figcaption></figure>
+      <figure><a href="/assets/products/sequential-countdown-pine/cover-05.webp"><img src="/assets/products/sequential-countdown-pine/cover-05.webp" alt="Sequential Countdown for TradingView: Crypto too: BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Crypto too: BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/sequential-countdown-pine/cover-06.webp"><img src="/assets/products/sequential-countdown-pine/cover-06.webp" alt="Sequential Countdown for TradingView: Settings you can change" width="1200" height="675" loading="lazy"></a><figcaption>Settings you can change</figcaption></figure>
+      <figure><a href="/assets/products/sequential-countdown-pine/cover-07.webp"><img src="/assets/products/sequential-countdown-pine/cover-07.webp" alt="Sequential Countdown for TradingView: Alerts on closed bars" width="1200" height="675" loading="lazy"></a><figcaption>Alerts on closed bars</figcaption></figure>
+      <figure><a href="/assets/products/sequential-countdown-pine/cover-08.webp"><img src="/assets/products/sequential-countdown-pine/cover-08.webp" alt="Sequential Countdown for TradingView: Free vs Pro" width="1200" height="675" loading="lazy"></a><figcaption>Free vs Pro</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p>A free TradingView indicator that writes the <strong>9-13 sequential count</strong> on the chart: setup numbers 1-9 (a perfected
+9 shows as <code>9</code>, one that is not as <code>9'</code>) and countdown numbers 1-13 (<code>+</code> for a bar deferred at 12), <strong>on closed bars
+only</strong>, with alerts on a completed 9 and a 13. Pine Script v6 source, a Python reference of the rules, and the test
+that checks the script against the reference bar by bar.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source of Sequential Countdown (one .pine file), an install guide and the PolyForm Noncommercial licence. Free to download. It is added from source in the Pine Editor, so it works on every TradingView plan, including the free Basic plan.</p>
+<h3>What it is and who it is for</h3>
+<p><strong>What:</strong> the public 9-13 setup-and-countdown method in one stated variant (below), counted by fixed rules. Buy
+numbers sit below the bars, sell numbers above; countdown numbers sit a step further out in their own colour, and a
+13 also gets a triangle.</p>
+<p><strong>For:</strong> traders who already read sequential counts and want them written on any TradingView chart, with a definition
+they can read and check.</p>
+<p><strong>Not for:</strong> anyone who expects a 9 or a 13 to predict a turn. A count describes how closes compared with earlier
+closes; it says nothing certain about the next bar.</p>
+<h3>Non-repainting</h3>
+<ul>
+<li>Every number, triangle and alert is gated by <code>barstate.isconfirmed</code>: nothing is decided on the forming bar.</li>
+<li>Each decision reads only the bar that closed and earlier bars (closes 4 and 5 bars back, lows and highs 2 bars back,
+  the setup's 9 bars). No <code>request.security</code>, no future bars.</li>
+<li>Alerts use <code>alert.freq_once_per_bar_close</code>, so a count that appears and vanishes inside a bar never sends anything.</li>
+</ul>
+<p>This was tested, not only reasoned about: see Tests.</p>
+<h3>Honest limits</h3>
+<ul>
+<li>
+<strong>A count is not a strategy.</strong> No stop-loss, position sizing or exit rules are provided or implied, and the rules
+  were not optimised or back-tested for profit. No edge is claimed anywhere.</li>
+<li>
+<strong>One variant.</strong> The 9-13 count has several published variants (different flip, perfection, cancel and recycle
+  rules); this is the one stated above. Other tools will number some bars differently.</li>
+<li>
+<strong>Where the count starts.</strong> The count runs from the first bar TradingView loads. Two charts with different amounts
+  of history can differ on the earliest setups and on a countdown that was already running when one of them starts. Once both have counted a completed buy setup and a completed sell
+  setup, every later number is the same.</li>
+<li>
+<strong>Plot budget.</strong> TradingView allows 64 plots per script. The numbers use 24 <code>plotshape</code> calls (one call per number
+  serves buy and sell; a call with a colour that is not fixed counts twice), so the whole script uses 56 of the 64, and the numbers cover all
+  loaded bars. The 13 triangles are labels, and TradingView keeps the latest 500 labels per script: far more than the 13s on any chart
+  (about 32 per 5,000 bars in the test series).</li>
+<li>
+<strong>Scope of the tests.</strong> PineTS is a separate runtime from TradingView's; the script was compile-checked with
+  TradingView's compiler, and its counts were matched in PineTS on the 12 series above. Other symbols, timeframes and
+  data feeds are not covered by these numbers.</li>
+</ul>
+<h3>How it was tested</h3>
+<p>Run on the release code:</p>
+<ul>
+<li>
+<strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li>
+<strong>Parity: script vs <code>tests/reference.py</code>, every bar, 4 count plots:</strong> 0 mismatches: 1,589 nines and 381 thirteens, 12 series, 60,000 bars (default inputs, and both number switches off)</li>
+<li>
+<strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 0 of 585,552 closed-bar values changed</li>
+</ul>
+<h3>Want more? Sequential Pro</h3>
+<p>Sequential Pro adds to this free script:</p>
+<ul>
+<li>
+<strong>Setup resistance and support lines</strong> from the latest setups.</li>
+<li>Alerts <strong>one bar early</strong> (setup at 8, countdown at 12) as well as on 9 and 13.</li>
+<li>A <strong>scanner table</strong> with the state of the count on up to 8 symbols in 2 timeframes.</li>
+<li>The same closed-bar rules as the free script.</li>
+</ul>
+<p>Sequential Pro: 49 USD one-time, 12 months of updates.</p>
+<p><a href="/tools/sequential-pro-pine/">See Sequential Pro on Gumroad</a></p>
+<h3>Also for MetaTrader 5 and MetaTrader 4</h3>
+<p>The free MetaTrader editions of Sequential Countdown are on the MQL5 Market:</p>
+<ul>
+<li><a href="/tools/sequential-countdown/">Sequential Countdown for MetaTrader 5</a></li>
+<li><a href="/tools/sequential-countdown-mt4/">Sequential Countdown for MetaTrader 4</a></li>
+</ul>
+<h3>Custom work</h3>
+<p>Need your own TradingView Pine Script, or an indicator, tool or Expert Advisor for MetaTrader 4 or MetaTrader 5? Hire me through MQL5 Freelance: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order custom work</a>.</p>
+<h3>Not financial advice</h3>
+<p>An analysis tool only: no profit, win rate or result is promised or implied. Trading involves risk of loss. Not affiliated with TradingView.</p>
+<p>Questions? Message me on <a href="https://www.mql5.com/en/users/allanninal" target="_blank" rel="noopener">MQL5</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Sequential Countdown for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/sequential-countdown-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="49" data-types="trend|multi-timeframe|multicurrency" data-seq="202417" data-name="sequential pro for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/sequential-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/sequential-pro-pine/">Sequential Pro for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag">49 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The 9-13 sequential count, setup resistance and support, an early alert and a scanner of up to 8 symbols in 2 timeframes.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/sequential-pro-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/sequential-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="0" data-types="trend" data-seq="201875" data-name="sequential countdown">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/sequential-countdown.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/sequential-countdown/">Sequential Countdown</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The 9-13 sequential count on the chart: setup numbers 1 to 9, countdown numbers 1 to 13, perfected 9s marked, with alerts on every 9 and 13. The rules are stated in full, and it counts closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/sequential-countdown/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201875" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="0" data-types="trend" data-seq="202363" data-name="sequential countdown mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/sequential-countdown.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/sequential-countdown-mt4/">Sequential Countdown MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The 9-13 sequential count on the chart: setup numbers 1 to 9, countdown numbers 1 to 13, perfected 9s marked, with alerts on every 9 and 13. The rules are stated in full, and it counts closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/sequential-countdown-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202363" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

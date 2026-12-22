@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Opening Range Pro indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Opening Range Pro is a TradingView indicator (Pine Script v6) that draws the opening ranges of up to three sessions at once, with the mid line, targets…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/opening-range-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Opening Range Pro indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Opening Range Pro is a TradingView indicator (Pine Script v6) that draws the opening ranges of up to three sessions at once, with the mid line, targets…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/opening-range-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/opening-range-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Opening Range Pro for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/opening-range-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Opening Range Pro for TradingView","item":"https://www.dailyscalper.net/tools/opening-range-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/opening-range-pro-pine/#app","name":"Opening Range Pro for TradingView","description":"Opening Range Pro is a TradingView indicator (Pine Script v6) that draws the opening ranges of up to three sessions at once, with the mid line, targets and a ladder of target multiples, and marks what price did next: broke up or down, reached the target, or failed.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-20","dateModified":"2026-12-21","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/opening-range-pro-pine","offers":{"@type":"Offer","price":"45","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/opening-range-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/opening-range-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/opening-range-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/opening-range-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#opening-range-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/opening-range-scanner.png" alt="Opening Range Pro for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Opening Range Pro for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">45 USD</span><span class="tag">Updated 2026-12-21</span></div>
+    <p class="lede" style="margin-top:1rem">Up to three sessions with a ladder of target multiples, a per-session history panel compared with the same rules at other hours, and an 8-symbol scanner.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/opening-range-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/opening-range-pine/">Free edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/opening-range-pro-pine/cover-01.webp"><img src="/assets/products/opening-range-pro-pine/cover-01.webp" alt="Opening Range Pro for TradingView: Three sessions, statistics and scanner" width="1200" height="675" loading="eager"></a><figcaption>Three sessions, statistics and scanner</figcaption></figure>
+      <figure><a href="/assets/products/opening-range-pro-pine/cover-02.webp"><img src="/assets/products/opening-range-pro-pine/cover-02.webp" alt="Opening Range Pro for TradingView on a light chart: Works in theme too" width="1200" height="675" loading="lazy"></a><figcaption>Works in light theme too</figcaption></figure>
+      <figure><a href="/assets/products/opening-range-pro-pine/cover-03.webp"><img src="/assets/products/opening-range-pro-pine/cover-03.webp" alt="Opening Range Pro for TradingView: History per session, not a forecast" width="1200" height="675" loading="lazy"></a><figcaption>History per session, not a forecast</figcaption></figure>
+      <figure><a href="/assets/products/opening-range-pro-pine/cover-04.webp"><img src="/assets/products/opening-range-pro-pine/cover-04.webp" alt="Opening Range Pro for TradingView: A ladder of target multiples" width="1200" height="675" loading="lazy"></a><figcaption>A ladder of target multiples</figcaption></figure>
+      <figure><a href="/assets/products/opening-range-pro-pine/cover-05.webp"><img src="/assets/products/opening-range-pro-pine/cover-05.webp" alt="Opening Range Pro for TradingView: Forex too: EURUSD 15m" width="1200" height="675" loading="lazy"></a><figcaption>Forex too: EURUSD 15m</figcaption></figure>
+      <figure><a href="/assets/products/opening-range-pro-pine/cover-06.webp"><img src="/assets/products/opening-range-pro-pine/cover-06.webp" alt="Opening Range Pro for TradingView: Settings you can change" width="1200" height="675" loading="lazy"></a><figcaption>Settings you can change</figcaption></figure>
+      <figure><a href="/assets/products/opening-range-pro-pine/cover-07.webp"><img src="/assets/products/opening-range-pro-pine/cover-07.webp" alt="Opening Range Pro for TradingView: Alerts on closed bars" width="1200" height="675" loading="lazy"></a><figcaption>Alerts on closed bars</figcaption></figure>
+      <figure><a href="/assets/products/opening-range-pro-pine/cover-08.webp"><img src="/assets/products/opening-range-pro-pine/cover-08.webp" alt="Opening Range Pro for TradingView: Free vs Pro" width="1200" height="675" loading="lazy"></a><figcaption>Free vs Pro</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Opening Range Pro</strong> is a TradingView indicator (Pine Script v6) that draws the opening ranges of up to three sessions at once, with the mid line, targets and a ladder of target multiples, and marks what price did next: broke up or down, reached the target, or failed.</p>
+<p>It also keeps its own statistics for each session (how the last days ended, and how the same rules fared when started at the other hours of the day) and watches up to 8 symbols in a scanner table.</p>
+<p>Every mark is set on a closed bar and never changes afterwards. Session times are city wall-clock times and follow daylight saving through TradingView's time zones.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and a personal-use licence. It is added from source in the Pine Editor, so it works on every TradingView plan, including the free Basic plan. One-time price, 12 months of updates.</p>
+<h3>In plain words</h3>
+<p>Many traders watch the first half hour of a session. The highest high and the lowest low of those minutes form the opening range. A bar that closes beyond it is a break. After a break, price can run to a target set at a multiple of the range height, or it can come back through the other side, which is called a failed break here. This indicator draws that range, the break, the target and the failure the same way every day, for London, New York or any other open, and for up to three sessions on one chart.</p>
+<p>The statistics answer a different question: is this session's range any better than a range started at a random hour? For every session day, the panel also runs the same rules from every other full hour of that day (24 starts, except those that overlap the session) and compares how often the target was reached first. A two-proportion test gives the verdict: higher, lower or no clear difference. It is history of the data on your chart, not a forecast. An opening range is context for your own decision; it does not say that price will keep going.</p>
+<h3>What you see on the chart</h3>
+<ol>
+<li>One soft box per session (blue, amber, violet by default) that grows over the range bars, then thin high, low and mid lines through the window and dashed target lines: green above the high, red below the low.</li>
+<li>A target ladder: dotted lines at extra multiples of the range height (0.5, 1, 1.5, 2 and 3 by default, up to five, editable) above the high and below the low. They are drawn only; no mark or statistic uses them.</li>
+<li>Marks on the bar that made the event: <code>Break ▲</code> or <code>Break ▼</code>, <code>Target</code> and <code>Failed</code> (grey), each with the session name.</li>
+<li>A status pill (bottom centre): one line per session with the latest day, its state and its width ratio (narrow below 0.7, wide above 1.4 of the average of the earlier valid days).</li>
+<li>A statistics panel (top right by default; all three tables have a solid background and take the chart theme's colours): per session, days counted, up first %, target first % and failed % of the broken days, the target-first rate of the same rules at other hours, and the verdict.</li>
+<li>A scanner table (middle left by default): up to 8 symbols, one column per session with its state on the last closed bar and the width ratio.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Sessions:</strong> three, each London 08:00, New York 09:30, New York 08:00, Frankfurt 08:00, Tokyo 09:00 or a custom time in New York, London, Frankfurt, Tokyo, UTC or the exchange time zone. London and New York 08:00 are on by default; the third is off.</li>
+<li><strong>When a mark is final:</strong> when its bar closes; it never moves afterwards</li>
+<li><strong>Reload or timeframe change:</strong> recalculated from closed bars with the same rules; with the same data the marks land on the same bars</li>
+<li><strong>Alerts:</strong> yes: break, target reached and failed break, as one message per bar naming the session, plus four single conditions</li>
+<li><strong>Trades:</strong> no, it only draws, measures and alerts</li>
+<li><strong>Requests:</strong> only the scanner requests other symbols (8 requests; TradingView allows 40)</li>
+<li><strong>Timeframes:</strong> any time-based chart whose timeframe divides the range length (a 30-minute range works on 1, 5, 10, 15 and 30 minute charts)</li>
+<li><strong>Tested on:</strong> EURUSD, GBPJPY, XAUUSD and BTCUSD on M5 and M15 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open OpeningRangePro.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>, then <strong>Add to chart</strong>.</li>
+<li>Use a chart timeframe that divides the range (M5 or M15 for the default 30 minutes). The defaults work as they are.</li>
+<li>For the scanner, type up to 8 symbols in the Scanner group (an empty slot is skipped). Use symbols from the chart's own data source if a row shows "-".</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who watch session opens, want the ranges of several sessions on one chart, and would like to see in numbers how often the break, the target and the failure happened on their own symbol, next to the same rules at other hours.</p>
+<p>It is not for anyone who wants a trading system or a promise of results.</p>
+<h3>How it works under the hood</h3>
+<ul>
+<li><strong>Range and window:</strong> the range is the bars that open in the range length after the session open (30 minutes by default; 5 to 240); the window is the bars that open in the following minutes (240 by default; up to 1140). The three sessions share the range, window and target inputs. A range is valid with at least 80 % of the expected bars and a height above zero.</li>
+<li><strong>Break up:</strong> a window bar closes above the range high; <strong>break down:</strong> below the low. Only the first break of a day counts. <strong>Target:</strong> the high plus the multiple times the range height (mirror below). <strong>Failed:</strong> after a break up, a bar trades down to the range low or lower (checked before the target when one bar does both, the cautious order); mirror for a break down.</li>
+<li><strong>Ties:</strong> a price equal to a level is on it (tolerance 1e-9 of the price).</li>
+<li><strong>Day unit:</strong> a session day plus its placebo ranges: the same range, window and target rules started at every full hour of that day in the session's own time zone, except starts that overlap the session. A unit joins the statistics at the first later session day whose open is after the unit's last window, so every bar it reads is closed.</li>
+<li><strong>Statistics:</strong> over the newest units (250 by default). Up first, target first and failed are shares of the days that broke. The other-hours rate is the share of placebo ranges that reached the target out of those that broke.</li>
+<li><strong>Verdict:</strong> two-proportion z test of target-first among the session's broken days against the pooled broken placebo ranges; higher or lower needs |z| of at least 2 and at least 30 cases on each side (adjustable). Otherwise: no clear difference, or "n/a" when there are too few cases.</li>
+<li><strong>Bounded history:</strong> the statistics read only the newest closed bars (1500 by default, an input up to 20,000), which keeps the script fast on the free TradingView plan. At 1500 bars you get about 15 days on M15 or 5 days on M5, so the verdict often reads "n/a (too few cases)". Raise the input to read more history; if TradingView then reports that the script takes too long, lower it again.</li>
+<li><strong>Scanner:</strong> per symbol, the three sessions are run on that symbol's own bars at the chart's timeframe (the last 500 bars by default, read with <code>request.security</code> without look-ahead). A cell shows the state on the symbol's last closed bar that had one; a dot in front means the session was not running on that bar.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Sessions 1 to 3:</strong> on or off, session open, a custom zone, hour and minute, colour</li>
+<li><strong>Range and targets:</strong> range 30 minutes, window 240 minutes, target multiple 1.0, days in the width average 20, ladder multiples</li>
+<li><strong>Statistics panel:</strong> days in the statistics 250, bars kept 1500, least cases 30, panel on or off, position</li>
+<li><strong>Scanner:</strong> 8 symbols, bars each row reads 500, table on or off, position</li>
+<li><strong>Display and alerts:</strong> days drawn per session 6, mid line, target lines, marks and names, marks kept 90, status pill, colours, one on/off switch per alert event</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick Opening Range Pro as the condition, then:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per closed bar listing every break, target and failure of that bar with the session name, for example "Opening Range Pro EURUSD 15: LON range broke up through 1.10095"</li>
+<li><strong>Single conditions</strong> (4): break up, break down, target reached, failed break. Set these to "Once Per Bar".</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once.</p>
+<h3>How it was tested</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime. Data: the latest 12,000 closed bars of EURUSD, GBPJPY, XAUUSD and BTCUSD on M5 and M15 (8 series) (broker history, converted to true UTC time as TradingView gives it; it includes the European and US daylight-saving changes of autumn 2026).</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings; 48 plots plus 4 alert conditions (limit 64), 8 <code>request.security</code> calls (limit 40)</li>
+<li><strong>Three settings, all 48 plotted values per bar (3 sessions x 10 values and 6 statistics):</strong> 0 mismatches in 13,824,000 values (4,841 breaks; the three settings are London + New York 08:00 at the defaults; Frankfurt + Tokyo + New York 09:30 with a 15-minute range, 1.5 times targets and 8,000 bars for the statistics; a custom UTC 13:30 time + New York 09:30 + London with a 60-minute range and 0.5 times targets), including 113,027 verdict values</li>
+<li><strong>Scanner row, run on the chart's own series (9 values per bar):</strong> 0 mismatches in 864,000 values</li>
+<li><strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 0 of 11,404,416 values changed</li>
+</ul>
+<p>PineTS rounds computed values to 10 decimals, so the width ratio is compared at 1e-6 relative and every other value at 1e-9. Not covered by these numbers: other symbols, timeframes and data feeds, the scanner's other 7 rows (same function, other symbols), the exchange-time-zone choice (same code as the other zones), alerts firing and the drawings (built from the tested values).</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>An opening range is a pattern on closed bars,</strong> and the statistics are history of the loaded data. None of them says that price will keep going. Nothing was optimised for profit, and the verdict is a test on past data that can be wrong on new data.</li>
+<li><strong>Marks are late by design:</strong> a break is a close beyond the range, so the mark and the alert come on that bar's close.</li>
+<li><strong>Bounded statistics:</strong> only the newest closed bars (an input, 1500 by default) are read; day units that start before them are not counted. Days counted shows how many units were used.</li>
+<li><strong>Placebo ranges use the hours of the day in the session's time zone</strong> (the same rules from each full hour), including hours when the market is closed; those have too few bars and are skipped.</li>
+<li><strong>Scanner:</strong> at most 8 symbols (TradingView's request limit), each read from its last 500 bars (adjustable); a session that opened before those bars shows its state only from the bars read. The table is rebuilt on the latest bar.</li>
+<li><strong>The chart's timeframe must divide the range length,</strong> and the chart must be time-based. Another data feed gives slightly different ranges and sometimes different breaks.</li>
+<li><strong>Object limits:</strong> TradingView keeps at most 500 boxes, lines and labels per script. With every list at its maximum the script uses 30 boxes, 450 lines and 200 labels (counted from the code, not measured on every chart).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. Marks, plotted values, statistics and alerts use closed bars only. The forming bar feeds nothing.</li>
+<li><strong>Why does the verdict say "n/a"?</strong> It needs at least 30 broken session days and 30 broken placebo ranges inside the bars kept. Raise "Bars kept for the statistics" or lower "Least cases for a verdict".</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes, from source in the Pine Editor. The statistics read a bounded window and the scanner 500 bars per row to keep the calculation short; lower them if TradingView reports that the script takes too long.</li>
+<li><strong>Is there a free version?</strong> Yes: <a href="/tools/opening-range-pine/">Opening Range Levels</a> has one session, the box, targets, event marks, the status pill and the break alert.</li>
+<li><strong>Can I share or republish it?</strong> No. It is licensed for your personal use (see the EULA in the download). You may change it for your own private use.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free): session boxes and the previous day and week levels as context around the ranges.</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro</a>: order blocks and sessions with a scanner, for the structure around a break.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/opening-range-pine/">Opening Range Levels for TradingView</a> (free)</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro</a></li>
+<li><a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free)</li>
+</ul>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Opening Range Pro for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/opening-range-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="levels" data-seq="217139" data-name="opening range levels for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/opening-range-levels.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/opening-range-pine/">Opening Range Levels for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Levels</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The opening range of a session you pick (London, New York, Frankfurt, Tokyo or custom) as a box with high, low, mid and target lines, and marks for break, target and failed break.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/opening-range-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/opening-range-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="45" data-types="levels|multicurrency" data-seq="216717" data-name="opening range scanner">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/opening-range-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/opening-range-scanner/">Opening Range Scanner</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">45 USD</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds the opening ranges of up to three sessions at once (London 08:00 and New York 08:00 by default), a target ladder, per-session statistics against the same rules started at every other hour with a computed…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/opening-range-scanner/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/216717" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="45" data-types="levels|multicurrency" data-seq="216716" data-name="opening range scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/opening-range-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/opening-range-scanner-mt4/">Opening Range Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">45 USD</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds the opening ranges of up to three sessions at once (London 08:00 and New York 08:00 by default), a target ladder, per-session statistics against the same rules started at every other hour with a computed…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/opening-range-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/216716" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

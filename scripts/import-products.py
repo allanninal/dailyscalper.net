@@ -12,6 +12,11 @@ Per MQL5 product id (from title.txt "MQL5 ID: n"):
   screenshots  newest copy of each screenshot name across that product's bundles, up to 8, resized to 1200 px wide WebP;
                a bundle whose screenshots/ holds a ".replace" file (media refresh) drops all older screenshots
   version      "Version:" from title.txt
+Pine Script products (TradingView, sold on Gumroad) are a second source, same page template (SEO audit 2026-12-22):
+  description  the Gumroad listing text: ~/Projects/gumroad-products/pine/descriptions/src/<slug>.html; when a listing has no local
+               copy, data/pine-live/<slug>.html (a read-only copy of the live Gumroad description, refresh with --fetch-live)
+  screenshots  covers/out/<slug>/cover-NN.png (up to 8), with each cover's caption from covers/specs/<slug>.json as alt text
+  updated      the newer of the Gumroad created_at date and the description file's date
 The site's catalogue (data/catalog.json, the allanninal.dev catalogue that scripts/catalog.mjs fetches) stays the source
 of which products are listed; ids found locally but missing from it are reported, not published.
 """
@@ -24,7 +29,9 @@ OUT_IMG = SITE / "assets" / "products"
 HIRE = "https://www.allanninal.dev/hire/"
 MAX_SHOTS = 8
 
-catalogue = [int(e["id"]) for e in json.loads((SITE / "data" / "catalog.json").read_text())["editions"] if e["platform"] != "TV"]
+CAT = json.loads((SITE / "data" / "catalog.json").read_text())
+catalogue = [int(e["id"]) for e in CAT["editions"] if e["platform"] != "TV"]
+tv_editions = [e for e in CAT["editions"] if e["platform"] == "TV"]  # id "tv-<gumroad slug>"
 
 
 def slugify(s):
@@ -34,6 +41,7 @@ def slugify(s):
 # names come from the same catalogue (config.mjs no longer lists products since the allanninal.dev catalogue)
 names = {int(e["id"]): e["name"] for e in json.loads((SITE / "data" / "catalog.json").read_text())["editions"] if e["platform"] != "TV"}
 slugs = {i: slugify(n.replace("'", "")) for i, n in names.items()}
+tv_slugs = {e["url"].rsplit("/", 1)[1]: e["id"] for e in tv_editions}  # Gumroad slug -> catalogue id
 
 # ------------------------------------------------------------------ bundles
 bundles = {}
@@ -49,11 +57,17 @@ for t in HOME.glob("*/dist/*/*/title.txt"):
 
 
 # ids that get a page here (catalogue entry + a local listing description); other product links stay on MQL5
+# Free Expert Advisor editions taken off the site 2026-12-22 (only the paid EAs are live on MQL5): free id -> paid edition id.
+# Their pages are replaced by noindex stubs (products.mjs STUBS); links to them now point at the paid edition, and sentences
+# that talk about "the free edition" are dropped from the paid EA pages (see strip_free_ea).
+REMOVED_FREE_EAS = {200385: 200903, 211630: 211631, 200427: 201334, 211637: 211645, 201959: 201963, 211652: 211671,
+                    201967: 201969, 205343: 205541, 212140: 212217, 212218: 212220}
+pine_pages = set()  # Gumroad slugs that get a page here (filled below, before any description is cleaned)
 pages = {i for i in catalogue if any((b["dir"] / "listing-description.html").exists() for b in bundles.get(i, []))}
 
 
 # ------------------------------------------------------------ sanitizer
-ALLOWED = {"p", "b", "i", "u", "ul", "ol", "li", "h2", "h3", "table", "tr", "th", "td", "a", "div", "br"}
+ALLOWED = {"p", "b", "i", "u", "strong", "em", "code", "ul", "ol", "li", "h2", "h3", "table", "thead", "tbody", "tr", "th", "td", "a", "div", "br"}
 
 
 class Clean(HTMLParser):
@@ -66,8 +80,12 @@ class Clean(HTMLParser):
         if tag == "a":
             href = a.get("href") or ""
             m = re.search(r"mql5\.com/en/market/product/(\d+)", href)
+            if m and int(m.group(1)) in REMOVED_FREE_EAS: m = re.search(r"(\d+)$", str(REMOVED_FREE_EAS[int(m.group(1))])); href = f"https://www.mql5.com/en/market/product/{m.group(1)}"
             if m and int(m.group(1)) in pages: href = f"/tools/{slugs[int(m.group(1))]}/"
             elif "mql5.com/en/job/new" in href: href = HIRE
+            else:
+                g = re.match(r"https://thecalmdeskco\.gumroad\.com/l/([a-z0-9-]+)/?$", href)
+                if g and g.group(1) in pine_pages: href = f"/tools/{g.group(1)}/"
             if not href.startswith(("https://", "/")): return
             ext = href.startswith("https://") and "dailyscalper.net" not in href
             extra = f' href="{html.escape(href)}"' + (' target="_blank" rel="noopener"' if ext else "")
@@ -97,14 +115,55 @@ def clean(src):
     return s.strip()
 
 
-def first_text(src, n=200):
+FREE_EA = re.compile(r"\b(?:the |a )?free (?:edition|demo|version|EA|Signal Trader|Indicator Arrow Trader|Gold (?:Breakout|Trend) Sentinel|Prior Day Breakout)\b|the free edition", re.I)
+FREE_HEAD = re.compile(r"<p><b>(?:What is the free edition\?|Free and Pro:?)</b>.*?</p>\s*", re.S)
+SENT = re.compile(r"(?<=[.?!])\s+(?=[A-Z<])")
+
+
+def strip_free_ea(h):
+    """Paid EA pages: drop what talks about a free edition that is no longer sold (blocks, sentences, list items)."""
+    h = FREE_HEAD.sub("", h)
+    h = re.sub(r"<li>(?:(?!</li>).)*?(?:\bthe free edition\b|\bfree EA\b)(?:(?!</li>).)*?</li>\s*", "", h, flags=re.S | re.I)
+
+    def para(m):
+        body = m.group(2)
+        if not FREE_EA.search(re.sub(r"<[^>]+>", "", body)): return m.group(0)
+        keep = [x for x in SENT.split(body) if not FREE_EA.search(re.sub(r"<[^>]+>", "", x))]
+        return f"<{m.group(1)}>{' '.join(keep)}</{m.group(1)}>" if keep else ""
+
+    return re.sub(r"<(p)>(.*?)</\1>", para, h, flags=re.S)
+
+
+def fix_free_ea_wording(h):
+    """Every page: the removed free EAs were described as 'a free EA'; they link to the paid edition now."""
+    h = re.sub(r"\ba separate free EA\b", "a separate EA", h)
+    h = re.sub(r"\ba free EA\b", "an EA", h)
+    h = h.replace("Rule inputs as in the free edition", "Rule inputs as in the strategy")
+    return h
+
+
+def first_text(src, n=320):
+    """The page lead: whole sentences up to n characters (JSON-LD and the meta description are clipped from it)."""
     t = re.sub(r"<[^>]+>", " ", src); t = html.unescape(re.sub(r"\s+", " ", t)).strip()
-    return t[:n].rsplit(" ", 1)[0] + "…" if len(t) > n else t
+    if len(t) <= n: return t
+    cut = t[:n]
+    dot = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
+    return cut[:dot + 1] if dot > 90 else cut.rsplit(" ", 1)[0]
 
 
 # ----------------------------------------------------------------- import
 products, missing, extra = {}, [], sorted(set(bundles) - set(catalogue))
 OUT_IMG.mkdir(parents=True, exist_ok=True)
+
+
+def make_og(first, d):
+    """1200x630 JPEG link-preview image from a product's first screenshot (webp is not read by every social platform)."""
+    o = d / "og.jpg"
+    if first is not None and (not o.exists() or o.stat().st_mtime < first.stat().st_mtime):
+        subprocess.run(["magick", str(first), "-resize", "1200x630^", "-gravity", "center", "-extent", "1200x630", "-strip", "-quality", "80", str(o)], check=True)
+    return f"/assets/products/{d.name}/og.jpg" if o.exists() and first is not None else None
+
+
 for pid in catalogue:
     # same-day bundles (upload-2026-12-20 and upload-1.1-2026-12-20): the higher version wins, then the folder name
     vkey = lambda v: tuple(int(x) for x in re.findall(r"\d+", v or "")) or (0,)
@@ -113,6 +172,8 @@ for pid in catalogue:
     newest = next((b for b in reversed(bl) if (b["dir"] / "listing-description.html").exists()), None)
     if not newest: missing.append(pid); continue
     desc = clean((newest["dir"] / "listing-description.html").read_text(errors="ignore"))
+    if pid in REMOVED_FREE_EAS.values(): desc = strip_free_ea(desc)
+    desc = fix_free_ea_wording(desc)
     shots = {}
     for b in bl:  # oldest first, newer copies overwrite by file name
         sd = b["dir"] / "screenshots"
@@ -132,9 +193,73 @@ for pid in catalogue:
                      "alt": re.sub(r"^\d+[-_ ]*", "", f.stem).replace("-", " ").replace("_", " ").strip().capitalize()})
     for stale in d.glob("*.webp"):  # drop images no longer shown (e.g. replaced by a media refresh)
         if stale.name not in {o["src"].rsplit("/", 1)[1] for o in outs}: stale.unlink()
-    products[str(pid)] = {"id": pid, "slug": slugs.get(pid) or str(pid), "version": newest["version"],
-                          "listed": newest["date"], "lead": first_text(desc), "html": desc, "shots": outs}
+    og = make_og(picked[0], d) if picked else None
+    products[str(pid)] = {"og": og, "id": pid, "slug": slugs.get(pid) or str(pid), "version": newest["version"],
+                          "listed": newest["date"], "updated": newest["date"], "lead": first_text(desc), "html": desc, "shots": outs}
+
+# ------------------------------------------------------------------ Pine (Gumroad)
+PINE = HOME / "gumroad-products" / "pine"
+LIVE_DIR = SITE / "data" / "pine-live"
+
+
+def gumroad_rows():
+    import csv
+    rows = {}
+    for name in ("free-results.tsv", "pine-results.tsv"):
+        f = PINE / name
+        if f.exists():
+            for r in csv.DictReader(open(f, encoding="utf-8"), delimiter="\t"):
+                if r.get("slug"): rows[r["slug"]] = r
+    return rows
+
+
+if "--fetch-live" in sys.argv:  # read-only: Gumroad CLI `products view`; only for listings with no local description
+    LIVE_DIR.mkdir(exist_ok=True)
+    for slug, r in gumroad_rows().items():
+        if not (PINE / "descriptions" / "src" / f"{slug}.html").exists():
+            out = subprocess.run(["gumroad", "products", "view", "--non-interactive", "--json", "--", r["id"]], capture_output=True, text=True, check=True).stdout
+            d = json.loads(out); d = d.get("product", d)
+            (LIVE_DIR / f"{slug}.html").write_text(d["description"].strip() + "\n")
+            print("fetched live description:", slug)
+
+
+def spec_captions(slug):
+    f = PINE / "covers" / "specs" / f"{slug}.json"
+    if not f.exists(): return {}
+    try:
+        return {c["id"]: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", c.get("caption", "")))).strip() for c in json.loads(f.read_text())["covers"]}
+    except (ValueError, KeyError):
+        return {}
+
+
+import datetime
+pine_rows = gumroad_rows()
+pine_missing = []
+pine_pages.update(slug for slug in tv_slugs if slug in pine_rows and ((PINE / "descriptions" / "src" / f"{slug}.html").exists() or (LIVE_DIR / f"{slug}.html").exists()))
+for slug, cid in tv_slugs.items():
+    if slug not in pine_pages: pine_missing.append(slug); continue
+    src = PINE / "descriptions" / "src" / f"{slug}.html"
+    if not src.exists(): src = LIVE_DIR / f"{slug}.html"
+    desc = clean(src.read_text(errors="ignore"))
+    created = (pine_rows[slug].get("created_at") or "")[:10] or "0000-00-00"
+    mtime = datetime.date.fromtimestamp(src.stat().st_mtime).isoformat() if src.parent.name == "src" else created
+    caps = spec_captions(slug)
+    covers = sorted(f for f in (PINE / "covers" / "out" / slug).glob("cover-*.png"))[:MAX_SHOTS]
+    d = OUT_IMG / slug; d.mkdir(exist_ok=True)
+    outs = []
+    for f in covers:
+        o = d / (f.stem + ".webp")
+        if not o.exists() or o.stat().st_mtime < f.stat().st_mtime:
+            subprocess.run(["magick", str(f), "-resize", "1200x1200>", "-quality", "82", str(o)], check=True)
+        w, h = subprocess.run(["magick", "identify", "-format", "%w %h", str(o)], capture_output=True, text=True).stdout.split()
+        outs.append({"src": f"/assets/products/{slug}/{o.name}", "w": int(w), "h": int(h), "alt": caps.get(f.stem, "")})
+    for stale in d.glob("*.webp"):
+        if stale.name not in {o["src"].rsplit("/", 1)[1] for o in outs}: stale.unlink()
+    og = make_og(covers[0], d) if covers else None
+    products[cid] = {"og": og, "id": cid, "slug": slug, "version": None, "listed": created, "updated": max(created, mtime), "lead": first_text(desc),
+                     "html": desc, "shots": outs, "source": "gumroad-pine"}
 
 (SITE / "data" / "products.json").write_text(json.dumps({"products": products}, indent=1, ensure_ascii=False) + "\n")
-print(json.dumps({"catalogue": len(catalogue), "imported": len(products), "no_local_bundle": missing,
+print(json.dumps({"catalogue": len(catalogue), "imported": len(products), "no_local_bundle": missing, "pine_pages": len(pine_pages), "pine_without_description": pine_missing,
+                  "no_version": sum(1 for p in products.values() if not p["version"]),
                   "local_not_in_catalogue": extra, "screenshots": sum(len(p["shots"]) for p in products.values())}))

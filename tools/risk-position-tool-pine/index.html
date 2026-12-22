@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Free Risk Position Tool utility for TradingView | DailyScalper</title>
+    <meta name="description" content="A free TradingView indicator that works out the lot size for your risk . Click an entry, a stop loss and a take profit on the chart; a panel shows the…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/risk-position-tool-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Free Risk Position Tool utility for TradingView | DailyScalper">
+    <meta property="og:description" content="A free TradingView indicator that works out the lot size for your risk . Click an entry, a stop loss and a take profit on the chart; a panel shows the…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/risk-position-tool-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/risk-position-tool-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Risk Position Tool for TradingView: TradingView tool for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/risk-position-tool-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Risk Position Tool for TradingView","item":"https://www.dailyscalper.net/tools/risk-position-tool-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/risk-position-tool-pine/#app","name":"Risk Position Tool for TradingView","description":"A free TradingView indicator that works out the lot size for your risk . Click an entry, a stop loss and a take profit on the chart; a panel shows the lots, the money at the stop and at the target, and the reward:risk ratio, with red and green boxes drawn from the entry.","applicationCategory":"FinanceApplication","applicationSubCategory":"Utility","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-20","dateModified":"2026-12-20","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/risk-position-tool-pine","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/risk-position-tool-pine"},"image":"https://www.dailyscalper.net/assets/tools/risk-position-tool.png","screenshot":"https://www.dailyscalper.net/assets/products/risk-position-tool-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/risk-position-tool-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView tool · <a href="https://www.allanninal.dev/tradingview/#risk-position-tool">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/risk-position-tool.png" alt="Risk Position Tool for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Risk Position Tool for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag">Updated 2026-12-20</span></div>
+    <p class="lede" style="margin-top:1rem">Click an entry, a stop and a target: the lot size for your risk, the money at the stop and target, and the reward:risk.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/risk-position-tool-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/risk-position-tool/">MT5 edition</a><a class="btn btn--ghost" href="/tools/risk-position-tool-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/risk-position-tool-pine/cover-01.webp"><img src="/assets/products/risk-position-tool-pine/cover-01.webp" alt="Risk Position Tool for TradingView: Lot size for your risk" width="1200" height="675" loading="eager"></a><figcaption>Lot size for your risk</figcaption></figure>
+      <figure><a href="/assets/products/risk-position-tool-pine/cover-02.webp"><img src="/assets/products/risk-position-tool-pine/cover-02.webp" alt="Risk Position Tool for TradingView on a light chart: Works in theme too" width="1200" height="675" loading="lazy"></a><figcaption>Works in light theme too</figcaption></figure>
+      <figure><a href="/assets/products/risk-position-tool-pine/cover-03.webp"><img src="/assets/products/risk-position-tool-pine/cover-03.webp" alt="Risk Position Tool for TradingView: Lots, money at risk, reward:risk" width="1200" height="675" loading="lazy"></a><figcaption>Lots, money at risk, reward:risk</figcaption></figure>
+      <figure><a href="/assets/products/risk-position-tool-pine/cover-04.webp"><img src="/assets/products/risk-position-tool-pine/cover-04.webp" alt="Risk Position Tool for TradingView: Gold: XAUUSD 15m" width="1200" height="675" loading="lazy"></a><figcaption>Gold: XAUUSD 15m</figcaption></figure>
+      <figure><a href="/assets/products/risk-position-tool-pine/cover-05.webp"><img src="/assets/products/risk-position-tool-pine/cover-05.webp" alt="Risk Position Tool for TradingView: Crypto too: BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Crypto too: BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/risk-position-tool-pine/cover-06.webp"><img src="/assets/products/risk-position-tool-pine/cover-06.webp" alt="Risk Position Tool for TradingView: Set entry, stop, target" width="1200" height="675" loading="lazy"></a><figcaption>Set entry, stop, target</figcaption></figure>
+      <figure><a href="/assets/products/risk-position-tool-pine/cover-07.webp"><img src="/assets/products/risk-position-tool-pine/cover-07.webp" alt="Risk Position Tool for TradingView: What the panel shows" width="1200" height="675" loading="lazy"></a><figcaption>What the panel shows</figcaption></figure>
+      <figure><a href="/assets/products/risk-position-tool-pine/cover-08.webp"><img src="/assets/products/risk-position-tool-pine/cover-08.webp" alt="Risk Position Tool for TradingView: Using it in four steps" width="1200" height="675" loading="lazy"></a><figcaption>Using it in four steps</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p>A free TradingView indicator that works out the <strong>lot size for your risk</strong>. Click an entry, a stop loss and a take
+profit on the chart; a panel shows the lots, the money at the stop and at the target, and the reward:risk ratio, with
+red and green boxes drawn from the entry. Pine Script v6 source, a Python reference of the maths, and the test that
+checks the script against the reference.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source of Risk Position Tool (one .pine file), an install guide and the PolyForm Noncommercial licence. Free to download. It is added from source in the Pine Editor, so it works on every TradingView plan, including the free Basic plan.</p>
+<h3>What it is and who it is for</h3>
+<p><strong>What:</strong> a position-size calculator drawn on the chart. A stop below the entry is a buy, above it a sell. The panel:</p>
+<ul>
+<li>
+<strong>Lots:</strong> the size for your risk, rounded <strong>down</strong> to the lot step; or <code>min lot 0.01 risks 5.95</code> when even the minimum lot risks more than you asked</li>
+<li>
+<strong>Risk asked:</strong> balance x risk % (or the fixed money amount)</li>
+<li>
+<strong>At the stop:</strong> money lost at the stop with that size, and its % of the balance</li>
+<li>
+<strong>At the target:</strong> money won at the target with that size</li>
+<li>
+<strong>Reward:risk:</strong> target distance / stop distance</li>
+<li>
+<strong>Stop distance:</strong> in ticks of the symbol</li>
+<li>
+<strong>Units in one lot:</strong> the contract size used (see below)</li>
+</ul>
+<p><strong>For:</strong> traders who chart on TradingView and place the order on a broker platform, and want the size before they
+click.</p>
+<p><strong>Not for:</strong> placing or managing trades. Pine indicators cannot send orders.</p>
+<h3>Honest limits</h3>
+<ul>
+<li>
+<strong>TradingView is not your broker.</strong> Tick size, point value, the currency rate and the contract size come from
+  TradingView's symbol and your inputs, not from your broker's account. Check the first sizes against your platform's
+  own calculator, and set Custom units where the Auto rule does not fit.</li>
+<li>
+<strong>The balance is typed in.</strong> Update it as your account changes; there is no % of equity mode for that reason.</li>
+<li>
+<strong>No margin check.</strong> TradingView does not know your leverage, so the panel cannot say whether the size fits your
+  free margin.</li>
+<li>
+<strong>Daily currency rate.</strong> Conversion uses TradingView's daily rate, not the live rate your broker uses.</li>
+<li>
+<strong>Spread and slippage are not included:</strong> the risk is measured from the entry price you click to the stop.</li>
+<li>
+<strong>Scope of the tests.</strong> PineTS is a separate runtime from TradingView's; the script was compile-checked with
+  TradingView's compiler, and its values were matched in PineTS on the cases above with fixed symbol values.</li>
+</ul>
+<h3>How it was tested</h3>
+<p>Run on the release code:</p>
+<ul>
+<li>
+<strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li>
+<strong>Sizing parity: script vs <code>tests/reference.py</code>:</strong> 0 mismatches: 48 runs (4 symbols x 12 cases), 129,600 bar values</li>
+</ul>
+<h3>Also for MetaTrader 5 and MetaTrader 4</h3>
+<p>The free MetaTrader editions of Risk Position Tool are on the MQL5 Market:</p>
+<ul>
+<li><a href="/tools/risk-position-tool/">Risk Position Tool for MetaTrader 5</a></li>
+<li><a href="/tools/risk-position-tool-mt4/">Risk Position Tool for MetaTrader 4</a></li>
+</ul>
+<h3>Custom work</h3>
+<p>Need your own TradingView Pine Script, or an indicator, tool or Expert Advisor for MetaTrader 4 or MetaTrader 5? Hire me through MQL5 Freelance: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order custom work</a>.</p>
+<h3>Not financial advice</h3>
+<p>An analysis tool only: no profit, win rate or result is promised or implied. Trading involves risk of loss. Not affiliated with TradingView.</p>
+<p>Questions? Message me on <a href="https://www.mql5.com/en/users/allanninal" target="_blank" rel="noopener">MQL5</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Risk Position Tool for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/risk-position-tool-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="mt5" data-kind="utility" data-price="0" data-types="" data-seq="201865" data-name="risk position tool">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/risk-position-tool.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/risk-position-tool/">Risk Position Tool</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/risk-position-tool/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201865" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="utility" data-price="0" data-types="" data-seq="211717" data-name="risk position tool mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/risk-position-tool.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/risk-position-tool-mt4/">Risk Position Tool MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span></div>
+          </div>
+        </div>
+        <p style="margin:0">A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/risk-position-tool-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/211717" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

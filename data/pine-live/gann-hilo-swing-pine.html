@@ -1,0 +1,71 @@
+<p>A free TradingView indicator with two of W.D. Gann's tools, <strong>on closed bars only</strong>: the <strong>HiLo Activator</strong> line (blue
+in an uptrend, red in a downtrend), a dotted <strong>2-bar swing line</strong> through the confirmed swing highs and lows, and an
+arrow with an alert where a <strong>new trend</strong> starts. Pine Script v6 source, a Python reference of the rules, and the test
+that checks the script against the reference bar by bar.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source of Gann HiLo Swing (one .pine file), an install guide and the PolyForm Noncommercial licence. Free to download. It is added from source in the Pine Editor, so it works on every TradingView plan, including the free Basic plan.</p>
+<h3>What it is and who it is for</h3>
+<p><strong>What:</strong> the trend state as Gann's HiLo Activator reads it, the swings of a 2-bar swing chart, and a mark where both
+turn to a new side. The line and its colour show the side; the arrow shows where it changed.</p>
+<p><strong>For:</strong> traders who use Gann's swing methods, or anyone who wants a simple, fully specified trend line with confirmed
+swing pivots they can read and check.</p>
+<p><strong>Not for:</strong> anyone looking for entries with a proven edge. The same rules, run as an automated strategy with stops and
+targets, did not pass the author's out-of-sample tests; this is a chart tool.</p>
+<h3>Non-repainting</h3>
+<p>The engine is fed <strong>closed bars only</strong>. On the live bar nothing is fed, drawn or alerted until the bar closes, so a
+line value, a pivot, an arrow or an alert never changes after its bar has closed. The pivot of a swing is placed on an
+earlier bar, but only once the swing has turned on a closed bar; after that it stays where it is. No <code>request.security</code>,
+no future data.</p>
+<p>This was tested, not only reasoned about: see Tests.</p>
+<h3>Honest limits</h3>
+<ul>
+<li>
+<strong>A trend tool is not a strategy.</strong> No stop-loss, position sizing or exit rules are provided or implied. The same HiLo
+  and swing rules, traded automatically with stops and targets on 37 symbols, did not pass the author's out-of-sample
+  test: <strong>no edge is claimed</strong>.</li>
+<li>
+<strong>Period 3 reacts fast.</strong> On the author's data a new trend starts about 230-250 times a month on M15, 56-63 on H1,
+  14-16 on H4 and 2-3 on D1, per symbol (EURUSD, GBPUSD, USDJPY, XAUUSD, Oct 2023 to Oct 2026). Read it as the trend
+  state, not as a stream of entries; a longer period gives fewer changes.</li>
+<li>
+<strong>Pivots are confirmed late.</strong> A swing pivot appears only when the swing has turned, a few bars after the high or low
+  itself. That is what keeps it from repainting.</li>
+<li>
+<strong>Line cap.</strong> TradingView keeps the latest 500 lines per script; on very long histories the oldest swing segments drop
+  off.</li>
+<li>
+<strong>Scope of the tests.</strong> PineTS is a separate runtime from TradingView's; the script was compile-checked with
+  TradingView's compiler, and its values were matched in PineTS on the 12 series above. Other symbols, timeframes and
+  data feeds are not covered by these numbers.</li>
+</ul>
+<h3>How it was tested</h3>
+<p>Run on the release code:</p>
+<ul>
+<li>
+<strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li>
+<strong>Parity: script vs <code>tests/reference.py</code>, every bar, every plotted value:</strong> 0 mismatches: 329,902 values (defaults) and 329,884 (period 5, swing confirmation off), with 7,147 and 7,008 new trends and 9,987 pivots; 12 series, 60,000 bars</li>
+<li>
+<strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 0 of 1,171,104 closed-bar values changed</li>
+</ul>
+<h3>Want more? Gann Toolkit Pro</h3>
+<p>Gann Toolkit Pro adds to this free script:</p>
+<ul>
+<li>
+<strong>Square of 9 levels</strong> around the latest confirmed swing or a price you enter.</li>
+<li>A <strong>Gann fan</strong> (1x8 to 8x1) and a <strong>Gann box</strong> (eighths and thirds) from the swings.</li>
+<li>A <strong>HiLo trend table</strong> for up to 8 symbols in 3 timeframes.</li>
+<li>An alert when a bar closes across a level. Levels, not signals.</li>
+</ul>
+<p>Gann Toolkit Pro: 59 USD one-time, 12 months of updates.</p>
+<p><a href="https://thecalmdeskco.gumroad.com/l/gann-toolkit-pro-pine">See Gann Toolkit Pro on Gumroad</a></p>
+<h3>Also for MetaTrader 5 and MetaTrader 4</h3>
+<p>The free MetaTrader editions of Gann HiLo Swing are on the MQL5 Market:</p>
+<ul>
+<li><a href="https://www.mql5.com/en/market/product/201806">Gann HiLo Swing for MetaTrader 5</a></li>
+<li><a href="https://www.mql5.com/en/market/product/202367">Gann HiLo Swing for MetaTrader 4</a></li>
+</ul>
+<h3>Custom work</h3>
+<p>Need your own TradingView Pine Script, or an indicator, tool or Expert Advisor for MetaTrader 4 or MetaTrader 5? Hire me through MQL5 Freelance: <a href="https://www.mql5.com/en/job/new?prefered=allanninal">order custom work</a>.</p>
+<h3>Not financial advice</h3>
+<p>An analysis tool only: no profit, win rate or result is promised or implied. Trading involves risk of loss. Not affiliated with TradingView.</p>
+<p>Questions? Message me on <a href="https://www.mql5.com/en/users/allanninal">MQL5</a>.</p>

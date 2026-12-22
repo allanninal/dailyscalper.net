@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Ichimoku Alignment Pro indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Ichimoku Alignment Pro is a TradingView indicator (Pine Script v6) that draws Ichimoku on the chart, counts how many of its five facts agree (score -5 to…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/ichimoku-alignment-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ichimoku Alignment Pro indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Ichimoku Alignment Pro is a TradingView indicator (Pine Script v6) that draws Ichimoku on the chart, counts how many of its five facts agree (score -5 to…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/ichimoku-alignment-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/ichimoku-alignment-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ichimoku Alignment Pro for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/ichimoku-alignment-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Ichimoku Alignment Pro for TradingView","item":"https://www.dailyscalper.net/tools/ichimoku-alignment-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/ichimoku-alignment-pro-pine/#app","name":"Ichimoku Alignment Pro for TradingView","description":"Ichimoku Alignment Pro is a TradingView indicator (Pine Script v6) that draws Ichimoku on the chart, counts how many of its five facts agree (score -5 to +5) and shows that score for up to 6 symbols on 4 timeframes in a scanner table, with the five facts under each cell.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-22","dateModified":"2026-12-22","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/ichimoku-alignment-pro-pine","offers":{"@type":"Offer","price":"65","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/ichimoku-alignment-pro-pine"},"image":"https://www.allanninal.dev/mql5/assets/ichimoku-alignment-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/ichimoku-alignment-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/ichimoku-alignment-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#ichimoku-alignment-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="https://www.allanninal.dev/mql5/assets/ichimoku-alignment-scanner.png" alt="Ichimoku Alignment Pro for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Ichimoku Alignment Pro for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">65 USD</span><span class="tag">Updated 2026-12-22</span></div>
+    <p class="lede" style="margin-top:1rem">The five-fact Ichimoku score for up to 6 symbols in 4 timeframes in a scanner table, with the Kijun of a higher timeframe on the chart and cell alerts. Runs the same rules itself: no free script needed.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/ichimoku-alignment-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/ichimoku-alignment-pine/">Free edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/ichimoku-alignment-pro-pine/cover-01.webp"><img src="/assets/products/ichimoku-alignment-pro-pine/cover-01.webp" alt="Ichimoku Alignment Pro for TradingView: A 24-cell five-fact scanner" width="1200" height="675" loading="eager"></a><figcaption>A 24-cell five-fact scanner</figcaption></figure>
+      <figure><a href="/assets/products/ichimoku-alignment-pro-pine/cover-02.webp"><img src="/assets/products/ichimoku-alignment-pro-pine/cover-02.webp" alt="Ichimoku Alignment Pro for TradingView: The five facts for the chart symbol" width="1200" height="675" loading="lazy"></a><figcaption>The five facts for the chart symbol</figcaption></figure>
+      <figure><a href="/assets/products/ichimoku-alignment-pro-pine/cover-03.webp"><img src="/assets/products/ichimoku-alignment-pro-pine/cover-03.webp" alt="Ichimoku Alignment Pro for TradingView: Closed bars only: cells never repaint" width="1200" height="675" loading="lazy"></a><figcaption>Closed bars only: cells never repaint</figcaption></figure>
+      <figure><a href="/assets/products/ichimoku-alignment-pro-pine/cover-04.webp"><img src="/assets/products/ichimoku-alignment-pro-pine/cover-04.webp" alt="Ichimoku Alignment Pro for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/ichimoku-alignment-pro-pine/cover-05.webp"><img src="/assets/products/ichimoku-alignment-pro-pine/cover-05.webp" alt="Ichimoku Alignment Pro for TradingView: Set up the scanner" width="1200" height="675" loading="lazy"></a><figcaption>Set up the scanner</figcaption></figure>
+      <figure><a href="/assets/products/ichimoku-alignment-pro-pine/cover-06.webp"><img src="/assets/products/ichimoku-alignment-pro-pine/cover-06.webp" alt="Ichimoku Alignment Pro for TradingView: Setups to start from" width="1200" height="675" loading="lazy"></a><figcaption>Setups to start from</figcaption></figure>
+      <figure><a href="/assets/products/ichimoku-alignment-pro-pine/cover-07.webp"><img src="/assets/products/ichimoku-alignment-pro-pine/cover-07.webp" alt="Ichimoku Alignment Pro for TradingView: Cell and chart alerts" width="1200" height="675" loading="lazy"></a><figcaption>Cell and chart alerts</figcaption></figure>
+      <figure><a href="/assets/products/ichimoku-alignment-pro-pine/cover-08.webp"><img src="/assets/products/ichimoku-alignment-pro-pine/cover-08.webp" alt="Ichimoku Alignment Pro for TradingView: Scanner settings explained" width="1200" height="675" loading="lazy"></a><figcaption>Scanner settings explained</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Ichimoku Alignment Pro</strong> is a TradingView indicator (Pine Script v6) that draws Ichimoku on the chart, counts <strong>how many of its five facts agree</strong> (score -5 to +5) and shows that score for up to <strong>6 symbols on 4 timeframes</strong> in a scanner table, with the five facts under each cell.</p>
+<p>It also draws the Kijun of a higher timeframe on the chart, applies a crypto period set by symbol name, and sends cell alerts when a score reaches your minimum, flips side or the cloud twists.</p>
+<p>Every mark and every cell is read on a closed bar and never changes afterwards. It describes the picture; it does not say what comes next.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and a personal-use licence. It is added from source in the Pine Editor, so it works on every TradingView plan, including the free Basic plan. One-time price, 12 months of updates.</p>
+<h3>In plain words</h3>
+<p>Ichimoku gives several readings at once. The five facts are: price against the cloud, Tenkan against Kijun, Chikou clear, the cloud ahead and price against Kijun. Each is worth +1 (bullish), -1 (bearish) or 0, and the score is the sum. +5 or -5 means that all five agree on the last closed bar.</p>
+<p>The scanner answers "where do the five facts agree right now?" across your list, without opening ten charts. A cell is a description of that symbol's last closed bar, not a forecast or a trade signal.</p>
+<h3>What you see on the chart</h3>
+<ol>
+<li>The Ichimoku lines: Tenkan (blue), Kijun (amber), the cloud ahead (green where Senkou A is above B, red below) and Chikou, placed like TradingView's built-in Ichimoku.</li>
+<li>Marks on closed bars: a triangle at a Tenkan/Kijun cross, a circle where the close left the cloud, and <code>5/5</code> where all five facts began to agree.</li>
+<li>A status pill (top right by default) with the score and five dots, one per fact.</li>
+<li>A <strong>scanner table</strong> (middle left by default): symbols down, timeframes across. Each cell shows the score of that symbol's last closed bar with the five facts under it (up, down or dot), tinted by side and strength (|5| strong, |4| medium, otherwise faint). Hover a cell for the facts, the periods and the cloud thickness.</li>
+<li>A <strong>fact panel</strong> (middle right by default) for the chart symbol: the five facts as bull, bear or neutral, the cloud thickness in ATR and the bars since the score changed.</li>
+<li>The <strong>Kijun of a higher timeframe</strong> as a step line, when you pick one.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code, drawn on the price chart</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Scanner:</strong> up to 6 symbols x 4 timeframes (24 request.security calls; TradingView allows 40), the script runs on the last 3,000 chart bars and each cell loads just enough bars of its own timeframe to cover them</li>
+<li><strong>Presets:</strong> Standard 9/26/52, Crypto 10/30/60, Slow 20/60/120, or your own three periods</li>
+<li><strong>When a mark or a cell is final:</strong> when its bar closes; it never moves afterwards</li>
+<li><strong>Alerts:</strong> yes: one message per closed chart bar (chart readings, and the scanner cells that reached the minimum score, flipped side or twisted their cloud, at most 5 per message), plus seven single conditions</li>
+<li><strong>Trades:</strong> no, it only draws, scans and alerts</li>
+<li><strong>Tested on:</strong> EURUSD and XAUUSD on M15, H1 and H4, and BTCUSD on H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open IchimokuAlignmentPro.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>, then <strong>Add to chart</strong>.</li>
+<li>For the scanner, type up to 6 symbols and up to 4 timeframes in the Scanner group (an empty slot is skipped). Use symbols from your chart's own data source if a row shows "-".</li>
+<li>For cell alerts, use a chart timeframe at or below your smallest scanner timeframe (see the limits).</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who use Ichimoku and want one number for how many of its readings agree, for a short list of symbols and timeframes at a glance.</p>
+<p>It is not for anyone who wants a trading system or a promise of results.</p>
+<h3>How it works under the hood</h3>
+<ul>
+<li><strong>Lines:</strong> Tenkan = mid(9), Kijun = mid(26), Senkou A = (Tenkan + Kijun) / 2, Senkou B = mid(52) with the standard periods, where mid(n) is the highest high plus the lowest low over n bars, halved. The cloud and Chikou are shifted by the Kijun period minus one bar, like TradingView's built-in Ichimoku.</li>
+<li><strong>The five facts:</strong> price against the cloud, Tenkan against Kijun, the close against the high or low one shift back (Chikou clear), Senkou A against Senkou B, and the close against Kijun. Each is +1, -1 or 0; the score is the sum. A difference of 1e-9 or less is neutral.</li>
+<li><strong>Scanner cell:</strong> the same rules run on that symbol's own bars at the cell's timeframe (enough of its own bars to cover the script's last 3,000 chart bars, plus warm-up, read without look-ahead), reported as of the last closed bar. A symbol whose name starts with an entry of the crypto list (BTCUSD, ETHUSD by default) uses 10/30/60; the others use the chart's periods.</li>
+<li><strong>Higher-timeframe Kijun:</strong> read from that timeframe's closed bars only (the documented non-repainting form, the previous bar's value). A timeframe at or below the chart's draws nothing. The chart's Kijun period is used for it.</li>
+<li><strong>Cell alerts:</strong> checked when the chart's bar closes; a message lists every cell that reached the minimum score (4 by default), flipped side or twisted its cloud.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Periods and display:</strong> preset and custom periods, cloud, Chikou line, marks, 5/5 labels kept, status pill and position, cloud opacity, colours</li>
+<li><strong>Higher timeframe:</strong> the timeframe of the extra Kijun, or off</li>
+<li><strong>Scanner:</strong> on or off, position, 6 symbols, 4 timeframes, the crypto list, cell alerts on or off, minimum score (4), cloud twist alert, fact panel on or off and position</li>
+<li><strong>Alert when:</strong> cross, close leaves the cloud, all five agree or stop agreeing, or all of them</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick Ichimoku Alignment Pro as the condition, then:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per closed chart bar for the chart readings and the scanner cells</li>
+<li><strong>Single conditions</strong> (7) for the chart: Tenkan crossed above or below Kijun, closed above or below the cloud, all five facts agree bullish or bearish, score left 5 (set these to "Once Per Bar Close")</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once.</p>
+<h3>How it was tested</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime. Data: the latest 5,000 closed bars of EURUSD and XAUUSD on M15, H1 and H4 and BTCUSD on H4 (broker history), 4 configurations.</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings; 30 plot counts (limit 64), 7 alert conditions, 24 request.security calls (limit 40)</li>
+<li><strong>Chart values (18 per bar):</strong> 0 mismatches in 2,520,000 values (18,833 events)</li>
+<li><strong>Scanner cell (chart periods and the crypto set):</strong> 0 mismatches in 1,750,000 values; crypto-list matcher 0 mismatches in 55 cases</li>
+<li><strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 0 of 2,391,004 values changed</li>
+</ul>
+<p>PineTS has one series, so the test runs one scanner cell on the chart's own bars. It checks the engine, the cell and the one-bar shift, not TradingView's timeframe mapping, the other 23 cells (same function, other symbols), the drawings, the tables or alerts firing.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>The score describes the last closed bar.</strong> It does not say that price will keep going, and no edge is claimed. Nothing was optimised for profit.</li>
+<li><strong>Scanner size:</strong> 6 symbols x 4 timeframes. TradingView Basic allows 40 request.* calls and a limited calculation time for the whole script, so the table is capped there. A cell cannot open a chart when clicked; type each symbol in its input.</li>
+<li><strong>The script runs on the last 3,000 chart bars</strong>, so the lines, marks and cells start there; this keeps it inside the free plan's time limit. A timeframe below the chart's is not scanned and shows "-". Another data feed gives slightly different readings.</li>
+<li><strong>Cell alerts run when the chart's bar closes</strong> (an alert() runs only when the script runs), so use a chart timeframe at or below your smallest scanner timeframe. What is in the table when the script starts raises no alert.</li>
+<li><strong>Higher-timeframe Kijun</strong> is a step line over the chart history; a timeframe at or below the chart's draws nothing.</li>
+<li><strong>The chart must be time-based</strong> (no Renko, range or tick charts). Marks come on the closing bar by design.</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. Marks, cells, plotted values and alerts use closed bars only. The higher-timeframe Kijun uses that timeframe's last closed bar.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes, from source in the Pine Editor. The script runs on the last 3,000 chart bars to keep the calculation short; we tested it on the Basic plan on XAUUSD 15m, BTCUSD 15m and BTCUSD 4h.</li>
+<li><strong>Why does a row show "-"?</strong> The symbol is not available from your chart's data source or has too little history. Pick a symbol from the same source.</li>
+<li><strong>Is there a free version?</strong> Yes: <a href="/tools/ichimoku-alignment-pine/">Ichimoku Alignment Signals</a> has the lines, the cloud, the marks, the score pill and the alerts for the chart symbol.</li>
+<li><strong>Can I share or republish it?</strong> No. It is licensed for your personal use (see the EULA in the download). You may change it for your own private use.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free): session boxes and the previous day and week levels as context.</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro</a>: order blocks and sessions with a scanner, for the structure around a cloud break.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/ichimoku-alignment-pine/">Ichimoku Alignment Signals for TradingView</a> (free)</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro</a></li>
+<li><a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free)</li>
+</ul>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Ichimoku Alignment Pro for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/ichimoku-alignment-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="trend" data-seq="217187" data-name="ichimoku alignment for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/ichimoku-alignment-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/ichimoku-alignment-pine/">Ichimoku Alignment for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Ichimoku drawn on the chart with a score from -5 to +5 for how many of its five facts agree, and marks for the Tenkan/Kijun cross, the close leaving the cloud and 5/5. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/ichimoku-alignment-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/ichimoku-alignment-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="65" data-types="trend|multi-timeframe|multicurrency" data-seq="219608" data-name="ichimoku alignment scanner">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/ichimoku-alignment-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/ichimoku-alignment-scanner/">Ichimoku Alignment Scanner</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">65 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds a scanner panel with the score for up to 40 symbols on four timeframes, the five facts as dots under each number, a higher-timeframe Kijun and a facts panel for the chart you are on.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/ichimoku-alignment-scanner/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/219608" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="65" data-types="trend|multi-timeframe|multicurrency" data-seq="219609" data-name="ichimoku alignment scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/ichimoku-alignment-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/ichimoku-alignment-scanner-mt4/">Ichimoku Alignment Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">65 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds a scanner panel with the score for up to 40 symbols on four timeframes, the five facts as dots under each number, a higher-timeframe Kijun and a facts panel for the chart you are on.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/ichimoku-alignment-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/219609" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

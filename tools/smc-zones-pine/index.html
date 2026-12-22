@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Free SMC Zones indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="SMC Zones is a free TradingView indicator (Pine Script v6) that draws order blocks, fair value gaps, BOS / CHoCH structure breaks, equal highs and lows…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/smc-zones-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Free SMC Zones indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="SMC Zones is a free TradingView indicator (Pine Script v6) that draws order blocks, fair value gaps, BOS / CHoCH structure breaks, equal highs and lows…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/smc-zones-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/smc-zones-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SMC Zones for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/smc-zones-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"SMC Zones for TradingView","item":"https://www.dailyscalper.net/tools/smc-zones-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/smc-zones-pine/#app","name":"SMC Zones for TradingView","description":"SMC Zones is a free TradingView indicator (Pine Script v6) that draws order blocks, fair value gaps, BOS / CHoCH structure breaks, equal highs and lows (EQH / EQL) and liquidity sweeps. Each zone counts its touches, the nearest zones are drawn, and a status line sums up the structure.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-19","dateModified":"2026-12-21","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/smc-zones-pine","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/smc-zones-pine"},"image":"https://www.dailyscalper.net/assets/tools/smc-zones.png","screenshot":"https://www.dailyscalper.net/assets/products/smc-zones-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/smc-zones-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#smc-zones">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/smc-zones.png" alt="SMC Zones for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">SMC Zones for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag">Updated 2026-12-21</span></div>
+    <p class="lede" style="margin-top:1rem">Order blocks, fair value gaps, BOS / CHoCH structure breaks and optional liquidity sweeps, decided on closed bars.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/smc-zones-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/smc-session-pro-pine/">Pro edition</a><a class="btn btn--ghost" href="/tools/smc-zones/">MT5 edition</a><a class="btn btn--ghost" href="/tools/smc-zones-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/smc-zones-pine/cover-01.webp"><img src="/assets/products/smc-zones-pine/cover-01.webp" alt="SMC Zones for TradingView: SMC zones drawn by fixed rules" width="1200" height="675" loading="eager"></a><figcaption>SMC zones drawn by fixed rules</figcaption></figure>
+      <figure><a href="/assets/products/smc-zones-pine/cover-02.webp"><img src="/assets/products/smc-zones-pine/cover-02.webp" alt="SMC Zones for TradingView on a light chart: Works in theme too" width="1200" height="675" loading="lazy"></a><figcaption>Works in light theme too</figcaption></figure>
+      <figure><a href="/assets/products/smc-zones-pine/cover-03.webp"><img src="/assets/products/smc-zones-pine/cover-03.webp" alt="SMC Zones for TradingView: New: equal highs / lows" width="1200" height="675" loading="lazy"></a><figcaption>New: equal highs / lows</figcaption></figure>
+      <figure><a href="/assets/products/smc-zones-pine/cover-04.webp"><img src="/assets/products/smc-zones-pine/cover-04.webp" alt="SMC Zones for TradingView: Zones count their touches" width="1200" height="675" loading="lazy"></a><figcaption>Zones count their touches</figcaption></figure>
+      <figure><a href="/assets/products/smc-zones-pine/cover-05.webp"><img src="/assets/products/smc-zones-pine/cover-05.webp" alt="SMC Zones for TradingView: Nearest zones only, touches counted" width="1200" height="675" loading="lazy"></a><figcaption>Nearest zones only, touches counted</figcaption></figure>
+      <figure><a href="/assets/products/smc-zones-pine/cover-06.webp"><img src="/assets/products/smc-zones-pine/cover-06.webp" alt="SMC Zones for TradingView: Crypto too: BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Crypto too: BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/smc-zones-pine/cover-07.webp"><img src="/assets/products/smc-zones-pine/cover-07.webp" alt="SMC Zones for TradingView: Alert events you choose" width="1200" height="675" loading="lazy"></a><figcaption>Alert events you choose</figcaption></figure>
+      <figure><a href="/assets/products/smc-zones-pine/cover-08.webp"><img src="/assets/products/smc-zones-pine/cover-08.webp" alt="SMC Zones for TradingView: Two new alert conditions" width="1200" height="675" loading="lazy"></a><figcaption>Two new alert conditions</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>SMC Zones</strong> is a free TradingView indicator (Pine Script v6) that draws order blocks, fair value gaps, BOS / CHoCH structure breaks, equal highs and lows (EQH / EQL) and liquidity sweeps. Each zone counts its touches, the nearest zones are drawn, and a status line sums up the structure.</p>
+<p>Everything is decided on closed bars only: once a zone is created or mitigated, that bar never changes.</p>
+<p>Download it and add it from the Pine Editor; it works on the free TradingView plan.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and the PolyForm Noncommercial licence. It draws, marks and alerts; it does not trade.</p>
+<h3>What's new in 1.4</h3>
+<ul>
+<li>Equal highs / lows (EQH / EQL): amber dotted lines where two or more swings sit within 0.10 x ATR of each other; the line ends on the bar whose wick goes beyond it, with an x when that bar closed back inside.</li>
+<li>Touch count in each zone label (for example "OB 2 touches"), and only the nearest 3 live zones per kind and side are drawn by default.</li>
+<li>Sweeps are marked by default (an x at the wick); the newest 12 structure lines and sweep marks are drawn.</li>
+<li>A status line at the bottom right, and two new alert conditions: New EQH / EQL and EQH / EQL swept and reclaimed.</li>
+</ul>
+<h3>In plain words</h3>
+<p>Smart money concepts (SMC) is a way of reading a chart through the areas where price turned or moved fast. Traders mark these areas by hand, and two people rarely mark them the same way. SMC Zones draws them with fixed numeric rules, so the same chart always shows the same zones. You can read every rule below and check it against the chart.</p>
+<h3>What you see on the chart</h3>
+<ol>
+<li>Price makes swing highs and lows. A swing counts once 3 bars on each side have closed (input).</li>
+<li>When a bar closes beyond the newest swing, a dotted line marks the break: <strong>BOS</strong> if it continues the trend, <strong>CHoCH</strong> if it reverses the previous break.</li>
+<li>At the start of the leg that broke the swing, the last candle against the move becomes an <strong>order block</strong> (green bullish, red bearish).</li>
+<li>A three-candle gap of at least 0.2 x ATR becomes a <strong>fair value gap</strong> (blue bullish, orange bearish).</li>
+<li>Live zones extend to the right. A zone ends on the bar that mitigates it under the rule you choose.</li>
+<li>A wick beyond a recent swing that closes back inside is marked as a <strong>liquidity sweep</strong> (an x at the wick; you can switch it off).</li>
+<li>Two or more swings within 0.10 x ATR of each other become <strong>EQH / EQL</strong>, an amber dotted line to the right. It ends on the bar whose wick goes beyond it by the sweep minimum; an x marks it when that bar also closed back inside.</li>
+<li>Each zone label counts its <strong>touches</strong>: bars whose wick reached the live zone that the bar before did not reach.</li>
+<li>Only the nearest 3 live zones per kind and side to the last close are drawn (0 shows all), and a status line at the bottom right gives the live counts, the latest break and the latest sweep.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li>
+<strong>Type:</strong> indicator, Pine Script v6, source code</li>
+<li>
+<strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li>
+<strong>Draws:</strong> order blocks, fair value gaps, BOS / CHoCH lines, equal highs / lows, liquidity sweeps, touch counts, a status line and optional higher-timeframe zones</li>
+<li>
+<strong>When a mark is final:</strong> when its bar closes; the forming bar never creates, mitigates or touches anything</li>
+<li>
+<strong>Reload or timeframe change:</strong> recalculated from history with the same closed-bar rules, so past zones come back the same</li>
+<li>
+<strong>Alerts:</strong> yes, one message per closed bar listing every chosen event, plus six single-event conditions</li>
+<li>
+<strong>Trades:</strong> no, it only draws and alerts</li>
+<li>
+<strong>Other scripts needed:</strong> none</li>
+<li>
+<strong>Tested on:</strong> EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open SMCZones.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. The script stays in your own scripts list.</li>
+<li>The defaults work as they are. The first input most traders change is the swing strength: higher values give fewer, larger zones.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who read structure and zones and want them drawn the same way every time, with rules they can check. It suits any symbol and timeframe that TradingView loads.</p>
+<p>It is not for anyone looking for buy or sell signals. A zone is a price area, not a prediction.</p>
+<h3>How it works under the hood</h3>
+<p>Every rule runs on a bar after it has closed and reads only that bar and earlier ones. ATR is Wilder's ATR, period 14 by default.</p>
+<ul>
+<li>
+<strong>Swing:</strong> a bar whose N bars on the left have a lower high (higher low) and whose N bars on the right do not go above (below) it. It is known N bars later. N is the swing strength, 3 by default.</li>
+<li>
+<strong>BOS / CHoCH:</strong> a close beyond the newest unbroken swing. CHoCH when the previous break went the other way; otherwise BOS.</li>
+<li>
+<strong>Order block:</strong> the last candle against the move at the start of the leg that broke the swing. Its high and low (with the leg's extreme) set the zone.</li>
+<li>
+<strong>Fair value gap:</strong> bullish when the low of a bar is at least 0.2 x ATR above the high two bars earlier; bearish mirrors it.</li>
+<li>
+<strong>Liquidity sweep:</strong> a wick at least 0.1 x ATR beyond a swing from the last 60 bars, with a close back inside.</li>
+<li>
+<strong>Equal highs / lows:</strong> a new swing within 0.10 x ATR of an earlier swing of the same kind (from the last 60 bars) makes a level with it, or joins that swing's level; the level sits at the highest of its swings for highs and the lowest for lows. A level ends on the first bar whose wick goes beyond it by 0.1 x ATR, and counts as reclaimed when that bar closes back inside.</li>
+<li>
+<strong>Touch:</strong> a bar whose wick reaches a live zone that the previous bar's wick did not reach.</li>
+<li>
+<strong>Mitigation:</strong> chosen per zone kind: touch, midpoint, far edge by wick, or a close beyond the far edge. Defaults: order blocks by a close beyond the far edge, gaps by a wick to the far edge.</li>
+<li>
+<strong>Session filter:</strong> optional. Zones and sweeps are created only from bars whose open hour is inside the window. The clock is New York close by default (New York + 7 hours); UTC, New York, London, Tokyo or the exchange time zone can be chosen.</li>
+<li>
+<strong>Higher-timeframe zones:</strong> optional. The live zones of a higher timeframe come from its last closed bar only and are drawn as grey outlines.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li>
+<strong>Structure:</strong> swing strength 3, ATR period 14</li>
+<li>
+<strong>Order blocks:</strong> draw on; mitigated when a bar closes beyond the far edge</li>
+<li>
+<strong>Fair value gaps:</strong> draw on; minimum gap 0.20 x ATR; mitigated when a wick reaches the far edge</li>
+<li>
+<strong>Liquidity sweeps:</strong> on; swing looked back 60 bars; wick beyond the swing at least 0.10 x ATR</li>
+<li>
+<strong>Equal highs / lows:</strong> on; equal within 0.10 x ATR (0 = off); 6 live lines shown</li>
+<li>
+<strong>Session filter:</strong> off; hours 7 to 17; clock New York close</li>
+<li>
+<strong>Higher timeframe:</strong> off (empty); any timeframe above the chart's</li>
+<li>
+<strong>Display:</strong> BOS / CHoCH lines on; keep mitigated zones off; zones created within 1,000 bars; at most 80 zones; 3 live zones per kind and side; 12 structure lines and sweep marks; touch count on; status row on; extend live zones 12 bars; fill on; colours</li>
+<li>
+<strong>Alert events:</strong> new zone on, zone touched on, zone mitigated off, BOS / CHoCH on, sweep off, new EQH / EQL off, EQH / EQL swept and reclaimed on</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick SMC Zones as the condition. Then choose one of these:</p>
+<ul>
+<li>
+<strong>Any alert() function call:</strong> one message per closed bar that lists every event you ticked, for example "SMC Zones XAUUSD 60: new bullish gap 4131.2-4138.9; BOS up at 4145.0; 1 zone(s) touched;"</li>
+<li>
+<strong>New zone</strong>, <strong>BOS / CHoCH</strong>, <strong>Zone touched</strong>, <strong>Liquidity sweep</strong>, <strong>New EQH / EQL</strong> or <strong>EQH / EQL swept and reclaimed:</strong> one event kind per alert</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once.</p>
+<h3>How it was checked</h3>
+<p>The script was compared with a separate Python version of the same rules on every closed bar, and what it draws on the last bar was checked as counts and prices. The test ran in PineTS, an independent Pine v6 runtime. Data: the latest 5,000 closed bars of EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4 (12 series, 60,000 bars, broker history).</p>
+<ul>
+<li>
+<strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li>
+<strong>Default inputs, 20 plotted values per bar:</strong> 0 mismatches in 1,560,108 values (12,353 zones, 4,324 BOS/CHoCH, 3,166 sweeps, 867 EQH/EQL)</li>
+<li>
+<strong>Swing 5, touch / midpoint mitigation, session filter 7-16:</strong> 0 mismatches in 1,560,108 values (3,997 zones, 2,859 BOS/CHoCH, 738 sweeps, 167 EQH/EQL)</li>
+<li>
+<strong>Swing 2, ATR 10, gap 0.5 x ATR, far-edge wick / close mitigation, equal within 0.3 x ATR:</strong> 0 mismatches in 1,560,108 values (9,521 zones, 5,728 BOS/CHoCH, 2,434 sweeps, 3,058 EQH/EQL)</li>
+<li>
+<strong>Wide sweep look-back, EQH / EQL off, all zones kept after mitigation; and wide equal-lows tolerance with few marks:</strong> 0 mismatches in 1,560,108 values each (22,036 and 13,754 zones)</li>
+<li>
+<strong>What is drawn on the last bar (box, line and label counts, zone prices, status numbers):</strong> 0 mismatches against the reference in all five runs</li>
+<li>
+<strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 0 of 3,806,088 values changed</li>
+</ul>
+<p>Not covered by these numbers: other symbols, timeframes and data feeds, and the higher-timeframe zones (PineTS runs one series; they use the same rules and were compile-checked).</p>
+<h3>Limits</h3>
+<ul>
+<li>
+<strong>Zones are not a strategy.</strong> No entries, stops or exits are provided or implied. The rules were not optimised or back-tested for profit, and no edge is claimed.</li>
+<li>
+<strong>One reading of SMC.</strong> Other tools draw order blocks, gaps and breaks with other rules, so their zones will differ.</li>
+<li>
+<strong>Mitigation is a choice.</strong> The rule that "uses up" a zone changes what you see; pick the one you trade by.</li>
+<li>
+<strong>Swings confirm late.</strong> A swing is known only after its right-hand bars close; that delay is what keeps it from repainting.</li>
+<li>
+<strong>Equal levels are a tolerance.</strong> "Equal" means within a fraction of the ATR; a different tolerance gives different levels.</li>
+<li>
+<strong>Object limits.</strong> TradingView keeps at most 500 boxes, lines and labels per script. The defaults draw at most about 12 zones, 30 lines and 54 labels; even with every display limit at its maximum the script stays under 500 of each.</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li>
+<strong>Does it repaint?</strong> No. Zones, breaks and alerts are set on closed bars and do not change afterwards. Only the right end of a live zone moves as new bars arrive.</li>
+<li>
+<strong>Which timeframe should I use?</strong> Any. The tests covered M15, H1 and H4; many traders read a higher timeframe for zones and a lower one for timing.</li>
+<li>
+<strong>Does it work on the free TradingView plan?</strong> Yes. You add it from source in the Pine Editor, which every plan has.</li>
+<li>
+<strong>Can I get alerts on my phone?</strong> Yes, through TradingView's own alert notifications. Create the alert as described above.</li>
+<li>
+<strong>Can I share or republish it?</strong> You may use and change it for personal, non-commercial use under the PolyForm Noncommercial licence. Please do not republish it on TradingView or elsewhere as your own.</li>
+</ul>
+<h3>Works well with</h3>
+<ul>
+<li>
+<a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free): adds the Asia, London and New York session ranges and the previous day and week levels next to the zones.</li>
+<li>
+<a href="/tools/candlestick-signal-alerts-pine/">Candlestick Signal Alerts for TradingView</a> (free): shows the candle pattern, if any, that formed inside an order block or gap.</li>
+<li>
+<a href="/tools/divergence-signal-alerts-pine/">Divergence Signal Alerts for TradingView</a> (free): shows whether RSI or MACD diverged at a sweep or a structure break.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li>
+<a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free)</li>
+<li>The free MetaTrader 5 and MetaTrader 4 editions of SMC Zones are listed in the next section.</li>
+</ul>
+<h3>Want more? SMC Session Pro</h3>
+<p>SMC Session Pro adds to this free script:</p>
+<ul>
+<li><strong>Scored setups</strong>: a sweep, then a CHoCH, with entry, stop and three targets (a written rule, not an order).</li>
+<li><strong>Liquidity pools</strong> ranked by distance, with what followed their sweeps next to the same count on earlier stretches of your chart (history, not a forecast).</li>
+<li>A <strong>scanner table</strong> of up to 8 symbols in 3 timeframes, with a session column (Asia, London, New York).</li>
+<li>Alerts for new setups and swept pools.</li>
+</ul>
+<p>SMC Session Pro: 49 USD one-time, 12 months of updates.</p>
+<p><a href="/tools/smc-session-pro-pine/">See SMC Session Pro on Gumroad</a></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get SMC Zones for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/smc-zones-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="49" data-types="levels|multi-timeframe|multicurrency" data-seq="202417" data-name="smc session pro for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smc-session-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smc-session-pro-pine/">SMC Session Pro for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag">49 USD</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Smart-money-concepts zones on your chart plus a scanner table for up to 8 symbols in 3 timeframes, with a session column.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smc-session-pro-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/smc-session-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="0" data-types="levels|patterns|trend" data-seq="201880" data-name="smc zones">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smc-zones.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smc-zones/">SMC Zones</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Patterns</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Smart-money structure on the chart: break of structure (BOS) and change of character (CHoCH), liquidity sweeps, order blocks and fair value gaps drawn as zones until price fills them, with alerts. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smc-zones/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201880" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="0" data-types="levels|patterns|trend" data-seq="202375" data-name="smc zones mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smc-zones.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smc-zones-mt4/">SMC Zones MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Patterns</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Smart-money structure on the chart: break of structure (BOS) and change of character (CHoCH), liquidity sweeps, order blocks and fair value gaps drawn as zones until price fills them, with alerts. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smc-zones-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202375" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

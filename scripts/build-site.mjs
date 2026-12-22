@@ -8,7 +8,7 @@
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { head, masthead, footer, sparkline, esc, stackTables } from './templates.mjs';
 import { journalPage, journalTeaser } from './build-journal.mjs';
-import { loadProducts, productCard, productPages, GROUPS } from './products.mjs';
+import { loadProducts, productCard, productPages, retiredPages, GROUPS } from './products.mjs';
 import { guidePages, GUIDES } from './guides.mjs';
 import { coursePages } from './course.mjs';
 import { GATES, LINKS, AFFILIATE, MARTINGALE, BOARDS, AUTHOR_STRATEGY, PARTNERS } from './config.mjs';
@@ -49,6 +49,23 @@ const updated = new Date(data.generatedAt).toLocaleDateString('en-GB', {
 
 /* ----------------------------------------------------------------- schema.org */
 
+/** The author, one stable entity on every page (SEO/AI-search audit, 2026-12-22). The profile URLs are the ones allanninal.dev links. */
+const PERSON_ID = `${SITE}/#allan`;
+const AUTHOR_PROFILES = [
+  'https://www.allanninal.dev/',
+  'https://www.linkedin.com/in/allanninal/',
+  'https://github.com/allanninal',
+  'https://www.mql5.com/en/users/allanninal/seller',
+  'https://thecalmdeskco.gumroad.com/',
+];
+const PERSON = {
+  '@type': 'Person',
+  '@id': PERSON_ID,
+  name: 'Allan Niñal',
+  url: 'https://www.allanninal.dev/',
+  sameAs: AUTHOR_PROFILES,
+};
+
 const ORG = {
   '@type': 'Organization',
   '@id': `${SITE}/#org`,
@@ -57,6 +74,8 @@ const ORG = {
   logo: `${SITE}/og-image.png`,
   description:
     'Independent screening of public copy-trading strategies on RoboForex and LiteFinance.',
+  founder: { '@id': PERSON_ID },
+  sameAs: AUTHOR_PROFILES,
 };
 
 const WEBSITE = {
@@ -336,7 +355,7 @@ ${journal ? journalTeaser(journal) : ''}
         <p class="lede" style="margin-top:1rem">
           DailyScalper is built by Allan Niñal, who also publishes Expert Advisors and indicators on the
           MQL5 Market: stop losses on every trade, signals on closed bars only, results shown with the bad
-          years in. Four of the eight are free. Running an EA also needs MetaTrader on 24/7, which is what a
+          years in. ${TOOLS.length} editions in all (MetaTrader on the MQL5 Market, TradingView on Gumroad), ${TOOLS.filter((t) => t.price === 'Free').length} of them free. Running an EA also needs MetaTrader on 24/7, which is what a
           forex VPS is for.
         </p>
         <div class="btn-row"><a class="btn btn--primary" href="/tools/">See the tools and VPS options</a></div>
@@ -923,7 +942,7 @@ const authorSection = !author
 const toolsPage = `${head({
   title: 'MetaTrader tools and forex VPS from the author | DailyScalper',
   description:
-    `${TOOLS.length} Expert Advisors, indicators and utilities for MetaTrader 5, MetaTrader 4 and TradingView by the author of DailyScalper, ${nFree} of them free, with filters, and the VPS options that keep an EA running 24/7.`,
+    `${TOOLS.length} editions by the author of DailyScalper (${nPlat('MT5') + nPlat('MT4')} MetaTrader on the MQL5 Market, ${nPlat('TV')} TradingView on Gumroad), ${nFree} free: indicators, scanners and paid Expert Advisors, plus forex VPS options.`,
   canonical: `${SITE}/tools/`,
   jsonLd: [
     graph(
@@ -944,7 +963,7 @@ const toolsPage = `${head({
             '@type': 'SoftwareApplication',
             name: t.name,
             applicationCategory: 'FinanceApplication',
-            operatingSystem: { MT5: 'MetaTrader 5', MT4: 'MetaTrader 4', TV: 'TradingView' }[t.platform],
+            operatingSystem: { MT5: 'MetaTrader 5', MT4: 'MetaTrader 4', TV: 'TradingView (Pine Script v6)' }[t.platform],
             offers: { '@type': 'Offer', price: String(t.amount), priceCurrency: 'USD', url: t.url },
             url: products[String(t.id)] ? `${SITE}/tools/${products[String(t.id)].slug}/` : t.url,
           },
@@ -976,7 +995,8 @@ ${masthead('tools')}
 <section class="block rule-top" id="catalog">
   <div class="wrap">
     <p class="eyebrow">MetaTrader 5, MetaTrader 4 and TradingView</p>
-    <h2>${TOOLS.length} tools, ${nFree} of them free</h2>${catalogFilters}
+    <h2>${TOOLS.length} editions, ${nFree} of them free</h2>
+    <p class="dim">${nPlat('MT5')} MetaTrader 5 and ${nPlat('MT4')} MetaTrader 4 editions on the MQL5 Market, ${nPlat('TV')} TradingView scripts on Gumroad. Expert Advisors are paid; the free ones are indicators and utilities.</p>${catalogFilters}
     <nav class="chips" aria-label="Tool types" style="margin-top:1rem">${GROUPS.map(
       (g) => `<a href="#${g.key}">${g.title} (${TOOLS.filter(g.test).length})</a>`
     ).join('')}</nav>${GROUPS.map(
@@ -1238,8 +1258,9 @@ await emit('rankings/index.html', rankingsPage);
 await emit('methodology/index.html', methodologyPage);
 await emit('partners/index.html', partnersPage);
 await emit('tools/index.html', toolsPage);
-const toolPages = productPages(products, { SITE, ORG, graph, breadcrumbs, generatedAt: data.generatedAt });
+const toolPages = productPages(products, { SITE, ORG, PERSON, graph, breadcrumbs, generatedAt: data.generatedAt });
 for (const p of toolPages) await emit(p.path, p.html);
+for (const p of retiredPages({ SITE, ORG, graph, breadcrumbs })) await emit(p.path, p.html);  // noindex stubs for the removed free EAs, not in the sitemap
 const guides = guidePages({ SITE, ORG, graph, breadcrumbs, generatedAt: data.generatedAt });
 for (const p of guides) await emit(p.path, p.html);
 const course = coursePages({ SITE, ORG, graph, breadcrumbs, generatedAt: data.generatedAt });

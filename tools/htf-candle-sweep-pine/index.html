@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Free HTF Candle Sweep indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="HTF Candle Sweep is a free TradingView indicator (Pine Script v6) that draws higher-timeframe candles on your chart, marks the previous candle's high and…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/htf-candle-sweep-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Free HTF Candle Sweep indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="HTF Candle Sweep is a free TradingView indicator (Pine Script v6) that draws higher-timeframe candles on your chart, marks the previous candle's high and…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/htf-candle-sweep-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/htf-candle-sweep-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="HTF Candle Sweep for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/htf-candle-sweep-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"HTF Candle Sweep for TradingView","item":"https://www.dailyscalper.net/tools/htf-candle-sweep-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/htf-candle-sweep-pine/#app","name":"HTF Candle Sweep for TradingView","description":"HTF Candle Sweep is a free TradingView indicator (Pine Script v6) that draws higher-timeframe candles on your chart, marks the previous candle's high and low, and signals a sweep: a candle went beyond that high or low and closed back inside.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-20","dateModified":"2026-12-21","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/htf-candle-sweep-pine","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/htf-candle-sweep-pine"},"image":"https://www.dailyscalper.net/assets/tools/htf-candle-sweep-signals.png","screenshot":"https://www.dailyscalper.net/assets/products/htf-candle-sweep-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/htf-candle-sweep-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#htf-candle-sweep">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/htf-candle-sweep-signals.png" alt="HTF Candle Sweep for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">HTF Candle Sweep for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag">Updated 2026-12-21</span></div>
+    <p class="lede" style="margin-top:1rem">Higher-timeframe candles drawn on the chart with the previous high and low, and an arrow when a candle sweeps one and closes back inside. Closed bars only.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/htf-candle-sweep-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/htf-candle-sweep-pro-pine/">Pro edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/htf-candle-sweep-pine/cover-01.webp"><img src="/assets/products/htf-candle-sweep-pine/cover-01.webp" alt="HTF Candle Sweep for TradingView: HTF candles, sweeps marked" width="1200" height="675" loading="eager"></a><figcaption>HTF candles, sweeps marked</figcaption></figure>
+      <figure><a href="/assets/products/htf-candle-sweep-pine/cover-02.webp"><img src="/assets/products/htf-candle-sweep-pine/cover-02.webp" alt="HTF Candle Sweep for TradingView on a light chart: Works in theme too" width="1200" height="675" loading="lazy"></a><figcaption>Works in light theme too</figcaption></figure>
+      <figure><a href="/assets/products/htf-candle-sweep-pine/cover-03.webp"><img src="/assets/products/htf-candle-sweep-pine/cover-03.webp" alt="HTF Candle Sweep for TradingView: A sweep: closed back inside" width="1200" height="675" loading="lazy"></a><figcaption>A sweep: closed back inside</figcaption></figure>
+      <figure><a href="/assets/products/htf-candle-sweep-pine/cover-04.webp"><img src="/assets/products/htf-candle-sweep-pine/cover-04.webp" alt="HTF Candle Sweep for TradingView: Crypto too: BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Crypto too: BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/htf-candle-sweep-pine/cover-05.webp"><img src="/assets/products/htf-candle-sweep-pine/cover-05.webp" alt="HTF Candle Sweep for TradingView: Settings you can change" width="1200" height="675" loading="lazy"></a><figcaption>Settings you can change</figcaption></figure>
+      <figure><a href="/assets/products/htf-candle-sweep-pine/cover-06.webp"><img src="/assets/products/htf-candle-sweep-pine/cover-06.webp" alt="HTF Candle Sweep for TradingView: Alerts on closed candles" width="1200" height="675" loading="lazy"></a><figcaption>Alerts on closed candles</figcaption></figure>
+      <figure><a href="/assets/products/htf-candle-sweep-pine/cover-07.webp"><img src="/assets/products/htf-candle-sweep-pine/cover-07.webp" alt="HTF Candle Sweep for TradingView: Free vs Pro" width="1200" height="675" loading="lazy"></a><figcaption>Free vs Pro</figcaption></figure>
+      <figure><a href="/assets/products/htf-candle-sweep-pine/cover-08.webp"><img src="/assets/products/htf-candle-sweep-pine/cover-08.webp" alt="HTF Candle Sweep for TradingView: What you get on the chart" width="1200" height="675" loading="lazy"></a><figcaption>What you get on the chart</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>HTF Candle Sweep</strong> is a free TradingView indicator (Pine Script v6) that draws higher-timeframe candles on your chart, marks the previous candle's high and low, and signals a sweep: a candle went beyond that high or low and closed back inside.</p>
+<p>Sweeps are set when the higher-timeframe candle is complete and never change afterwards.</p>
+<p>Download it and add it from the Pine Editor; it works on the free TradingView plan.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and the PolyForm Noncommercial licence. It draws, marks and alerts; it does not trade.</p>
+<h3>In plain words</h3>
+<p>A daily candle holds many hourly candles. Many traders watch the higher-timeframe candle because its open, high, low and close show where price traded over a longer span. This indicator draws those candles on the chart you already use, without switching charts.</p>
+<p>Take two higher-timeframe candles in a row. If the second one goes above the first one's high but closes back below it, price reached beyond the high and did not stay there. That is a sweep. The mirror at the low is a buy sweep. This idea is often called candle range theory. A sweep is context for your own decision; it does not say that price will reverse.</p>
+<p>Traders also read a candle in three phases: accumulation, manipulation (the sweep) and distribution. A pill at the bottom centre names the phase of the forming candle.</p>
+<h3>What you see on the chart</h3>
+<ol>
+<li>Each completed higher-timeframe candle is a soft green (closed above its open) or red body with a thin wick, drawn over the bars it covers.</li>
+<li>The forming candle is dashed and labelled, for example <code>H4 forming</code>. It changes until it is complete, and nothing ever uses it for a signal. A dashed line marks its open.</li>
+<li>Dotted blue lines mark the previous candle's high and low, named PH and PL.</li>
+<li>A sweep puts an arrow on the sweeping candle's last chart bar: red above the bar for a sweep of the high (sell), green below it for a sweep of the low (buy), with a short line at the swept level.</li>
+<li>The pill reads what the forming candle has done so far: inside the previous range, swept the previous high, swept the previous low or swept both, then the phase word.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Draws:</strong> higher-timeframe candles, the open line, previous high and low, sweep arrows, a status pill</li>
+<li><strong>When a signal is final:</strong> a sweep is final when the next chart bar opens (that is when TradingView knows the candle is complete); the arrow sits on the candle's last bar and does not move afterwards</li>
+<li><strong>Reload or timeframe change:</strong> recalculated from closed bars with the same rules; with the same data the arrows land on the same bars</li>
+<li><strong>Alerts:</strong> yes, one message per sweep (naming the timeframe, side and swept level), plus two single conditions</li>
+<li><strong>Trades:</strong> no, it only draws and alerts</li>
+<li><strong>Other scripts needed:</strong> none, and no other timeframe is requested: the candles are built from the chart's own bars</li>
+<li><strong>Timeframes:</strong> any time-based chart; the higher timeframe is M15, M30, H1, H4, D1, W1 or MN1 and must be above the chart's</li>
+<li><strong>Tested on:</strong> EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open HtfCandleSweep.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. The script stays in your own scripts list.</li>
+<li>The defaults work as they are. The higher timeframe is chosen for you (M1-M4 charts show M15, M5-M14 show H1, M15-M59 show H4, H1 to H23 show D1, D1 shows W1). Pick another one in the first input.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who read the higher-timeframe candle on a lower-timeframe chart and want its previous high and low, and the sweeps of them, marked without switching charts.</p>
+<p>It is not for anyone who wants a trading system. I have not tested sweeps as a trading rule.</p>
+<h3>How it works under the hood</h3>
+<ul>
+<li><strong>Candles from chart bars:</strong> the closed bars are grouped by the period of the higher timeframe. Each period gives one candle: the open of its first bar, the highest high, the lowest low and the close of its last bar.</li>
+<li><strong>Candle clock:</strong> where days, weeks and hour grids start. Default: the New York close (day starts 17:00 New York, week on that clock's Sunday; forex, metals, indices). Other choices: UTC (crypto) and the exchange time zone (stocks). Daylight saving is handled, and the chart's own time zone setting does not matter.</li>
+<li><strong>The first candle</strong> the script sees may start before its data, so it is never used as a reference or as a sweeping candle.</li>
+<li><strong>Sell sweep:</strong> the candle's high is above the previous high, its low is not below the previous low, and it closed below the previous high. <strong>Buy sweep:</strong> the mirror. A candle that goes beyond both sides is not a sweep.</li>
+<li><strong>Minimum sweep:</strong> with a value above 0, the high must reach beyond the previous high (or the low beyond the previous low) by at least that share of the previous candle's range. A tie never counts (tolerance 1e-9 of the range).</li>
+<li><strong>When a signal is final:</strong> a candle is complete when the next chart bar opens in a later period. Before a weekend or holiday gap the next bar opens late, so the arrow then appears when trading resumes, still on the last bar of its candle.</li>
+<li><strong>Phase:</strong> read against the previous candle. Accumulation: still inside its range. Manipulation: the previous high or low was swept (or both). Distribution: one side swept, then the close is back inside the range and past the candle's open the other way. It describes the candle so far; it places no arrow and raises no alert.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Higher-timeframe candles:</strong> higher timeframe Auto; completed candles drawn 6; open line on; previous high and low on; names on; candle clock New York close</li>
+<li><strong>Sweep signal:</strong> minimum sweep 0 %; arrows on; arrow names off (plain triangles; switch on for small labels); at most 60 arrows kept (newest first)</li>
+<li><strong>Display:</strong> status pill on; phase word on; buy and sell colours</li>
+<li><strong>Alert events:</strong> sweep alert on</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick HTF Candle Sweep as the condition. Then choose one of these:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per sweep, sent when the next bar opens, for example "HTF Candle Sweep EURUSD 60: H4 sweep sell, went beyond the previous high 1.10095 and closed back inside"</li>
+<li><strong>Sweep buy</strong> or <strong>Sweep sell:</strong> one side per alert (set these to "Once Per Bar")</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once.</p>
+<h3>How it was checked</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar. The test ran in PineTS, an independent Pine v6 runtime. Data: the latest 5,000 closed bars of EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1, H4 and D1 (16 series, broker history).</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Five settings (Auto; D1 with a 10 % minimum; H4 on the UTC clock; W1; MN1 with a 5 % minimum), 11 plotted values per bar:</strong> 0 mismatches in 4,263,215 values (10,270 sweeps)</li>
+<li><strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 0 of 2,078,626 values changed</li>
+<li><strong>Candles from chart bars against bars resampled independently from 1-minute data (H4, D1, Sunday weeks, months; EURUSD, XAUUSD, BTCUSD):</strong> 11,405 candles, 0 differ</li>
+</ul>
+<p>Not covered by these numbers: other symbols, timeframes and data feeds, the exchange-time-zone clock (same code as the other two), alerts firing, and the drawings themselves (boxes, lines and labels are built from the tested values).</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>A sweep is a pattern on completed candles.</strong> It does not say that price will reverse. Nothing was optimised or back-tested for profit, and no edge is claimed.</li>
+<li><strong>The arrow is late by design.</strong> The candle's close decides it, and TradingView knows the candle is complete only when the next bar opens. That is the price of not repainting.</li>
+<li><strong>The higher timeframe must be above the chart's,</strong> and the chart must be time-based (no Renko, range or tick charts).</li>
+<li><strong>Candles follow the candle clock,</strong> not the exchange's own session bars. A symbol whose day does not start where the clock says can show different candles than other sources. Another data feed gives slightly different candles and sometimes different sweeps.</li>
+<li><strong>Object limits.</strong> TradingView keeps at most 500 boxes, lines and labels per script. At most 31 boxes, 294 lines and 202 labels are used.</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. A sweep arrow, a plotted sweep value and an alert never change after the candle is complete. Only the forming candle changes, and it is drawn dashed and never used for a signal.</li>
+<li><strong>Why does the arrow come late?</strong> A sweep needs the whole higher-timeframe candle, because its close decides it. The arrow waits for that close.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes. You add it from source in the Pine Editor, which every plan has.</li>
+<li><strong>Can I get alerts on my phone?</strong> Yes, through TradingView's own alert notifications. Create the alert as described above.</li>
+<li><strong>Can I share or republish it?</strong> You may use and change it for personal, non-commercial use under the PolyForm Noncommercial licence. Please do not republish it on TradingView or elsewhere as your own.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free): session boxes and the previous day and week levels as context next to the candle's previous high and low.</li>
+<li><a href="/tools/smc-zones-pine/">SMC Zones for TradingView</a> (free): order blocks, gaps and structure breaks drawn next to the candles.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free)</li>
+<li><a href="/tools/smc-zones-pine/">SMC Zones for TradingView</a> (free)</li>
+</ul>
+<h3>Want more? HTF Candle Sweep Pro</h3>
+<p>HTF Candle Sweep Pro adds to this free script:</p>
+<ul>
+<li>Up to <strong>three higher-timeframe candle sets</strong> at once, with phase labels on each candle.</li>
+<li>The <strong>change of delivery</strong> after a sweep, with an entry, a stop and three targets.</li>
+<li>Its own <strong>statistics</strong>: past setups against a seeded random placebo, and how often candles swept.</li>
+<li>A <strong>scanner table</strong> of 8 symbols.</li>
+</ul>
+<p>HTF Candle Sweep Pro: 59 USD one-time, 12 months of updates.</p>
+<p><a href="/tools/htf-candle-sweep-pro-pine/">See HTF Candle Sweep Pro on Gumroad</a></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get HTF Candle Sweep for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/htf-candle-sweep-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="59" data-types="trend|multi-timeframe|multicurrency" data-seq="217139" data-name="htf candle sweep pro for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/htf-candle-sweep-signals-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/htf-candle-sweep-pro-pine/">HTF Candle Sweep Pro for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag">59 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Up to three higher-timeframe candle sets, phase labels, change of delivery (CISD) with entry, stop and three targets, a statistics panel against random entries and a multi-symbol scanner.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/htf-candle-sweep-pro-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/htf-candle-sweep-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="0" data-types="trend|multi-timeframe" data-seq="212733" data-name="htf candle sweep signals">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/htf-candle-sweep-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/htf-candle-sweep-signals/">HTF Candle Sweep Signals</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/htf-candle-sweep-signals/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212733" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="0" data-types="trend|multi-timeframe" data-seq="212737" data-name="htf candle sweep signals mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/htf-candle-sweep-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/htf-candle-sweep-signals-mt4/">HTF Candle Sweep Signals MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/htf-candle-sweep-signals-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212737" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

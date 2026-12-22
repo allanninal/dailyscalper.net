@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>SMC Session Pro indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="SMC Session Pro is a paid TradingView indicator (Pine Script v6) that draws smart-money-concepts zones on your chart and adds scored sweep-then-CHoCH…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/smc-session-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SMC Session Pro indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="SMC Session Pro is a paid TradingView indicator (Pine Script v6) that draws smart-money-concepts zones on your chart and adds scored sweep-then-CHoCH…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/smc-session-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/smc-session-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SMC Session Pro for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/smc-session-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"SMC Session Pro for TradingView","item":"https://www.dailyscalper.net/tools/smc-session-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/smc-session-pro-pine/#app","name":"SMC Session Pro for TradingView","description":"SMC Session Pro is a paid TradingView indicator (Pine Script v6) that draws smart-money-concepts zones on your chart and adds scored sweep-then-CHoCH setups with entry, stop and targets, liquidity pools ranked by distance, and a scanner table for up to 8 symbols in 3 timeframes, with a session","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-10-26","dateModified":"2026-12-21","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/smc-session-pro-pine","offers":{"@type":"Offer","price":"49","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/smc-session-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/smc-session-scanner-mt5.png","screenshot":"https://www.dailyscalper.net/assets/products/smc-session-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/smc-session-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#smc-session-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/smc-session-scanner-mt5.png" alt="SMC Session Pro for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">SMC Session Pro for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">49 USD</span><span class="tag">Updated 2026-12-21</span></div>
+    <p class="lede" style="margin-top:1rem">Smart-money-concepts zones on your chart plus a scanner table for up to 8 symbols in 3 timeframes, with a session column.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/smc-session-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/smc-zones-pine/">Free edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/smc-session-pro-pine/cover-01.webp"><img src="/assets/products/smc-session-pro-pine/cover-01.webp" alt="SMC Session Pro for TradingView: Zones, setups and a scanner table" width="1200" height="675" loading="eager"></a><figcaption>Zones, setups and a scanner table</figcaption></figure>
+      <figure><a href="/assets/products/smc-session-pro-pine/cover-02.webp"><img src="/assets/products/smc-session-pro-pine/cover-02.webp" alt="SMC Session Pro for TradingView on a light chart: Works in theme too" width="1200" height="675" loading="lazy"></a><figcaption>Works in light theme too</figcaption></figure>
+      <figure><a href="/assets/products/smc-session-pro-pine/cover-03.webp"><img src="/assets/products/smc-session-pro-pine/cover-03.webp" alt="SMC Session Pro for TradingView: Sweep, CHoCH, then a scored setup" width="1200" height="675" loading="lazy"></a><figcaption>Sweep, CHoCH, then a scored setup</figcaption></figure>
+      <figure><a href="/assets/products/smc-session-pro-pine/cover-04.webp"><img src="/assets/products/smc-session-pro-pine/cover-04.webp" alt="SMC Session Pro for TradingView: Setups on crypto too: BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Setups on crypto too: BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/smc-session-pro-pine/cover-05.webp"><img src="/assets/products/smc-session-pro-pine/cover-05.webp" alt="SMC Session Pro for TradingView: Past setups and sweeps, counted" width="1200" height="675" loading="lazy"></a><figcaption>Past setups and sweeps, counted</figcaption></figure>
+      <figure><a href="/assets/products/smc-session-pro-pine/cover-06.webp"><img src="/assets/products/smc-session-pro-pine/cover-06.webp" alt="SMC Session Pro for TradingView: One table, a session column" width="1200" height="675" loading="lazy"></a><figcaption>One table, a session column</figcaption></figure>
+      <figure><a href="/assets/products/smc-session-pro-pine/cover-07.webp"><img src="/assets/products/smc-session-pro-pine/cover-07.webp" alt="SMC Session Pro for TradingView: Alerts for setups and pools" width="1200" height="675" loading="lazy"></a><figcaption>Alerts for setups and pools</figcaption></figure>
+      <figure><a href="/assets/products/smc-session-pro-pine/cover-08.webp"><img src="/assets/products/smc-session-pro-pine/cover-08.webp" alt="SMC Session Pro for TradingView: New alert conditions" width="1200" height="675" loading="lazy"></a><figcaption>New alert conditions</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>SMC Session Pro</strong> is a paid TradingView indicator (Pine Script v6) that draws smart-money-concepts zones on your chart and adds scored sweep-then-CHoCH setups with entry, stop and targets, liquidity pools ranked by distance, and a scanner table for up to 8 symbols in 3 timeframes, with a session column.</p>
+<p>Zones, cells and alerts are set on closed bars and never change afterwards.</p>
+<p>Try the free <a href="/tools/smc-zones-pine/">SMC Zones</a> and <a href="/tools/session-levels-pine/">Session Levels</a> first: they use the same rules on the chart.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source of SMC Session Pro (one .pine file), an install guide and a personal-use licence. One-time price, 12 months of updates. It draws, marks and alerts; it does not trade.</p>
+<h3>What's new in 1.3</h3>
+<ul>
+<li>Equal highs / lows (EQH / EQL) and touch counts in the zone labels, the nearest 3 live zones per kind and side, a status row at the bottom right (same as SMC Zones 1.4).</li>
+<li>Setups: a closed bar that swept a swing, an EQH / EQL, or a previous-day or Asia level and closed back inside, then a CHoCH in that direction within 3 bars. Entry is the CHoCH close, the stop sits 0.25 x ATR beyond the sweep extreme, and the targets are 1, 2 and 3 times the risk. A score from 1 to 5 and the outcome of each decided setup are shown, with a statistics row next to the chance level.</li>
+<li>Liquidity pools: previous day, week and month highs and lows, and the London and New York session highs and lows, ranked by distance in ATR. A row shows what followed their sweeps next to the same count on earlier stretches of your chart.</li>
+<li>New alerts: a new setup, and a pool swept and reclaimed; two new alert conditions.</li>
+</ul>
+<h3>In plain words</h3>
+<p>Smart money concepts (SMC) read a chart through order blocks, fair value gaps and structure breaks. Watching these on many symbols at once means flipping charts all day. SMC Session Pro draws the zones on your chart and puts the latest event for each symbol and timeframe in one table. A session column adds where each symbol stands in today's Asia, London and New York sessions.</p>
+<h3>What you see on the chart</h3>
+<ol>
+<li>Order blocks, fair value gaps and BOS / CHoCH lines are drawn on the chart, with liquidity sweeps (an x at the wick), equal highs / lows as amber dotted lines, and the touch count in each zone label.</li>
+<li>A <strong>setup</strong> is drawn when a liquidity sweep is followed by a CHoCH within 3 bars: a label with its score out of 5, and lines for the entry, the stop and the three targets, which end when the setup is decided.</li>
+<li><strong>Liquidity pools</strong> (previous day, week and month high and low, London and New York session high and low) are dashed lines with their distance in ATR; previous-day and Asia lines are grey dashed.</li>
+<li>The <strong>scanner table</strong> has one cell per symbol and timeframe, built from that series' closed bars.</li>
+<li>A cell shows a fresh break (<code>CHoCH UP 1</code>, <code>BOS DN 0</code>), a fresh sweep (<code>SWEEP LO 2</code>), price inside a live zone (<code>in OB+</code>, <code>in FVG-</code>), or the latest break and its age.</li>
+<li>The <strong>session column</strong> shows <code>ASIA</code>, <code>LDN</code>, <code>NY</code>, <code>LDN+NY</code> or <code>closed</code>, plus today's first close beyond the previous day high or low (<code>&gt;PDH</code>, <code>&lt;PDL</code>) or the Asia range (<code>&gt;AH</code>, <code>&lt;AL</code>).</li>
+<li>Hover a cell for its levels, or a setup label for its entry, stop, targets and why it scored what it did.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li>
+<strong>Type:</strong> indicator, Pine Script v6, source code</li>
+<li>
+<strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li>
+<strong>Draws:</strong> order blocks, fair value gaps, BOS / CHoCH lines, equal highs / lows, sweeps, setups with entry, stop and targets, liquidity pools, optional higher-timeframe zones, a scanner table with a session column</li>
+<li>
+<strong>When a mark is final:</strong> when its bar closes</li>
+<li>
+<strong>Reload or timeframe change:</strong> recalculated from history with the same closed-bar rules</li>
+<li>
+<strong>Alerts:</strong> the chart's zone, setup and pool events, and one message per closed bar naming each new table event</li>
+<li>
+<strong>Trades:</strong> no, it only draws and alerts; a setup is a written rule with a marked entry and stop, not an order</li>
+<li>
+<strong>Other scripts needed:</strong> none, it is standalone</li>
+<li>
+<strong>Tested on:</strong> EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open SMCSessionPro.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. Settings are under the gear icon; every input has a tooltip.</li>
+<li>The defaults work as they are. The first input most traders change is the scanner's symbol list.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Intraday traders who read SMC zones and sessions and want one table that shows which symbols just broke structure, swept a level or entered a zone.</p>
+<p>It is not for anyone who wants a ready trading system. A table event tells you where to look, not what to do.</p>
+<h3>How it works under the hood</h3>
+<ul>
+<li>
+<strong>Zones on the chart:</strong> the same rules as SMC Zones: swings with 3 bars on each side, Wilder's ATR 14, fair value gaps of at least 0.2 x ATR, a choice of mitigation rule, an optional session filter and higher-timeframe zones.</li>
+<li>
+<strong>Liquidity events:</strong> a closed bar whose wick goes beyond a swing, an EQH / EQL, or a previous-day or Asia high / low by at least 0.1 x ATR and which closes back inside. Each day level counts once. A trading day runs 17:00 to 17:00 New York; the Asia range is 19:00 to 04:00 New York, used from 04:00.</li>
+<li>
+<strong>Setups:</strong> a CHoCH within 3 bars of an event, in its direction, takes the newest unused event. Entry = the CHoCH close; stop = the lowest low (highest high) from the event bar to the CHoCH bar, 0.25 x ATR beyond; targets 1, 2 and 3 times that risk. From the next bar: the stop first = -1 R (a bar touching both counts as the stop), +3 R at the third target, else the close-based result after 100 bars. Score 1 to 5, one point each: the CHoCH itself; an EQH / EQL or day level was swept; a fair value gap formed in that direction between the event and the CHoCH; the CHoCH bar opened in a killzone (New York 02:00-05:00 or 07:00-10:00); the last structure break of the 4-hour chart's closed bars points the same way.</li>
+<li>
+<strong>Liquidity pools:</strong> the previous day, week (from Monday on the server clock) and month high and low become pools on the first bar of the next period and live to its end; the London (03:00-12:00) and New York (08:00-17:00) session highs and lows live for 24 hours after the session. A pool is swept by a wick beyond it by 0.1 x ATR and counts as a sweep when the bar closes back inside. Outcome within 10 bars: 1 ATR the other way first = reversed, 1 ATR further = continued. The control repeats the count at the same distance and life on six earlier stretches (97 to 1013 bars back); the row says whether the two differ (two-proportion test, at least 30 in each group).</li>
+<li>
+<strong>Scanner cells:</strong> the same zone rules run on each symbol and timeframe, from the last 300 closed bars of that timeframe by default (input). A break or sweep up to 2 closed bars old is highlighted.</li>
+<li>
+<strong>Session column:</strong> from each symbol's closed 15-minute bars. Sessions are New York time: Asia 19:00-04:00, London 03:00-12:00, New York 08:00-17:00. A trading day runs 17:00 to 17:00 New York.</li>
+<li>
+<strong>Daily breaks:</strong> the first close of the day beyond the previous day high or low, and after Asia, beyond the Asia high or low.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li>
+<strong>Structure:</strong> swing strength 3, ATR period 14</li>
+<li>
+<strong>Order blocks:</strong> draw on; mitigated when a bar closes beyond the far edge</li>
+<li>
+<strong>Fair value gaps:</strong> draw on; minimum gap 0.20 x ATR; mitigated when a wick reaches the far edge</li>
+<li>
+<strong>Liquidity sweeps:</strong> on; swing looked back 60 bars; wick beyond the swing at least 0.10 x ATR</li>
+<li>
+<strong>Equal highs / lows:</strong> on; equal within 0.10 x ATR (0 = off); 6 live lines shown</li>
+<li>
+<strong>Session filter:</strong> off; hours 7 to 17; clock New York close</li>
+<li>
+<strong>Higher timeframe:</strong> off (empty)</li>
+<li>
+<strong>Display:</strong> BOS / CHoCH lines on; keep mitigated zones off; zones within 1,000 bars; at most 80 zones; 3 live zones per kind and side; 12 structure lines and sweep marks; touch count on; status rows on; extend 12 bars; fill on</li>
+<li>
+<strong>Alert events (chart):</strong> new zone on, zone touched on, mitigated off, BOS / CHoCH on, sweep off, new EQH / EQL off, EQH / EQL swept and reclaimed on, new setup on, day / week / month pool swept on, London / New York pool swept on</li>
+<li>
+<strong>Setups:</strong> on; CHoCH within 3 bars; stop 0.25 x ATR beyond; 4-hour structure for the fifth point; draw and alert from score 1; 3 drawn; closed after 100 bars; statistics row on; day and Asia levels on</li>
+<li>
+<strong>Liquidity pools:</strong> on; week, month, London and New York on; 6 ranked and drawn; ignore beyond 8 ATR; sweep statistics row on</li>
+<li>
+<strong>Scanner:</strong> table on; 6 symbols x 2 timeframes (15 minutes and 1 hour; a switch adds the third, 4 hours); 300 bars per cell; highlight up to 2 bars old; symbols EURUSD, GBPUSD, USDJPY, AUDUSD, XAUUSD, BTCUSD and 2 free slots</li>
+<li>
+<strong>Sessions (New York time):</strong> session column on; Asia 19:00-04:00, London 03:00-12:00, New York 08:00-17:00</li>
+<li>
+<strong>Scanner alerts:</strong> CHoCH on, BOS off, sweep on, close beyond previous day high/low on, close beyond the Asia range off</li>
+</ul>
+<h3>Alerts</h3>
+<ul>
+<li>
+<strong>Any alert() function call:</strong> one message per closed bar with the chart's zone events and each new table event you chose.</li>
+<li>
+<strong>New zone</strong>, <strong>BOS / CHoCH</strong>, <strong>Zone touched</strong>, <strong>Liquidity sweep</strong>, <strong>New EQH / EQL</strong>, <strong>EQH / EQL swept and reclaimed</strong>, <strong>New setup</strong> and <strong>Pool swept and reclaimed:</strong> one chart event kind per alert.</li>
+</ul>
+<h3>How it was checked</h3>
+<p>The script was compared with separate Python versions of the rules: SMC Zones (zones, EQH / EQL, touches), the setups with their scores and outcomes, the liquidity pools with their control, and Session Levels. The test ran in PineTS, an independent Pine v6 runtime, on the latest 5,000 closed bars of EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4 (12 series, broker history).</p>
+<ul>
+<li>
+<strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li>
+<strong>Chart, 32 plotted values (zones, EQH / EQL, setup, day levels, pools), defaults:</strong> 0 mismatches in 1,919,616 values (12,353 zones, 4,324 BOS/CHoCH, 3,166 sweeps, 249 setups of which 248 decided, 5,701 pool sweeps decided)</li>
+<li>
+<strong>The same, swing 5, ATR 10, touch / midpoint mitigation, sweep wick 0.2 x ATR, CHoCH within 5 bars, stop 0.5 x ATR, 40-bar limit:</strong> 0 mismatches in 1,919,616 values (171 setups, 4,411 pool sweeps)</li>
+<li>
+<strong>The same, swing 2, session filter 7-17, equal within 0.3 x ATR:</strong> 0 mismatches in 1,919,616 values (348 setups, 5,701 pool sweeps)</li>
+<li>
+<strong>Setup statistics per score, every bar, all three runs:</strong> 0 mismatches in 1,199,760 values per run; <strong>pool sweep and control counts per type on the last closed bar:</strong> 0 mismatches</li>
+<li>
+<strong>Table cells, every bar, all three runs: break age, type, level and time; sweep age, side and level; the live zone price is inside; live zone counts:</strong> 0 mismatches in 719,856 values per run</li>
+<li>
+<strong>Session cells, every bar, all three runs: New York minute, previous day high/low, Asia range, last break of the day:</strong> 0 mismatches in 479,904 values per run; the day's flags consistent on every bar</li>
+<li>
+<strong>What is drawn on the last bar (counts):</strong> at the defaults at most 11 boxes, 52 lines and 59 labels; with every display limit at its maximum 300 boxes, 268 lines and 371 labels (TradingView allows 500 of each)</li>
+<li>
+<strong>Repaint: re-run on the series cut at 3 points:</strong> 0 of 13,467,696 values changed</li>
+</ul>
+<p>PineTS runs one series, so for the cell tests the first table row's cells run on the chart's own bars, and the setups' higher-timeframe point is tested with the chart's own timeframe standing in for the higher one (the real request is covered by the compile check only). Other symbols and the 15-minute session timeframe are covered by the compile check, not by these numbers. Version 1.3 adds the setups and the pools to the chart work; it has been compile-checked but not yet timed on a free-plan TradingView chart (version 1.2 was, within the 20-second limit), so keep the default scanner on the free plan and tell me if you see a time-limit message.</p>
+<h3>Limits</h3>
+<ul>
+<li>
+<strong>Setups are written rules, not a strategy.</strong> The entry, stop and targets are marked so the rules can be read and counted, not so they can be followed. The rules were not optimised or back-tested for profit and no edge is claimed. The statistics row counts the setups on the bars your chart loaded; it can be good or bad on any symbol, and it is shown next to the chance level (50 % for 1 R first, 33 % for 2 R first) so you can see which. In the 12-year MetaTrader test of the same pool rules, no pool type reversed more often than the control (49.7 % against 50.0 %), so pools are reference prices, not reversal signals.</li>
+<li>
+<strong>Each cell starts from 300 bars by default</strong> of its timeframe, so a very old zone that is still live may not be known to a cell. The chart's own zones are worked out from the latest 3,000 bars, so a zone older than that is not drawn (this keeps the script inside the free TradingView plan's 20-second limit).</li>
+<li>
+<strong>Scanner: up to 8 symbols × 3 timeframes; on the free TradingView plan keep the defaults (6 symbols × 2 timeframes, 300 bars per cell).</strong> More cells or more bars per cell take longer, and the free plan allows 20 seconds of calculation for the whole script.</li>
+<li>
+<strong>Table limits:</strong> 8 symbols x 3 timeframes plus the session column is 32 data requests; higher-timeframe zones and the setups' higher-timeframe point add 2 more (34), within TradingView's 40 on every plan. Use timeframes equal to or higher than the chart's.</li>
+<li>
+<strong>Not in the Pine edition:</strong> the MetaTrader scanner's Liquidity and Setup columns (a pool or a setup per symbol in the table), equal-highs / lows clusters as pools and the Asia range as a ranked pool. The setups and pools above are for the chart's own symbol.</li>
+<li>
+<strong>Source, not protection.</strong> Pine cannot protect code on the free plan, so the script is delivered as source under a personal-use licence.</li>
+</ul>
+<h3>Free scripts and this one</h3>
+<ul>
+<li>
+<strong>Order blocks, gaps, BOS / CHoCH, sweeps, equal highs / lows on the chart:</strong> SMC Zones yes, Session Levels no, SMC Session Pro yes (same rules)</li>
+<li>
+<strong>Setups with entry, stop and targets, liquidity pools, sweep statistics:</strong> SMC Zones no, Session Levels no, SMC Session Pro yes</li>
+<li>
+<strong>Session boxes and previous day / week lines on the chart:</strong> SMC Zones no, Session Levels yes, SMC Session Pro no</li>
+<li>
+<strong>Scanner table, 8 symbols x 3 timeframes:</strong> SMC Zones no, Session Levels no, SMC Session Pro yes</li>
+<li>
+<strong>Session column with today's first break per symbol:</strong> SMC Zones no, Session Levels no, SMC Session Pro yes</li>
+<li>
+<strong>Closed bars only, no repaint:</strong> all three</li>
+</ul>
+<p>No need to install the free scripts to use SMC Session Pro: it is standalone.</p>
+<h3>FAQ</h3>
+<ul>
+<li>
+<strong>Does it repaint?</strong> No. A zone, a cell or an alert never changes after its bar has closed. Only the right end of a live zone moves as new bars arrive.</li>
+<li>
+<strong>Which timeframe should I use?</strong> Any. The table defaults to 15 minutes, 1 hour and 4 hours.</li>
+<li>
+<strong>Does it work on the free TradingView plan?</strong> Yes. You add it from source in the Pine Editor, which every plan has.</li>
+<li>
+<strong>Can I get alerts on my phone?</strong> Yes, through TradingView's own alert notifications.</li>
+<li>
+<strong>Can I share or republish it?</strong> No. The licence is for one buyer's personal use; please do not share or republish the script.</li>
+</ul>
+<h3>Works well with</h3>
+<ul>
+<li>
+<a href="/tools/candlestick-pro-pine/">Candlestick Pro</a>: shows the candle pattern, if any, inside an order block or gap.</li>
+<li>
+<a href="/tools/divergence-pro-pine/">Divergence Pro</a>: shows whether the oscillators diverged at a sweep or break.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li>
+<a href="/tools/smc-zones-pine/">SMC Zones for TradingView</a> (free)</li>
+<li>
+<a href="/tools/session-levels-pine/">Session Levels for TradingView</a> (free)</li>
+<li><a href="https://thecalmdeskco.gumroad.com/" target="_blank" rel="noopener">All products in the store</a></li>
+</ul>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get SMC Session Pro for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/smc-session-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="levels|patterns|trend" data-seq="217116" data-name="smc zones for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smc-zones.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smc-zones-pine/">SMC Zones for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Patterns</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Order blocks, fair value gaps, BOS / CHoCH structure breaks and optional liquidity sweeps, decided on closed bars.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smc-zones-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/smc-zones-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="79" data-types="levels|multi-timeframe|multicurrency" data-seq="201879" data-name="smc session scanner mt5">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smc-session-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smc-session-scanner-mt5/">SMC Session Scanner MT5</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">79 USD</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Smart-money structure and session levels on many symbols and timeframes in one panel: fresh BOS and CHoCH, liquidity sweeps, price inside a live order block or fair value gap, and a Session column for previous-day and…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smc-session-scanner-mt5/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201879" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="79" data-types="levels|multi-timeframe|multicurrency" data-seq="202425" data-name="smc session scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smc-session-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smc-session-scanner-mt4/">SMC Session Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">79 USD</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Smart-money structure and session levels on many symbols and timeframes in one panel: fresh BOS and CHoCH, liquidity sweeps, price inside a live order block or fair value gap, and a Session column for previous-day and…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smc-session-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202425" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

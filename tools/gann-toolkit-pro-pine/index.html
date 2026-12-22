@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Gann Toolkit Pro indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Gann Toolkit Pro is a paid TradingView indicator (Pine Script v6) with W.D. Gann's price and time tools: Square of 9 levels, a Gann fan, a Gann box, the…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/gann-toolkit-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gann Toolkit Pro indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Gann Toolkit Pro is a paid TradingView indicator (Pine Script v6) with W.D. Gann's price and time tools: Square of 9 levels, a Gann fan, a Gann box, the…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/gann-toolkit-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/gann-toolkit-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Gann Toolkit Pro for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/gann-toolkit-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Gann Toolkit Pro for TradingView","item":"https://www.dailyscalper.net/tools/gann-toolkit-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/gann-toolkit-pro-pine/#app","name":"Gann Toolkit Pro for TradingView","description":"Gann Toolkit Pro is a paid TradingView indicator (Pine Script v6) with W.D. Gann's price and time tools: Square of 9 levels, a Gann fan, a Gann box, the HiLo Activator and a trend table.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-10-26","dateModified":"2026-12-19","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/gann-toolkit-pro-pine","offers":{"@type":"Offer","price":"59","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/gann-toolkit-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/gann-toolkit-mt5.png","screenshot":"https://www.dailyscalper.net/assets/products/gann-toolkit-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/gann-toolkit-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#gann-toolkit-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/gann-toolkit-mt5.png" alt="Gann Toolkit Pro for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Gann Toolkit Pro for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">59 USD</span><span class="tag">Updated 2026-12-19</span></div>
+    <p class="lede" style="margin-top:1rem">Square of 9 levels, a Gann fan, a Gann box, the HiLo Activator and a trend table.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/gann-toolkit-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/gann-hilo-swing-pine/">Free edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/gann-toolkit-pro-pine/cover-01.webp"><img src="/assets/products/gann-toolkit-pro-pine/cover-01.webp" alt="Gann Toolkit Pro for TradingView: Gann levels, fan, box and HiLo" width="1200" height="675" loading="eager"></a><figcaption>Gann levels, fan, box and HiLo</figcaption></figure>
+      <figure><a href="/assets/products/gann-toolkit-pro-pine/cover-02.webp"><img src="/assets/products/gann-toolkit-pro-pine/cover-02.webp" alt="Gann Toolkit Pro for TradingView on a light chart: Works in theme too" width="1200" height="675" loading="lazy"></a><figcaption>Works in light theme too</figcaption></figure>
+      <figure><a href="/assets/products/gann-toolkit-pro-pine/cover-03.webp"><img src="/assets/products/gann-toolkit-pro-pine/cover-03.webp" alt="Gann Toolkit Pro for TradingView: Fan from the last swing pivot" width="1200" height="675" loading="lazy"></a><figcaption>Fan from the last swing pivot</figcaption></figure>
+      <figure><a href="/assets/products/gann-toolkit-pro-pine/cover-04.webp"><img src="/assets/products/gann-toolkit-pro-pine/cover-04.webp" alt="Gann Toolkit Pro for TradingView: Trend table: up to 8 symbols × 3 TFs" width="1200" height="675" loading="lazy"></a><figcaption>Trend table: up to 8 symbols × 3 TFs</figcaption></figure>
+      <figure><a href="/assets/products/gann-toolkit-pro-pine/cover-05.webp"><img src="/assets/products/gann-toolkit-pro-pine/cover-05.webp" alt="Gann Toolkit Pro for TradingView: Crypto too: BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Crypto too: BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/gann-toolkit-pro-pine/cover-06.webp"><img src="/assets/products/gann-toolkit-pro-pine/cover-06.webp" alt="Gann Toolkit Pro for TradingView: Settings you can change" width="1200" height="675" loading="lazy"></a><figcaption>Settings you can change</figcaption></figure>
+      <figure><a href="/assets/products/gann-toolkit-pro-pine/cover-07.webp"><img src="/assets/products/gann-toolkit-pro-pine/cover-07.webp" alt="Gann Toolkit Pro for TradingView: Alerts on closed bars" width="1200" height="675" loading="lazy"></a><figcaption>Alerts on closed bars</figcaption></figure>
+      <figure><a href="/assets/products/gann-toolkit-pro-pine/cover-08.webp"><img src="/assets/products/gann-toolkit-pro-pine/cover-08.webp" alt="Gann Toolkit Pro for TradingView: What Pro draws" width="1200" height="675" loading="lazy"></a><figcaption>What Pro draws</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Gann Toolkit Pro</strong> is a paid TradingView indicator (Pine Script v6) with W.D. Gann's price and time tools: Square of 9 levels, a Gann fan, a Gann box, the HiLo Activator and a trend table.</p>
+<p>Levels, angles and the box move only when a new swing pivot is confirmed on a closed bar; nothing changes after its bar closes.</p>
+<p>Look at the screenshots and the inputs below before you buy; questions are welcome on MQL5.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source of Gann Toolkit Pro (one .pine file), an install guide and a personal-use licence. One-time price, 12 months of updates. It draws levels and alerts; it does not trade.</p>
+<h3>In plain words</h3>
+<p>W.D. Gann used geometry on price and time: levels on a square-root spiral, angles from a turning point and boxes divided into eighths. Drawing these by hand takes time, and the anchor point is often chosen by eye. Gann Toolkit Pro anchors every tool to swings its own engine confirms on closed bars. The tools are reference levels, not signals.</p>
+<h3>What you see on the chart</h3>
+<ol>
+<li>The <strong>HiLo Activator</strong> line follows price: blue in an uptrend, red in a downtrend. An arrow marks the start of a new trend.</li>
+<li>A dotted <strong>2-bar swing line</strong> runs through the confirmed swing highs and lows.</li>
+<li><strong>Square of 9 levels</strong> are drawn above and below the latest confirmed pivot, or a price you enter.</li>
+<li>A <strong>Gann fan</strong> of angles 1x8 to 8x1 runs from the latest pivot: up from a swing low, down from a swing high.</li>
+<li>A <strong>Gann box</strong> covers the last swing high and low, divided in eighths (and thirds) of price and time, with both diagonals.</li>
+<li>The <strong>HiLo trend table</strong> shows UP or DOWN and the bars since the last new trend for up to 8 symbols in 3 timeframes.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Draws:</strong> HiLo Activator line and arrows, swing line, Square of 9 levels, Gann fan, Gann box, a trend table</li>
+<li><strong>When a mark is final:</strong> when its bar closes; levels move only when a new pivot is confirmed</li>
+<li><strong>Reload or timeframe change:</strong> recalculated from history with the same closed-bar rules</li>
+<li><strong>Alerts:</strong> new uptrend, new downtrend, a close across a Square of 9 level, and new trends in the table</li>
+<li><strong>Trades:</strong> no, it only draws and alerts</li>
+<li><strong>Other scripts needed:</strong> none, it is standalone</li>
+<li><strong>Tested on:</strong> EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open GannToolkitPro.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. Settings are under the gear icon; every input has a tooltip.</li>
+<li>The defaults work as they are. The first input most traders change is the Square of 9 step, 45 or 90 degrees.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who use Gann's tools and want them anchored by a fixed rule, with a quick view of the trend on several symbols.</p>
+<p>It is not for anyone who wants buy or sell signals. The levels and angles are reference prices and times.</p>
+<h3>How it works under the hood</h3>
+<ul>
+<li><strong>HiLo Activator:</strong> the trend turns up when a close is above the average of the last 3 highs (as of the bar before), and down when below the average of the last 3 lows. Gann used 3.</li>
+<li><strong>New trend:</strong> by default it also needs the 2-bar swing chart to point the same way (input).</li>
+<li><strong>Swing pivots:</strong> drawn when the 2-bar swing turns; a pivot never moves afterwards.</li>
+<li><strong>Square of 9:</strong> levels at <code>(sqrt(anchor) +/- n x step / 180)^2</code>. The anchor is first scaled into 1000-9999, so a 45-degree step is about 0.7-1.3% of the price on any symbol. A ticks mode is also available.</li>
+<li><strong>Gann fan:</strong> the 1x1 angle moves as fast as the last completed swing did (price per bar), or at a value you enter.</li>
+<li><strong>Gann box:</strong> price in eighths and thirds; time over twice the swing's length, in eighths.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Gann HiLo and swing:</strong> HiLo period 3; new trend needs the swing chart to agree on; HiLo line and arrows on; swing line on</li>
+<li><strong>Square of 9:</strong> levels on; anchor latest swing pivot (high or low), latest low, latest high or a fixed price; price scaled to four digits; step 45 degrees; 6 levels above and below; alert on a close across a level on</li>
+<li><strong>Gann fan:</strong> on; 1x1 scale auto (or your value); all angles on (off = 1x2, 1x1, 2x1 only)</li>
+<li><strong>Gann box:</strong> on; also divide in thirds on</li>
+<li><strong>HiLo trend table:</strong> on; timeframes 1 hour, 4 hours and daily; highlight up to 3 bars old; symbols EURUSD, GBPUSD, USDJPY, XAUUSD, BTCUSD and 3 free slots</li>
+<li><strong>Display:</strong> label size small; table position</li>
+</ul>
+<h3>Alerts</h3>
+<ul>
+<li><strong>New uptrend</strong> and <strong>New downtrend:</strong> a new HiLo trend on the chart.</li>
+<li><strong>Square of 9 level crossed:</strong> the bar whose close crosses a level drawn before it.</li>
+<li><strong>Table: new trend:</strong> one message naming the symbols and timeframes with a new trend.</li>
+</ul>
+<h3>How it was checked</h3>
+<p>The script was compared with a separate Python version of the same rules. The test ran in PineTS, an independent Pine v6 runtime, on the latest 5,000 closed bars of EURUSD, GBPJPY, XAUUSD and BTCUSD on M15, H1 and H4 (12 series, broker history).</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Every plotted value on every bar, 5 input sets (defaults; period 5 without swing confirmation; anchor at the latest low with 90-degree steps and 3 levels; anchor at the latest high with 30-degree steps; a price you enter):</strong> 0 mismatches: 695,391 / 695,373 / 690,622 / 697,366 / 691,010 values, with 7,147 (7,008) new trends, 9,987 pivots and 7,770 / 7,770 / 3,115 / 9,916 / 3,164 level crossings</li>
+<li><strong>Repaint: re-run on the series cut at 3 points:</strong> 0 of 2,195,820 closed-bar values changed</li>
+</ul>
+<p>The values compared include the HiLo line, trend, every confirmed pivot, the Square of 9 anchor and its nearest levels, the level a close crossed, the fan's 1x1 scale and the box's high and low. PineTS cannot load other symbols, so the trend table is covered by the compile check and a check on a TradingView chart.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>Levels, not signals.</strong> No stop-loss, sizing or exit rules are provided or implied. The HiLo and swing rules, traded automatically with stops and targets on 37 symbols, did not pass the author's out-of-sample test. No edge is claimed.</li>
+<li><strong>Period 3 reacts fast.</strong> At default settings a new trend starts about 56-63 times a month per symbol on H1 and 14-16 on H4 (author's data). Read the table as the trend state.</li>
+<li><strong>Pivots are confirmed late,</strong> a few bars after the high or low itself; that is what keeps them from repainting.</li>
+<li><strong>Table limits:</strong> 8 symbols x 3 timeframes stays within TradingView's limits on every plan. Use timeframes equal to or higher than the chart's.</li>
+<li><strong>Source, not protection.</strong> Pine cannot protect code on the free plan, so the script is delivered as source under a personal-use licence.</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. Lines, arrows, table cells and alerts never change after their bar has closed. Levels move only when a new pivot is confirmed.</li>
+<li><strong>Which timeframe should I use?</strong> Any. The tests covered M15, H1 and H4; the table defaults to H1, H4 and daily.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes. You add it from source in the Pine Editor, which every plan has.</li>
+<li><strong>Can I get alerts on my phone?</strong> Yes, through TradingView's own alert notifications.</li>
+<li><strong>Can I share or republish it?</strong> No. The licence is for one buyer's personal use; please do not share or republish the script.</li>
+</ul>
+<h3>Works well with</h3>
+<ul>
+<li><a href="/tools/harmonic-pro-pine/">Harmonic Pro</a>: harmonic reversal zones next to the Square of 9 levels.</li>
+<li><a href="/tools/sequential-pro-pine/">Sequential Pro</a>: the 9-13 count as a time-based view beside the HiLo trend.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="https://thecalmdeskco.gumroad.com/" target="_blank" rel="noopener">All products in the store</a></li>
+</ul>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Gann Toolkit Pro for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/gann-toolkit-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="trend|channels" data-seq="217139" data-name="gann hilo swing for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/gann-hilo-swing.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/gann-hilo-swing-pine/">Gann HiLo Swing for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Channels</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The HiLo Activator line and a 2-bar swing line through confirmed swing highs and lows, on closed bars.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/gann-hilo-swing-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/gann-hilo-swing-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="59" data-types="trend|levels|multicurrency" data-seq="201807" data-name="gann toolkit mt5">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/gann-toolkit-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/gann-toolkit-mt5/">Gann Toolkit MT5</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">59 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">W.D. Gann's price and time tools anchored to confirmed swings: Square of 9 levels, Gann fan angles and the Gann box, plus the HiLo Activator and swing line, a multi-symbol HiLo trend table and alerts. Levels, not…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/gann-toolkit-mt5/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201807" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="59" data-types="trend|levels|multicurrency" data-seq="202424" data-name="gann toolkit mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/gann-toolkit-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/gann-toolkit-mt4/">Gann Toolkit MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">59 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">W.D. Gann's price and time tools anchored to confirmed swings: Square of 9 levels, Gann fan angles and the Gann box, plus the HiLo Activator and swing line, a multi-symbol HiLo trend table and alerts. Levels, not…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/gann-toolkit-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202424" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
