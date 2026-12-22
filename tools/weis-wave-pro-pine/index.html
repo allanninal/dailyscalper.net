@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Weis Wave Volume Scanner indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Weis Wave Volume Scanner is a Pine Script v6 indicator that adds up the volume of each up and down wave, ranks every wave against the last ones of its…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/weis-wave-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Weis Wave Volume Scanner indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Weis Wave Volume Scanner is a Pine Script v6 indicator that adds up the volume of each up and down wave, ranks every wave against the last ones of its…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/weis-wave-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/weis-wave-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Weis Wave Volume Scanner for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/weis-wave-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Weis Wave Volume Scanner for TradingView","item":"https://www.dailyscalper.net/tools/weis-wave-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/weis-wave-pro-pine/#app","name":"Weis Wave Volume Scanner for TradingView","description":"Weis Wave Volume Scanner is a Pine Script v6 indicator that adds up the volume of each up and down wave, ranks every wave against the last ones of its side, flags waves with unusual volume for their size, and scans up to 6 symbols on 4 timeframes in a table on the price chart.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-22","dateModified":"2026-12-22","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/weis-wave-pro-pine","offers":{"@type":"Offer","price":"59","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/weis-wave-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/weis-wave-volume-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/weis-wave-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/weis-wave-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#weis-wave-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/weis-wave-volume-scanner.png" alt="Weis Wave Volume Scanner for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Weis Wave Volume Scanner for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">59 USD</span><span class="tag">Updated 2026-12-22</span></div>
+    <p class="lede" style="margin-top:1rem">Wave size set for each chart, rank and effort-versus-result flags per wave, wave statistics, higher-timeframe waves and a scanner for up to 6 symbols on 4 timeframes.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/weis-wave-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/weis-wave-pine/">Free edition</a><a class="btn btn--ghost" href="/tools/weis-wave-volume-scanner/">MT5 edition</a><a class="btn btn--ghost" href="/tools/weis-wave-volume-scanner-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/weis-wave-pro-pine/cover-01.webp"><img src="/assets/products/weis-wave-pro-pine/cover-01.webp" alt="Weis Wave Volume Scanner for TradingView: Waves, flags and a scanner" width="1200" height="675" loading="eager"></a><figcaption>Waves, flags and a scanner</figcaption></figure>
+      <figure><a href="/assets/products/weis-wave-pro-pine/cover-02.webp"><img src="/assets/products/weis-wave-pro-pine/cover-02.webp" alt="Weis Wave Volume Scanner for TradingView: Scanner and statistics on BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Scanner and statistics on BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/weis-wave-pro-pine/cover-03.webp"><img src="/assets/products/weis-wave-pro-pine/cover-03.webp" alt="Weis Wave Volume Scanner for TradingView: Flagged waves on EURUSD 1h" width="1200" height="675" loading="lazy"></a><figcaption>Flagged waves on EURUSD 1h</figcaption></figure>
+      <figure><a href="/assets/products/weis-wave-pro-pine/cover-04.webp"><img src="/assets/products/weis-wave-pro-pine/cover-04.webp" alt="Weis Wave Volume Scanner for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/weis-wave-pro-pine/cover-05.webp"><img src="/assets/products/weis-wave-pro-pine/cover-05.webp" alt="Weis Wave Volume Scanner for TradingView: Set up the scanner" width="1200" height="675" loading="lazy"></a><figcaption>Set up the scanner</figcaption></figure>
+      <figure><a href="/assets/products/weis-wave-pro-pine/cover-06.webp"><img src="/assets/products/weis-wave-pro-pine/cover-06.webp" alt="Weis Wave Volume Scanner for TradingView: The three flags" width="1200" height="675" loading="lazy"></a><figcaption>The three flags</figcaption></figure>
+      <figure><a href="/assets/products/weis-wave-pro-pine/cover-07.webp"><img src="/assets/products/weis-wave-pro-pine/cover-07.webp" alt="Weis Wave Volume Scanner for TradingView: Setups to start from" width="1200" height="675" loading="lazy"></a><figcaption>Setups to start from</figcaption></figure>
+      <figure><a href="/assets/products/weis-wave-pro-pine/cover-08.webp"><img src="/assets/products/weis-wave-pro-pine/cover-08.webp" alt="Weis Wave Volume Scanner for TradingView: Alerts you can set" width="1200" height="675" loading="lazy"></a><figcaption>Alerts you can set</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Weis Wave Volume Scanner</strong> is a Pine Script v6 indicator that adds up the volume of each up and down wave, ranks every wave against the last ones of its side, flags waves with unusual volume for their size, and scans up to <strong>6 symbols on 4 timeframes</strong> in a table on the price chart.</p>
+<p>It builds on the free Weis Wave Volume: the same wave rule and closed-bar logic, plus an Auto wave size for the chart, a shaded histogram, three flags per wave (effort above result, less volume at a new extreme, climax), waves of one higher timeframe, a wave statistics block and the scanner. It is a volume reading, not a signal: it measures how much volume went into each swing, not where price goes next.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and a personal-use licence. It is added from source in TradingView's Pine Editor, so it works on every plan, including the free Basic plan. One-time price, 12 months of updates.</p>
+<h3>In plain words</h3>
+<p>A Weis wave is a swing between two reversals, and its volume is the volume traded inside the swing. The scanner version tells you more about each swing: is this wave's volume above the last three of its side (its rank), did a wave carry a lot of volume for a small move (effort above result), did a new high come on less volume than the one before, or was the volume the largest of the last 50 waves (climax)? The table then shows the same reading for your list of symbols and timeframes.</p>
+<p>A wave is confirmed only after the price has reversed by the full wave size, so everything about a wave is known late. The flags and the statistics describe history; they are not a forecast.</p>
+<h3>What you see</h3>
+<ol>
+<li>In a sub-window: a histogram of the running wave volume, shaded strong, normal or faded by the rank of the running wave among the last 3 of its side (up waves green, down waves red, the forming bar grey), and a dotted average line.</li>
+<li>On the price chart: a line and a label for each confirmed wave (volume, move in pips, a detail line and chips such as "E&gt;R", "less vol", "climax" and "largest of 20"). A flagged wave has a tinted label. Thin dashed lines show the waves of one higher timeframe (4 hours by default).</li>
+<li>A <strong>scanner table</strong> on the price chart (right side by default, or left): symbols down, timeframes across. Each cell shows an arrow for the side of the pending wave, <code>r</code> and its rank, the letters of the flags of the last wave (E, L, C) and the bars since that wave was confirmed, for example <code>▲ r3 C 5b</code>. Timeframes below the chart's show <code>n/a</code>.</li>
+<li>A <strong>notes table</strong> with wave statistics for the chart: the number of waves, the average bars and volume, the size of the next wave in ATR after a climax wave and after any wave, and a verdict (larger, smaller, no clear difference) once there are at least 30 climax waves.</li>
+<li>A four-row status pill: the wave size (and the Auto result), the pending wave and its rank, the higher timeframe and the volume source.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code, drawn in its own sub-window with wave lines, labels and tables on the price chart</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Wave size:</strong> Auto (the ATR multiple calibrated for this chart: the smallest in 0.5 to 6.0 whose waves average at least 8 bars over the last 300 closed bars), or a fixed ATR multiple (2.0), fixed points or percent of price</li>
+<li><strong>When a wave is final:</strong> on the closed bar where the close has reversed by the wave size; its volume, rank, flags, line and label never change afterwards. The pending wave and the forming bar change by design and decide nothing (no alert, no flag, no statistic)</li>
+<li><strong>Scanner:</strong> 6 symbol slots x 4 timeframes (5 symbols filled by default), each cell reads the last closed bar of its own timeframe</li>
+<li><strong>Alerts:</strong> yes, one message per confirmed wave, one per flagged wave, an optional scanner alert, plus five single conditions</li>
+<li><strong>Trades:</strong> no, it only draws and alerts</li>
+<li><strong>History:</strong> runs on the newest 2,000 chart bars; each scanner request loads the bars it needs plus 600 of warm-up</li>
+<li><strong>Requests:</strong> one for the higher-timeframe waves and up to 24 for the scanner (TradingView allows 40)</li>
+<li><strong>Tested on:</strong> EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open WeisWaveVolumeScanner.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. It appears in its own sub-window as "Weis Wave Scanner" and stays in your own scripts list.</li>
+<li>The defaults work as they are (Auto wave size, rank against 3 waves, higher timeframe 4 hours, scanner on EURUSD, GBPUSD, USDJPY, XAUUSD and BTCUSD on 15 minutes, 1 hour, 4 hours and 1 day). Replace the symbols with your own in the settings.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who read volume by swing and want to compare each wave with the ones before it, see which waves had unusual volume, and keep an eye on several symbols and timeframes in one table. It is not for anyone who wants a trading system or a promised hit rate.</p>
+<h3>How it works under the hood</h3>
+<p>The wave rule is published; this is my own implementation. Everything is decided on closed bars.</p>
+<ul>
+<li><strong>Waves:</strong> a wave is confirmed on the closed bar whose close is at least the wave size away from the extreme close (a tie within 1e-9 counts as reached); the next wave starts at the old extreme. Volume of a wave = the volume traded from its start to its extreme. The size known when a wave starts is kept for it.</li>
+<li><strong>Auto wave size:</strong> when a wave starts, the smallest ATR multiple in 0.5, 0.6 ... 6.0 whose waves over the last 300 closed bars average at least 8 bars is chosen (6.0 if none does) and frozen into that wave.</li>
+<li><strong>Rank:</strong> of the last 3 waves of the same side, how many the running volume exceeds (3 strong, 2 normal, otherwise faded).</li>
+<li><strong>Effort above result (E):</strong> over the last 50 waves, the wave has more volume than at least 70 % of them and a smaller move than at most 30 % of them.</li>
+<li><strong>Less volume at a new extreme (L):</strong> the wave's end close beats the end close of the wave before the last one, on less than 80 % of that wave's volume.</li>
+<li><strong>Climax (C):</strong> the wave's volume is above each of the previous waves in the window.</li>
+<li><strong>Statistics:</strong> the size of the next wave in ATR after a climax wave against after any wave, with a Welch z test (a verdict at |z| of 2 or more, and only with at least 30 climax waves).</li>
+<li><strong>Higher-timeframe waves:</strong> the same wave rule on the closed bars of one higher timeframe, read from its last closed bar.</li>
+<li><strong>Scanner cells:</strong> each cell runs the wave rule on its own symbol and timeframe, on closed bars only. A cell calculates only what it shows.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Wave:</strong> size by, ATR length, ATR multiple, points, percent, Auto (on/off, target bars per wave, calibration window)</li>
+<li><strong>Volume and flags:</strong> source (tick volume with the bar range as fallback, always the bar range, always tick volume), average length, largest-of length, rank window, flag look-back and the two percentages, and the option to show volume per bar of the wave</li>
+<li><strong>Higher timeframe and statistics:</strong> the timeframe, its lines, the statistics window and the minimum number of climax waves</li>
+<li><strong>Scanner:</strong> on or off, six symbols, four timeframes, a scanner alert, and the side of the tables</li>
+<li><strong>Display:</strong> waves drawn on the chart, wave line, labels, flag chips, average line, status pill, four colours</li>
+<li><strong>Alerts:</strong> wave confirmed, flagged wave confirmed, and each flag on its own</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick Weis Wave Volume Scanner as the condition. Then choose one of these:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per event, sent when the bar closes: a wave confirmed, a flagged wave confirmed (per flag), and, if you turn it on, one combined message for the scanner cells that just got a flagged wave</li>
+<li><strong>Single conditions</strong> (5): up wave confirmed, down wave confirmed, effort above result wave, less volume at a new extreme, climax wave</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once. TradingView may show its "may not function as intended" icon next to alert() alerts.</p>
+<h3>How it was checked</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime (not TradingView's own engine). The Python rules were also compared with the MetaTrader edition's own reference: 0 differences on EURUSD H1 and XAUUSD M15 over the first 3,000 bars. Data: the latest 6,000 closed bars of broker history with tick volume.</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Python rules vs the MetaTrader edition's reference:</strong> 0 differences on the shared values (EURUSD H1 and XAUUSD M15, first 3,000 bars)</li>
+<li><strong>Plotted values per bar (16) and the last-bar statistics, vs the Python rules, 3 series, Auto wave size on, Auto with other settings, and a fixed ATR multiple of 1.5:</strong> 0 mismatches in 864,000 values (worst relative difference 4.7e-11)</li>
+<li><strong>Scanner cell (the first of the 24, run on the chart's own bars):</strong> 0 mismatches in 180,000 values</li>
+<li><strong>Higher-timeframe waves:</strong> 0 mismatches in 144,000 values</li>
+<li><strong>Remaining settings (fixed points, percent of price, looser flag rules, Ord mode, bar range, a zero-volume stretch), same 3 series:</strong> 0 mismatches in 240,000 values per setting (worst relative difference 4.7e-11), statistics 0 mismatches</li>
+<li><strong>Forming bar (the last bar treated as the forming bar):</strong> 0 mismatches in 240,000 values</li>
+<li><strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 585,552 bar values re-read, 0 changed</li>
+<li><strong>History cap (the script runs on the newest 2,000 chart bars):</strong> the cut run agrees with the full run from its bar 391 to 502 on (the warm-up bars differ, as expected); the scanner cell on 2,600 bars agrees on the newest 200 bars</li>
+</ul>
+<p>Values are compared at 1e-9 relative. Not covered by these numbers: other symbols, timeframes and data feeds, the other 23 scanner cells (same function as the first), the drawings, the tables, alerts firing, and <strong>TradingView's own time limit on the Basic plan, which is checked separately before release</strong>.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>It describes, it does not predict.</strong> The flags say that a wave had unusual volume for its size or length. I do not claim that this gives a better entry. The statistics are size only, not direction.</li>
+<li><strong>Tick volume is not traded volume</strong> on forex and CFDs: it counts price changes at your data feed, and feeds differ.</li>
+<li><strong>A wave is confirmed late:</strong> after a full reversal of the wave size.</li>
+<li><strong>The scanner needs data for each symbol</strong> in your TradingView account; a cell shows a dash where there is none, and n/a for a timeframe below the chart's.</li>
+<li><strong>The script runs on the newest 2,000 chart bars</strong>, so waves and cells start there; this keeps it inside the free plan's time limit.</li>
+<li><strong>It is heavy on a small plan.</strong> The scanner can load up to 24 other series; the script keeps to 2,000 bars of history and turns off what you switch off. If a chart is slow, use fewer symbols or timeframes or turn Auto off.</li>
+<li><strong>Labels can overlap</strong> in a dense chart; TradingView has no way to keep them apart. Symbols are typed in the settings (the MetaTrader edition reads Market Watch).</li>
+<li><strong>The chart must be time-based</strong> (no Renko, range or tick charts).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. A wave, its rank, flags, line and label are final when its confirming bar closes. The pending wave and the grey forming bar move by design and decide nothing. Scanner cells change only when their own timeframe closes a bar.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes, you add it from source in the Pine Editor. It is the heaviest script in this family, so use fewer symbols if TradingView says it takes too long.</li>
+<li><strong>What is the difference from the free Weis Wave Volume?</strong> The free one draws the waves, the histogram, the average and the largest wave of the last 20. This one adds Auto wave size, rank shading, the three flags, higher-timeframe waves, wave statistics and the scanner.</li>
+<li><strong>Is a flag a buy or sell signal?</strong> No. It describes the volume of a wave. What you do with it is your decision.</li>
+<li><strong>Can I share or republish it?</strong> No. The licence is for your own use; please do not republish it or share it.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels, Pine Script v6 Indicator (Source Code)</a> (free): session boxes and the previous day and week levels as context around a wave.</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro, Pine Script v6 Indicator (Source Code)</a>: order blocks and sessions with a scanner, for the structure around a flagged wave.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/weis-wave-pine/">Weis Wave Volume (free)</a></li>
+<li><a href="/tools/oscillator-zone-pro-pine/">Oscillator Zone Pro, Pine Script v6 Indicator (Source Code)</a></li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro, Pine Script v6 Indicator (Source Code)</a></li>
+</ul>
+<h3>Maker and full notes</h3>
+<p>Made by Allan Niñal. Full notes, screenshots and the MetaTrader editions: <a href="https://dailyscalper.net/tools/weis-wave-pro-pine/">dailyscalper.net/tools/weis-wave-pro-pine</a> and <a href="https://www.allanninal.dev/tradingview/" target="_blank" rel="noopener">allanninal.dev/tradingview</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Weis Wave Volume Scanner for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/weis-wave-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="volumes|levels" data-seq="217187" data-name="weis wave volume for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/weis-wave-volume.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/weis-wave-pine/">Weis Wave Volume for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Volumes</span><span class="tag tag--type">Levels</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The volume of each up and down wave added up and labelled, a wave histogram in its own window, and the largest wave of the last 20 marked. Waves are confirmed on closed bars.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/weis-wave-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/weis-wave-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="59" data-types="volumes|multicurrency|multi-timeframe" data-seq="217024" data-name="weis wave volume scanner">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/weis-wave-volume-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/weis-wave-volume-scanner/">Weis Wave Volume Scanner</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">59 USD</span><span class="tag tag--type">Volumes</span><span class="tag tag--type">Multicurrency</span><span class="tag tag--type">Multi-timeframe</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds Auto size, a histogram shaded by each wave's rank, three descriptive flags on the wave labels (effort above result, less volume at a new extreme, climax), higher-timeframe waves, a statistics panel that reports…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/weis-wave-volume-scanner/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/217024" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="59" data-types="volumes|multicurrency|multi-timeframe" data-seq="217023" data-name="weis wave volume scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/weis-wave-volume-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/weis-wave-volume-scanner-mt4/">Weis Wave Volume Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">59 USD</span><span class="tag tag--type">Volumes</span><span class="tag tag--type">Multicurrency</span><span class="tag tag--type">Multi-timeframe</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds Auto size, a histogram shaded by each wave's rank, three descriptive flags on the wave labels (effort above result, less volume at a new extreme, climax), higher-timeframe waves, a statistics panel that reports…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/weis-wave-volume-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/217023" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

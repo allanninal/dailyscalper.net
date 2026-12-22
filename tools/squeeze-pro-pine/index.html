@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Squeeze Momentum Scanner indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Squeeze Momentum Scanner is a Pine Script v6 indicator that shows which of up to 6 symbols are in a volatility squeeze on 4 timeframes, how long, and…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/squeeze-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Squeeze Momentum Scanner indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Squeeze Momentum Scanner is a Pine Script v6 indicator that shows which of up to 6 symbols are in a volatility squeeze on 4 timeframes, how long, and…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/squeeze-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/squeeze-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Squeeze Momentum Scanner for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/squeeze-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Squeeze Momentum Scanner for TradingView","item":"https://www.dailyscalper.net/tools/squeeze-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/squeeze-pro-pine/#app","name":"Squeeze Momentum Scanner for TradingView","description":"Squeeze Momentum Scanner is a Pine Script v6 indicator that shows which of up to 6 symbols are in a volatility squeeze on 4 timeframes, how long, and which way the last squeeze fired. You add it from source in the Pine Editor of any TradingView chart; it works on the free Basic plan.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-22","dateModified":"2026-12-22","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/squeeze-pro-pine","offers":{"@type":"Offer","price":"39","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/squeeze-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/squeeze-momentum-scanner-mt5.png","screenshot":"https://www.dailyscalper.net/assets/products/squeeze-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/squeeze-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#squeeze-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/squeeze-momentum-scanner-mt5.png" alt="Squeeze Momentum Scanner for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Squeeze Momentum Scanner for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">39 USD</span><span class="tag">Updated 2026-12-22</span></div>
+    <p class="lede" style="margin-top:1rem">Which of up to 6 symbols are in a volatility squeeze on 4 timeframes, how long, and which way the last squeeze fired, in one scanner table with cell alerts. Runs the same rules itself: no free script needed.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/squeeze-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/squeeze-pine/">Free edition</a><a class="btn btn--ghost" href="/tools/squeeze-momentum-scanner-mt5/">MT5 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/squeeze-pro-pine/cover-01.webp"><img src="/assets/products/squeeze-pro-pine/cover-01.webp" alt="Squeeze Momentum Scanner for TradingView: A 24-cell squeeze scanner" width="1200" height="675" loading="eager"></a><figcaption>A 24-cell squeeze scanner</figcaption></figure>
+      <figure><a href="/assets/products/squeeze-pro-pine/cover-02.webp"><img src="/assets/products/squeeze-pro-pine/cover-02.webp" alt="Squeeze Momentum Scanner for TradingView: Scanner on BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Scanner on BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/squeeze-pro-pine/cover-03.webp"><img src="/assets/products/squeeze-pro-pine/cover-03.webp" alt="Squeeze Momentum Scanner for TradingView: Closed bars: cells never repaint" width="1200" height="675" loading="lazy"></a><figcaption>Closed bars: cells never repaint</figcaption></figure>
+      <figure><a href="/assets/products/squeeze-pro-pine/cover-04.webp"><img src="/assets/products/squeeze-pro-pine/cover-04.webp" alt="Squeeze Momentum Scanner for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/squeeze-pro-pine/cover-05.webp"><img src="/assets/products/squeeze-pro-pine/cover-05.webp" alt="Squeeze Momentum Scanner for TradingView: Set up the scanner" width="1200" height="675" loading="lazy"></a><figcaption>Set up the scanner</figcaption></figure>
+      <figure><a href="/assets/products/squeeze-pro-pine/cover-06.webp"><img src="/assets/products/squeeze-pro-pine/cover-06.webp" alt="Squeeze Momentum Scanner for TradingView: Setups to start from" width="1200" height="675" loading="lazy"></a><figcaption>Setups to start from</figcaption></figure>
+      <figure><a href="/assets/products/squeeze-pro-pine/cover-07.webp"><img src="/assets/products/squeeze-pro-pine/cover-07.webp" alt="Squeeze Momentum Scanner for TradingView: Cell and chart alerts" width="1200" height="675" loading="lazy"></a><figcaption>Cell and chart alerts</figcaption></figure>
+      <figure><a href="/assets/products/squeeze-pro-pine/cover-08.webp"><img src="/assets/products/squeeze-pro-pine/cover-08.webp" alt="Squeeze Momentum Scanner for TradingView: How to read a cell" width="1200" height="675" loading="lazy"></a><figcaption>How to read a cell</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Squeeze Momentum Scanner</strong> is a Pine Script v6 indicator that shows which of up to 6 symbols are in a volatility squeeze on 4 timeframes, how long, and which way the last squeeze fired. You add it from source in the Pine Editor of any TradingView chart; it works on the free Basic plan.</p>
+<p>It has the same squeeze sub-window as the free Squeeze Momentum Signals, plus a scanner table on the price chart, a Width column (how narrow the Bollinger Bands are against the last bars), a %B column, rows sorted narrowest first and scanner alerts. It shows volatility and momentum, not what price will do next.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and a personal-use licence. One-time purchase, 39 USD.</p>
+<h3>In plain words</h3>
+<p>A squeeze is a stretch of quiet price when the Bollinger Bands narrow inside the Keltner Channel. Instead of opening ten charts to see which symbols are squeezing, the scanner table puts them in one grid: symbols down, timeframes across. A cell says <code>SQZ 7</code> while the squeeze is on (7 closed bars so far), or <code>UP 2</code> / <code>DN 2</code> when the last squeeze fired 2 closed bars ago with momentum above or below zero. A <code>+</code> means the next timeframe's momentum is on the same side.</p>
+<p>The Width column ranks how narrow the bands are against the last 125 closed bars of one timeframe (P7 means narrower than 93% of them), and the rows are sorted narrowest first. A squeeze is a state, not a prediction.</p>
+<h3>What you see</h3>
+<ol>
+<li>In a sub-window: dots on the zero line (amber while the squeeze is on), a momentum histogram in four soft colours, an arrow on the first closed bar after a squeeze ends, and a status pill such as <code>SQUEEZE | 38 bars | %B 0.23 | width P7</code>.</li>
+<li>A <strong>scanner table</strong> on the price chart (right side by default, or left): up to 6 symbols x 4 timeframes, <code>SQZ n</code> (or LOW / MID / HIGH n with three levels), <code>UP k</code> / <code>DN k</code>, <code>+</code> for next-timeframe agreement, a brighter cell for a fresh fire, plus the <strong>Width</strong> and <strong>%B</strong> columns of one timeframe (amber at the lowest decile, EXP when the bands are among the widest).</li>
+<li>A short <strong>notes table</strong> under it that says what the cells mean.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Scanner:</strong> up to 6 symbols x 4 timeframes (24 request.security calls; TradingView allows 40). The script runs on the last 2,000 chart bars and each cell loads just enough bars of its own timeframe to cover them</li>
+<li><strong>When a mark or a cell is final:</strong> when its bar closes; it never moves afterwards</li>
+<li><strong>Alerts:</strong> yes: the chart's squeeze events, one combined scanner message per chart bar for cells that fired or entered their lowest width decile (at most 5 per message), plus three single conditions</li>
+<li><strong>Trades:</strong> no, it only draws, scans and alerts</li>
+<li><strong>Tested on:</strong> EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open SqueezeMomentumScanner.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>, then <strong>Add to chart</strong>.</li>
+<li>The defaults work as they are: six symbols (OANDA forex and gold, COINBASE:BTCUSD) on 15 minutes, 1 hour, 4 hours and 1 day, with the Width and %B columns on the 1 hour timeframe.</li>
+<li>Type your own symbols in the Scanner group, and use symbols from your chart's own data source if a row shows "...".</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who watch for volatility squeezes on a short list of symbols and want to see which ones are building and which just released, without opening a chart for each.</p>
+<p>It is not for anyone who wants a trading system or a promise of results.</p>
+<h3>How it works under the hood</h3>
+<ul>
+<li><strong>Squeeze:</strong> the Bollinger Bands sit inside the Keltner Channel (LazyBear's rules by default, three levels and a BandWidth percentile definition optional). Momentum is the least-squares line of the close against the middle of its recent range. A squeeze fires on the first closed bar with no squeeze after one; up when momentum is at or above zero.</li>
+<li><strong>Scanner cell:</strong> the same engine runs on the symbol's own bars at the cell's timeframe, reported as of the last closed bar (the script asks for the previous bar of that timeframe). Each cell computes only what it shows. A timeframe below the chart's shows n/a.</li>
+<li><strong>"+":</strong> the cell's latest fire was up (down) and the momentum of the next column to the right is above (below) zero.</li>
+<li><strong>Width and %B:</strong> the width rank is the share of the last 125 closed bars whose BandWidth is at or below the current one; %B is the close's place between the lower band (0) and the upper band (1). Only the rank timeframe's cells compute the rank.</li>
+<li><strong>Sorting:</strong> rows are ordered by that width rank, narrowest first; equal ranks keep the symbol order.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Squeeze, definition, trend filter, signals, three levels, colours:</strong> as in the free indicator; the scanner reads the same settings</li>
+<li><strong>Scanner:</strong> on or off, 6 symbols, 4 timeframes, "+" marks, how many bars count as a fresh fire, the Width and %B columns and their timeframe, sorting, the EXP level</li>
+<li><strong>Scanner alerts:</strong> fires, only when the next timeframe agrees, lowest width decile</li>
+<li><strong>Display:</strong> scanner and notes on the right or the left</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick Squeeze Momentum Scanner as the condition, then:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per closed chart bar for the chart's squeeze events and the scanner cells (for example "FIRED UP EURUSD H1 after 12 bars" or "WIDTH LOWEST DECILE EURUSD H1 (P7 of 125)")</li>
+<li><strong>Single conditions</strong> (3): squeeze fired with momentum up, squeeze fired with momentum down, momentum colour changed (the chart's own symbol)</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once.</p>
+<h3>How it was tested</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime (not TradingView's own engine). Data: 6,000 closed bars of EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (9 series, broker history).</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Six settings, 12 plotted values per bar:</strong> 0 mismatches in 648,000 values per setting (largest relative difference 5.0e-11)</li>
+<li><strong>Scanner cell (the first of the 24, run on the chart's own bars), 13 values per bar, six settings:</strong> 0 mismatches in 702,000 values per setting (largest relative difference 3.5e-11)</li>
+<li><strong>History cap (a series cut to 2,450 bars, newest 200 values against the full run):</strong> 75,600 values equal</li>
+<li><strong>Repaint: re-run on the series cut at several points, closed bars compared with the full run:</strong> 4,192,884 values re-read, 0 changed</li>
+<li><strong>All 24 cells and the table code run end to end on real bars (BTCUSD M15, EURUSD H1):</strong> no runtime error</li>
+</ul>
+<p>Not covered by these numbers: the other 23 scanner cells (same function, other symbols), the table text, colours and sorting, the drawings, alerts firing, and other symbols, timeframes and data feeds.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>A squeeze is a state, not a prediction.</strong> No edge is claimed. In my own study (8 symbols on M15, H1, H4 and D1, 2014 to 2026, 46,366 events), the first bar whose width rank fell to P10 or below was followed by a 20-bar range at least 1.5 times the range before it in 36.8% of cases, against 24.9% for random bars and 35.3% for bars that were simply as quiet beforehand. It does not tell you the direction or the size of the move.</li>
+<li><strong>Scanner size:</strong> 6 symbols x 4 timeframes. TradingView Basic allows 40 request.* calls and a limited calculation time for the whole script. A cell cannot open a chart when clicked; type each symbol in its input.</li>
+<li><strong>Scanner alerts:</strong> a Pine alert() fires once per bar, so one combined message lists up to 5 events. The lowest-decile alert covers the rank timeframe only.</li>
+<li><strong>The script runs on the last 2,000 chart bars</strong>, so the histogram, marks and cells start there; this keeps it inside the free plan's time limit. A timeframe below the chart's is not scanned and shows n/a.</li>
+<li><strong>The chart must be time-based</strong> (no Renko, range or tick charts).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. Values, marks, cells and alerts use closed bars only. The forming bar shows nothing.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes, from source in the Pine Editor. The script runs on the last 2,000 chart bars to keep the calculation short. If TradingView still reports that it takes too long, use fewer symbols or turn the Width and %B columns off.</li>
+<li><strong>What does "+" mean?</strong> The momentum of the next timeframe to the right is on the same side as the cell's last fire. It describes agreement, not a promise.</li>
+<li><strong>Why does a row show "..."?</strong> The symbol has no data on your feed or not enough bars yet. Try another symbol from your chart's own data source.</li>
+<li><strong>Is there a free version?</strong> Yes: <a href="/tools/squeeze-pine/">Squeeze Momentum Signals, Pine Script v6 Indicator (Source Code)</a> has the sub-window, the pill, the percentile definition, three levels and the alerts, without the scanner.</li>
+<li><strong>Can I share or republish it?</strong> No. It is licensed for your personal use (see the EULA in the download). You may change it for your own private use.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels, Pine Script v6 Indicator (Source Code)</a> (free): session boxes and the previous day and week levels as context.</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro, Pine Script v6 Indicator (Source Code)</a>: order blocks and sessions with a scanner, for the structure around a squeeze.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/squeeze-pine/">Squeeze Momentum Signals (free)</a></li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro</a></li>
+<li><a href="/tools/session-levels-pine/">Session Levels (free)</a></li>
+</ul>
+<h3>Maker and full notes</h3>
+<p>Made by Allan Niñal. Full notes, screenshots and the MetaTrader editions: <a href="https://dailyscalper.net/tools/squeeze-pro-pine/">dailyscalper.net/tools/squeeze-pro-pine</a> and <a href="https://www.allanninal.dev/tradingview/" target="_blank" rel="noopener">allanninal.dev/tradingview</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Squeeze Momentum Scanner for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/squeeze-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="oscillators|trend" data-seq="217187" data-name="squeeze momentum signals for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/squeeze-momentum-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/squeeze-pine/">Squeeze Momentum Signals for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Squeeze dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram and an arrow when a squeeze ends. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/squeeze-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/squeeze-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="39" data-types="oscillators|multi-timeframe|multicurrency" data-seq="211684" data-name="squeeze momentum scanner mt5">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/squeeze-momentum-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/squeeze-momentum-scanner-mt5/">Squeeze Momentum Scanner MT5</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">39 USD</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The squeeze of Squeeze Momentum Signals on many symbols and timeframes in one panel: each cell shows whether price is in a squeeze and for how many bars, or which way the latest squeeze fired and how many bars ago, with…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/squeeze-momentum-scanner-mt5/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/211684" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="39" data-types="oscillators|multi-timeframe|multicurrency" data-seq="211686" data-name="squeeze momentum scanner pro mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/squeeze-momentum-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/squeeze-momentum-scanner-pro-mt4/">Squeeze Momentum Scanner Pro MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">39 USD</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The squeeze of Squeeze Momentum Signals on many symbols and timeframes in one panel: each cell shows whether price is in a squeeze and for how many bars, or which way the latest squeeze fired and how many bars ago, with…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/squeeze-momentum-scanner-pro-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/211686" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

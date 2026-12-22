@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>ZigZag Swing Scanner indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="ZigZag Swing Scanner is a Pine Script v6 indicator that draws a ZigZag through confirmed swings, tags each one HH, HL, LH or LL, and scans up to 8…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/zigzag-swing-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ZigZag Swing Scanner indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="ZigZag Swing Scanner is a Pine Script v6 indicator that draws a ZigZag through confirmed swings, tags each one HH, HL, LH or LL, and scans up to 8…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/zigzag-swing-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/zigzag-swing-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ZigZag Swing Scanner for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/zigzag-swing-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"ZigZag Swing Scanner for TradingView","item":"https://www.dailyscalper.net/tools/zigzag-swing-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/zigzag-swing-pro-pine/#app","name":"ZigZag Swing Scanner for TradingView","description":"ZigZag Swing Scanner is a Pine Script v6 indicator that draws a ZigZag through confirmed swings, tags each one HH, HL, LH or LL, and scans up to 8 symbols on 3 timeframes for their newest swing.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-22","dateModified":"2026-12-22","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/zigzag-swing-pro-pine","offers":{"@type":"Offer","price":"49","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/zigzag-swing-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/zigzag-swing-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/zigzag-swing-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/zigzag-swing-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#zigzag-swing-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/zigzag-swing-scanner.png" alt="ZigZag Swing Scanner for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">ZigZag Swing Scanner for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">49 USD</span><span class="tag">Updated 2026-12-22</span></div>
+    <p class="lede" style="margin-top:1rem">Higher-timeframe swings, the OTE pocket and Fibonacci levels of the last leg, swing statistics, and a scanner for up to 8 symbols on 3 timeframes. A map, not a signal.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/zigzag-swing-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/zigzag-swing-pine/">Free edition</a><a class="btn btn--ghost" href="/tools/zigzag-swing-scanner/">MT5 edition</a><a class="btn btn--ghost" href="/tools/zigzag-swing-scanner-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/zigzag-swing-pro-pine/cover-01.webp"><img src="/assets/products/zigzag-swing-pro-pine/cover-01.webp" alt="ZigZag Swing Scanner for TradingView: Swings, OTE pocket and a scanner" width="1200" height="675" loading="eager"></a><figcaption>Swings, OTE pocket and a scanner</figcaption></figure>
+      <figure><a href="/assets/products/zigzag-swing-pro-pine/cover-02.webp"><img src="/assets/products/zigzag-swing-pro-pine/cover-02.webp" alt="ZigZag Swing Scanner for TradingView: Scanner and stats on BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Scanner and stats on BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/zigzag-swing-pro-pine/cover-03.webp"><img src="/assets/products/zigzag-swing-pro-pine/cover-03.webp" alt="ZigZag Swing Scanner for TradingView: The OTE pocket of the last leg" width="1200" height="675" loading="lazy"></a><figcaption>The OTE pocket of the last leg</figcaption></figure>
+      <figure><a href="/assets/products/zigzag-swing-pro-pine/cover-04.webp"><img src="/assets/products/zigzag-swing-pro-pine/cover-04.webp" alt="ZigZag Swing Scanner for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/zigzag-swing-pro-pine/cover-05.webp"><img src="/assets/products/zigzag-swing-pro-pine/cover-05.webp" alt="ZigZag Swing Scanner for TradingView: Set up the scanner" width="1200" height="675" loading="lazy"></a><figcaption>Set up the scanner</figcaption></figure>
+      <figure><a href="/assets/products/zigzag-swing-pro-pine/cover-06.webp"><img src="/assets/products/zigzag-swing-pro-pine/cover-06.webp" alt="ZigZag Swing Scanner for TradingView: The OTE pocket" width="1200" height="675" loading="lazy"></a><figcaption>The OTE pocket</figcaption></figure>
+      <figure><a href="/assets/products/zigzag-swing-pro-pine/cover-07.webp"><img src="/assets/products/zigzag-swing-pro-pine/cover-07.webp" alt="ZigZag Swing Scanner for TradingView: Setups to start from" width="1200" height="675" loading="lazy"></a><figcaption>Setups to start from</figcaption></figure>
+      <figure><a href="/assets/products/zigzag-swing-pro-pine/cover-08.webp"><img src="/assets/products/zigzag-swing-pro-pine/cover-08.webp" alt="ZigZag Swing Scanner for TradingView: Chart and scanner alerts" width="1200" height="675" loading="lazy"></a><figcaption>Chart and scanner alerts</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>ZigZag Swing Scanner</strong> is a Pine Script v6 indicator that draws a ZigZag through confirmed swings, tags each one HH, HL, LH or LL, and scans up to 8 symbols on 3 timeframes for their newest swing. It adds the swings of a higher timeframe, the OTE pocket and Fibonacci levels of the last confirmed leg, and a table of swing statistics.</p>
+<p>A swing is drawn when a closed bar confirms it and is final after that. It describes what price has already done: it is a map, not a signal.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and a personal-use licence. It is added from source in the TradingView Pine Editor, so it works on every plan, including the free Basic plan. One-time price, 12 months of updates.</p>
+<h3>In plain words</h3>
+<p>Price moves in waves. A swing is a turning point: a swing high where an up wave ends, or a swing low where a down wave ends. A ZigZag joins these turning points with straight lines. This indicator names each swing by comparing it with the one before (HH higher high, LH lower high, HL higher low, LL lower low) and says whether the structure is up, down or mixed. Many ZigZag lines move their last leg after the fact; here a swing is shown only after a closed bar has confirmed it.</p>
+<p>The Pro edition adds the numbers and the context around the waves: how big the legs usually are on this chart, how far the forming leg has come back, the structure of a higher timeframe, Fibonacci levels, and a scanner that shows the newest swing of each symbol and timeframe in one table.</p>
+<p>It also marks the OTE pocket. After an up leg, price often gives part of it back. Many traders watch the zone between 62% and 79% of that leg, the optimal trade entry area. The indicator draws that zone for the last confirmed leg and tells you whether price is waiting for it, inside it, or has closed through it. It is a way to read the chart, not a signal (see the numbers further down).</p>
+<h3>What you see on the chart</h3>
+<ol>
+<li>The ZigZag line in a quiet grey-blue, a tag at each swing (HH and HL in the rising colour, LH and LL in the falling colour, H and L in grey), and the forming leg as a dashed line with a small arrow.</li>
+<li>Higher-timeframe swings as fainter dotted lines with tags such as <code>H4 HH</code>, from closed higher-timeframe bars only. The timeframe is one step up from the chart, or your choice.</li>
+<li>The OTE box of the last confirmed leg: a tinted box from 0.62 to 0.79 of the leg, a thin line at 0.705, the prices on the right and a state text: <code>OTE WAITING</code>, <code>OTE IN ZONE</code> with how deep the close is, or <code>OTE FAILED</code>. Up to 10 earlier pockets stay as faint outlines with the word held or failed, and the higher-timeframe leg's pocket is a dotted outline.</li>
+<li>Fibonacci levels of the last confirmed leg (0.382, 0.5, 0.618 and 0.786 by default, or the levels you type, optional 1.272 and 1.618 extensions) with their prices.</li>
+<li>A status pill at the top right: structure, last swing, higher-timeframe structure and the pocket state.</li>
+<li>A <strong>scanner table</strong>: symbols down, three timeframes across (H1, H4 and D1 by default) and an OTE column for the first timeframe. Each cell shows the newest confirmed swing and the closed bars since it was confirmed, for example <code>HL 3</code>. Green when that timeframe's structure is up, red when down, grey when mixed, brighter for the first 2 bars. A timeframe below the chart's shows n/a.</li>
+<li>A <strong>notes table</strong> (bottom, same side): completed legs, median leg in ATR and bars, up and down legs, the forming leg's retracement and its percentile among past legs, the current HH-HL or LH-LL run, and, with the pocket on, the pocket state now, its hold rate and how it compares with pockets at other depths of the same legs. It ends with "Descriptive only: not a signal."</li>
+</ol>
+<h3>Worked example with round numbers</h3>
+<p>These numbers are made up to show the rules; they are not a quote. EURUSD H1, default rule: ATR is 0.0010 and the reversal is 2.5 ATR, so 0.0025. Price runs up and the highest high so far is 1.1050. The last confirmed high was 1.1040. A closed bar has a low of 1.1025, which is 0.0025 below 1.1050. That confirms a swing high at 1.1050 on that bar, tagged HH because 1.1050 is above 1.1040. Say the leg up from the last swing low at 1.1000 is 0.0050 long. The OTE pocket is 0.62 to 0.79 of that leg back from the top: from 1.1019 down to 1.10105. A bar whose low reaches 1.1019 enters the pocket; a close below 1.10105 fails it. If the pocket was entered and no close went below 1.10105 before the next swing is confirmed, it counts as held, and the alert says so on that confirming bar.</p>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code, drawn on the price chart, with a scanner table and a notes table</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Swing rules:</strong> ATR reversal (default), pivot bars, or depth / deviation / backstep</li>
+<li><strong>When a swing is final:</strong> when the closed bar that confirms it has closed. Nothing is confirmed on the forming bar.</li>
+<li><strong>What moves:</strong> the dashed forming leg, the pill on the forming bar and the pocket's depth text. A confirmed swing never changes.</li>
+<li><strong>Alerts:</strong> yes, one combined message per closed bar plus six single conditions: new swing, structure up, structure down, pocket entered, pocket held, pocket failed. Optional: a new swing in any scanner cell.</li>
+<li><strong>Trades:</strong> no, it only draws, tags and alerts</li>
+<li><strong>Cost on TradingView:</strong> 25 request.security calls (24 scanner cells and 1 higher timeframe; TradingView Basic allows 40), 10 plots, 6 alert conditions, runs on the newest 2,000 chart bars</li>
+<li><strong>Tested on:</strong> EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open ZigZagSwingScanner.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>, then <strong>Add to chart</strong>. It appears on the price chart as "ZigZag Scanner".</li>
+<li>Leave the swing rule on ATR reversal (2.5 ATR adapts to each symbol and timeframe). M15 to D1 shows clear waves with the defaults.</li>
+<li>Type your own scanner symbols (up to 8) and timeframes in the settings, or leave the defaults. The higher timeframe is automatic.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who read price as waves, want the swings named the same way every time, and want to see the newest swing of several symbols and timeframes in one table. Not for anyone who wants an automatic strategy or a promised hit rate.</p>
+<h3>How it works under the hood</h3>
+<p>Every swing has a swing bar, where its high or low sits, and a confirm bar, the closed bar on which it became known. Swings alternate high, low, high, low. The indicator works on closed bars only.</p>
+<ul>
+<li><strong>ATR reversal (ATR 14, 2.5 x):</strong> a closed bar whose low is at least the multiple times ATR below the running high confirms it (mirrored for lows). The delay is not fixed: it is the first closed bar that reverses far enough.</li>
+<li><strong>Pivot bars (10 left, 5 right):</strong> a high above the bars on its left and not below the bars on its right; known exactly the right-hand number of bars later. A same-side pivot that is more extreme inserts the lowest low between the two as a low swing.</li>
+<li><strong>Depth / deviation / backstep (12, 5 ticks, 3):</strong> the classic ZigZag inputs, but a swing appears only once it is confirmed, at least the backstep bars after its swing bar.</li>
+<li><strong>Labels and structure:</strong> a high is HH if above the previous confirmed high, otherwise LH; a low is LL if below the previous confirmed low, otherwise HL. Structure is up with HH and HL, down with LH and LL, otherwise mixed.</li>
+<li><strong>OTE pocket:</strong> a leg runs between two consecutive confirmed swings. The pocket is 0.62 to 0.79 of the leg measured back from its end, with a middle line at 0.705. Entered: a closed bar's wick reaches 0.62. Failed: a close beyond 0.79 (a wick does not count). Held: entered, and no close beyond 0.79 before the next swing is confirmed; this is known only on that next swing's confirm bar. A close beyond 0.79 before the pocket is armed makes the leg dead: no box, no alert. An optional sensitive leg rule (ATR 1.5 x) builds the pocket from smaller legs.</li>
+<li><strong>Statistics:</strong> completed legs over the newest bars (at most 2,000), in ATR at the confirm bar. The pocket's hold rate is compared with same-width pockets at depths 0.30, 0.35, 0.40, 0.45, 0.80 and 0.85 of the same legs with a two-proportion z; the words say holds more, holds less, no clear difference, or n too small (under 20 touches).</li>
+<li><strong>Scanner cell:</strong> the same swing rule on that symbol and timeframe, read from the last closed bar of that timeframe, so a cell changes only when that timeframe closes a bar.</li>
+</ul>
+<h3>What a test of the pocket says</h3>
+<p>I measured the pocket on 57,341 legs from six symbols (EURUSD, GBPUSD, USDJPY, GBPJPY, XAUUSD and BTCUSD; H1, H4 and D1 legs; 2013 to 2026; default swing rule). Hold means the wick reached the pocket and no close went beyond it before the next swing. On H1 legs the pocket held 44.2% of 20,381 touches. Pockets of the same width at other depths held 44.7%. H4 legs: 41.2% against 42.3%. D1 legs: 40.7% against 40.2%. The hold rate falls slowly with depth, with no step at 0.62 to 0.79.</p>
+<p>I also tested a limit entry at 0.705 with the stop at the leg start and the target at the leg end. It lost 0.05 R on average after spread (hit rate 27.9%, a random walk would give 29.5%). No edge was found, and nothing was tuned on these results. So the pocket is a reading tool: it tells you where price is in the leg. It does not tell you which way price will go.</p>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Swings:</strong> swing rule; ATR period and multiple; pivot bars left and right; depth, deviation (ticks), backstep</li>
+<li><strong>Display:</strong> zigzag, forming leg, tags, tag detail (default size in ATR and length in bars), swings drawn (100, up to 300), tag size, status pill, three colours, scanner side (right or left)</li>
+<li><strong>Higher timeframe:</strong> on or off, timeframe (empty = one step up), draw its swings</li>
+<li><strong>OTE pocket:</strong> on or off, leg rule (chart or sensitive), start 0.62, end 0.79, middle 0.705, higher-timeframe pocket, earlier pockets shown (4)</li>
+<li><strong>Fibonacci:</strong> on or off, extensions, your own levels</li>
+<li><strong>Statistics:</strong> on or off, bars counted (up to 2,000)</li>
+<li><strong>Scanner:</strong> on or off, 8 symbols, 3 timeframes, alert on a new swing in any cell</li>
+<li><strong>Alerts:</strong> new swing, structure change, only swings that agree with the higher-timeframe structure, pocket entered, held, failed</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick ZigZag Swing Scanner as the condition. Then choose <strong>Any alert() function call</strong> (one message per closed bar, for example <code>ZigZag Swing Scanner EURUSD 60: new swing HH at 1.10500 (2026-01-12 15:00);</code>) or one of the six single conditions. Free TradingView plans limit how many alerts can be active at once; TradingView may show its "may not function as intended" icon next to alert() alerts. The scanner alert is one combined message per chart bar that lists up to 5 cells, because Pine alert() fires once per bar.</p>
+<h3>How it was tested</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime (not TradingView's own engine). Data: the latest 6,000 closed bars of EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (9 series, broker history). The default settings run on all 9 series; the other settings, the request checks, the history cap and the repaint check run on three of them (EURUSD H1, XAUUSD H4, BTCUSD M15), because each run of this script takes minutes.</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Seven settings (ATR, ATR 10 x 1.5, pivot, depth, sensitive leg rule, sensitive plus pivot 5/2, pocket 0.50 to 0.75), 8 plotted values per bar:</strong> 0 mismatches in 1,296,000 values (17,007 swings and 16,812 OTE events)</li>
+<li><strong>Every swing found, the forming leg and the 17 statistics numbers of the notes table:</strong> 0 swing-record mismatches in 17,007 swings; forming leg wrong in 0 of 27 series; 0 of 459 statistics numbers differ</li>
+<li><strong>First scanner request and the higher-timeframe request, run on the chart's own bars (9 and 17 values per bar):</strong> 0 mismatches in 486,000 scanner-request values and 0 in 918,000 higher-timeframe values (3 configurations, 3 series)</li>
+<li><strong>History cap (series cut to 2,000 bars, newest 200 values compared with the full run):</strong> 3,600 of 3,600 equal</li>
+<li><strong>Repaint (re-run on the series cut at 3 points, confirmed values compared with the full run):</strong> 0 of 5,820,804 values changed (plots and swing records, 4 configurations, 3 series); forming leg on 36 cut series: 0 differ from the reference</li>
+</ul>
+<p>Not covered by these numbers: the other 23 scanner requests (same function, other symbols), the table text and colours, the tags, lines and boxes, alerts firing, and other symbols, timeframes and data feeds.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>A swing is confirmed late by design.</strong> With the default rule, price must reverse 2.5 ATR first. The ZigZag always trails price, and the tag and line point are put on the swing bar when it is confirmed.</li>
+<li><strong>The pocket follows a late-confirmed leg.</strong> With the default rule price is often already inside the pocket when the box appears.</li>
+<li><strong>The dashed forming leg is not final.</strong> It moves until the next swing is confirmed.</li>
+<li><strong>Statistics count only this chart's history</strong> (the newest 2,000 bars at most). Few legs give wide error bars: look at n.</li>
+<li><strong>Scanner size:</strong> 8 symbols x 3 timeframes at most, because TradingView Basic allows 40 request.* calls and a limited calculation time for the whole script. A cell cannot open a chart when clicked; type each symbol in its input. A timeframe below the chart's is not scanned and shows n/a.</li>
+<li><strong>The script runs on the newest 2,000 chart bars</strong>, so swings and cells start there; this keeps it inside the free plan's time limit. If TradingView still reports that it takes too long, switch the scanner off or leave fewer symbols.</li>
+<li><strong>Compared with the MetaTrader edition:</strong> no values on the swing bar are plotted (Pine cannot write a plot back to an earlier bar), and the scanner symbols are inputs (8) rather than a Market Watch list.</li>
+<li><strong>The chart must be time-based</strong> (no Renko, range or tick charts).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> A swing is never moved or removed once it is confirmed, and every value, cell and alert uses closed bars. Like every ZigZag, the tag and line point appear some bars after the turn because they are drawn on the swing bar when it is confirmed. The forming leg, the pill on the forming bar and the pocket's depth text move by design.</li>
+<li><strong>Is the OTE pocket a buy or sell signal?</strong> No. It marks a zone and reports what price did there, on closed bars. The test above found no edge in it, so use it as a map, not as a rule.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes, from source in the Pine Editor. It runs on the newest 2,000 chart bars to keep the calculation short.</li>
+<li><strong>Is there a free version?</strong> Yes: <a href="/tools/zigzag-swing-pine/">ZigZag Swing Labels</a> has the ZigZag, the swing tags, the structure and the alerts.</li>
+<li><strong>Can I share or republish it?</strong> No. It is licensed for your personal use (see the EULA in the download). You may change it for your own private use.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels, Pine Script v6 Indicator (Source Code)</a> (free): session boxes and the previous day and week levels beside the swing tags.</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro, Pine Script v6 Indicator (Source Code)</a>: order blocks and sessions with a scanner, for the structure around a swing.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/zigzag-swing-pine/">ZigZag Swing Labels</a> (free)</li>
+<li><a href="/tools/session-levels-pine/">Session Levels</a> (free)</li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro</a></li>
+</ul>
+<h3>Maker and full notes</h3>
+<p>Made by Allan Niñal. Full notes, screenshots and the MetaTrader editions: <a href="https://dailyscalper.net/tools/zigzag-swing-pro-pine/">dailyscalper.net/tools/zigzag-swing-pro-pine</a> and <a href="https://www.allanninal.dev/tradingview/" target="_blank" rel="noopener">allanninal.dev/tradingview</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get ZigZag Swing Scanner for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/zigzag-swing-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="trend|levels" data-seq="217187" data-name="zigzag swing labels for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/zigzag-swing-labels.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/zigzag-swing-pine/">ZigZag Swing Labels for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Levels</span></div>
+          </div>
+        </div>
+        <p style="margin:0">A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, with the structure shown as up, down or mixed. Swings are confirmed on closed bars.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/zigzag-swing-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/zigzag-swing-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="49" data-types="trend|multi-timeframe|multicurrency" data-seq="216040" data-name="zigzag swing scanner">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/zigzag-swing-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/zigzag-swing-scanner/">ZigZag Swing Scanner</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">49 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds swing statistics (how big the legs usually are and how far the forming leg has come back), the swings of a higher timeframe, Fibonacci levels of the last leg, and a scanner of the newest swing across symbols…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/zigzag-swing-scanner/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/216040" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="49" data-types="trend|multi-timeframe|multicurrency" data-seq="216046" data-name="zigzag swing scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/zigzag-swing-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/zigzag-swing-scanner-mt4/">ZigZag Swing Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">49 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds swing statistics (how big the legs usually are and how far the forming leg has come back), the swings of a higher timeframe, Fibonacci levels of the last leg, and a scanner of the newest swing across symbols…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/zigzag-swing-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/216046" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
