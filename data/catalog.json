@@ -4968,17 +4968,110 @@
    "text": "The 9-13 sequential count on closed bars: setup numbers 1-9 and countdown numbers 1-13.",
    "page": null,
    "seq": 217139
+  },
+  {
+   "id": "tv-ichimoku-alignment-pine",
+   "name": "Ichimoku Alignment for TradingView",
+   "family": "ichimoku-alignment-signals",
+   "family_name": "Ichimoku Alignment",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/ichimoku-alignment-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "ichimoku-alignment-signals",
+   "text": "Ichimoku drawn on the chart with a score from -5 to +5 for how many of its five facts agree, and marks for the Tenkan/Kijun cross, the close leaving the cloud and 5/5. Closed bars only.",
+   "page": null,
+   "seq": 217187
+  },
+  {
+   "id": "tv-ichimoku-alignment-pro-pine",
+   "name": "Ichimoku Alignment Pro for TradingView",
+   "family": "ichimoku-alignment-signals",
+   "family_name": "Ichimoku Alignment",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 65,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/ichimoku-alignment-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "ichimoku-alignment-scanner",
+   "text": "The five-fact Ichimoku score for up to 6 symbols in 4 timeframes in a scanner table, with the Kijun of a higher timeframe on the chart and cell alerts. Runs the same rules itself: no free script needed.",
+   "page": null,
+   "seq": 217187
+  },
+  {
+   "id": "tv-oscillator-zone-pine",
+   "name": "Oscillator Zone Map for TradingView",
+   "family": "oscillator-zone-map",
+   "family_name": "Oscillator Zone",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/oscillator-zone-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "oscillator-zone-map",
+   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in a sub-window with its overbought and oversold zones shaded, entry and exit marks, and a strip of higher timeframes.",
+   "page": null,
+   "seq": 217187
+  },
+  {
+   "id": "tv-oscillator-zone-pro-pine",
+   "name": "Oscillator Zone Pro for TradingView",
+   "family": "oscillator-zone-map",
+   "family_name": "Oscillator Zone",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 39,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/oscillator-zone-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "oscillator-zone-scanner",
+   "text": "One of twelve oscillators with zones, a scanner table for up to 6 symbols in 4 timeframes with an optional volume-flow row, and a 'what followed' history block. A zone map, not a signal.",
+   "page": null,
+   "seq": 217187
   }
  ],
  "counts": {
-  "editions": 203,
-  "free": 102,
-  "paid": 101,
+  "editions": 207,
+  "free": 104,
+  "paid": 103,
   "platform:MT5": 93,
   "platform:MT4": 90,
-  "platform:TV": 20,
+  "platform:TV": 24,
   "kind:ea": 21,
-  "kind:indicator": 167,
+  "kind:indicator": 171,
   "kind:utility": 15
  }
 }
