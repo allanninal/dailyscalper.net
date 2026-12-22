@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-22T12:25:18.053Z",
- "feedAt": "2026-12-22T12:15",
+ "generatedAt": "2026-12-22T16:20:09.913Z",
+ "feedAt": "2026-12-22T16:15",
  "setups": [
+  {
+   "id": "884170384769932_122164017909083453",
+   "folder": "2026-12-22-daily-s2-re1601-ge",
+   "key": "ge",
+   "kind": "daily",
+   "session": "s2-re1601-ge",
+   "sym": "GE",
+   "title": "GE AEROSPACE · GE",
+   "side": "buy",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    343.6,
+    344.7
+   ],
+   "sl": 341.35,
+   "tp1": 349.77,
+   "tp2": 352.55,
+   "from_utc": "2026-12-21T12:00",
+   "to_utc": "2026-12-22T21:00",
+   "posted_utc": "2026-12-22T16:10",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122164017909083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163979797083453",
    "folder": "2026-12-22-daily-x3",
