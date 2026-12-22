@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-21T21:05:08.081Z",
- "feedAt": "2026-12-21T21:00",
+ "generatedAt": "2026-12-22T08:05:05.830Z",
+ "feedAt": "2026-12-22T08:00",
  "setups": [
+  {
+   "id": "884170384769932_122163979797083453",
+   "folder": "2026-12-22-daily-x3",
+   "key": "gbpcad",
+   "kind": "daily",
+   "session": "x3",
+   "sym": "GBPCAD",
+   "title": "GBP/CAD",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 5,
+   "entry": [
+    1.835,
+    1.8354
+   ],
+   "sl": 1.8366,
+   "tp1": 1.83229,
+   "tp2": 1.831,
+   "from_utc": "2026-12-21T12:00",
+   "to_utc": "2026-12-22T21:00",
+   "posted_utc": "2026-12-22T07:58",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122163979797083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122163918105083453",
    "folder": "2026-12-21-daily-s2-re1600-cmcsa",
