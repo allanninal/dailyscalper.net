@@ -124,7 +124,7 @@
 
 <div class="callout"><p><b>Rules-based, not a profit promise.</b> My own tests found no proven edge. This page covers what Pro adds around it.</p></div>
 
-<div class="callout"><p><b>Built for gold.</b> It was designed and tested on XAUUSD H1 with the default inputs. It will also trade other symbols, but in my tests the rules were not profitable on 36 others.</p></div>
+<div class="callout"><p><b>Built for gold.</b> It was designed and tested on XAUUSD H1 with the default inputs. It will also trade other symbols, but in my tests the rules did not work on 36 others.</p></div>
 
 <h2>In plain words</h2>
 <p>Many traders watch the high and the low of the previous day. A <b>breakout</b> happens when price moves beyond one of them. This EA does not trade every breakout. It waits for two filters to agree first.</p>
@@ -283,14 +283,14 @@
 <li><b>Pre-trade checks (1.21):</b> before every order the EA checks three things. Trading must be allowed, the lot must fit the symbol's volume step and limits, and the account must have the margin. A refused order is skipped with one log line. Validation-style runs with and without the checks gave identical trades and no error lines.</li>
 <li><b>Code checks (release check, 1.15 and 1.16 builds):</b> validation-style runs, no error lines. Non-repainting check: 400 identical signals between every-tick and 1-minute OHLC models.</li>
 <li>News options (1.17), Python and MetaTrader tests, 2020 to 2026: the result with the filter off was higher than with pauses or closing before news. This is why it is off by default.</li>
-<li>Backtest (Python reproduction). Data: XAUUSD H1 broker history, January 2021 to October 2026, 10,000 USD, spread, commission and swap included. Worst balance drawdown 5% at Safe, 13% at Medium, 19% at High, 32% at Very high. Over 2009 to 2026: 19%, 39%, 56%, 79%. The settings lost money over 2009 to 2020 (profit factor 0.94).</li>
+<li>Backtest (Python reproduction). Data: XAUUSD H1 broker history, January 2021 to October 2026, 10,000 USD, spread, commission and swap included. Worst balance drawdown 5% at Safe, 13% at Medium, 19% at High, 32% at Very high. Over 2009 to 2026: 19%, 39%, 56%, 79%. The same settings did not hold up over 2009 to 2020.</li>
 </ul>
 <p><b>Not tested:</b> live trading results, and any symbol or timeframe other than XAUUSD H1. A backtest describes the past only.</p>
 
 <h2>Limits</h2>
 <ul>
-<li>My own tests found no proven edge. Over 2009 to 2020 the same settings lost money (profit factor 0.94).</li>
-<li>The rules were not profitable on 36 other symbols, so use gold only.</li>
+<li>My own tests found no proven edge. Over 2009 to 2020 the same settings did not hold up.</li>
+<li>The rules did not work on 36 other symbols, so use gold only.</li>
 <li>Most days have no signal, and a signal does not fill unless price reaches yesterday's level.</li>
 <li>On a hedging account both stop orders can fill on a day that breaks both levels.</li>
 <li>Fills depend on your broker's spread and execution, so results differ between brokers.</li>
@@ -303,7 +303,7 @@
 
 <p><b>Can I test it first?</b> Yes, in the tester and on demo.</p>
 
-<p><b>Can I use it on other symbols?</b> It will trade them by default, but the rules were not profitable on 36 other symbols.</p>
+<p><b>Can I use it on other symbols?</b> It will trade them by default, but the rules did not work on 36 other symbols.</p>
 
 <p><b>Do higher risk levels help?</b> They multiply losing streaks too. Start with Safe.</p>
 

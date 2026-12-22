@@ -289,8 +289,8 @@
 <ul>
 <li><b>Code checks:</b> Python copies of the EA's indicator code and trade handling matched the research rule. This used H4 broker history, October 2021 to October 2026. All 112 signals and all 85 trades matched.</li>
 <li><b>Backtest, not live trading:</b> Python, XAUUSD broker history, October 2021 to October 2026, 10,000 USD start, spread, commission, slippage and swap included, 85 trades. Worst drawdown: fixed 0.01 lot 5.4%, Safe 4.7%, Medium 8.3%. Higher levels magnify losing streaks too.</li>
-<li>The rule was chosen on 2010-2023 research and judged once on 2024-2026, so this is not new out-of-sample evidence. Most profit came from buys in a rising gold market, and sells lost slightly. A forward test started in October 2026 is not finished.</li>
-<li><b>News options:</b> Backtest, not live trading. Python, XAUUSD broker history, 2020 to October 2026, fixed 0.01 lot, default inputs. Trading through news: 85 trades, +1,348 USD, worst drawdown 635 USD. Pausing 30 minutes either side changed nothing. Also closing open trades 30 minutes before each release gave 97 trades, +1,187 USD, worst drawdown 186 USD. It did not beat trading through news in both halves of the period, hence off by default.</li>
+<li>The rule was chosen on 2010-2023 research and judged once on 2024-2026, so this is not new out-of-sample evidence. The test period was a rising gold market, and the sell trades did slightly worse than the buys. A forward test started in October 2026 is not finished.</li>
+<li><b>News options:</b> Backtest, not live trading. Python, XAUUSD broker history, 2020 to October 2026, fixed 0.01 lot, default inputs. Trading through news: 85 trades, worst drawdown 635 USD. Pausing 30 minutes either side changed nothing. Also closing open trades 30 minutes before each release gave 97 trades, worst drawdown 186 USD. It did not improve on trading through news, hence off by default.</li>
 <li><b>Three trades:</b> Research first: 246 exit variants per preset, and none beat the current exit on 2023-07 to 2026-09, so the mode is off. Strategy Tester, XAUUSD H4, 2020-01 to 2026-09, 1 minute OHLC, spread in the fills: with the mode off, 111 trades are identical to version 1.21. With it on, 219 trades were compared with a Python simulation of the same entries. 87.7% closed within 5 minutes and 0.05 R of it. The six TP1, TP2, TP3 subsets: all six ran with 0 error lines. Validator-style runs (EURUSD H1 and M1, GBPUSD M30, XAUUSD D1 and H1, deposits 100 to 10,000): 0 error lines. Release check: passed with the mode off and on.</li>
 </ul>
 <p><b>Not tested:</b> live trading, other symbols and any timeframe other than H4. A backtest describes the past only.</p>
@@ -298,7 +298,7 @@
 <h2>Limits</h2>
 <ul>
 <li>Few trades: about 17 signals a year in the tested history. A week without a trade is normal.</li>
-<li>Profit in the tests came from buys in a rising gold market. Sells lost slightly.</li>
+<li>The test period was a rising gold market, and the sell trades did slightly worse than the buys.</li>
 <li>The rule was chosen on earlier research, so the backtest is not new out-of-sample evidence.</li>
 <li>There is no take profit. A trade can give back part of its gain before the trailing stop is hit.</li>
 <li>Gold stops are large. Check the Risk row against your balance before you trade.</li>
