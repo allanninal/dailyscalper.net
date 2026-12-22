@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T08:05:05.830Z",
+ "generatedAt": "2026-12-22T08:11:49.213Z",
  "feedAt": "2026-12-22T08:00",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122163979797083453",
-   "video": null
+   "video": {
+    "id": "kFeMB6LkbkQ",
+    "title": "Where I'm wrong on GBP/CAD today"
+   }
   },
   {
    "id": "884170384769932_122163918105083453",
