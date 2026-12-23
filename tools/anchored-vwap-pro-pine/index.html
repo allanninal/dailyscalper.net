@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Anchored VWAP Scanner indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Anchored VWAP Scanner is a Pine Script v6 indicator that draws volume-weighted average price lines from up to eight anchors at once, each with two bands…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/anchored-vwap-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Anchored VWAP Scanner indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Anchored VWAP Scanner is a Pine Script v6 indicator that draws volume-weighted average price lines from up to eight anchors at once, each with two bands…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/anchored-vwap-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/anchored-vwap-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Anchored VWAP Scanner for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/anchored-vwap-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Anchored VWAP Scanner for TradingView","item":"https://www.dailyscalper.net/tools/anchored-vwap-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/anchored-vwap-pro-pine/#app","name":"Anchored VWAP Scanner for TradingView","description":"Anchored VWAP Scanner is a Pine Script v6 indicator that draws volume-weighted average price lines from up to eight anchors at once, each with two bands, adds stretch-and-return, pinch and confluence readings and optional pullback zones, and scans up to 6 symbols on 3 timeframes in a table on the","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/anchored-vwap-pro-pine","offers":{"@type":"Offer","price":"49","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/anchored-vwap-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/anchored-vwap-bands-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/anchored-vwap-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/anchored-vwap-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#anchored-vwap-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/anchored-vwap-bands-scanner.png" alt="Anchored VWAP Scanner for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Anchored VWAP Scanner for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">49 USD</span><span class="tag">Updated 2026-12-23</span></div>
+    <p class="lede" style="margin-top:1rem">VWAP lines from up to eight anchors at once, each with two bands, stretch-and-return, pinch and confluence readings, optional pullback zones, and a scanner for up to 6 symbols on 3 timeframes. Runs the same rules itself: no free script needed.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/anchored-vwap-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/anchored-vwap-pine/">Free edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/anchored-vwap-pro-pine/cover-01.webp"><img src="/assets/products/anchored-vwap-pro-pine/cover-01.webp" alt="Anchored VWAP Scanner for TradingView: Anchored VWAP lines and a scanner" width="1200" height="675" loading="eager"></a><figcaption>Anchored VWAP lines and a scanner</figcaption></figure>
+      <figure><a href="/assets/products/anchored-vwap-pro-pine/cover-02.webp"><img src="/assets/products/anchored-vwap-pro-pine/cover-02.webp" alt="Anchored VWAP Scanner for TradingView: Scanner on BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Scanner on BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/anchored-vwap-pro-pine/cover-03.webp"><img src="/assets/products/anchored-vwap-pro-pine/cover-03.webp" alt="Anchored VWAP Scanner for TradingView: Closed bars only: lines never repaint" width="1200" height="675" loading="lazy"></a><figcaption>Closed bars only: lines never repaint</figcaption></figure>
+      <figure><a href="/assets/products/anchored-vwap-pro-pine/cover-04.webp"><img src="/assets/products/anchored-vwap-pro-pine/cover-04.webp" alt="Anchored VWAP Scanner for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/anchored-vwap-pro-pine/cover-05.webp"><img src="/assets/products/anchored-vwap-pro-pine/cover-05.webp" alt="Anchored VWAP Scanner for TradingView: Set up the scanner" width="1200" height="675" loading="lazy"></a><figcaption>Set up the scanner</figcaption></figure>
+      <figure><a href="/assets/products/anchored-vwap-pro-pine/cover-06.webp"><img src="/assets/products/anchored-vwap-pro-pine/cover-06.webp" alt="Anchored VWAP Scanner for TradingView: How to read a cell" width="1200" height="675" loading="lazy"></a><figcaption>How to read a cell</figcaption></figure>
+      <figure><a href="/assets/products/anchored-vwap-pro-pine/cover-07.webp"><img src="/assets/products/anchored-vwap-pro-pine/cover-07.webp" alt="Anchored VWAP Scanner for TradingView: Pullback zones and results" width="1200" height="675" loading="lazy"></a><figcaption>Pullback zones and results</figcaption></figure>
+      <figure><a href="/assets/products/anchored-vwap-pro-pine/cover-08.webp"><img src="/assets/products/anchored-vwap-pro-pine/cover-08.webp" alt="Anchored VWAP Scanner for TradingView: Settings to start from" width="1200" height="675" loading="lazy"></a><figcaption>Settings to start from</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Anchored VWAP Scanner</strong> is a Pine Script v6 indicator that draws volume-weighted average price lines from up to eight anchors at once, each with two bands, adds stretch-and-return, pinch and confluence readings and optional pullback zones, and scans up to <strong>6 symbols on 3 timeframes</strong> in a table on the price chart.</p>
+<p>It builds on the free Anchored VWAP Signals: the same VWAP and band rules and closed-bar logic, plus the swing high and swing low as separate lines, the open of a day, week, month, quarter or year, the last structure break (BOS or CHoCH), up to four bars you choose, a Fibonacci multiplier preset, an equal-weight option, a dashboard and the scanner. A VWAP is a reference level, not a signal: it shows where the volume-weighted average price since the anchor stands, not where price goes next.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and a personal-use licence. It is added from source in TradingView's Pine Editor, so it works on every plan, including the free Basic plan. One-time price, 12 months of updates.</p>
+<h3>In plain words</h3>
+<p>An anchored VWAP starts at a bar you care about and averages the price, weighted by volume, from there on. The scanner version draws several of them together, so you can see where the last swing high, the last swing low, the week open and an event candle all sit, how far price is from each in standard deviations, and where they bunch together. When the two swing lines close in on price it flags a pinch; when price stretches beyond a band and closes back inside it flags a stretch and return; when several lines sit within half an ATR of each other it names the group.</p>
+<p>A swing and a structure break are known late: a swing needs bars on its right side, and a break is known on the bar whose close goes beyond. The readings describe history; they are not a forecast.</p>
+<h3>What you see</h3>
+<ol>
+<li>On the price chart: up to eight lines with a dotted band 1 and band 2, a dot on each anchor bar (older anchors paler) and a label past the newest bar with the line's name, price, distance in pips, position in SD and age.</li>
+<li>Markers for a close crossing a line, a bar reaching the touch band, a stretch and return and a pinch that resolves.</li>
+<li><strong>Pullback zones</strong> (off by default): on one line you pick, the entry zone, targets 1 and 2, a reclaim arrow and a result tag (held, failed or timed out), and a dashboard row for how often the band held on this chart.</li>
+<li>A <strong>dashboard</strong>: how many lines are below and above price, the nearest line, the pinch, the confluence group, the pullback setup now and the band-held count.</li>
+<li>A <strong>scanner table</strong> (right side by default, or left): symbols down, timeframes across. Each cell shows the position of the close against the VWAP of that symbol's last swing in SD, a tint for the state (green above band 1, red below the lower band 1, grey between), a cross marker and a pullback flag. A timeframe below the chart's shows <code>n/a</code>.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code, drawn on the price chart with a dashboard and a scanner table</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Anchors:</strong> the last swing high, the last swing low, the open of a day, week, month, quarter or year, the last structure break (BOS and CHoCH, or one kind; anchored at the broken swing or the break bar), and up to four chosen bars by date and time</li>
+<li><strong>Bands:</strong> 1.0 and 2.0 SD drawn by default (any multiples from 0.5 to 6.0, or the Fibonacci preset 1.618 / 3.236 / 4.854), a third band for alerts only; equal weight for symbols without volume</li>
+<li><strong>When a value is final:</strong> on the closed bar. The forming bar plots nothing; dots, crosses, touches, stretches, pinches and pullback events never change afterwards. The dashboard shows the state as of the last closed bar</li>
+<li><strong>Scanner:</strong> 6 symbol slots x 3 timeframes (5 symbols filled by default), each cell reads the last closed bar of its own timeframe</li>
+<li><strong>Alerts:</strong> yes, one message per closed bar with an event, an optional scanner alert, plus seven single conditions, all on by default</li>
+<li><strong>Trades:</strong> no, it only draws and alerts</li>
+<li><strong>History:</strong> runs on the newest 2,000 chart bars; each scanner request loads the bars it needs to cover them plus 300 of warm-up</li>
+<li><strong>Requests:</strong> up to 18 for the scanner (TradingView allows 40)</li>
+<li><strong>Tested on:</strong> EURUSD, XAUUSD and BTCUSD on H1, M15 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open AnchoredVwapScanner.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. It appears on the price chart as "Anchored VWAP Scanner" and stays in your own scripts list.</li>
+<li>The defaults work as they are (swing high, swing low, day open and one chosen bar; bands 1.0 and 2.0; scanner on EURUSD, GBPUSD, USDJPY, XAUUSD and BTCUSD on 15 minutes, 1 hour and 4 hours). Replace the symbols with your own in the settings.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who use anchored VWAP from several anchors at once and want one script to show the lines, how far price is from each, where they bunch, and the same reading for a list of symbols. It is not for anyone who wants a trading system or a promised hit rate.</p>
+<h3>How it works under the hood</h3>
+<p>The VWAP is a standard definition; this is my own implementation. Everything is decided on closed bars.</p>
+<ul>
+<li><strong>VWAP and bands:</strong> a running volume-weighted mean of the bar price from the anchor bar to now and the volume-weighted standard deviation around it; a band is the VWAP plus and minus a multiple of it. Equal weight gives every bar a volume of 1.</li>
+<li><strong>Structure break:</strong> a close beyond the newest unbroken swing high (up) or swing low (down), once ATR(14) exists. It is a CHoCH when the break before it went the other way, otherwise a BOS.</li>
+<li><strong>Stretch and return:</strong> the close was beyond the stretch band (band 2 by default) and is now back inside it.</li>
+<li><strong>Pinch:</strong> both swing lines show, the close is between them and the gap between them is narrowing; it resolves when a close is above both or below both.</li>
+<li><strong>Confluence:</strong> the largest group of at least two lines within 0.5 ATR(14) of each other.</li>
+<li><strong>Pullback:</strong> a close beyond band 1 starts a leg; a bar reaching band 1 puts price in the zone; a close back beyond band 1 within 20 bars is the reclaim; target 1 is the leg extreme and target 2 is band 2; a close more than 0.25 SD past the VWAP on the wrong side fails the setup, and 40 bars without target 1 times it out.</li>
+<li><strong>Band-held count:</strong> how many finished setups on the loaded bars reached target 1, with a Wilson 95 % interval against even odds, shown from 30 setups on.</li>
+<li><strong>Scanner cells:</strong> each cell runs the engine on its own symbol and timeframe, on closed bars only, for the last swing line. A cell calculates only what it shows.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Anchors:</strong> swing size, price, equal weight, each of the eight lines on or off, the period, the structure-break kind and anchor bar, the number of chosen bars (0 to 4) and their times</li>
+<li><strong>Bands:</strong> my multipliers or the Fibonacci preset, bands 1 to 3, bands drawn, the band for the touch alert and for stretch and return</li>
+<li><strong>Display:</strong> anchor dots and how many, older anchors paler, right-end labels, dashboard rows, scanner side (line colours are changed in the Style tab)</li>
+<li><strong>Pullback zones:</strong> on or off, the line, the waiting bars, the invalidation, the box, the statistics row, how many arrows and tags are kept, the scanner flag</li>
+<li><strong>Scanner:</strong> on or off, six symbols, three timeframes</li>
+<li><strong>Alerts:</strong> cross, touch, stretch and return, pinch, scanner cross, pullback reclaim</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick Anchored VWAP Scanner as the condition. Then choose one of these:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per closed bar that has an event (and one for a scanner cell that just crossed), with the symbol, timeframe and what happened</li>
+<li><strong>Single conditions</strong> (7): close crosses up, close crosses down, high reaches the upper touch band, low reaches the lower touch band, stretch and return, the pinch resolves, pullback reclaim</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once. TradingView may show its "may not function as intended" icon next to alert() alerts.</p>
+<h3>How it was checked</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime (not TradingView's own engine). Data: 5,000 closed bars each of EURUSD H1, XAUUSD M15 and BTCUSD H4 (3 series, broker history, tick volume).</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Six settings (defaults; all anchors with week, close price, four chosen bars and the pullback on the swing-low line; CHoCH only at the break bar with month and median price; Fibonacci bands with equal weight and quarter; BOS only with the swing-high line off and open-high-low-close price; swing 20 with bands 1.5 / 2.5 / 3.0), 40 plotted values and the cross, touch, stretch, pinch, confluence and pullback values per bar:</strong> 0 mismatches in 6,840,000 values (256,684 events, worst relative difference 1.1e-12)</li>
+<li><strong>Scanner cell (6 values per bar, 3 settings):</strong> 0 mismatches in 270,000 values</li>
+<li><strong>Forming bar:</strong> the last bar treated as the forming bar: 0 mismatches in 1,140,000 values, and it plots nothing</li>
+<li><strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 2,781,372 bar values re-read after the cuts, 0 changed</li>
+<li><strong>History cap:</strong> the chart run on the newest 2,000 bars agrees with the full run after a short warm-up (at most 46 bars), and the scanner cell agrees on the newest 200 bars of all three series</li>
+</ul>
+<p>Values are compared at 1e-9 relative. PineTS has one series, so the scanner cell is tested by running the first call's expression on the chart's own bars; the other 17 cells (same function), the table text and colours, the drawings, TradingView's own session calendar (the tests use the UTC calendar), alerts firing and TradingView's time limit are not covered by these numbers.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>It describes, it does not predict.</strong> A VWAP is the volume-weighted average since a bar. I do not claim that price returns to it, that a stretch, a pinch or a confluence gives a better entry, or that a pullback zone works. The band-held count is history of the loaded bars.</li>
+<li><strong>Tick volume is not traded volume</strong> on forex and CFDs and differs between feeds. Equal weight does not need volume but is then an average of prices, not a VWAP.</li>
+<li><strong>A swing and a structure break are known late</strong>, so their lines start late.</li>
+<li><strong>Scanner symbols must be available</strong> to your TradingView account and data plan; a cell shows - where there is no data. Each filled symbol and timeframe costs one request, and a heavy setup can make TradingView say the script takes too long; turn the scanner off or use fewer symbols then.</li>
+<li><strong>Not in this edition:</strong> a higher-timeframe swing line and a drawn third band.</li>
+<li><strong>Labels can overlap</strong> when lines sit close together; TradingView has no way to keep them apart.</li>
+<li><strong>The chart must be time-based</strong> (no Renko, range or tick charts).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. A value is plotted when its bar closes and never changes afterwards. The forming bar plots nothing; a scanner cell changes only when a bar of its own timeframe closes.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes. You add it from source in the Pine Editor, which every plan has. The Basic plan's calculation time limit is the one thing to watch with the scanner; the defaults load 15 requests.</li>
+<li><strong>Is a stretch, a pinch or a pullback zone a buy or sell signal?</strong> No. They describe what price did against the lines. What you do with that is your decision.</li>
+<li><strong>Can I use it on a symbol without volume?</strong> Yes, with equal weight on; the lines are then an average of prices.</li>
+<li><strong>What is the licence?</strong> Personal use of one buyer: you may change it for your own use; please do not share or republish it on TradingView or elsewhere.</li>
+<li><strong>Do I get updates?</strong> Yes, 12 months of updates on the same download.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/zigzag-swing-pine/">ZigZag Swing Labels, Pine Script v6 Indicator (Free Source Code)</a> (free): labelled swing points, to see the swing the line starts from.</li>
+<li><a href="/tools/session-levels-pine/">Session Levels, Pine Script v6 Indicator (Source Code)</a> (free): session boxes and the previous day and week levels, for context around a line.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/zigzag-swing-pine/">ZigZag Swing Labels, Pine Script v6 Indicator (Free Source Code)</a> (free)</li>
+<li><a href="/tools/session-levels-pine/">Session Levels, Pine Script v6 Indicator (Source Code)</a> (free)</li>
+<li><a href="/tools/opening-range-pine/">Opening Range Levels, Pine Script v6 Indicator (Free Source Code)</a> (free)</li>
+</ul>
+<h3>Free version</h3>
+<p>Anchored VWAP Signals is the free version (three lines, one band, cross and band-touch alerts): <a href="/tools/anchored-vwap-pine/">Anchored VWAP Signals on Gumroad</a>.</p>
+<h3>Maker and full notes</h3>
+<p>Made by Allan Niñal. Full notes, screenshots and the MetaTrader editions: <a href="https://dailyscalper.net/tools/anchored-vwap-pro-pine/">dailyscalper.net/tools/anchored-vwap-pro-pine</a> and <a href="https://www.allanninal.dev/tradingview/" target="_blank" rel="noopener">allanninal.dev/tradingview</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Anchored VWAP Scanner for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/anchored-vwap-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="volumes|levels" data-seq="217210" data-name="anchored vwap signals for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/anchored-vwap-bands-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/anchored-vwap-pine/">Anchored VWAP Signals for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Volumes</span><span class="tag tag--type">Levels</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Volume-weighted average price lines from three anchors, the last confirmed swing, the open of a day, week or month, and a bar you choose, each with a band of volume-weighted standard deviations. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/anchored-vwap-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/anchored-vwap-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="49" data-types="volumes|levels|multicurrency" data-seq="213789" data-name="anchored vwap bands scanner">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/anchored-vwap-bands-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/anchored-vwap-bands-scanner/">Anchored VWAP Bands Scanner</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">49 USD</span><span class="tag tag--type">Volumes</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro draws the VWAP from up to nine anchors at once, with bands at 1, 2 and 3 standard deviations, and adds pinch and confluence detection, a stretch-and-return alert, a dashboard and a scanner of other symbols against…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/anchored-vwap-bands-scanner/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/213789" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="49" data-types="volumes|levels|multicurrency" data-seq="213791" data-name="anchored vwap bands scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/anchored-vwap-bands-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/anchored-vwap-bands-scanner-mt4/">Anchored VWAP Bands Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">49 USD</span><span class="tag tag--type">Volumes</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro draws the VWAP from up to nine anchors at once, with bands at 1, 2 and 3 standard deviations, and adds pinch and confluence detection, a stretch-and-return alert, a dashboard and a scanner of other symbols against…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/anchored-vwap-bands-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/213791" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

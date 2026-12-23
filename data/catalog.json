@@ -5081,7 +5081,7 @@
    "text": "Squeeze dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram and an arrow when a squeeze ends. Closed bars only.",
    "page": null,
    "seq": 217187,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/squeeze-pine/"
   },
   {
    "id": "tv-squeeze-pro-pine",
@@ -5106,7 +5106,7 @@
    "text": "Which of up to 6 symbols are in a volatility squeeze on 4 timeframes, how long, and which way the last squeeze fired, in one scanner table with cell alerts. Runs the same rules itself: no free script needed.",
    "page": null,
    "seq": 217187,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/squeeze-pro-pine/"
   },
   {
    "id": "tv-weis-wave-pine",
@@ -5130,7 +5130,7 @@
    "text": "The volume of each up and down wave added up and labelled, a wave histogram in its own window, and the largest wave of the last 20 marked. Waves are confirmed on closed bars.",
    "page": null,
    "seq": 217187,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/weis-wave-pine/"
   },
   {
    "id": "tv-weis-wave-pro-pine",
@@ -5155,7 +5155,7 @@
    "text": "Wave size set for each chart, rank and effort-versus-result flags per wave, wave statistics, higher-timeframe waves and a scanner for up to 6 symbols on 4 timeframes.",
    "page": null,
    "seq": 217187,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/weis-wave-pro-pine/"
   },
   {
    "id": "tv-zigzag-swing-pine",
@@ -5179,7 +5179,7 @@
    "text": "A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, with the structure shown as up, down or mixed. Swings are confirmed on closed bars.",
    "page": null,
    "seq": 217187,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/zigzag-swing-pine/"
   },
   {
    "id": "tv-zigzag-swing-pro-pine",
@@ -5204,18 +5204,115 @@
    "text": "Higher-timeframe swings, the OTE pocket and Fibonacci levels of the last leg, swing statistics, and a scanner for up to 8 symbols on 3 timeframes. A map, not a signal.",
    "page": null,
    "seq": 217187,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/zigzag-swing-pro-pine/"
+  },
+  {
+   "id": "tv-anchored-vwap-pine",
+   "name": "Anchored VWAP Signals for TradingView",
+   "family": "anchored-vwap-bands-signals",
+   "family_name": "Anchored VWAP Bands Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/anchored-vwap-pine",
+   "store": "Gumroad",
+   "types": [
+    "Volumes",
+    "Levels"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "anchored-vwap-bands-signals",
+   "text": "Volume-weighted average price lines from three anchors, the last confirmed swing, the open of a day, week or month, and a bar you choose, each with a band of volume-weighted standard deviations. Closed bars only.",
+   "page": null,
+   "seq": 217210,
+   "detail": "https://www.dailyscalper.net/tools/anchored-vwap-pine/"
+  },
+  {
+   "id": "tv-anchored-vwap-pro-pine",
+   "name": "Anchored VWAP Scanner for TradingView",
+   "family": "anchored-vwap-bands-signals",
+   "family_name": "Anchored VWAP Bands Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/anchored-vwap-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Volumes",
+    "Levels",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "anchored-vwap-bands-scanner",
+   "text": "VWAP lines from up to eight anchors at once, each with two bands, stretch-and-return, pinch and confluence readings, optional pullback zones, and a scanner for up to 6 symbols on 3 timeframes. Runs the same rules itself: no free script needed.",
+   "page": null,
+   "seq": 217210,
+   "detail": "https://www.dailyscalper.net/tools/anchored-vwap-pro-pine/"
+  },
+  {
+   "id": "tv-connors-rsi-pine",
+   "name": "Connors RSI Signals for TradingView",
+   "family": "connors-rsi",
+   "family_name": "Connors RSI",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/connors-rsi-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "connors-rsi",
+   "text": "The Connors RSI in its own sub-window with levels at 10 and 90, dots while the value is at an extreme, and an arrow on the closed bar where it comes back inside. Closed bars only.",
+   "page": null,
+   "seq": 217210,
+   "detail": "https://www.dailyscalper.net/tools/connors-rsi-pine/"
+  },
+  {
+   "id": "tv-connors-rsi-pro-pine",
+   "name": "Connors RSI Scanner for TradingView",
+   "family": "connors-rsi",
+   "family_name": "Connors RSI",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 39,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/connors-rsi-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "connors-rsi-scanner",
+   "text": "The Connors RSI of up to 6 symbols on 4 timeframes in one scanner table, the three parts of the value as bars and a 'what followed' block that describes the past of the chart. Runs the same rules itself: no free script needed.",
+   "page": null,
+   "seq": 217210,
+   "detail": "https://www.dailyscalper.net/tools/connors-rsi-pro-pine/"
   }
  ],
  "counts": {
-  "editions": 203,
-  "free": 97,
-  "paid": 106,
+  "editions": 207,
+  "free": 99,
+  "paid": 108,
   "platform:MT5": 88,
   "platform:MT4": 85,
-  "platform:TV": 30,
+  "platform:TV": 34,
   "kind:ea": 11,
-  "kind:indicator": 177,
+  "kind:indicator": 181,
   "kind:utility": 15
  }
 }

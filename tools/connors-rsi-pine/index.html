@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Free Connors RSI Signals indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Connors RSI Signals is a free Pine Script v6 indicator that draws the Connors RSI in its own sub-window, with dashed levels at 10 and 90, dots while the…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/connors-rsi-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Free Connors RSI Signals indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Connors RSI Signals is a free Pine Script v6 indicator that draws the Connors RSI in its own sub-window, with dashed levels at 10 and 90, dots while the…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/connors-rsi-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/connors-rsi-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Connors RSI Signals for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/connors-rsi-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Connors RSI Signals for TradingView","item":"https://www.dailyscalper.net/tools/connors-rsi-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/connors-rsi-pine/#app","name":"Connors RSI Signals for TradingView","description":"Connors RSI Signals is a free Pine Script v6 indicator that draws the Connors RSI in its own sub-window, with dashed levels at 10 and 90, dots while the value is at an extreme, and an arrow on the closed bar where it comes back inside.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/connors-rsi-pine","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/connors-rsi-pine"},"image":"https://www.allanninal.dev/mql5/assets/connors-rsi.png","screenshot":"https://www.dailyscalper.net/assets/products/connors-rsi-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/connors-rsi-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#connors-rsi">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="https://www.allanninal.dev/mql5/assets/connors-rsi.png" alt="Connors RSI Signals for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Connors RSI Signals for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag">Updated 2026-12-23</span></div>
+    <p class="lede" style="margin-top:1rem">The Connors RSI in its own sub-window with levels at 10 and 90, dots while the value is at an extreme, and an arrow on the closed bar where it comes back inside. Closed bars only.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/connors-rsi-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/connors-rsi-pro-pine/">Pro edition</a><a class="btn btn--ghost" href="/tools/connors-rsi-signals/">MT5 edition</a><a class="btn btn--ghost" href="/tools/connors-rsi-signals-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/connors-rsi-pine/cover-01.webp"><img src="/assets/products/connors-rsi-pine/cover-01.webp" alt="Connors RSI Signals for TradingView: The Connors RSI with dots and arrows" width="1200" height="675" loading="eager"></a><figcaption>The Connors RSI with dots and arrows</figcaption></figure>
+      <figure><a href="/assets/products/connors-rsi-pine/cover-02.webp"><img src="/assets/products/connors-rsi-pine/cover-02.webp" alt="Connors RSI Signals for TradingView: Levels on BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Levels on BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/connors-rsi-pine/cover-03.webp"><img src="/assets/products/connors-rsi-pine/cover-03.webp" alt="Connors RSI Signals for TradingView: Closed bars only: marks never move" width="1200" height="675" loading="lazy"></a><figcaption>Closed bars only: marks never move</figcaption></figure>
+      <figure><a href="/assets/products/connors-rsi-pine/cover-04.webp"><img src="/assets/products/connors-rsi-pine/cover-04.webp" alt="Connors RSI Signals for TradingView: Free vs Pro" width="1200" height="675" loading="lazy"></a><figcaption>Free vs Pro</figcaption></figure>
+      <figure><a href="/assets/products/connors-rsi-pine/cover-05.webp"><img src="/assets/products/connors-rsi-pine/cover-05.webp" alt="Connors RSI Signals for TradingView: What you get in the sub-window" width="1200" height="675" loading="lazy"></a><figcaption>What you get in the sub-window</figcaption></figure>
+      <figure><a href="/assets/products/connors-rsi-pine/cover-06.webp"><img src="/assets/products/connors-rsi-pine/cover-06.webp" alt="Connors RSI Signals for TradingView: How to read it" width="1200" height="675" loading="lazy"></a><figcaption>How to read it</figcaption></figure>
+      <figure><a href="/assets/products/connors-rsi-pine/cover-07.webp"><img src="/assets/products/connors-rsi-pine/cover-07.webp" alt="Connors RSI Signals for TradingView: Install in four steps" width="1200" height="675" loading="lazy"></a><figcaption>Install in four steps</figcaption></figure>
+      <figure><a href="/assets/products/connors-rsi-pine/cover-08.webp"><img src="/assets/products/connors-rsi-pine/cover-08.webp" alt="Connors RSI Signals for TradingView: Alerts you can set" width="1200" height="675" loading="lazy"></a><figcaption>Alerts you can set</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Connors RSI Signals</strong> is a free Pine Script v6 indicator that draws the Connors RSI in its own sub-window, with dashed levels at 10 and 90, dots while the value is at an extreme, and an arrow on the closed bar where it comes back inside.</p>
+<p>The Connors RSI is the average of three simple parts: the RSI(3) of the close, the RSI(2) of the up/down streak and the PercentRank of the one-bar change over the last 100 bars. A thin strip shows whether price is above or below its 200-bar average, an optional second line shows the 2-bar RSI, and a status pill gives the numbers. It is a reading of how stretched the last closes were, not a signal.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and the PolyForm Noncommercial licence. You add it from source in TradingView's Pine Editor, so it works on every plan, including the free Basic plan. It draws, marks and alerts; it does not trade.</p>
+<h3>In plain words</h3>
+<p>The Connors RSI is one number between 0 and 100 that says how stretched the last few bars are. Near 0, price has fallen several bars in a row and is stretched down. Near 100, it has risen in a row and is stretched up. Larry Connors published it as a short-term measure for pullbacks.</p>
+<p>It averages three parts. <strong>The first</strong> is a very short RSI of the close. <strong>The second</strong> is an RSI of the streak: how many bars in a row closed up or down. <strong>The third</strong> is the percent rank: how big the last bar's change was compared with the last 100 changes. Readings at or below 10, or at or above 90, are called extremes.</p>
+<h3>What you see</h3>
+<ol>
+<li><strong>The Connors RSI line</strong> in blue, on a scale from 0 to 100.</li>
+<li><strong>Levels</strong> at 10 (green, dashed), 90 (red, dashed) and 50 (dotted).</li>
+<li><strong>Dots</strong> on the line on every closed bar where the value is at or below 10, or at or above 90.</li>
+<li><strong>Arrows</strong> on the closed bar where the value comes back inside: an up arrow after being at or below 10, a down arrow after being at or above 90. A reading, not an advice to buy or sell.</li>
+<li><strong>A trend strip</strong> along the bottom: blue while the close is at or above its 200-bar average, grey while it is below. It filters nothing.</li>
+<li><strong>A status pill</strong> at the top right, for example <code>CRSI 29.8 | RSI3 24 | Strk -1 (44) | Rank 21 | above SMA200</code>.</li>
+<li><strong>An optional second line:</strong> the 2-bar RSI of the close, with its own levels at 95 and 5.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code, drawn in its own sub-window</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Defaults:</strong> Connors' own: RSI 3, streak RSI 2, rank over 100 bars, levels 10 and 90, trend average 200</li>
+<li><strong>When a value is final:</strong> when the bar that holds it has closed. The forming bar shows nothing</li>
+<li><strong>Alerts:</strong> yes, on by default: the value enters an extreme, leaves it, or both; one message per closed bar that has an event, plus four single conditions</li>
+<li><strong>Trades:</strong> no, it only draws and alerts</li>
+<li><strong>History:</strong> runs on the newest 5,000 chart bars (everything the Basic plan loads); the first 101 bars have no value</li>
+<li><strong>Data:</strong> the chart's own series only (no other symbol or timeframe is requested), 13 plots</li>
+<li><strong>Tested on:</strong> EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open ConnorsRsiSignals.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. It appears in its own sub-window as "Connors RSI" and stays in your own scripts list.</li>
+<li>The defaults work as they are. Move the levels to 5 and 95 for rarer extremes, or to 15 and 85 for more of them. Switch the second line on if you also want the 2-bar RSI.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who already use the Connors RSI and want its exact definition on every chart, with arrows and alerts that do not move. Also anyone who wants a short-term stretch reading with a fixed rule for an extreme. It is not for anyone who wants a trading system or a promised hit rate.</p>
+<h3>How it works under the hood</h3>
+<p>The Connors RSI is published maths; this is my own implementation. Everything is decided on closed bars.</p>
+<ul>
+<li><strong>RSI of the close:</strong> Wilder RSI; the first average is the simple mean of the first n changes; a series with no down move reads 100 (length 3).</li>
+<li><strong>Streak:</strong> +1, +2 ... for consecutive higher closes, -1, -2 ... for lower closes, 0 on an equal close.</li>
+<li><strong>RSI of the streak:</strong> the same Wilder RSI, run on the streak series (length 2).</li>
+<li><strong>PercentRank:</strong> the share of the previous N one-bar changes (in percent) strictly below the current change, times 100. The current change is not counted; changes within 1e-10 count as equal (N = 100).</li>
+<li><strong>Connors RSI:</strong> (RSI of the close + RSI of the streak + PercentRank) / 3. The first value is on bar N + 1.</li>
+<li><strong>Extremes and arrows:</strong> at or below the lower level or at or above the upper level (a tie within 1e-9 counts as reached). An up arrow: the bar before was at or below the lower level and this bar is not; a down arrow: the bar before was at or above the upper level and this bar is not.</li>
+<li><strong>Trend strip:</strong> blue when the close is at or above its simple average, grey when below.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Connors RSI:</strong> RSI length of the close (3), of the streak (2), PercentRank window (100), upper level (90), lower level (10)</li>
+<li><strong>Trend:</strong> SMA length of the strip (200), strip on or off</li>
+<li><strong>Display:</strong> second line RSI(2), arrows, status pill, four colours</li>
+<li><strong>Alerts:</strong> alert when the value enters an extreme, leaves it, or both (default)</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick Connors RSI Signals as the condition. Then choose one of these:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per closed bar that has an event, with the symbol, timeframe and value, for example <code>Connors RSI Signals EURUSD 60: Connors RSI 8.4, at or below 10</code></li>
+<li><strong>Single conditions</strong> (4): entered the lower extreme, entered the upper extreme, back above the lower level, back below the upper level</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once. TradingView may show its "may not function as intended" icon next to alert() alerts.</p>
+<h3>How it was checked</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime (not TradingView's own engine). Data: the latest 6,000 closed bars of EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (9 series, broker history).</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Eight settings (defaults; RSI 5 with streak 3 and rank 50; levels 95 / 5; levels 85 / 15 with a 100-bar average; rank 250; the shortest lengths; the second line on; strip off with a 999-bar average), 13 plotted values per bar:</strong> 0 mismatches in 5,616,000 values</li>
+<li><strong>Forming bar (the last bar treated as the forming bar):</strong> 7 series of 5,000 closed bars, 0 mismatches in 455,000 values; the last bar shows nothing on 7 of 7</li>
+<li><strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 1,427,283 bar values re-read (9 series of 5,000 closed bars), 0 changed</li>
+</ul>
+<p>Values that carry an RSI are compared at 1e-7 relative and the rest at 1e-9 (PineTS rounds to 10 decimals, TradingView does not). Not covered by these numbers: other symbols, timeframes and data feeds, the status pill, alerts firing, and TradingView's own time limit.</p>
+<p><strong>Do Connors RSI extremes make money?</strong> Not as a trading rule: in my own test the extremes did no better than chance. I took the first bar at or below 10 (and at or above 90) on EURUSD, GBPUSD, USDJPY, AUDUSD, XAUUSD and BTCUSD on H1, H4 and D1 from 2014 to 2026, measured the result in ATR units after spread and compared it with random bars in the same trend state. Pooled over all symbols the difference was within about 2 standard errors of zero in every case, and shorting at 90 was worse than random bars. The arrows describe how stretched the last bars were. They are not a signal, and I make no claim that they make money.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>It is a short-term tool.</strong> It can stay at an extreme for many bars in a strong move.</li>
+<li><strong>An arrow is not a signal.</strong> It says only that the value came back inside the levels.</li>
+<li><strong>The first 101 bars of a chart have no value.</strong></li>
+<li><strong>The PercentRank depends on the last 100 changes.</strong> In a quiet market with many equal closes it says less.</li>
+<li><strong>Versions of the Connors RSI differ in small details</strong> (the seed of the averages, how ties in the rank are counted). Values here can differ a little from another platform's, mostly in the first bars.</li>
+<li><strong>The chart must be time-based</strong> (no Renko, range or tick charts).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. A value, dot or arrow is written when its bar closes and never changes afterwards, and the forming bar shows nothing.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes. You add it from source in the Pine Editor, which every plan has.</li>
+<li><strong>Why is the left of my chart empty?</strong> The first 101 bars have no value (the PercentRank needs 100 changes).</li>
+<li><strong>Which timeframe should I use?</strong> The defaults work on any timeframe. I have not found one that is better than the others.</li>
+<li><strong>Is an arrow a buy or sell signal?</strong> No. What you do with it is your decision.</li>
+<li><strong>Can I share or republish it?</strong> You may use and change it for personal, non-commercial use under the PolyForm Noncommercial licence. Please do not republish it on TradingView or elsewhere as your own.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels, Pine Script v6 Indicator (Source Code)</a> (free): the previous day and week levels on the price chart, as reference for where a stretched reading happens.</li>
+<li><a href="/tools/smc-zones-pine/">SMC Zones, Pine Script v6 Indicator (Source Code)</a> (free): order blocks, gaps and structure breaks on the price chart.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/oscillator-zone-pine/">Oscillator Zone Map, Pine Script v6 Indicator (Source Code)</a> (free)</li>
+<li><a href="/tools/session-levels-pine/">Session Levels, Pine Script v6 Indicator (Source Code)</a> (free)</li>
+<li><a href="/tools/smc-zones-pine/">SMC Zones, Pine Script v6 Indicator (Source Code)</a> (free)</li>
+</ul>
+<h3>Want more? Connors RSI Scanner</h3>
+<p>Free and Pro on Gumroad: Connors RSI Scanner is the Pro edition. It adds to this free script:</p>
+<ul>
+<li>A <strong>scanner table</strong> on the price chart: up to 6 symbols on 4 timeframes, each cell the Connors RSI of that symbol and timeframe, tinted by the distance from the levels, with a "-" when the close is below its average and a "+" when the next timeframe is at the same extreme.</li>
+<li>The <strong>three parts as bars</strong> (RSI of the close, RSI of the streak, PercentRank) for the last closed bar.</li>
+<li>A <strong>"what followed" block</strong> with the number of past events at each extreme and the median move after them, next to the same number for every bar (history, not a forecast).</li>
+<li>An <strong>alert</strong> when a scanner cell enters an extreme, and a sort that puts the nearest-to-an-extreme symbol first.</li>
+</ul>
+<p>Connors RSI Scanner: 39 USD one-time, 12 months of updates.</p>
+<p><a href="/tools/connors-rsi-pro-pine/">See Connors RSI Scanner on Gumroad</a></p>
+<h3>Maker and full notes</h3>
+<p>Made by Allan Niñal. Full notes, screenshots and the MetaTrader editions: <a href="https://dailyscalper.net/tools/connors-rsi-pine/">dailyscalper.net/tools/connors-rsi-pine</a> and <a href="https://www.allanninal.dev/tradingview/" target="_blank" rel="noopener">allanninal.dev/tradingview</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Connors RSI Signals for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/connors-rsi-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="39" data-types="oscillators|multi-timeframe|multicurrency" data-seq="217210" data-name="connors rsi scanner for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/connors-rsi-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/connors-rsi-pro-pine/">Connors RSI Scanner for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag">39 USD</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The Connors RSI of up to 6 symbols on 4 timeframes in one scanner table, the three parts of the value as bars and a 'what followed' block that describes the past of the chart. Runs the same rules itself: no free script needed.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/connors-rsi-pro-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/connors-rsi-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="0" data-types="oscillators" data-seq="218978" data-name="connors rsi signals">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/connors-rsi.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/connors-rsi-signals/">Connors RSI Signals</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Oscillators</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/connors-rsi-signals/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/218978" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="0" data-types="oscillators" data-seq="218981" data-name="connors rsi signals mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/connors-rsi.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/connors-rsi-signals-mt4/">Connors RSI Signals MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Oscillators</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/connors-rsi-signals-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/218981" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
