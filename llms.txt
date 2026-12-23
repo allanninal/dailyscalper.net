@@ -63,7 +63,7 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 - [Methodology](https://www.dailyscalper.net/methodology/): every gate, threshold and known limitation.
 - [Partners](https://www.dailyscalper.net/partners/): RoboForex and LiteFinance affiliate programmes compared.
 - [Tools](https://www.dailyscalper.net/tools/): the author's own MetaTrader Expert Advisors, indicators and utilities on the MQL5 Market
-  and TradingView scripts on Gumroad (209, 100 free, filterable by platform, type, price
+  and TradingView scripts on Gumroad (211, 101 free, filterable by platform, type, price
   and indicator category; details at https://www.allanninal.dev/mql5/; data https://www.allanninal.dev/mql5/catalog.json) and forex VPS options.
   The page also shows the author's own RoboForex strategy, screened with the same gates; it is never ranked by hand.
 - [Free course](https://www.dailyscalper.net/course/): 28 short video lessons on trading gold and forex (risk, price action, indicators tested on gold 2015–2026, psychology, automation), one a day from 15 Dec 2026:

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Vix Fix Scanner indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Vix Fix Scanner is a Pine Script v6 indicator that draws the Williams Vix Fix with its mirror, spikes, BUY and SELL marks and alerts, and scans up to 6…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/vix-fix-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vix Fix Scanner indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Vix Fix Scanner is a Pine Script v6 indicator that draws the Williams Vix Fix with its mirror, spikes, BUY and SELL marks and alerts, and scans up to 6…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/vix-fix-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/vix-fix-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Vix Fix Scanner for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/vix-fix-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Vix Fix Scanner for TradingView","item":"https://www.dailyscalper.net/tools/vix-fix-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/vix-fix-pro-pine/#app","name":"Vix Fix Scanner for TradingView","description":"Vix Fix Scanner is a Pine Script v6 indicator that draws the Williams Vix Fix with its mirror, spikes, BUY and SELL marks and alerts, and scans up to 6 symbols on 4 timeframes in a table on the price chart: each cell shows the latest signal and how many closed bars ago it came.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/vix-fix-pro-pine","offers":{"@type":"Offer","price":"39","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/vix-fix-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/vix-fix-scanner-mt5.png","screenshot":"https://www.dailyscalper.net/assets/products/vix-fix-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/vix-fix-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#vix-fix-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/vix-fix-scanner-mt5.png" alt="Vix Fix Scanner for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Vix Fix Scanner for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">39 USD</span><span class="tag">Updated 2026-12-23</span></div>
+    <p class="lede" style="margin-top:1rem">The same Vix Fix with a scanner table for up to 6 symbols on 4 timeframes: each cell the latest BUY or SELL and its age, a '+' when the next timeframe agrees, a '!' for a new spike, and spike-length and trend filters. Runs the same rules itself: no free script needed.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/vix-fix-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/vix-fix-pine/">Free edition</a><a class="btn btn--ghost" href="/tools/vix-fix-scanner-mt5/">MT5 edition</a><a class="btn btn--ghost" href="/tools/vix-fix-scanner-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/vix-fix-pro-pine/cover-01.webp"><img src="/assets/products/vix-fix-pro-pine/cover-01.webp" alt="Vix Fix Scanner for TradingView: A scanner table on the chart" width="1200" height="675" loading="eager"></a><figcaption>A scanner table on the chart</figcaption></figure>
+      <figure><a href="/assets/products/vix-fix-pro-pine/cover-02.webp"><img src="/assets/products/vix-fix-pro-pine/cover-02.webp" alt="Vix Fix Scanner for TradingView: Scanner on BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Scanner on BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/vix-fix-pro-pine/cover-03.webp"><img src="/assets/products/vix-fix-pro-pine/cover-03.webp" alt="Vix Fix Scanner for TradingView: Cells change on closed bars" width="1200" height="675" loading="lazy"></a><figcaption>Cells change on closed bars</figcaption></figure>
+      <figure><a href="/assets/products/vix-fix-pro-pine/cover-04.webp"><img src="/assets/products/vix-fix-pro-pine/cover-04.webp" alt="Vix Fix Scanner for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/vix-fix-pro-pine/cover-05.webp"><img src="/assets/products/vix-fix-pro-pine/cover-05.webp" alt="Vix Fix Scanner for TradingView: Set up the scanner" width="1200" height="675" loading="lazy"></a><figcaption>Set up the scanner</figcaption></figure>
+      <figure><a href="/assets/products/vix-fix-pro-pine/cover-06.webp"><img src="/assets/products/vix-fix-pro-pine/cover-06.webp" alt="Vix Fix Scanner for TradingView: How to read a cell" width="1200" height="675" loading="lazy"></a><figcaption>How to read a cell</figcaption></figure>
+      <figure><a href="/assets/products/vix-fix-pro-pine/cover-07.webp"><img src="/assets/products/vix-fix-pro-pine/cover-07.webp" alt="Vix Fix Scanner for TradingView: The filters, explained" width="1200" height="675" loading="lazy"></a><figcaption>The filters, explained</figcaption></figure>
+      <figure><a href="/assets/products/vix-fix-pro-pine/cover-08.webp"><img src="/assets/products/vix-fix-pro-pine/cover-08.webp" alt="Vix Fix Scanner for TradingView: Settings to start from" width="1200" height="675" loading="lazy"></a><figcaption>Settings to start from</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Vix Fix Scanner</strong> is a Pine Script v6 indicator that draws the Williams Vix Fix with its mirror, spikes, BUY and SELL marks and alerts, and scans up to <strong>6 symbols on 4 timeframes</strong> in a table on the price chart: each cell shows the latest signal and how many closed bars ago it came.</p>
+<p>It builds on the free Vix Fix Signal Alerts: the same engine, histogram, trigger lines, dots, arrows, pill, higher-timeframe option and alerts, plus a scanner table (each cell the latest BUY or SELL of that symbol and timeframe with its age, brighter while it is fresh, a "+" when the next timeframe to the right has the same latest signal and a "!" while the newest bar is a spike again), two scanner filters (a spike must last a number of bars; a trend EMA), higher-timeframe agreement for the alert, and a scanner alert. It is a reading of where fear spikes just ended, not a signal.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and a personal-use licence. It is added from source in TradingView's Pine Editor, so it works on every plan, including the free Basic plan. One-time price, 12 months of updates.</p>
+<h3>In plain words</h3>
+<p>The Vix Fix measures how far a bar's low has fallen below the highest close of the last 22 bars, in percent. A tall bar is a spike: panic selling. Many traders wait for the spike to end before they look for a long trade. The mirror does the same for tops. The scanner shows, for a list of symbols and timeframes at once, whether a spike ended recently and how long ago, so you can see where fear has just faded without changing charts. A cell like <code>BUY 2 +</code> says: the latest signal on that symbol and timeframe is a BUY, 2 closed bars old, and the next timeframe to the right has a BUY as its latest signal too. A cell like <code>SELL 7 !</code> says: the latest signal is a SELL, 7 bars old, and the newest bar is a top spike again.</p>
+<h3>What you see</h3>
+<ol>
+<li>In a sub-window: the <strong>Vix Fix histogram</strong> (grey calm, green spike), its <strong>mirror</strong> below zero (red top spikes), the <strong>upper Bollinger band</strong> and the <strong>range high</strong> on each side, <strong>dots</strong> where a spike ends, arrows on the price chart and a status pill such as <code>Vix Fix H1 | fear spike | last BUY 12 bars ago</code>.</li>
+<li>A <strong>scanner table</strong> on the price chart (right side by default, or left): symbols down, timeframes across. Each cell shows <code>BUY 5</code> or <code>SELL 12</code>, tinted green or red, brighter while the signal is 3 bars old or less. A dash means no signal in the bars loaded. Timeframes below the chart's show <code>n/a</code>; hover a cell for the Vix Fix, its two trigger lines and the mirror.</li>
+<li>A <strong>notes table</strong> on the price chart: the cell legend, the filters in use and a reminder that a cell is not a signal.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code, drawn in its own sub-window with tables on the price chart</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Defaults:</strong> lookback 22, Bollinger 20 x 2.0, range high 85 percent of 50 bars, signal when a spike ends, mirror on, no scanner filter</li>
+<li><strong>When a value is final:</strong> when the bar that holds it has closed. The forming bar shows nothing. A scanner cell reads the last closed bar of its own timeframe and changes only when that timeframe closes a bar</li>
+<li><strong>Scanner:</strong> 6 symbol slots x 4 timeframes (all 6 filled by default: EURUSD, GBPUSD, USDJPY, XAUUSD, BTCUSD, AUDUSD on 15 minutes, 1 hour, 4 hours and 1 day)</li>
+<li><strong>Alerts:</strong> yes, on by default: one message per closed bar with a signal on the chart's own series; an optional scanner alert (cells with a new signal, at most 5 per message); plus two single conditions</li>
+<li><strong>Trades:</strong> no, it only draws and alerts</li>
+<li><strong>History:</strong> runs on the newest 2,000 chart bars; each scanner request loads the bars it needs plus at least 400 of warm-up</li>
+<li><strong>Requests:</strong> up to 24 request.security calls for the scanner plus one for the optional higher-timeframe chart (TradingView allows 40), only for a filled symbol slot on a timeframe at or above the chart's; 16 plot counts</li>
+<li><strong>Tested on:</strong> EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open VixFixScanner.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. It appears in its own sub-window as "Vix Fix Scanner" and stays in your own scripts list.</li>
+<li>The defaults work as they are. Replace the six symbols with your own in the settings; empty a slot to drop its row. If TradingView says the script takes too long, use fewer symbols or switch the scanner off.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who wait for panic selling to fade before they look for a long (or for a rally to fade before a short) and want to see several symbols and timeframes in one table, with the signals that never move after the bar closes. It is not for anyone who wants a trading system or a promised hit rate.</p>
+<h3>How it works under the hood</h3>
+<p>The Vix Fix is published maths (Larry Williams); this is my own implementation, with the same rules as my MetaTrader scanner. Everything is decided on closed bars.</p>
+<ul>
+<li><strong>Vix Fix:</strong> (highest close of the last 22 bars, this bar included, minus this bar's low) divided by that highest close, times 100. The mirror is (this bar's high minus the lowest close) divided by that lowest close, times 100.</li>
+<li><strong>Spike:</strong> the value at or above the upper band (the 20-bar average plus 2.0 population standard deviations) or at or above the range high (0.85 times the highest value of the last 50 bars).</li>
+<li><strong>Signal:</strong> a BUY when the bar before was a fear spike and this bar is not (or, by input, this bar is the first of a spike); a SELL the same on the mirror; a bar where both sides signal has neither.</li>
+<li><strong>Filters (scanner cells and the scanner alert):</strong> the spike must have lasted at least N bars (at its start: the signal comes on its N-th bar); the optional trend EMA (seeded with the simple average of its first closes) must be below the close for a BUY and above it for a SELL.</li>
+<li><strong>Scanner cells:</strong> each cell runs the same engine, with the settings of the chart, on its own symbol and timeframe and returns the latest signal, the closed bars since it and the reading of the last closed bar of that series. A "+" marks a cell whose next column to the right has the same latest signal direction; a "!" marks a cell whose newest bar is a spike again on the signal's side.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Vix Fix:</strong> timeframe for the chart part (empty = the chart's own), lookback (22), tops on or off</li>
+<li><strong>Triggers:</strong> Bollinger trigger on or off, its length (20) and width (2.0); range-high trigger on or off, its lookback (50) and share (0.85)</li>
+<li><strong>Signals:</strong> signal when a spike ends or starts</li>
+<li><strong>Display:</strong> trigger lines, arrows on the price chart, status pill</li>
+<li><strong>Scanner:</strong> on or off, six symbols, four timeframes, the "+" marker, alert only when the next timeframe agrees, how many bars count as fresh (3), a scanner alert, and the side of the tables</li>
+<li><strong>Scanner filters:</strong> minimum spike length (1), trend EMA (0 = off)</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick Vix Fix Scanner as the condition. Then choose one of these:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per closed bar that has a signal on the chart's own series, and, if you leave the scanner alert on, one message per chart bar listing up to 5 cells that just got a new signal, for example <code>Vix Fix Scanner: BUY GBPUSD H1; SELL XAUUSD H4</code></li>
+<li><strong>Single conditions</strong> (2): BUY signal, SELL signal (the chart's own series)</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once. TradingView may show its "may not function as intended" icon next to alert() alerts.</p>
+<h3>How it was checked</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime (not TradingView's own engine). The Python rules are the code the MetaTrader editions are checked against. Data: the latest 6,000 closed bars of EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (9 series, broker history).</p>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Python rules vs the MetaTrader family's reference:</strong> 0 differences in 17,496,000 values and records (9 series, 10 input sets, every output, plus the higher-timeframe mapping)</li>
+<li><strong>Plotted values per bar (10) vs the Python rules, 9 series, 8 settings:</strong> 0 mismatches in 4,320,000 values</li>
+<li><strong>Scanner cell (the first of the 24, run on the chart's own bars), 13 values per bar, four settings including both filters:</strong> 0 mismatches in 2,808,000 values</li>
+<li><strong>Higher timeframe (read through the one-bar offset), two settings:</strong> 0 mismatches in 1,080,000 values</li>
+<li><strong>Forming bar (the last bar treated as the forming bar):</strong> 0 mismatches in 180,000 values; the last bar shows nothing on 6 of 6 series</li>
+<li><strong>Repaint: re-run on the series cut at 3 points, closed bars compared with the full run:</strong> 647,910 bar values re-read, 0 changed</li>
+<li><strong>History cap (the script runs on the newest 2,000 chart bars):</strong> 0 of 32,400 newest values differ at 1e-6</li>
+</ul>
+<p>Values are compared at 1e-9 relative (PineTS rounds to 10 decimals, TradingView does not). Not covered by these numbers: the other 23 scanner cells (same function), other symbols, timeframes and data feeds, the tables, alerts firing, and <strong>TradingView's own time limit on the Basic plan, which is checked separately before release</strong>.</p>
+<p><strong>Does a Vix Fix signal make money?</strong> I have not tested it as a trading rule and make no claim that it does. A cell says that a spike ended N bars ago. A spike can end and price can fall again.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>It describes, it does not predict.</strong> A BUY cell is not a bottom call, a SELL cell is not a top call.</li>
+<li><strong>The scanner needs data for each symbol</strong> in your TradingView account; a cell shows n/a where there is none, and for a timeframe below the chart's. Symbols are typed in the settings (the MetaTrader edition reads Market Watch and clicks open a chart).</li>
+<li><strong>The script runs on the newest 2,000 chart bars</strong>, so the lines and the cells start there; this keeps it inside the free plan's time limit. The age of a latest signal is counted inside the bars loaded: a cell with no signal there shows a dash.</li>
+<li><strong>It is heavy on a small plan.</strong> The scanner can load up to 24 other series. If a chart is slow, use fewer symbols or timeframes, or switch the scanner off.</li>
+<li><strong>The filters apply to the scanner,</strong> not to the marks on the chart itself.</li>
+<li><strong>The first 71 bars of a series have no value</strong> with the defaults. The chart must be time-based (no Renko, range or tick charts).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. A value, dot or arrow is written when its bar closes and never changes afterwards; the forming bar shows nothing. Scanner cells change only when their own timeframe closes a bar.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes, you add it from source in the Pine Editor. It is the heaviest script of this kind, so use fewer symbols if TradingView says it takes too long.</li>
+<li><strong>What is the difference from the free Vix Fix Signal Alerts?</strong> The free one draws the histogram, mirror, lines, dots, arrows, pill and alerts. This one adds the scanner table, the two scanner filters, higher-timeframe agreement and the scanner alert.</li>
+<li><strong>Is a cell a buy or sell signal?</strong> No. It says when the last spike ended on that symbol and timeframe.</li>
+<li><strong>Can I share or republish it?</strong> No. The licence is for your own use; please do not republish it or share it.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/risk-position-tool-pine/">Risk Position Tool, Pine Script v6 Indicator (Free Source Code)</a> (free): after you pick a trade from the chart, it gives the position size for your risk.</li>
+<li><a href="/tools/session-levels-pine/">Session Levels, Pine Script v6 Indicator (Free Source Code)</a> (free): session boxes and previous day and week levels as context.</li>
+<li><a href="/tools/divergence-pro-pine/">Divergence Pro, Pine Script v6 Indicator (Source Code)</a>: RSI and MACD divergences with a scanner, a second view of a fading move.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/vix-fix-pine/">Vix Fix Signal Alerts (free)</a></li>
+<li><a href="/tools/connors-rsi-pro-pine/">Connors RSI Scanner, Pine Script v6 Indicator (Source Code)</a></li>
+<li><a href="/tools/squeeze-pro-pine/">Squeeze Momentum Scanner, Pine Script v6 Indicator (Source Code)</a></li>
+</ul>
+<h3>Maker and full notes</h3>
+<p>Made by Allan Niñal. Full notes, screenshots and the MetaTrader editions: <a href="https://dailyscalper.net/tools/vix-fix-pro-pine/">dailyscalper.net/tools/vix-fix-pro-pine</a> and <a href="https://www.allanninal.dev/tradingview/" target="_blank" rel="noopener">allanninal.dev/tradingview</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Vix Fix Scanner for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/vix-fix-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="oscillators" data-seq="217210" data-name="vix fix signal alerts for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/vix-fix-signal-alerts.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/vix-fix-pine/">Vix Fix Signal Alerts for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Oscillators</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window with a mirror for tops, and a BUY or SELL on the closed bar where a spike ends. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/vix-fix-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/vix-fix-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="39" data-types="oscillators|multi-timeframe|multicurrency" data-seq="212136" data-name="vix fix scanner mt5">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/vix-fix-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/vix-fix-scanner-mt5/">Vix Fix Scanner MT5</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">39 USD</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The Williams Vix Fix signal of Vix Fix Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest ended fear or top spike and how many bars ago, a '+' when the next timeframe agrees and a '!'…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/vix-fix-scanner-mt5/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212136" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="39" data-types="oscillators|multi-timeframe|multicurrency" data-seq="212137" data-name="vix fix scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/vix-fix-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/vix-fix-scanner-mt4/">Vix Fix Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">39 USD</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The Williams Vix Fix signal of Vix Fix Signal Alerts on many symbols and timeframes in one panel: each cell shows the latest ended fear or top spike and how many bars ago, a '+' when the next timeframe agrees and a '!'…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/vix-fix-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212137" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

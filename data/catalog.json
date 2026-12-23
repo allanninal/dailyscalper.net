@@ -5304,6 +5304,54 @@
    "detail": "https://www.dailyscalper.net/tools/connors-rsi-pro-pine/"
   },
   {
+   "id": "tv-vix-fix-pine",
+   "name": "Vix Fix Signal Alerts for TradingView",
+   "family": "vix-fix-signal-alerts",
+   "family_name": "Vix Fix Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/vix-fix-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "vix-fix-signal-alerts",
+   "text": "The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window with a mirror for tops, and a BUY or SELL on the closed bar where a spike ends. Closed bars only.",
+   "page": null,
+   "seq": 217210,
+   "detail": "https://www.dailyscalper.net/tools/vix-fix-pine/"
+  },
+  {
+   "id": "tv-vix-fix-pro-pine",
+   "name": "Vix Fix Scanner for TradingView",
+   "family": "vix-fix-signal-alerts",
+   "family_name": "Vix Fix Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 39,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/vix-fix-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "vix-fix-scanner-mt5",
+   "text": "The same Vix Fix with a scanner table for up to 6 symbols on 4 timeframes: each cell the latest BUY or SELL and its age, a '+' when the next timeframe agrees, a '!' for a new spike, and spike-length and trend filters. Runs the same rules itself: no free script needed.",
+   "page": null,
+   "seq": 217210,
+   "detail": "https://www.dailyscalper.net/tools/vix-fix-pro-pine/"
+  },
+  {
    "id": "tv-wavetrend-pine",
    "name": "WaveTrend Signals for TradingView",
    "family": "wavetrend-signals",
@@ -5353,14 +5401,14 @@
   }
  ],
  "counts": {
-  "editions": 209,
-  "free": 100,
-  "paid": 109,
+  "editions": 211,
+  "free": 101,
+  "paid": 110,
   "platform:MT5": 88,
   "platform:MT4": 85,
-  "platform:TV": 36,
+  "platform:TV": 38,
   "kind:ea": 11,
-  "kind:indicator": 183,
+  "kind:indicator": 185,
   "kind:utility": 15
  }
 }
