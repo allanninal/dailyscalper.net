@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-23T14:50:07.951Z",
- "feedAt": "2026-12-23T14:45",
+ "generatedAt": "2026-12-23T15:26:30.311Z",
+ "feedAt": "2026-12-23T15:15",
  "setups": [
+  {
+   "id": "884170384769932_122164112673083453",
+   "folder": "2026-12-23-daily-s5-re1500-nke",
+   "key": "nke",
+   "kind": "daily",
+   "session": "s5-re1500-nke",
+   "sym": "NKE",
+   "title": "NIKE · NKE",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 2,
+   "entry": [
+    32.78,
+    32.84
+   ],
+   "sl": 33.1,
+   "tp1": 32.15,
+   "tp2": 31.94,
+   "from_utc": "2026-12-22T12:00",
+   "to_utc": "2026-12-23T21:00",
+   "posted_utc": "2026-12-23T15:11",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122164112673083453",
+   "video": {
+    "id": "tqJ-FNx3XkI",
+    "title": "NIKE sell: 1 zone, 1 stop, 2 targets"
+   }
+  },
   {
    "id": "884170384769932_122164019817083453",
    "folder": "2026-12-22-daily-s3-re1630-gm",
