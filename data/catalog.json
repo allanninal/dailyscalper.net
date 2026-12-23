@@ -5302,17 +5302,65 @@
    "page": null,
    "seq": 217210,
    "detail": "https://www.dailyscalper.net/tools/connors-rsi-pro-pine/"
+  },
+  {
+   "id": "tv-wavetrend-pine",
+   "name": "WaveTrend Signals for TradingView",
+   "family": "wavetrend-signals",
+   "family_name": "WaveTrend Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/wavetrend-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "wavetrend-signals",
+   "text": "The WaveTrend oscillator in its own window, with overbought and oversold zones, a BUY or SELL dot and a price arrow on the closed bar where the two lines cross inside a zone. Closed bars only.",
+   "page": null,
+   "seq": 217210,
+   "detail": null
+  },
+  {
+   "id": "tv-wavetrend-pro-pine",
+   "name": "WaveTrend Scanner for TradingView",
+   "family": "wavetrend-signals",
+   "family_name": "WaveTrend Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 35,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/wavetrend-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "wavetrend-scanner-mt5",
+   "text": "WaveTrend divergences drawn on the price chart and in the window, and a scanner table for up to 6 symbols on 4 timeframes with the latest BUY or SELL per cell. Runs the same rules itself: no free script needed.",
+   "page": null,
+   "seq": 217210,
+   "detail": null
   }
  ],
  "counts": {
-  "editions": 207,
-  "free": 99,
-  "paid": 108,
+  "editions": 209,
+  "free": 100,
+  "paid": 109,
   "platform:MT5": 88,
   "platform:MT4": 85,
-  "platform:TV": 34,
+  "platform:TV": 36,
   "kind:ea": 11,
-  "kind:indicator": 181,
+  "kind:indicator": 183,
   "kind:utility": 15
  }
 }

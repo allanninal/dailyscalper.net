@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Free WaveTrend Signals indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="WaveTrend Signals is a free Pine Script v6 indicator that draws the WaveTrend oscillator in its own sub-window, with overbought and oversold bands, a dot…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/wavetrend-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Free WaveTrend Signals indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="WaveTrend Signals is a free Pine Script v6 indicator that draws the WaveTrend oscillator in its own sub-window, with overbought and oversold bands, a dot…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/wavetrend-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/wavetrend-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="WaveTrend Signals for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/wavetrend-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"WaveTrend Signals for TradingView","item":"https://www.dailyscalper.net/tools/wavetrend-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/wavetrend-pine/#app","name":"WaveTrend Signals for TradingView","description":"WaveTrend Signals is a free Pine Script v6 indicator that draws the WaveTrend oscillator in its own sub-window, with overbought and oversold bands, a dot on every cross, and a larger BUY or SELL dot where the two lines cross inside a band.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/wavetrend-pine","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/wavetrend-pine"},"image":"https://www.dailyscalper.net/assets/tools/wavetrend-signals.png","screenshot":"https://www.dailyscalper.net/assets/products/wavetrend-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/wavetrend-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#wavetrend">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/wavetrend-signals.png" alt="WaveTrend Signals for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">WaveTrend Signals for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag">Updated 2026-12-23</span></div>
+    <p class="lede" style="margin-top:1rem">The WaveTrend oscillator in its own window, with overbought and oversold zones, a BUY or SELL dot and a price arrow on the closed bar where the two lines cross inside a zone. Closed bars only.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/wavetrend-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/wavetrend-pro-pine/">Pro edition</a><a class="btn btn--ghost" href="/tools/wavetrend-signals/">MT5 edition</a><a class="btn btn--ghost" href="/tools/wavetrend-signals-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/wavetrend-pine/cover-01.webp"><img src="/assets/products/wavetrend-pine/cover-01.webp" alt="WaveTrend Signals for TradingView: WaveTrend with dots and arrows" width="1200" height="675" loading="eager"></a><figcaption>WaveTrend with dots and arrows</figcaption></figure>
+      <figure><a href="/assets/products/wavetrend-pine/cover-02.webp"><img src="/assets/products/wavetrend-pine/cover-02.webp" alt="WaveTrend Signals for TradingView: Bands on BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Bands on BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/wavetrend-pine/cover-03.webp"><img src="/assets/products/wavetrend-pine/cover-03.webp" alt="WaveTrend Signals for TradingView: Closed bars only: marks never move" width="1200" height="675" loading="lazy"></a><figcaption>Closed bars only: marks never move</figcaption></figure>
+      <figure><a href="/assets/products/wavetrend-pine/cover-04.webp"><img src="/assets/products/wavetrend-pine/cover-04.webp" alt="WaveTrend Signals for TradingView: Free vs Pro" width="1200" height="675" loading="lazy"></a><figcaption>Free vs Pro</figcaption></figure>
+      <figure><a href="/assets/products/wavetrend-pine/cover-05.webp"><img src="/assets/products/wavetrend-pine/cover-05.webp" alt="WaveTrend Signals for TradingView: What you get in the sub-window" width="1200" height="675" loading="lazy"></a><figcaption>What you get in the sub-window</figcaption></figure>
+      <figure><a href="/assets/products/wavetrend-pine/cover-06.webp"><img src="/assets/products/wavetrend-pine/cover-06.webp" alt="WaveTrend Signals for TradingView: How to read it" width="1200" height="675" loading="lazy"></a><figcaption>How to read it</figcaption></figure>
+      <figure><a href="/assets/products/wavetrend-pine/cover-07.webp"><img src="/assets/products/wavetrend-pine/cover-07.webp" alt="WaveTrend Signals for TradingView: Install in four steps" width="1200" height="675" loading="lazy"></a><figcaption>Install in four steps</figcaption></figure>
+      <figure><a href="/assets/products/wavetrend-pine/cover-08.webp"><img src="/assets/products/wavetrend-pine/cover-08.webp" alt="WaveTrend Signals for TradingView: Alerts you can set" width="1200" height="675" loading="lazy"></a><figcaption>Alerts you can set</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>WaveTrend Signals</strong> is a free Pine Script v6 indicator that draws the WaveTrend oscillator in its own sub-window, with overbought and oversold bands, a dot on every cross, and a larger BUY or SELL dot where the two lines cross inside a band.</p>
+<p>WaveTrend has two lines, WT1 and WT2 (the 4-bar average of WT1). A cross of the two lines while price is stretched is the mark this indicator makes: a cross up with WT2 at or below -53 is a BUY, a cross down with WT2 at or above 53 is a SELL. A momentum area shows how fast WT1 pulls away from WT2, optional arrows mark each signal on the price chart, and a status pill gives the numbers. It shows where momentum turned, not where price goes next.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and the PolyForm Noncommercial licence. You add it from source in TradingView's Pine Editor, so it works on every plan, including the free Basic plan. It draws, marks and alerts; it does not trade.</p>
+<h3>In plain words</h3>
+<p>Price does not move in a straight line. It pushes far from its recent average, then often falls back. An oscillator is a line in its own window that shows how far price is stretched from that average. WaveTrend swings around zero: high values mean price is stretched upward (overbought), low values mean it is stretched downward (oversold).</p>
+<p>The indicator draws two lines. WT2 is a slower copy of WT1. When the fast line crosses the slow one, momentum has changed direction. A cross deep inside a zone is the one this indicator marks; a cross outside the zones gets only a small grey dot.</p>
+<h3>What you see</h3>
+<ol>
+<li><strong>WT1</strong> in blue and <strong>WT2</strong> in grey, around zero.</li>
+<li><strong>The momentum area</strong> (WT1 minus WT2): green while WT1 is above WT2, red while below.</li>
+<li><strong>Bands</strong> for the overbought zone (60 and 53) and the oversold zone (-60 and -53). The inner levels are the ones a signal needs.</li>
+<li><strong>A small grey dot</strong> on every cross outside the signal zones.</li>
+<li><strong>A green BUY dot</strong> where WT1 crosses above WT2 with WT2 at or below -53, <strong>a red SELL dot</strong> where it crosses below with WT2 at or above 53.</li>
+<li><strong>Arrows on the price chart</strong> under the bar of a BUY and over the bar of a SELL (on the last 2,000 bars, switchable).</li>
+<li><strong>A status pill</strong> at the top right, for example <code>WT -24 | rising | last signal BUY 3 bars ago</code>.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code, drawn in its own sub-window</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Defaults:</strong> the common ones: channel length 10, average length 21, inner levels 53 and -53, outer levels 60 and -60</li>
+<li><strong>When a value is final:</strong> when the bar that holds it has closed. The forming bar shows nothing</li>
+<li><strong>Alerts:</strong> yes, on by default: one message per closed bar with a BUY or SELL, plus two single conditions</li>
+<li><strong>Trades:</strong> no, it only draws and alerts</li>
+<li><strong>History:</strong> runs on the newest 5,000 chart bars (everything the Basic plan loads); the first 32 bars have no value</li>
+<li><strong>Data:</strong> the chart's own series only (no other symbol or timeframe is requested), 9 plots</li>
+<li><strong>Tested on:</strong> EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (details below)</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open WaveTrendSignals.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. It appears in its own sub-window as "WaveTrend" and stays in your own scripts list.</li>
+<li>The defaults work as they are. If you tune it, change the two lengths first; the zone levels are below them.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who use an oscillator to time entries in a trend or to spot stretched moves, and who know WaveTrend and want its exact definition on every chart, with marks and alerts that do not move. It is not for anyone who wants a trading system or a promised hit rate.</p>
+<h3>How it works under the hood</h3>
+<p>WaveTrend is a published method; this is my own implementation, written from the formula. Everything is decided on closed bars.</p>
+<ul>
+<li><strong>Channel index:</strong> average price = (high + low + close) / 3; ESA = its exponential average over 10 bars; D = the exponential average of |average price - ESA| over 10 bars; index = (average price - ESA) / (0.015 x D), undefined while D is 0. The averages start from their first value.</li>
+<li><strong>WT1 and WT2:</strong> WT1 = the exponential average of the index over 21 bars; WT2 = the simple average of the last 4 values of WT1. Both exist from bar 32 on (n1 + n2).</li>
+<li><strong>Cross:</strong> WT1 above WT2 on this bar and not above on the bar before (or the mirror).</li>
+<li><strong>Signal:</strong> a cross up with WT2 at or below the inner oversold level (-53) is a BUY; a cross down with WT2 at or above the inner overbought level (53) is a SELL.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>WaveTrend:</strong> channel length (10), average length (21), overbought levels (60 outer, 53 inner), oversold levels (-60 outer, -53 inner)</li>
+<li><strong>Signals:</strong> cross dots, price arrows, how many bars get arrows (2,000), two arrow colours, status pill</li>
+<li><strong>Alerts:</strong> the alert() message on every BUY and SELL</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog. The colours of the lines and dots are set in the Style tab.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick WaveTrend Signals as the condition. Then choose one of these:</p>
+<ul>
+<li><strong>Any alert() function call:</strong> one message per closed bar with a signal, with the symbol, timeframe and WT2, for example <code>WaveTrend Signals EURUSD 60: BUY, WT1 crossed above WT2 at -58.3 (oversold), close 1.0831</code></li>
+<li><strong>Single conditions</strong> (2): BUY signal, SELL signal</li>
+</ul>
+<p>Free TradingView plans limit how many alerts can be active at once. TradingView may show its "may not function as intended" icon next to alert() alerts.</p>
+<h3>How it was checked</h3>
+<p>The script was compared with a separate Python version of the same rules on every bar, in PineTS, an independent Pine v6 runtime (not TradingView's own engine). Data: the latest 6,000 closed bars of EURUSD, XAUUSD and BTCUSD on M15, H1 and H4 (9 series, broker history).</p>
+<ul>
+<li><strong>Same numbers, 6 settings</strong> (defaults, lengths 7/14 with levels 40, levels 60/60, minimum lengths, long lengths, cross dots off): 9 series, 486,000 values each, 0 mismatches (cross and signal exact; 1,401 signals on the defaults).</li>
+<li><strong>Forming bar:</strong> 315,000 values, 0 mismatches; the newest bar shows nothing on 7 of 7 series.</li>
+<li><strong>Repaint:</strong> the script re-run on series cut at 3 points, 988,119 values re-read, 0 changed.</li>
+<li><strong>Compile:</strong> TradingView's Pine v6 compiler, 0 errors and 0 warnings.</li>
+</ul>
+<p>The value columns are compared at 1e-7 relative and the integer columns (cross, signal) exactly (PineTS rounds to 10 decimals, TradingView does not). Not covered by these numbers: other symbols, timeframes and data feeds, the status pill, the price arrows, alerts firing, and TradingView's own time limit.</p>
+<p><strong>Do WaveTrend signals make money?</strong> Not as a trading rule that I could find. In my own out-of-sample screen of this signal on broker history (37 symbols, two timeframes, after spread and swap, 43 symbol and timeframe units judged), none passed after correcting for the number of tests; the best reading, a crypto pair on H4, reached a t-statistic of 1.67, below the bar of 2. The dots and arrows describe where momentum turned while price was stretched. They are not a signal, and I make no claim that they make money.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>It is a reading of momentum.</strong> A cross inside a zone can fail: in a strong move WT2 can stay beyond a level for many bars.</li>
+<li><strong>A dot is not a signal to trade.</strong> It says only that the lines crossed inside a zone.</li>
+<li><strong>The first 32 bars of a chart have no value.</strong></li>
+<li><strong>Versions of WaveTrend differ in small details</strong> (the seed of the averages, the length of WT2). Values here can differ a little from another script's, mostly in the first bars.</li>
+<li><strong>The chart must be time-based</strong> (no Renko, range or tick charts).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. A value, dot or arrow is written when its bar closes and never changes afterwards, and the forming bar shows nothing.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes. You add it from source in the Pine Editor, which every plan has.</li>
+<li><strong>Why is the left of my chart empty?</strong> The first 32 bars have no value (the averages need to settle).</li>
+<li><strong>Which timeframe should I use?</strong> The defaults work on any timeframe. I have not found one that is better than the others.</li>
+<li><strong>Is a dot a buy or sell signal?</strong> No. What you do with it is your decision.</li>
+<li><strong>Can I share or republish it?</strong> You may use and change it for personal, non-commercial use under the PolyForm Noncommercial licence. Please do not republish it on TradingView or elsewhere as your own.</li>
+</ul>
+<h3>Works well with</h3>
+<p>These are workflow suggestions. I have not found that any pair gives better trading results. You do not need any of them.</p>
+<ul>
+<li><a href="/tools/session-levels-pine/">Session Levels, Pine Script v6 Indicator (Source Code)</a> (free): the previous day and week levels as reference for where momentum turned.</li>
+<li><a href="/tools/smc-zones-pine/">SMC Zones, Pine Script v6 Indicator (Source Code)</a> (free): order blocks, gaps and structure breaks on the price chart.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/connors-rsi-pine/">Connors RSI Signals, Pine Script v6 Indicator (Free Source Code)</a> (free)</li>
+<li><a href="/tools/oscillator-zone-pine/">Oscillator Zone Map, Pine Script v6 Indicator (Free Source Code)</a> (free)</li>
+<li><a href="/tools/squeeze-pine/">Squeeze Momentum Signals, Pine Script v6 Indicator (Free Source Code)</a> (free)</li>
+</ul>
+<h3>Want more? WaveTrend Scanner</h3>
+<p>Free and Pro on Gumroad: WaveTrend Scanner is the Pro edition. It adds to this free script:</p>
+<ul>
+<li><strong>Divergences</strong> between price pivots and WT1, regular and hidden, drawn as dashed lines on the price chart and in the WaveTrend window, with a tag, an alert and two conditions.</li>
+<li>A <strong>scanner table</strong> on the price chart: up to 6 symbols on 4 timeframes, each cell the latest BUY or SELL and how many bars ago, an amber OB or OS when WT1 is in a zone with no fresh signal, a "+" when the next timeframe is on the signal's side and a DIV mark when a divergence sits near the signal.</li>
+<li>An <strong>alert</strong> when a scanner cell gets a new signal, optionally only when the next timeframe agrees.</li>
+</ul>
+<p>WaveTrend Scanner: 35 USD one-time, 12 months of updates.</p>
+<p><a href="/tools/wavetrend-pro-pine/">See WaveTrend Scanner on Gumroad</a></p>
+<h3>Maker and full notes</h3>
+<p>Made by Allan Niñal. Full notes, screenshots and the MetaTrader editions: <a href="https://dailyscalper.net/tools/wavetrend-pine/">dailyscalper.net/tools/wavetrend-pine</a> and <a href="https://www.allanninal.dev/tradingview/" target="_blank" rel="noopener">allanninal.dev/tradingview</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get WaveTrend Signals for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/wavetrend-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="35" data-types="oscillators|multi-timeframe|multicurrency" data-seq="217210" data-name="wavetrend scanner for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/wavetrend-scanner-mt5.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/wavetrend-pro-pine/">WaveTrend Scanner for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag">35 USD</span><span class="tag tag--type">Oscillators</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">WaveTrend divergences drawn on the price chart and in the window, and a scanner table for up to 6 symbols on 4 timeframes with the latest BUY or SELL per cell. Runs the same rules itself: no free script needed.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/wavetrend-pro-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/wavetrend-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="0" data-types="oscillators" data-seq="211786" data-name="wavetrend signals">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/wavetrend-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/wavetrend-signals/">WaveTrend Signals</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Oscillators</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/wavetrend-signals/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/211786" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="0" data-types="oscillators" data-seq="211787" data-name="wavetrend signals mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/wavetrend-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/wavetrend-signals-mt4/">WaveTrend Signals MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Oscillators</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/wavetrend-signals-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/211787" target="_blank" rel="noopener">Download free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Mon, 21 Dec 2026 22:18:04 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
