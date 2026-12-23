@@ -522,7 +522,7 @@
    "kind_label": "Expert Advisor",
    "platform": "MT5",
    "platform_label": "MetaTrader 5",
-   "price": 39,
+   "price": 55,
    "free": false,
    "url": "https://www.mql5.com/en/market/product/201969",
    "store": "MQL5 Market",
@@ -5324,7 +5324,7 @@
    "text": "The WaveTrend oscillator in its own window, with overbought and oversold zones, a BUY or SELL dot and a price arrow on the closed bar where the two lines cross inside a zone. Closed bars only.",
    "page": null,
    "seq": 217210,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/wavetrend-pine/"
   },
   {
    "id": "tv-wavetrend-pro-pine",
@@ -5349,7 +5349,7 @@
    "text": "WaveTrend divergences drawn on the price chart and in the window, and a scanner table for up to 6 symbols on 4 timeframes with the latest BUY or SELL per cell. Runs the same rules itself: no free script needed.",
    "page": null,
    "seq": 217210,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/wavetrend-pro-pine/"
   }
  ],
  "counts": {
