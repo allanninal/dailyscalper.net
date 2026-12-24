@@ -208,10 +208,6 @@
   <url><loc>https://www.dailyscalper.net/tools/zigzag-swing-scanner/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/zigzag-swing-labels-mt4/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/zigzag-swing-scanner-mt4/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/opening-range-levels/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/opening-range-scanner/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/opening-range-levels-mt4/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/opening-range-scanner-mt4/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/reach-odds/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/reach-odds-scanner/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/reach-odds-mt4/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -324,8 +320,6 @@
   <url><loc>https://www.dailyscalper.net/tools/harmonic-signal-alerts-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/htf-candle-sweep-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/htf-candle-sweep-pro-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/opening-range-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dailyscalper.net/tools/opening-range-pro-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/reach-odds-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/reach-odds-pro-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/risk-position-tool-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -350,6 +344,13 @@
   <url><loc>https://www.dailyscalper.net/tools/wavetrend-pro-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/touch-strength-zones-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/touch-strength-zones-pro-pine/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/opening-range/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/opening-range-levels/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/opening-range-scanner/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/opening-range-levels-mt4/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/opening-range-scanner-mt4/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/opening-range-pine/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/opening-range-pro-pine/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/guides/follow-our-setups/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.dailyscalper.net/guides/copy-a-trader-on-roboforex/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.dailyscalper.net/guides/copy-a-trader-on-litefinance/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

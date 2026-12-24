@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Opening range for MT5, MT4 and Pine: settings and tests</title>
+    <meta name="description" content="My opening range indicator: London or New York open, box, break and target marks, the settings I ship, what my 2021-2026 test found, and where it falls short.">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/opening-range/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Opening range for MT5, MT4 and Pine: settings and tests">
+    <meta property="og:description" content="My opening range indicator: London or New York open, box, break and target marks, the settings I ship, what my 2021-2026 test found, and where it falls short.">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/opening-range/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/216717/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Opening range indicator: settings, tests and limits">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/216717/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Opening range","item":"https://www.dailyscalper.net/tools/opening-range/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/opening-range/#opening-range-levels","name":"Opening Range Levels","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5, MetaTrader 4, TradingView","datePublished":"2026-12-13","dateModified":"2026-12-24","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.mql5.com/en/market/product/216713"},{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.mql5.com/en/market/product/216712"},{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/opening-range-pine"}],"url":"https://www.dailyscalper.net/tools/opening-range/"},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/opening-range/#opening-range-scanner","name":"Opening Range Scanner","applicationCategory":"FinanceApplication","operatingSystem":"MetaTrader 5, MetaTrader 4, TradingView","datePublished":"2026-12-13","dateModified":"2026-12-24","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"offers":[{"@type":"Offer","price":"45","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.mql5.com/en/market/product/216717"},{"@type":"Offer","price":"45","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.mql5.com/en/market/product/216716"},{"@type":"Offer","price":"45","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/opening-range-pro-pine"}],"url":"https://www.dailyscalper.net/tools/opening-range/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<main>
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · Indicator family · by Allan Niñal</p>
+    <h1>Opening range indicator: settings, tests and limits</h1>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MT5</span><span class="tag">MT4</span><span class="tag">Pine Script v6</span><span class="tag">Updated 24 December 2026</span></div>
+    <div class="btn-row"><a class="btn btn--primary" href="/tools/opening-range-levels/">Free edition</a><a class="btn btn--ghost" href="/tools/opening-range-scanner/">Pro edition</a></div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    
+<p><b>The opening range is the high and low of the first 30 minutes after a session opens.</b> My tool draws it for MetaTrader 5, MetaTrader 4 and Pine Script, free for one session and 45 USD for the Pro edition with three sessions, statistics and a scanner. Marks are set on closed bars only and do not move afterwards.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<thead><tr><th>Fact</th><th>Detail</th></tr></thead>
+<tbody>
+<tr><td>MetaTrader version</td><td>1.0, live on the MQL5 Market since 14 December 2026</td></tr>
+<tr><td>Pine Script</td><td>v6 source, on Gumroad since 20 December 2026</td></tr>
+<tr><td>Default session</td><td>London 08:00 (Pro adds New York 08:00)</td></tr>
+<tr><td>Default range, window, target</td><td>30 minutes, 4 hours, 1.0 x the range height</td></tr>
+<tr><td>MetaTrader inputs</td><td>21 in the free edition, 39 in Pro</td></tr>
+<tr><td>Timeframes</td><td>any that divides the range: M1 to M30 for 30 minutes</td></tr>
+<tr><td>Trades</td><td>none; it draws, marks and alerts</td></tr>
+</tbody>
+</table></div>
+
+<h2>What is on the chart, and how I read it</h2>
+<p>A tinted box covers the bars that make the range. When the last of them closes, the box stops changing and two lines carry its high and low through the next four hours, with a dotted line halfway. A dashed line sits one range height above the high and another one the same distance below the low.</p>
+<p>After that there are three things to watch. The first close outside the range gets an arrow. If price then travels a full range height in that direction before it comes back across to the other side, the day is marked 1x. If it crosses back to the far side first, it is marked failed. A day can also end with neither, when the window runs out, and that happens more than people expect (see the numbers further down).</p>
+<p>The status lines in the top right corner matter more than they look. They show which UTC offset the tool believes your server uses and where it got it from: your own setting, the weekly close on the chart, the live clock, or an assumption. If that line is wrong, every box on the chart is wrong, so read it once after you attach it.</p>
+
+<h2>Settings I ship, and when I would change them</h2>
+<h3>Which open</h3>
+<p>London 08:00 is the free default, chosen with currency and gold traders in mind. New York 09:30 is the stock-market open and the one I would pick for index CFDs. New York 08:00 is the odd one out: it is the quiet half hour before the 08:30 US data, and it is the Pro edition's second session because of what I measured. Frankfurt 08:00, Tokyo 09:00 and a custom time are there too. Each city follows its own daylight saving rules, so London stays at 08:00 in London all year.</p>
+<h3>Range length</h3>
+<p>Thirty minutes is the default. Fifteen minutes gives a narrow box that breaks almost every day. Sixty minutes gives a wide box, and then the 1x target is far away: in my study a 60-minute range reached it on only 19% to 44% of broken days within the four hours. If you want the longer range, lengthen the window as well, or accept that many days will finish with no result.</p>
+<h3>Target and window</h3>
+<p>The target multiple changes the marks and the statistics, not only a line on the chart. Set 1.5 and "1x first" now means the further level came first. Pro also draws a ladder at 0.5, 1, 1.5, 2 and 3 times the range; those extra lines are only drawings. The window is how long after the range a day stays open. I leave it at 240 minutes so that a London range is finished before New York is well under way.</p>
+<h3>Broker clock</h3>
+<p>Leave it on Auto for a normal forex account. It compares Friday closes in winter, in the weeks when only the US has changed its clocks, and in summer, and works out which daylight saving rule your server follows. Crypto has no Friday close, so there it assumes European summer time and says so. If your broker runs on something unusual, choose Fixed and type the offset.</p>
+
+<h2>What I put next to it</h2>
+<p>The partner I would add first is <a href="/tools/session-levels/">Session Levels</a>, for yesterday's high and low on the same chart, because a range break straight into the previous day's high is a different picture from a break into open space. An <a href="/tools/anchored-vwap-signals/">anchored VWAP</a> from the session open is the other common partner. <a href="/tools/reach-odds/">Reach Odds</a> answers a related question for single bars. I have not tested any of these pairs for better results, and you need none of them.</p>
+
+<h2>What my own test found</h2>
+<p>Before I wrote the indicator I measured the idea on RoboForex M1 history from January 2021 to 10 December 2026, about 1,540 weekdays for each of EURUSD, GBPUSD, USDJPY, XAUUSD and BTCUSD. A break was the first one-minute close outside the range. The comparison was the same rules started at a random minute between 01:00 and 19:00 server time, one per day.</p>
+<p>A 30-minute range was broken on 96% to 100% of days, and the first break went up on about half of them. So the break itself tells you very little. Here is how often the 1x level came before the far side of the range:</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<thead><tr><th>Market</th><th>London 08:00</th><th>New York 08:00</th><th>Random start</th></tr></thead>
+<tbody>
+<tr><td>EURUSD</td><td>44.2%</td><td>56.2%</td><td>48.0%</td></tr>
+<tr><td>GBPUSD</td><td>45.3%</td><td>56.7%</td><td>48.3%</td></tr>
+<tr><td>USDJPY</td><td>42.2%</td><td>58.6%</td><td>48.5%</td></tr>
+<tr><td>XAUUSD</td><td>45.9%</td><td>54.7%</td><td>51.5%</td></tr>
+<tr><td>BTCUSD</td><td>48.3%</td><td>54.6%</td><td>49.9%</td></tr>
+</tbody>
+</table></div>
+<p>London 08:00 did no better than a random start. New York 08:00 did better on all five, and that is why it became a Pro default. But look closer. On the New York 08:00 range only 5% to 8% of broken days ran out of time, against 11% to 14% for random starts and 15% to 25% for London. A narrow range before a data release gets resolved quickly. Count only the days that did resolve and the lead over random shrinks to between 1.5 and 7 points. Counted the same way, London sits within 3 points of random: above it on four markets, below on gold.</p>
+<p>Three more cautions. With 15-minute ranges the New York 08:00 advantage mostly disappears, and with 60-minute ranges it is gone on four of the five. I used one random draw, not thousands. And the figures ignore spread, commission and slippage, so they are not a trading result. I have not tested opening range breaks as a strategy with costs, and I make no claim that trading them pays.</p>
+<p>The Pro panel repeats this comparison on your own chart. It runs the same rules from every other whole hour of the same days and only says "1x more often" or "less often" when the gap is at least two standard errors and both sides have 30 or more broken ranges. When you test several sessions on several symbols, expect the odd verdict by luck.</p>
+
+<h2>How the code was checked</h2>
+<p>I wrote the rules twice, once in MQL and once in Python, and compared the two bar by bar.</p>
+<ul>
+<li>MT5 free: 58,019,082 values across 54 files, 33,012 breaks, no mismatch.</li>
+<li>MT5 Pro, statistics and verdict included: 122,400,102 values, no mismatch.</li>
+<li>MT4: 22.8 million values for the free edition and 18.5 million for Pro, no mismatch.</li>
+<li>Repaint probe: 40.7 million ticks on MT5 and 8.4 million on MT4 in every-tick mode. No closed bar changed and nothing fired on the forming bar.</li>
+<li>Pine: compared in PineTS, a separate Pine runtime, on the latest 12,000 bars of eight series. 5.76 million values for the free script and 13.8 million for Pro, no mismatch.</li>
+</ul>
+<p>What that does not cover: alerts arriving on a live chart (the MetaTrader tester stays silent), brokers whose week does not close at 17:00 New York time, and data feeds other than the ones tested. PineTS is not TradingView's own engine.</p>
+
+<h2>What it does not do</h2>
+<p>It does not place, size or close orders. It does not forecast which side will break. It is late by design, because a break is only known once the bar has closed, and on M30 that can be a long way past the level. It draws nothing on a timeframe that does not divide the range, which with the 30-minute default rules out H1 and everything above it. A day with more than a fifth of its range bars missing is skipped. When one bar reaches both the target and the far side, I count it as failed, because bar data cannot say which came first.</p>
+
+<h2>Free or Pro</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<thead><tr><th>Feature</th><th>Free: Levels</th><th>Pro: Scanner, 45 USD</th></tr></thead>
+<tbody>
+<tr><td>Sessions on one chart</td><td>1</td><td>up to 3</td></tr>
+<tr><td>Box, high, low, midline, 1x targets</td><td>yes</td><td>yes</td></tr>
+<tr><td>Target ladder</td><td>no</td><td>yes</td></tr>
+<tr><td>Statistics against other hours</td><td>no</td><td>yes</td></tr>
+<tr><td>Multi-symbol table</td><td>no</td><td>up to 40 symbols in MetaTrader, 8 in Pine</td></tr>
+<tr><td>Alerts</td><td>break</td><td>break, target, failed, scanner</td></tr>
+</tbody>
+</table></div>
+<p>If you trade one open on one chart, take the free one and stop there. Pro is for someone who wants London and New York together, wants to see whether an open differs from other hours on their symbol, or watches several markets at once.</p>
+
+<h2 id="platforms">MT5, MT4 and Pine differences</h2>
+<p>The range rules are the same on all three, and so are the MetaTrader buffer numbers. The differences are practical:</p>
+<ul>
+<li><b>MT4</b> has no grouped headings in its inputs window, so the same settings appear as one long list. It also has no trade-server clock function: the live offset is read from the time of the last price received. If you attach it while the market is closed, check the status line or set the clock yourself.</li>
+<li><b>MT5</b> reads the trade server's clock directly on a live chart.</li>
+<li><b>Pine</b> takes session times from the platform's time zones, so there is no broker clock to detect. The scanner stops at 8 symbols, and the Pro statistics read the latest 1,500 bars by default, which is only about 15 days on M15. The verdict will often say there are too few cases until you raise that input.</li>
+</ul>
+
+<h2>Questions people ask</h2>
+<h3>Does it repaint?</h3>
+<p>No. A box grows while its bars are forming the range, then freezes. Arrows, 1x marks and failed marks are written when their bar closes.</p>
+<h3>Why is my box an hour off?</h3>
+<p>Nearly always the clock. Read the status line, and if the offset differs from your broker's, set Server clock to EU, New York close or Fixed.</p>
+<h3>Which chart timeframe should I use?</h3>
+<p>M5 or M15 for a 30-minute range. M1 works and draws the same box from finer bars, but break marks come earlier than on M15 because the close that counts is the one-minute close.</p>
+<h3>Can an Expert Advisor read it?</h3>
+<p>Yes, on MetaTrader. Range high and low are buffers 0 and 1, the break is buffer 5. Read them from shift 1, the last closed bar. The edition pages below show the call.</p>
+<h3>Is the free edition a trial?</h3>
+<p>No, it does not expire. It is a smaller tool: one session and no panel or scanner.</p>
+<h2>Editions and downloads</h2>
+<ul><li><a href="/tools/opening-range-levels/">Opening Range Levels</a>, Free: <a href="https://www.mql5.com/en/market/product/216713" target="_blank" rel="noopener">Get it free on MQL5 (MetaTrader 5)</a></li><li><a href="/tools/opening-range-scanner/">Opening Range Scanner</a>, 45 USD: <a href="https://www.mql5.com/en/market/product/216717" target="_blank" rel="noopener">Buy for 45 USD on MQL5 (MetaTrader 5)</a></li><li><a href="/tools/opening-range-levels-mt4/">Opening Range Levels MT4</a>, Free: <a href="https://www.mql5.com/en/market/product/216712" target="_blank" rel="noopener">Get it free on MQL5 (MetaTrader 4)</a></li><li><a href="/tools/opening-range-scanner-mt4/">Opening Range Scanner MT4</a>, 45 USD: <a href="https://www.mql5.com/en/market/product/216716" target="_blank" rel="noopener">Buy for 45 USD on MQL5 (MetaTrader 4)</a></li><li><a href="/tools/opening-range-pine/">Opening Range Levels (Pine Script)</a>, Free: <a href="https://thecalmdeskco.gumroad.com/l/opening-range-pine" target="_blank" rel="noopener">Get it free on Gumroad (Pine Script v6)</a></li><li><a href="/tools/opening-range-pro-pine/">Opening Range Pro (Pine Script)</a>, 45 USD: <a href="https://thecalmdeskco.gumroad.com/l/opening-range-pro-pine" target="_blank" rel="noopener">Buy for 45 USD on Gumroad (Pine Script v6)</a></li></ul>
+<h2>Changelog</h2>
+<ul><li><time datetime="2026-12-24">24 December 2026</time>: Rewrote these pages from my test records, including the base-rate table and what the tests do not cover.</li><li><time datetime="2026-12-20">20 December 2026</time>: Pine Script v6 Free and Pro editions went on Gumroad.</li><li><time datetime="2026-12-14">14 December 2026</time>: Version 1.0 of all four MetaTrader editions went live on the MQL5 Market.</li><li><time datetime="2026-12-13">13 December 2026</time>: Version 1.0 finished its tests: Python comparison, repaint probe and the MT5 validator-style runs.</li></ul>
+<p>A shorter, plainer walk-through is on <a href="https://www.allanninal.dev/mql5/opening-range/" target="_blank" rel="noopener">my own site</a>. Related: <a href="/tools/session-levels/">Session Levels</a>, <a href="/tools/anchored-vwap-signals/">Anchored VWAP</a>, <a href="/tools/reach-odds/">Reach Odds</a>.</p>
+    <p>Questions or a bug: <a href="https://www.linkedin.com/in/allanninal/" target="_blank" rel="noopener">message me on LinkedIn</a>.</p>
+    <p class="risk-note" style="margin-top:2rem">This is my own product and a paid sale through MQL5 or Gumroad pays me. The figures
+    on this page are tests of the code and of past prices, partly hypothetical, with no trading costs; they are not a
+    record of trading and promise nothing. Trading CFDs and forex carries a high risk of losing money.</p>
+  </div>
+</section>
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/216717/02-xauusd-m5-light.webp"><img src="/assets/products/216717/02-xauusd-m5-light.webp" alt="Opening Range Scanner: Gold, M5. Two sessions, the ladder on the newest one, and a statistics panel over 250 days. Here the New York 08:00 row reads &quot;1x more of" width="1200" height="623" loading="eager"></a><figcaption>Gold, M5. Two sessions, the ladder on the newest one, and a statistics panel over 250 days. Here the New York 08:00 row reads &quot;1x more often&quot; (59% against 52% at other hours) while London 08:00 does not (45% against 50%).</figcaption></figure>
+      <figure><a href="/assets/products/216717/04-eurusd-m15-light.webp"><img src="/assets/products/216717/04-eurusd-m15-light.webp" alt="Opening Range Scanner: EURUSD, M15, Frankfurt 08:00 and New York 09:30. Frankfurt shows 73% against 57% on only 48 days. I would not lean on a sample that small" width="1200" height="623" loading="lazy"></a><figcaption>EURUSD, M15, Frankfurt 08:00 and New York 09:30. Frankfurt shows 73% against 57% on only 48 days. I would not lean on a sample that small.</figcaption></figure>
+      <figure><a href="/assets/products/216713/04-usdjpy-m15-light.webp"><img src="/assets/products/216713/04-usdjpy-m15-light.webp" alt="Opening Range Levels: USDJPY, M15, the free edition on the Tokyo 09:00 open: one box, high and low, midline and a 1x target on each side." width="1200" height="623" loading="lazy"></a><figcaption>USDJPY, M15, the free edition on the Tokyo 09:00 open: one box, high and low, midline and a 1x target on each side.</figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 23 Dec 2026 22:18:03 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

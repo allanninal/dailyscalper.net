@@ -9,6 +9,7 @@
 import { readFile } from 'node:fs/promises';
 import { head, masthead, footer, esc } from './templates.mjs';
 import { TOOLS } from './catalog.mjs';
+import { familyOf, familyPages } from './families.mjs';
 
 export const GROUPS = [
   { key: 'ea', title: 'Expert Advisors', test: (t) => /expert advisor/i.test(t.kind) },
@@ -140,7 +141,7 @@ export function productPages(products, ctx) {
   const out = [];
   for (const t of TOOLS) {
     const p = products[String(t.id)];
-    if (!p) continue;
+    if (!p || familyOf(t.id)) continue; // hand-written families are built below
     const url = `/tools/${p.slug}/`;
     const twins = TOOLS.filter((o) => o.id !== t.id && family(o) === family(t) && o.platform !== t.platform);
     // Free <-> Pro of the same family and platform
@@ -287,5 +288,10 @@ ${shots}
 ${footer(generatedAt)}`;
     out.push({ path: `tools/${p.slug}/index.html`, html, url });
   }
-  return out;
+  // Pages not rewritten yet print the store text as their body by design: warn in one line, do not fail.
+  const copied = TOOLS.filter((t) => products[String(t.id)] && !familyOf(t.id)).length;
+  if (copied) console.warn(`  content gate (warning only): ${copied} product pages outside the hand-written families still carry the store text`);
+  const hand = familyPages(products, TOOLS, ctx);
+  for (const r of hand.gate) console.log(`  content gate: ${r.path} ${r.words} words, ${(r.overlap * 100).toFixed(1)}% store overlap, ${r.unique} unique`);
+  return [...out, ...hand.pages];
 }

@@ -758,3 +758,5 @@ h1 + p, h2 + p, h2 + .lede, h3 + p { margin-top: 0.6rem; }
 @media (min-width: 1200px) {
   .cat-panel, .cat-panel.open { grid-template-columns: 1fr 1fr 1.2fr 2fr; }
 }
+.product-body pre { overflow-x: auto; padding: 0.75rem 1rem; border: 1px solid var(--hairline); border-radius: 8px; background: var(--surface); font-size: 0.85rem; }
+.product-body .product-table th, .product-body .product-table td { text-align: left; }

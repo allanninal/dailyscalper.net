@@ -1283,7 +1283,7 @@ const generated = [
   { url: '/methodology/', freq: 'monthly', priority: '0.7' },
   { url: '/partners/', freq: 'monthly', priority: '0.6' },
   { url: '/tools/', freq: 'monthly', priority: '0.6' },
-  ...toolPages.map((p) => ({ url: p.url, freq: 'monthly', priority: '0.5' })),
+  ...toolPages.map((p) => ({ url: p.url, freq: 'monthly', priority: '0.5', lastmod: p.lastmod })),
   ...guides.map((p) => ({ url: p.url, freq: 'monthly', priority: p.url === '/guides/' ? '0.7' : '0.6' })),
   { url: '/course/', freq: 'daily', priority: '0.9' },
   ...course.pages.filter((p) => p.out).map((p) => ({ url: p.url, freq: 'monthly', priority: '0.7', lastmod: p.lastmod })),
