@@ -5398,17 +5398,65 @@
    "page": null,
    "seq": 217210,
    "detail": "https://www.dailyscalper.net/tools/wavetrend-pro-pine/"
+  },
+  {
+   "id": "tv-touch-strength-zones-pine",
+   "name": "Touch Strength Zones for TradingView",
+   "family": "touch-strength-zones",
+   "family_name": "Touch Strength Zones",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/touch-strength-zones-pine",
+   "store": "Gumroad",
+   "types": [
+    "Levels"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "touch-strength-zones",
+   "text": "Support and resistance zones from confirmed swing points, each with the number of touches as its strength, plus a level map and optional Reclaim, Retest and Rejection markers. Closed bars only.",
+   "page": null,
+   "seq": 217234,
+   "detail": null
+  },
+  {
+   "id": "tv-touch-strength-zones-pro-pine",
+   "name": "Touch Strength Zones Pro for TradingView",
+   "family": "touch-strength-zones",
+   "family_name": "Touch Strength Zones",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 55,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/touch-strength-zones-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Levels",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "touch-strength-zones-pro",
+   "text": "The same zones with tick-volume weighted strength, the zones of a higher timeframe, a volume-spike mark, enter and break alerts and a scanner table for up to 8 symbols on 3 timeframes. Runs the same rules itself: no free script needed.",
+   "page": null,
+   "seq": 217234,
+   "detail": null
   }
  ],
  "counts": {
-  "editions": 211,
-  "free": 101,
-  "paid": 110,
+  "editions": 213,
+  "free": 102,
+  "paid": 111,
   "platform:MT5": 88,
   "platform:MT4": 85,
-  "platform:TV": 38,
+  "platform:TV": 40,
   "kind:ea": 11,
-  "kind:indicator": 185,
+  "kind:indicator": 187,
   "kind:utility": 15
  }
 }

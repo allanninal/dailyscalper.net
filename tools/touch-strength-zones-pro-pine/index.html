@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Touch Strength Zones Pro indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Touch Strength Zones Pro is a Pine Script v6 indicator that draws support and resistance zones from confirmed swing points with their strength (touches…">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/touch-strength-zones-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Touch Strength Zones Pro indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Touch Strength Zones Pro is a Pine Script v6 indicator that draws support and resistance zones from confirmed swing points with their strength (touches…">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/touch-strength-zones-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/touch-strength-zones-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Touch Strength Zones Pro for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/touch-strength-zones-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Touch Strength Zones Pro for TradingView","item":"https://www.dailyscalper.net/tools/touch-strength-zones-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/touch-strength-zones-pro-pine/#app","name":"Touch Strength Zones Pro for TradingView","description":"Touch Strength Zones Pro is a Pine Script v6 indicator that draws support and resistance zones from confirmed swing points with their strength (touches, or touches weighted by tick volume), adds the zones of a higher timeframe , marks volume spikes at a zone and scans up to 8 symbols on 3","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/touch-strength-zones-pro-pine","offers":{"@type":"Offer","price":"55","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/touch-strength-zones-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/touch-strength-zones-pro.png","screenshot":"https://www.dailyscalper.net/assets/products/touch-strength-zones-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/touch-strength-zones-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#touch-strength-zones-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/touch-strength-zones-pro.png" alt="Touch Strength Zones Pro for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Touch Strength Zones Pro for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">55 USD</span><span class="tag">Updated 2026-12-24</span></div>
+    <p class="lede" style="margin-top:1rem">The same zones with tick-volume weighted strength, the zones of a higher timeframe, a volume-spike mark, enter and break alerts and a scanner table for up to 8 symbols on 3 timeframes. Runs the same rules itself: no free script needed.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/touch-strength-zones-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/touch-strength-zones-pine/">Free edition</a><a class="btn btn--ghost" href="/tools/touch-strength-zones-pro/">MT5 edition</a><a class="btn btn--ghost" href="/tools/touch-strength-zones-pro-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/touch-strength-zones-pro-pine/cover-01.webp"><img src="/assets/products/touch-strength-zones-pro-pine/cover-01.webp" alt="Touch Strength Zones Pro for TradingView: Zones plus a scanner table" width="1200" height="675" loading="eager"></a><figcaption>Zones plus a scanner table</figcaption></figure>
+      <figure><a href="/assets/products/touch-strength-zones-pro-pine/cover-02.webp"><img src="/assets/products/touch-strength-zones-pro-pine/cover-02.webp" alt="Touch Strength Zones Pro for TradingView: Higher-timeframe zones on BTCUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Higher-timeframe zones on BTCUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/touch-strength-zones-pro-pine/cover-03.webp"><img src="/assets/products/touch-strength-zones-pro-pine/cover-03.webp" alt="Touch Strength Zones Pro for TradingView: Closed bars only: zones never repaint" width="1200" height="675" loading="lazy"></a><figcaption>Closed bars only: zones never repaint</figcaption></figure>
+      <figure><a href="/assets/products/touch-strength-zones-pro-pine/cover-04.webp"><img src="/assets/products/touch-strength-zones-pro-pine/cover-04.webp" alt="Touch Strength Zones Pro for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/touch-strength-zones-pro-pine/cover-05.webp"><img src="/assets/products/touch-strength-zones-pro-pine/cover-05.webp" alt="Touch Strength Zones Pro for TradingView: Set up the scanner" width="1200" height="675" loading="lazy"></a><figcaption>Set up the scanner</figcaption></figure>
+      <figure><a href="/assets/products/touch-strength-zones-pro-pine/cover-06.webp"><img src="/assets/products/touch-strength-zones-pro-pine/cover-06.webp" alt="Touch Strength Zones Pro for TradingView: How to read a cell" width="1200" height="675" loading="lazy"></a><figcaption>How to read a cell</figcaption></figure>
+      <figure><a href="/assets/products/touch-strength-zones-pro-pine/cover-07.webp"><img src="/assets/products/touch-strength-zones-pro-pine/cover-07.webp" alt="Touch Strength Zones Pro for TradingView: The Pro options, explained" width="1200" height="675" loading="lazy"></a><figcaption>The Pro options, explained</figcaption></figure>
+      <figure><a href="/assets/products/touch-strength-zones-pro-pine/cover-08.webp"><img src="/assets/products/touch-strength-zones-pro-pine/cover-08.webp" alt="Touch Strength Zones Pro for TradingView: Settings to start from" width="1200" height="675" loading="lazy"></a><figcaption>Settings to start from</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><strong>Touch Strength Zones Pro</strong> is a Pine Script v6 indicator that draws support and resistance <strong>zones</strong> from confirmed swing points with their strength (touches, or touches weighted by tick volume), adds the zones of a <strong>higher timeframe</strong>, marks <strong>volume spikes</strong> at a zone and scans up to <strong>8 symbols on 3 timeframes</strong> in a table on the price chart.</p>
+<p>It builds on the free Touch Strength Zones: the same engine, zones, level map, markers, pill and alerts, plus tick-volume weighting of the strength, a higher-timeframe layer, spike marks, enter and break alerts and a zone scanner. It is a reading of where price has turned before, not a signal.</p>
+<p><strong>What you get:</strong> the full Pine Script v6 source (one .pine file), an install guide and a personal-use licence. It is added from source in TradingView's Pine Editor, so it works on every plan, including the free Basic plan. One-time price, 12 months of updates.</p>
+<h3>In plain words</h3>
+<p>Swing highs and lows that sit close together form a zone; the more touches, the stronger it is. Pro can count each touch by how busy the market was at that swing (tick volume against its recent average, at most 3 per swing), so a zone made of high-volume turns outweighs one made of quiet ones. It also draws the zones of the next timeframe up, so you see whether a zone sits inside a larger one, and the scanner shows, for a list of symbols and timeframes, whether price is inside a zone, retesting a broken one, rejected from one, broke through one or how far away the nearest zone is.</p>
+<h3>What you see</h3>
+<ol>
+<li><strong>Zone boxes</strong> (green support, red resistance, amber when price is inside) with labels such as <code>S 3x</code>, or <code>S 3.4x</code> when volume-weighted; dotted level lines; optional Reclaim, Retest, Rejection and failed-breakout markers.</li>
+<li><strong>Higher-timeframe zones:</strong> dashed blue boxes labelled with the timeframe (one step up by default, or your choice), from closed higher-timeframe bars only.</li>
+<li><strong>Volume-spike marks</strong> on a closed bar that touches a zone with a tick volume above 2.0 x the average of the bars before it.</li>
+<li><strong>A scanner table</strong> (left or right side): symbols down, timeframes across. Cells read <code>IN S3</code> (inside a support zone with 3 touches), <code>RT</code> (retest of a zone broken in the last 20 bars), <code>REJ</code> (touched and closed back), <code>BRK</code> (closed through a zone) or <code>0.4A S3</code> (0.4 ATR from the nearest zone). Timeframes below the chart's show n/a. Hover a cell for the zone and the reason.</li>
+<li><strong>A status pill</strong> at the top right with the zone count, nearest support and resistance and the higher-timeframe count.</li>
+</ol>
+<h3>Key facts</h3>
+<ul>
+<li><strong>Type:</strong> indicator, Pine Script v6, source code, drawn on the price chart with a table</li>
+<li><strong>Platform:</strong> TradingView, every plan including the free Basic plan</li>
+<li><strong>Defaults:</strong> swing size 5, zone width 0.5 x ATR, at least 2 touches, lookback 250, at most 8 zones, volume weighting off, spike factor 2.0</li>
+<li><strong>When a value is final:</strong> a swing point is known 5 bars after it formed, so zones change only when a bar closes. A scanner cell reads the last closed bar of its own timeframe and changes only when that timeframe closes a bar</li>
+<li><strong>Scanner:</strong> 8 symbol slots x 3 timeframes (6 symbols filled by default: EURUSD, GBPUSD, USDJPY, XAUUSD, BTCUSD, AUDUSD on 1 hour, 4 hours and 1 day)</li>
+<li><strong>Alerts:</strong> any alert() call (setups, failed breakouts, spike, enter, break and the scanner) plus twelve single conditions</li>
+<li><strong>Trades:</strong> no, it only draws and alerts</li>
+<li><strong>History:</strong> runs on the newest 1,500 chart bars; zones, spike and enter/break events and the higher-timeframe zones are built on the newest 600; every request is sized to the chart span</li>
+<li><strong>Requests:</strong> up to 25 request.security calls (TradingView allows 40): 24 scanner cells and one for the higher-timeframe zones; 24 plots in the Data Window</li>
+</ul>
+<h3>Quick start</h3>
+<ol>
+<li>Unzip the download and open TouchStrengthZonesPro.pine in any text editor. Select all and copy.</li>
+<li>On a TradingView chart, open the <strong>Pine Editor</strong> at the bottom and create a new indicator.</li>
+<li>Replace its text with the copied code and click <strong>Save</strong>.</li>
+<li>Click <strong>Add to chart</strong>. It appears as "Touch Strength Zones Pro".</li>
+<li>Replace the six symbols with your own in the settings; empty a slot to drop its row. If TradingView says the script takes too long, use fewer symbols or switch the scanner off.</li>
+</ol>
+<h3>Who it is for</h3>
+<p>Traders who mark support and resistance and want strength by touches or by volume, the larger-timeframe zones on the same chart and a table of where several markets stand against their zones. It is not for anyone who wants a trading system or a promised hit rate.</p>
+<h3>How it works under the hood</h3>
+<p>Everything is decided on closed bars.</p>
+<ul>
+<li><strong>Zones:</strong> the same rule as the free edition: swing points of the last N bars, sorted by price; a group starts at the lowest point left and takes every point within the zone width x ATR(14) of it; at least the minimum touches; the strongest stay.</li>
+<li><strong>Volume weighting:</strong> each swing bar counts its tick volume divided by the mean volume of the previous N bars (20 by default), capped at 3; a zone's strength is the sum, rounded to 6 decimals. Symbols without volume count every bar as 1.</li>
+<li><strong>Higher timeframe:</strong> the same zone rule runs on the higher timeframe inside one request.security call and returns the zones known after its previous closed bar (lookahead off, one-bar offset), so nothing is read from an unfinished higher-timeframe bar.</li>
+<li><strong>Spike:</strong> a closed bar that touches a zone of the bar before with volume above the factor x the mean of the bars before it; the strongest touched zone counts; the mark says whether the bar closed above or below the zone's middle.</li>
+<li><strong>Enter and break:</strong> a close inside a zone when the close before was outside, and a close through a zone edge, against the zones of the bar before.</li>
+<li><strong>Scanner cells:</strong> each cell runs the same engine on its own symbol and timeframe, builds zones only for its newest 22 bars, and judges its last closed bar against the zones of the bar before: broken, inside, retest of a zone broken in the last 20 bars, rejected, or the nearest zone in ATR.</li>
+</ul>
+<h3>Inputs</h3>
+<ul>
+<li><strong>Level map, setup markers, failed breakouts, zones, display:</strong> as in the free edition</li>
+<li><strong>Tick volume and higher timeframe:</strong> volume weighting, averaging bars, higher-timeframe zones on or off, the timeframe, how many</li>
+<li><strong>Volume spike:</strong> on or off, factor, spike marks, break marks</li>
+<li><strong>Scanner:</strong> on or off, eight symbols, three timeframes, the near distance, the side, the scanner alert</li>
+<li><strong>Alerts:</strong> setups, failed breakouts, spike, enter, break</li>
+</ul>
+<p>Every input has a tooltip in the settings dialog.</p>
+<h3>Alerts</h3>
+<p>Right-click the chart, choose <strong>Add alert</strong> and pick Touch Strength Zones Pro as the condition. Choose <strong>Any alert() function call</strong> (one message per closed bar that has an event, and one per chart bar listing up to 5 scanner cells that changed) or one of the twelve single conditions. Free TradingView plans limit how many alerts can be active at once.</p>
+<h3>How it was checked</h3>
+<ul>
+<li><strong>Compile (TradingView's Pine v6 compiler):</strong> 0 errors, 0 warnings</li>
+<li><strong>Python reference vs the MetaTrader editions' own per-bar output (real MetaTrader 5 dumps):</strong> 0 mismatches in levels, markers, failed breakouts, zones, volume-weighted strength, volume spikes and enter and break events</li>
+<li><strong>Pine script vs the Python reference in PineTS (an independent Pine v6 runtime), 5 settings on 3 series of 5,000 closed bars (EURUSD H1, XAUUSD M15, BTCUSD H4):</strong> 24 plotted values, the zone and level checksums, the higher-timeframe cell and the scanner cell (the first of the 24, run on the chart's own bars): 0 mismatches in 3,525,000 values. Forming bar: 0 mismatches in 705,000 values. Repaint, series cut at 3 points: 1,720,059 bar values re-read, 0 changed. History cap (the script run on only its newest 1,500 bars): 56,400 values, 0 mismatches. Scanner 22-bar gate, cut at 4 points: 192 values, 0 mismatches. Exact ties are compared with a 1e-9 tolerance because PineTS rounds to 10 decimals (TradingView does not).</li>
+</ul>
+<p>Not covered: the drawings and the table, alerts firing, the other 23 scanner cells (same function), other data feeds, and <strong>TradingView's own time limit on the Basic plan, which is checked separately before release</strong>.</p>
+<h3>Limits</h3>
+<ul>
+<li><strong>It describes, it does not predict.</strong> A zone is where price turned before; I do not claim it turns there again.</li>
+<li><strong>The higher-timeframe zones are one higher-timeframe bar behind</strong> the chart (closed bars only).</li>
+<li><strong>The scanner needs data for each symbol</strong> in your TradingView account; a cell shows a dash where there is none. Symbols are typed in the settings (the MetaTrader edition reads Market Watch and clicks open a chart).</li>
+<li><strong>The script runs on the newest 1,500 chart bars</strong> and builds zones on the newest 600 to stay inside the free plan's time limit.</li>
+<li><strong>It is heavy on a small plan.</strong> Use fewer symbols or timeframes, or switch the scanner off, if TradingView says it takes too long.</li>
+<li><strong>The chart must be time-based</strong> (no Renko, range or tick charts).</li>
+</ul>
+<h3>FAQ</h3>
+<ul>
+<li><strong>Does it repaint?</strong> No. Zones come from closed bars and confirmed swings; scanner cells change only when their own timeframe closes a bar.</li>
+<li><strong>Does it work on the free TradingView plan?</strong> Yes, from source in the Pine Editor. It is the heaviest script of this family, so use fewer symbols if needed.</li>
+<li><strong>What is the difference from the free Touch Strength Zones?</strong> The free one draws zones, levels, markers, pill and alerts. This one adds volume weighting, higher-timeframe zones, spike marks, enter and break alerts and the scanner.</li>
+<li><strong>Can I share or republish it?</strong> No. The licence is for your own use.</li>
+</ul>
+<h3>Related products</h3>
+<ul>
+<li><a href="/tools/touch-strength-zones-pine/">Touch Strength Zones (free)</a></li>
+<li><a href="/tools/smc-session-pro-pine/">SMC Session Pro, Pine Script v6 Indicator (Source Code)</a></li>
+</ul>
+<h3>Maker and full notes</h3>
+<p>Made by Allan Niñal. Full notes, screenshots and the MetaTrader editions: <a href="https://dailyscalper.net/tools/touch-strength-zones-pro-pine/">dailyscalper.net/tools/touch-strength-zones-pro-pine</a> and <a href="https://www.allanninal.dev/tradingview/" target="_blank" rel="noopener">allanninal.dev/tradingview</a>.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Touch Strength Zones Pro for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/touch-strength-zones-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="levels" data-seq="217234" data-name="touch strength zones for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/touch-strength-zones.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/touch-strength-zones-pine/">Touch Strength Zones for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Levels</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Support and resistance zones from confirmed swing points, each with the number of touches as its strength, plus a level map and optional Reclaim, Retest and Rejection markers. Closed bars only.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/touch-strength-zones-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/touch-strength-zones-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="55" data-types="levels|multi-timeframe|multicurrency" data-seq="212353" data-name="touch strength zones pro">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/touch-strength-zones-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/touch-strength-zones-pro/">Touch Strength Zones Pro</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">55 USD</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Version 1.1 (55 USD) adds a zone scanner: up to 12 symbols x 3…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/touch-strength-zones-pro/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212353" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="55" data-types="levels|multi-timeframe|multicurrency" data-seq="212356" data-name="touch strength zones pro mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/touch-strength-zones-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/touch-strength-zones-pro-mt4/">Touch Strength Zones Pro MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">55 USD</span><span class="tag tag--type">Levels</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds tick-volume weighted zone strength, zones from a higher timeframe, a volume-spike marker at a zone, and alerts when price enters or breaks a zone. Version 1.1 (55 USD) adds a zone scanner: up to 12 symbols x 3…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/touch-strength-zones-pro-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/212356" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Wed, 23 Dec 2026 22:18:03 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
