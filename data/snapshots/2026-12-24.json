@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-24",
+  "entries": {
+    "litefinance:1018499": {
+      "rank": 1,
+      "yieldPct": 1607.79,
+      "score": 316.49
+    },
+    "litefinance:3671829": {
+      "rank": 2,
+      "yieldPct": 4306.54,
+      "score": 164.88
+    },
+    "litefinance:2692560": {
+      "rank": 3,
+      "yieldPct": 1999.79,
+      "score": 152.19
+    },
+    "litefinance:1143035": {
+      "rank": 4,
+      "yieldPct": 609.9,
+      "score": 121.98
+    },
+    "litefinance:1216727": {
+      "rank": 5,
+      "yieldPct": 139.11,
+      "score": 27.82
+    },
+    "litefinance:2595669": {
+      "rank": 6,
+      "yieldPct": 81.73,
+      "score": 16.35
+    },
+    "litefinance:2537031": {
+      "rank": 7,
+      "yieldPct": 63.08,
+      "score": 12.62
+    },
+    "litefinance:2129983": {
+      "rank": 8,
+      "yieldPct": 150.82,
+      "score": 10.75
+    },
+    "litefinance:1720071": {
+      "rank": 9,
+      "yieldPct": 44.94,
+      "score": 8.45
+    },
+    "litefinance:843190": {
+      "rank": 10,
+      "yieldPct": 66.56,
+      "score": 5.82
+    }
+  }
+}
