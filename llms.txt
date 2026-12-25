@@ -1,8 +1,8 @@
 # DailyScalper
 
 > Independent weekly screening of public copy-trading strategies on RoboForex and
-> LiteFinance. 45 strategies screened, 8 flagged as martingale,
-> 10 published. Last updated 2026-12-24.
+> LiteFinance. 545 strategies screened, 116 flagged as martingale,
+> 20 published. Last updated 2026-12-25.
 
 DailyScalper ranks copy-trading strategies by return per unit of drawdown
 (yield divided by maximum drawdown) rather than by headline profit, because
@@ -24,19 +24,28 @@ broker leaderboards sorted by profit place martingale accounts at the top.
 ## Current rankings
 
 ### RoboForex (yield over a rolling 3-month window, broker-published drawdown)
-
+1. JAPAN GOLD — yield 56.34%, max drawdown 7.83%, 306 trades, 9 copiers, score 7.2
+2. Nasdaq — yield 53.83%, max drawdown 9.12%, 629 trades, 4 copiers, score 5.9
+3. Investment Fund — yield 74.33%, max drawdown 16.14%, 1750 trades, 4 copiers, score 4.61
+4. Bitcoin SET6 — yield 92.3%, max drawdown 25.14%, 176 trades, 5 copiers, score 3.67
+5. Fimathe k4 pro — yield 24.98%, max drawdown 9.01%, 52 trades, 10 copiers, score 2.77
+6. Bitcoin SET3 — yield 22.2%, max drawdown 8.74%, 176 trades, 4 copiers, score 2.54
+7. Lone Wolf — yield 42.99%, max drawdown 17.7%, 127 trades, 9 copiers, score 2.43
+8. SIMONIQ — yield 39.55%, max drawdown 23.05%, 9986 trades, 15 copiers, score 1.72
+9. Funded Access Gold — yield 22.28%, max drawdown 15.93%, 876 trades, 10 copiers, score 1.4
+10. Vortex Fx — yield 23.88%, max drawdown 17.4%, 152 trades, 7 copiers, score 1.37
 
 ### LiteFinance (yield all-time, drawdown derived from the published curve, lower bound)
-1. Nicolas_Pham — yield 1607.79%, drawdown at least 5.08%, risk 3/10, 4 copiers, score 316.49
-2. EkoCapital — yield 4306.54%, drawdown at least 26.12%, risk 5/10, 3 copiers, score 164.88
-3. TS_ISP — yield 1999.79%, drawdown at least 13.14%, risk 5/10, 7 copiers, score 152.19
-4. TradingSCapital — yield 609.9%, drawdown at least 3.12%, risk 2/10, 370 copiers, score 121.98
-5. Blue_Dragon — yield 139.11%, drawdown at least 3.25%, risk 3/10, 19 copiers, score 27.82
-6. Super_ProfitX2 — yield 81.73%, drawdown at least 0%, risk 3/10, 5 copiers, score 16.35
-7. World of EA — yield 63.08%, drawdown at least 4.68%, risk 2/10, 4 copiers, score 12.62
-8. Golden_Eye — yield 150.82%, drawdown at least 14.03%, risk 3/10, 83 copiers, score 10.75
-9. Atlas_Capital — yield 44.94%, drawdown at least 5.32%, risk 3/10, 65 copiers, score 8.45
-10. steady_pips — yield 66.56%, drawdown at least 11.43%, risk 2/10, 9 copiers, score 5.82
+1. EkoCapital — yield 4306.54%, drawdown at least 26.12%, risk 5/10, 3 copiers, score 164.88
+2. TS_ISP — yield 1999.79%, drawdown at least 13.14%, risk 5/10, 7 copiers, score 152.19
+3. TradingSCapital — yield 609.9%, drawdown at least 3.12%, risk 2/10, 360 copiers, score 121.98
+4. Blue_Dragon — yield 139.11%, drawdown at least 3.25%, risk 3/10, 19 copiers, score 27.82
+5. Super_ProfitX2 — yield 81.73%, drawdown at least 0%, risk 3/10, 6 copiers, score 16.35
+6. World of EA — yield 63.08%, drawdown at least 4.68%, risk 2/10, 4 copiers, score 12.62
+7. Golden_Eye — yield 150.82%, drawdown at least 14.03%, risk 3/10, 83 copiers, score 10.75
+8. Atlas_Capital — yield 44.94%, drawdown at least 5.32%, risk 3/10, 65 copiers, score 8.45
+9. steady_pips — yield 66.56%, drawdown at least 11.43%, risk 2/10, 9 copiers, score 5.82
+10. QUANTA — yield 169.31%, drawdown at least 30.72%, risk 5/10, 14 copiers, score 5.51
 
 ## Limitations (please quote these alongside the rankings)
 
