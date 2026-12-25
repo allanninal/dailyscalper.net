@@ -174,7 +174,7 @@
    "name": "Opening Range Levels",
    "kind": "indicator",
    "logo": "opening-range-levels",
-   "page": null,
+   "page": "/mql5/opening-range/",
    "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks…"
   },
   {
@@ -2041,7 +2041,7 @@
    "types_source": "title.txt",
    "logo": "opening-range-levels",
    "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks…",
-   "page": null,
+   "page": "/mql5/opening-range/",
    "seq": 216713,
    "detail": "https://www.dailyscalper.net/tools/opening-range-levels/"
   },
@@ -2065,7 +2065,7 @@
    "types_source": "title.txt",
    "logo": "opening-range-scanner",
    "text": "Pro adds the opening ranges of up to three sessions at once (London 08:00 and New York 08:00 by default), a target ladder, per-session statistics against the same rules started at every other hour with a computed…",
-   "page": null,
+   "page": "/mql5/opening-range/",
    "seq": 216717,
    "detail": "https://www.dailyscalper.net/tools/opening-range-scanner/"
   },
@@ -2088,7 +2088,7 @@
    "types_source": "title.txt",
    "logo": "opening-range-levels",
    "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks…",
-   "page": null,
+   "page": "/mql5/opening-range/",
    "seq": 216712,
    "detail": "https://www.dailyscalper.net/tools/opening-range-levels-mt4/"
   },
@@ -2112,7 +2112,7 @@
    "types_source": "title.txt",
    "logo": "opening-range-scanner",
    "text": "Pro adds the opening ranges of up to three sessions at once (London 08:00 and New York 08:00 by default), a target ladder, per-session statistics against the same rules started at every other hour with a computed…",
-   "page": null,
+   "page": "/mql5/opening-range/",
    "seq": 216716,
    "detail": "https://www.dailyscalper.net/tools/opening-range-scanner-mt4/"
   },
@@ -4491,7 +4491,7 @@
    "kind_label": "Indicator",
    "platform": "TV",
    "platform_label": "TradingView",
-   "price": 39,
+   "price": 49,
    "free": false,
    "url": "https://thecalmdeskco.gumroad.com/l/candlestick-pro-pine",
    "store": "Gumroad",
@@ -4616,7 +4616,7 @@
    "kind_label": "Indicator",
    "platform": "TV",
    "platform_label": "TradingView",
-   "price": 49,
+   "price": 79,
    "free": false,
    "url": "https://thecalmdeskco.gumroad.com/l/smc-session-pro-pine",
    "store": "Gumroad",
@@ -5420,7 +5420,7 @@
    "text": "Support and resistance zones from confirmed swing points, each with the number of touches as its strength, plus a level map and optional Reclaim, Retest and Rejection markers. Closed bars only.",
    "page": null,
    "seq": 217234,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/touch-strength-zones-pine/"
   },
   {
    "id": "tv-touch-strength-zones-pro-pine",
@@ -5445,7 +5445,7 @@
    "text": "The same zones with tick-volume weighted strength, the zones of a higher timeframe, a volume-spike mark, enter and break alerts and a scanner table for up to 8 symbols on 3 timeframes. Runs the same rules itself: no free script needed.",
    "page": null,
    "seq": 217234,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/touch-strength-zones-pro-pine/"
   }
  ],
  "counts": {
