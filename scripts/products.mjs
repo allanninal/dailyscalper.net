@@ -42,7 +42,9 @@ export const sentences = (s, n) => {
   if (dot > 60) return cut.slice(0, dot + 1);
   return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\-–]+$/, '');
 };
-const kindWord = (t) => (/expert advisor|strategy/i.test(t.kind) ? 'EA' : /utility|tool/i.test(t.kind) ? 'utility' : 'indicator');
+const isPineStrategy = (t) => t.platform === 'TV' && t.kindKey === 'ea';
+export const STRATEGY_NOTE = 'Strategy script: its default settings and presets are recommended starting settings (not validated). No results are promised.';
+const kindWord = (t) => (isPineStrategy(t) ? 'strategy' : /expert advisor|strategy/i.test(t.kind) ? 'EA' : /utility|tool/i.test(t.kind) ? 'utility' : 'indicator');
 const platShort = (t) => (t.platform === 'TV' ? 'TradingView' : t.platform);
 /** Keyword-first title, about 60-65 characters with the brand. */
 export const titleFor = (t) => `${clip(`${t.price === 'Free' ? 'Free ' : ''}${family(t)} ${kindWord(t)} for ${platShort(t)}`, 50)} | DailyScalper`;
@@ -198,7 +200,7 @@ export function productPages(products, ctx) {
             name: t.name,
             description: sentences(p.lead, 300),
             applicationCategory: 'FinanceApplication',
-            applicationSubCategory: /expert advisor|strategy/i.test(t.kind) ? 'Expert Advisor' : /utility|tool/i.test(t.kind) ? 'Utility' : 'Indicator',
+            applicationSubCategory: isPineStrategy(t) ? 'Strategy' : /expert advisor|strategy/i.test(t.kind) ? 'Expert Advisor' : /utility|tool/i.test(t.kind) ? 'Utility' : 'Indicator',
             operatingSystem: osName(t),
             ...(p.version ? { softwareVersion: p.version } : {}),
             ...(p.listed ? { datePublished: ds(p.listed) } : {}),
@@ -233,7 +235,9 @@ ${masthead('tools')}
       t.price === 'Free' ? ' tag--buy' : ''
     }">${esc(priceLabel(t))}</span>${p.version ? `<span class="tag">Version ${esc(p.version)}</span>` : ''}<span class="tag">Updated ${esc(updated)}</span></div>
     <p class="lede" style="margin-top:1rem">${esc(t.text)}</p>
-    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">${esc(factsLine(t))}</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">${esc(factsLine(t))}</p>${
+      isPineStrategy(t) ? `\n    <p class="risk-note">${esc(STRATEGY_NOTE)}</p>` : ''
+    }
     <div class="btn-row">${buy}${editions
       .map((o) => {
         const u = pageUrl(products, o);

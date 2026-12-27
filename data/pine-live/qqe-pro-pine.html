@@ -1,0 +1,64 @@
+<p>Pine Script v6 QQE indicator with filtered crosses, divergences, a dashboard and a scanner for 6 symbols on 4 timeframes.</p>
+<p>A plain QQE crosses often, and checking a watchlist one chart at a time takes the evening. This edition marks which crosses have the higher timeframe behind them and puts your symbols in one table.</p>
+<h3>What you get</h3>
+<ul>
+<li>One .pine file with readable Pine Script v6 source</li>
+<li>An install guide and a personal-use licence</li>
+<li>12 months of updates for a single payment</li>
+</ul>
+<h3>What it does</h3>
+<ul>
+<li>Plots the QQE fast line and trailing line with momentum columns in four tones: strong while momentum grows, soft while it fades</li>
+<li>Colours price candles by the QQE trend, paler when the fast line is on the other side of 50</li>
+<li>Filters each cross: the higher timeframe must agree, crosses near 50 are set aside, and you can require the right side of 50</li>
+<li>Keeps the rejected crosses visible as grey marks, with the reason in the hover text</li>
+<li>Finds regular and hidden divergences and draws them as dashed lines on price and in the pane</li>
+<li>Shows a dashboard: trend, last cross and why it passed or failed, higher timeframe, cross count and latest divergence</li>
+<li>Scans 6 symbols on 4 timeframes: trend, bars since the last cross, and a plus mark when the next timeframe agrees</li>
+<li>Sends one alert message per closed bar, as text or as JSON for a webhook, and lists 8 single alert conditions</li>
+</ul>
+<h3>Settings to check first</h3>
+<ul>
+<li>Preset: Classic 14 / 5 / 4.236, Fast 6 / 3 / 2.621, Slow 20 / 5 / 4.236, or your own numbers</li>
+<li>Weak zone: 10 points either side of 50; 0 switches it off</li>
+<li>Higher timeframe: one step up from the chart on its own, or pick it</li>
+<li>Symbols: EURUSD, GBPUSD, USDJPY, XAUUSD and BTCUSD are filled in, one slot is free</li>
+<li>Timeframes: 15 minutes, 1 hour, 4 hours, 1 day</li>
+<li>Tables side: right or left of the chart</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the .pine file and copy all of it</li>
+<li>Paste it into a new indicator in the Pine Editor, save and add it to the chart</li>
+<li>Type your symbols into the Watchlist scanner settings</li>
+</ol>
+<p>You add it from source, so nothing has to be approved or shared with you. If a chart is slow or the script takes too long, use fewer symbols.</p>
+<h3>Limits, and when marks appear</h3>
+<p>Everything is written when a bar closes, and the forming bar shows nothing. A divergence is only known 3 bars after the turn. The higher timeframe filter and each scanner cell read the last closed bar of their own timeframe. The script runs on the newest 5,000 chart bars, and scanner timeframes below the chart's show n/a. A scanner cell reaches only as far as your chart symbol's last bar, so while that market is closed the table can lag one that trades all week. Alerts fire when the chart's bar closes, so for a mixed list put the script on a symbol that trades around the clock.</p>
+<p>I tested the plain QQE cross as a trading rule on broker history, after spread and swap. Of 74 symbol and timeframe units, 31 had a setting worth judging on unseen years, and none passed. The filters, divergences and table describe momentum. I make no claim that they make money.</p>
+<p>The code matches my Python rules in PineTS, a Pine runtime outside the charting platform: 1,728,000 chart values per setting over twelve settings and the scanner cell in three, with no mismatch, and no closed value changed on cut-short data. The other 23 cells use the same function as the one compared.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>QQE lines, candle colours, BUY and SELL tags and alerts: both</li>
+<li>Four momentum tones and the higher timeframe tint: Pro only</li>
+<li>Cross filters with grey rejected marks, and presets: Pro only</li>
+<li>Divergences with alerts: Pro only</li>
+<li>Dashboard: Pro only</li>
+<li>Scanner with one alert for the whole list: Pro only</li>
+</ul>
+<p>Not sure yet? Start with <a href="https://thecalmdeskco.gumroad.com/l/qqe-pine">the free edition</a>.</p>
+<h3>What is new</h3>
+<p>26 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. A divergence is drawn on the bar that confirms its newer pivot and does not move, and closed values do not change.</p>
+<h3>Which plan do I need?</h3>
+<p>The free Basic plan is enough to add and run the script from source in the Pine Editor. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>How do the alerts work?</h3>
+<p>"Any alert() function call" puts a closed bar's passed crosses, divergences and new scanner crosses in one message. Eight single conditions are also listed.</p>
+<h3>How long do updates last?</h3>
+<p>12 months from your purchase, with no subscription. The file you have keeps working after that.</p>
+<h3>May I share the file?</h3>
+<p>No. The licence covers your own use. You may edit your copy.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. Not financial advice: trading carries a high risk of losing money. Not affiliated with TradingView.</p>

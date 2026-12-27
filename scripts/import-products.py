@@ -44,16 +44,22 @@ slugs = {i: slugify(n.replace("'", "")) for i, n in names.items()}
 tv_slugs = {e["url"].rsplit("/", 1)[1]: e["id"] for e in tv_editions}  # Gumroad slug -> catalogue id
 
 # ------------------------------------------------------------------ bundles
+# Bundles whose title.txt still says "MQL5 ID: pending" / "new product": bundle folder (relative to the projects root) -> the published id.
+ID_OVERRIDES = {"mt5-donchian-turtle/dist/upload-2026-12-14/free-mt5": 216707,
+                "mt5-donchian-turtle/dist/upload-2026-12-14/free-mt4": 216706,
+                "mt5-ma-ribbon/dist/upload-2026-12-05/free-mt5": 214288,
+                "mt5-ma-ribbon/dist/upload-2026-12-05/free-mt4": 214291}
 bundles = {}
 for t in HOME.glob("*/dist/*/*/title.txt"):
     txt = t.read_text(errors="ignore"); m = re.search(r"MQL5 ID:?\s*(\d+)", txt)
-    if not m: continue
+    pid = ID_OVERRIDES.get(t.parent.relative_to(HOME).as_posix()) or (int(m.group(1)) if m else None)
+    if not pid: continue
     d = t.parent; date = (re.search(r"(\d{4}-\d{2}-\d{2})", d.parent.name) or [None, "0000-00-00"])[1]
     # the version being published: "new version X" / "update to X" beat "Live version: <old>" lines
     ver = next((m2.group(1) for pat in (r"new version:?\s*([\d.]*\d)", r"update to\s*([\d.]*\d)", r"^Version:?\s*([\d.]*\d)",
                                         r"(?:Live )?[Vv]ersion:?\s*([\d.]*\d)")
                 for m2 in [re.search(pat, txt, re.M)] if m2), None)
-    bundles.setdefault(int(m.group(1)), []).append({"dir": d, "date": date, "version": ver})
+    bundles.setdefault(pid, []).append({"dir": d, "date": date, "version": ver})
 
 
 # ids that get a page here (catalogue entry + a local listing description); other product links stay on MQL5

@@ -1,0 +1,60 @@
+<p>Free Pine Script v6 QQE indicator with trend-coloured candles, BUY and SELL tags and alerts on closed bars.</p>
+<p>QQE is a smoothed RSI with a trailing line around it. Many versions stack extra rules on top. This one shows the classic calculation cleanly, and its marks stay where they were printed.</p>
+<p><strong>Want more?</strong> <a href="https://thecalmdeskco.gumroad.com/l/qqe-pro-pine">QQE Scanner</a> is the Pro edition. It adds cross filters, divergences, a dashboard and a scanner for 6 symbols on 4 timeframes, for 39 USD once.</p>
+<h3>What you get</h3>
+<ul>
+<li>One .pine file with readable Pine Script v6 source</li>
+<li>A short install guide</li>
+<li>The PolyForm Noncommercial licence, so it is for your own, non-commercial use</li>
+</ul>
+<h3>What it does</h3>
+<ul>
+<li>Plots the fast line (smoothed RSI) and the trailing line, green in an up-trend and red in a down-trend, with a tinted gap between them</li>
+<li>Draws soft momentum columns around 50, levels 30, 50 and 70, and a middle band from 40 to 60</li>
+<li>Puts a dot on every cross and a BUY or SELL tag on the price chart</li>
+<li>Colours price candles by the QQE trend</li>
+<li>Shows a status pill with the trend, bars since the last cross and the fast line value</li>
+<li>Sends one alert per closed bar with a cross, plus four single conditions: cross up, cross down, above 50, below 50</li>
+</ul>
+<h3>Settings you are likely to touch</h3>
+<ul>
+<li>RSI length 14, smoothing 5, factor 4.236, the common defaults</li>
+<li>Candle colouring: on; switch it off to keep your own candles</li>
+<li>Price tags on the last 2,000 bars</li>
+<li>Alert on the 50 cross: off until you turn it on</li>
+<li>Columns, dots, tags and pill: each can be switched off</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the .pine file and copy all of it</li>
+<li>Paste it into a new indicator in the Pine Editor and save</li>
+<li>Add it to a chart; it opens in its own sub-window and draws the tags on price</li>
+</ol>
+<p>It reads only the chart's own symbol and timeframe.</p>
+<h3>Limits, and when marks appear</h3>
+<p>A mark is written when its bar closes and stays put. The first 73 bars have no value at the default settings. In a flat market the lines cross often, and many of those crosses go nowhere.</p>
+<p>I tested the plain QQE cross as a trading rule on broker history, after spread and swap. Of 74 symbol and timeframe units, 31 had a setting worth judging on unseen years, and none passed. Use it to read momentum, not as a system.</p>
+<p>The code matches my Python rules in PineTS, a Pine runtime outside the charting platform: 540,000 values per setting over six settings, with no mismatch, and no closed value changed on cut-short data.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>Lines, columns, candle colours, BUY and SELL tags, status pill: both</li>
+<li>Cross filters, including the higher timeframe check: Pro only</li>
+<li>Divergence lines, regular and hidden: Pro only</li>
+<li>Dashboard: Pro only</li>
+<li>Scanner for 6 symbols on 4 timeframes, with one alert: Pro only</li>
+<li>Price: Free is free, Pro is 39 USD once</li>
+</ul>
+<p><a href="https://thecalmdeskco.gumroad.com/l/qqe-pro-pine">See QQE Scanner, the Pro edition</a></p>
+<h3>What is new</h3>
+<p>26 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. The forming bar shows nothing, and closed values do not change.</p>
+<h3>Which plan do I need?</h3>
+<p>The free Basic plan is enough to add and run the script from source in the Pine Editor. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Which alerts are there?</h3>
+<p>"Any alert() function call" for a message with symbol, timeframe, fast line and close, or a single condition for each direction.</p>
+<h3>How do I get updates?</h3>
+<p>If I change the script, I upload the new file to this same product, so you can download it again from your Gumroad library.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. You may use and change the file for personal, non-commercial use; please do not republish it as your own. Not financial advice: trading carries a high risk of losing money. Not affiliated with TradingView.</p>

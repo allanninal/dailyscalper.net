@@ -1,0 +1,61 @@
+<p>Pine Script v6 change of character arrows with a 0 to 10 setup score, three higher timeframes, stop and target lines and a panel.</p>
+<p>Every change of character looks alike on a chart. Some happen against the bigger trend, in a quiet market or on a weak candle. I built this to show those differences next to the arrow, so you can see what you are looking at before you act on your own judgement.</p>
+<h3>What you get</h3>
+<ul>
+<li>One .pine file with readable Pine Script v6 source</li>
+<li>A README with the install steps and a personal-use licence</li>
+<li>12 months of updates for a single payment</li>
+</ul>
+<h3>What it draws</h3>
+<ul>
+<li>A dotted line from each broken swing to the bar that closed beyond it, labelled BOS (break of structure, with the direction) or CHoCH (change of character, against it)</li>
+<li>A volatility trend band on the trend side and a grey dot on each confirmed swing</li>
+<li>A BUY or SELL arrow on each change of character that passes your filters, with its score beside it</li>
+<li>For the latest arrow: entry at the close of the arrow bar, a stop at the reversal swing and targets at 1, 2 and 3 times that distance</li>
+<li>Amber dots where a bar touched the band and closed back on the trend side</li>
+<li>A panel with trend, ADX strength, volatility, bars since the last arrow, session, three timeframes and the last score</li>
+</ul>
+<h3>How the score is counted</h3>
+<p>Five parts of 0 to 2 points each: how many of the three timeframes agree; how close the close is to the band; the size of the break candle's body against the average range; the quality of that candle; and the size of the stop. The score describes how clean the setup looks. It does not say how the move ends.</p>
+<h3>Higher timeframes and filters</h3>
+<p>Each of the three timeframes (1 hour, 4 hours and daily by default) is read from its last closed bar: up, down or flat. A timeframe that is not above your chart reads the chart itself. You can require two or three of them to agree, a minimum ADX and a volatility range. All three filters are off by default, so you see every change of character first.</p>
+<h3>Settings you are likely to touch</h3>
+<ul>
+<li>Swing size 10 bars; band basis 100, smoothing 21 and width 2 average ranges</li>
+<li>The three filters and the three timeframes</li>
+<li>Target multiples, and which marks are drawn</li>
+<li>Auto, dark or light theme; green and red, blue and orange, or your own colours</li>
+<li>What the alert message covers: arrows, pullbacks, every BOS and CHoCH</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the .pine file in any text editor and copy everything</li>
+<li>Paste it over the text of a new indicator in the Pine Editor, then save</li>
+<li>Press Add to chart</li>
+</ol>
+<p>It reads the newest 5,000 chart bars and asks TradingView for your own symbol on the three timeframes, nothing else.</p>
+<h3>Limits, and when marks appear</h3>
+<p>Arrows, scores, structure lines and levels appear when their bar closes and then stay. The forming bar shows nothing. A swing is known only 10 bars after it happens at the default size. The stop and target lines are drawn for the latest arrow only, and the oldest structure lines are removed after 500.</p>
+<p>A level is arithmetic from the chart, not a forecast and not a promise of a fill. In a sideways market the direction flips often. Renko and range charts are not supported.</p>
+<p>I compared the script with my own Python version of the rules in PineTS, a Pine runtime outside the charting platform, on EURUSD, XAUUSD and BTCUSD on 15 minutes, 1 hour and 4 hours, in four settings: no differences, and no closed value changed when the history was cut short. PineTS has no data from other timeframes, so there I tested the timeframe calculation on bars built from the chart bars. That checks the code. It says nothing about where price goes next.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>Swing points, trend band and change of character arrows: both</li>
+<li>BOS and CHoCH lines, pullback marks: Pro only</li>
+<li>Higher-timeframe, ADX and volatility filters, 0 to 10 score: Pro only</li>
+<li>Stop and three target lines for the latest arrow: Pro only</li>
+<li>Panel, themes, colour sets, every setting and six more alert conditions: Pro only</li>
+</ul>
+<p>Not sure you need all of it? Start with <a href="https://thecalmdeskco.gumroad.com/l/character-band-pine">the free Character Band</a>.</p>
+<h3>What is new</h3>
+<p>27 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. What was printed on a closed bar stays. The panel reads the last closed bar, so it moves forward as bars close.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>Basic is enough to run the script with its default settings. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Do I get updates?</h3>
+<p>Yes, 12 months of updates on the same download.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. The licence covers one buyer's personal use: edit your copy, but do not share or republish it.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>

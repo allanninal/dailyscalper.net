@@ -1,0 +1,65 @@
+<p>Pine Script v6 MACD with a higher timeframe and divergences on your chart, plus a scanner of 6 symbols on 4 timeframes.</p>
+<p>One MACD on one chart answers one question. Then you want to know which of your other markets just crossed, whether the bigger timeframe is on the same side, and whether price and momentum have drifted apart. I built these two scripts for those three questions.</p>
+<h3>What you get</h3>
+<ul>
+<li>Two .pine files with readable Pine Script v6 source: the chart script and the scanner script</li>
+<li>A README with the install steps and a personal-use licence</li>
+<li>12 months of updates for a single payment</li>
+</ul>
+<h3>What the chart script does</h3>
+<ul>
+<li>MACD from the chart's timeframe or a higher one, with your own source and lengths, and a signal line as EMA or SMA</li>
+<li>Histogram in four colours, two colours, one colour or off, as columns or thin bars</li>
+<li>A dot on every cross, small triangles on the candles and a plus mark where MACD crosses zero</li>
+<li>Two filters: cross dots only on the far side of zero, and only when a higher timeframe is on the same side. Filtered crosses stay as small grey dots</li>
+<li>Regular and hidden divergences between price and the MACD line, drawn on the candles and in the pane</li>
+<li>A status panel, three colour sets including a colour-blind safe one, dark and light, optional candle colouring and pane shading</li>
+<li>Alerts with a text message, and seven single conditions for crosses, zero-line crosses and divergences</li>
+</ul>
+<h3>What the scanner script does</h3>
+<ul>
+<li>Reads up to 6 symbols on 4 timeframes in one table on your price chart</li>
+<li>Each cell shows the latest cross, up or down, and how many closed bars ago it was on that timeframe</li>
+<li>A "+" means the next column is on the same side, and "DIV" means a divergence sits near the cross</li>
+<li>Sends one alert message listing the new crosses, each one once</li>
+</ul>
+<h3>Why two scripts?</h3>
+<p>Keeping the table in its own script lets the chart script keep 5,000 bars of history, while each table cell reads its own 1,000 bars. Both use the two indicator slots of the Basic plan, and you can run either one alone.</p>
+<h3>Settings to check first</h3>
+<ul>
+<li>Scanner symbols: five are filled from the start, so replace them with the names your data source uses</li>
+<li>Scanner timeframes: 15 minutes, 1 hour, 4 hours and daily by default. A column lower than the chart cannot be read and says so</li>
+<li>Use the same MACD lengths in both scripts</li>
+<li>Timeframe, filters and colour set in the chart script</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the chart script in any text editor, copy everything, paste it over a new indicator in the Pine Editor, save and add it to the chart</li>
+<li>Do the same with the scanner script</li>
+<li>Open the scanner's settings and type your symbols</li>
+</ol>
+<h3>Limits, and when marks appear</h3>
+<p>Dots, marks, divergences and table cells are set when their bar closes and then stay. A higher timeframe changes only when its bar has closed, so it is late by design. A divergence is known only after its second swing point has formed, 3 bars later at the default settings. Divergences are drawn on the chart's own timeframe only. Renko and range charts are not supported.</p>
+<p>A cross or a divergence describes what price and momentum did. It does not say what comes next.</p>
+<p>I compared the chart script and the scanner's cell calculation with my own Python version of the rules in PineTS, a Pine runtime outside the charting platform, on EURUSD, XAUUSD and BTCUSD: no differences, and no closed value changed when the history was cut short. That checks the code. It says nothing about the market.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>MACD, signal line, histogram, one higher timeframe, cross dots and a cross alert: both</li>
+<li>Scanner table of 6 symbols on 4 timeframes: Pro only</li>
+<li>Divergences, zero-line marks, price triangles, zero and higher-timeframe filters: Pro only</li>
+<li>Your own lengths and source, histogram styles, colour sets, theme and status panel: Pro only</li>
+<li>Seven single alert conditions and alert messages: Pro only</li>
+</ul>
+<p>Not sure you need all of it? Start with <a href="https://thecalmdeskco.gumroad.com/l/macd-multi-timeframe-pine">the free MACD script</a>.</p>
+<h3>What is new</h3>
+<p>27 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. What was printed on a closed bar stays. The status panel describes the latest bar, so it moves forward as bars close.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>Basic is enough to run both scripts with the default settings. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Do I get updates?</h3>
+<p>Yes, 12 months of updates on the same download.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. The licence covers one buyer's personal use: edit your copy, but do not share or republish it.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>

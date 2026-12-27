@@ -219,6 +219,8 @@
   <url><loc>https://www.dailyscalper.net/tools/zigzag-swing-scanner/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/zigzag-swing-labels-mt4/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/zigzag-swing-scanner-mt4/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/donchian-channel-signals/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/donchian-channel-signals-mt4/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/reach-odds/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/reach-odds-scanner/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/reach-odds-mt4/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -263,7 +265,9 @@
   <url><loc>https://www.dailyscalper.net/tools/chandelier-exit-scanner/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/chandelier-exit-signals-mt4/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/chandelier-exit-scanner-mt4/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/ma-ribbon-clouds-signals/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/ma-ribbon-clouds-scanner/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/ma-ribbon-clouds-signals-mt4/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/ma-ribbon-clouds-scanner-mt4/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/anchored-vwap-bands-signals/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/anchored-vwap-bands-scanner/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -355,6 +359,25 @@
   <url><loc>https://www.dailyscalper.net/tools/wavetrend-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/touch-strength-zones-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/touch-strength-zones-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/breakout-atlas-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/chandelier-exit-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/chandelier-exit-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/qqe-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/qqe-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/supertrend-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/supertrend-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/trendline-break-targets-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/trendline-break-targets-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/character-band-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/character-band-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/displacement-order-blocks-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/displacement-order-blocks-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/gold-trend-sentinel-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/macd-multi-timeframe-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/macd-multi-timeframe-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/prior-day-breakout-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dailyscalper.net/tools/signal-trader-pro-pine/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/opening-range/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/opening-range-levels/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.dailyscalper.net/tools/opening-range-scanner/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Chandelier Exit Scanner indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Pine Script v6 Chandelier Exit scanner: 6 symbols on 4 timeframes in one table, plus a chart script with a higher-timeframe stop, R levels and a dashboard.">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/chandelier-exit-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chandelier Exit Scanner indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Pine Script v6 Chandelier Exit scanner: 6 symbols on 4 timeframes in one table, plus a chart script with a higher-timeframe stop, R levels and a dashboard.">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/chandelier-exit-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/chandelier-exit-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Chandelier Exit Scanner for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/chandelier-exit-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Chandelier Exit Scanner for TradingView","item":"https://www.dailyscalper.net/tools/chandelier-exit-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/chandelier-exit-pro-pine/#app","name":"Chandelier Exit Scanner for TradingView","description":"Pine Script v6 Chandelier Exit scanner: 6 symbols on 4 timeframes in one table, plus a chart script with a higher-timeframe stop, R levels and a dashboard. A trailing stop on one chart tells you about one market on one timeframe.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/chandelier-exit-pro-pine","offers":{"@type":"Offer","price":"39","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/chandelier-exit-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/chandelier-exit-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/chandelier-exit-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/chandelier-exit-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#chandelier-exit-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/chandelier-exit-scanner.png" alt="Chandelier Exit Scanner for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Chandelier Exit Scanner for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">39 USD</span><span class="tag">Updated 2026-12-26</span></div>
+    <p class="lede" style="margin-top:1rem">Chandelier Exit on 6 symbols and 4 timeframes in one table, plus a chart script with a higher-timeframe stop, R levels and a dashboard.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/chandelier-exit-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/chandelier-exit-pine/">Free edition</a><a class="btn btn--ghost" href="/tools/chandelier-exit-scanner/">MT5 edition</a><a class="btn btn--ghost" href="/tools/chandelier-exit-scanner-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/chandelier-exit-pro-pine/cover-01.webp"><img src="/assets/products/chandelier-exit-pro-pine/cover-01.webp" alt="Chandelier Exit Scanner for TradingView: Higher-timeframe stop and R levels" width="1200" height="675" loading="eager"></a><figcaption>Higher-timeframe stop and R levels</figcaption></figure>
+      <figure><a href="/assets/products/chandelier-exit-pro-pine/cover-02.webp"><img src="/assets/products/chandelier-exit-pro-pine/cover-02.webp" alt="Chandelier Exit Scanner for TradingView: With the scanner table" width="1200" height="675" loading="lazy"></a><figcaption>With the scanner table</figcaption></figure>
+      <figure><a href="/assets/products/chandelier-exit-pro-pine/cover-03.webp"><img src="/assets/products/chandelier-exit-pro-pine/cover-03.webp" alt="Chandelier Exit Scanner for TradingView: 6 symbols x 4 timeframes" width="1200" height="675" loading="lazy"></a><figcaption>6 symbols x 4 timeframes</figcaption></figure>
+      <figure><a href="/assets/products/chandelier-exit-pro-pine/cover-04.webp"><img src="/assets/products/chandelier-exit-pro-pine/cover-04.webp" alt="Chandelier Exit Scanner for TradingView: BTCUSD 4h with dashboard" width="1200" height="675" loading="lazy"></a><figcaption>BTCUSD 4h with dashboard</figcaption></figure>
+      <figure><a href="/assets/products/chandelier-exit-pro-pine/cover-05.webp"><img src="/assets/products/chandelier-exit-pro-pine/cover-05.webp" alt="Chandelier Exit Scanner for TradingView on a light chart: theme, XAUUSD 15m" width="1200" height="675" loading="lazy"></a><figcaption>Light theme, XAUUSD 15m</figcaption></figure>
+      <figure><a href="/assets/products/chandelier-exit-pro-pine/cover-06.webp"><img src="/assets/products/chandelier-exit-pro-pine/cover-06.webp" alt="Chandelier Exit Scanner for TradingView on a light chart: Scanner in theme" width="1200" height="675" loading="lazy"></a><figcaption>Scanner in light theme</figcaption></figure>
+      <figure><a href="/assets/products/chandelier-exit-pro-pine/cover-07.webp"><img src="/assets/products/chandelier-exit-pro-pine/cover-07.webp" alt="Chandelier Exit Scanner for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/chandelier-exit-pro-pine/cover-08.webp"><img src="/assets/products/chandelier-exit-pro-pine/cover-08.webp" alt="Chandelier Exit Scanner for TradingView: Recommended starting settings" width="1200" height="675" loading="lazy"></a><figcaption>Recommended starting settings</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p>Pine Script v6 Chandelier Exit scanner: 6 symbols on 4 timeframes in one table, plus a chart script with a higher-timeframe stop, R levels and a dashboard.</p>
+<p>A trailing stop on one chart tells you about one market on one timeframe. Before you act you usually want the other three timeframes and the other five pairs, and you want to know whether the bigger trend agrees. This package puts that on screen without switching charts.</p>
+<h3>What you get</h3>
+<ul>
+<li>Two Pine Script v6 files with readable source: the chart script and the scanner table</li>
+<li>A README with the install steps</li>
+<li>A personal-use licence, one price, 12 months of updates</li>
+</ul>
+<h3>What it does</h3>
+<ul>
+<li>Table of up to 6 symbols on M15, H1, H4 and D1: side, closed bars since the flip, distance to the stop in ATR, and which timeframes line up</li>
+<li>One alert covers every cell, and an optional one fires when all timeframes of a symbol turn the same way</li>
+<li>Draws the higher-timeframe stop as a dashed line that does not move after its bar closes, and says whether it agrees</li>
+<li>Draws the latest flip as entry, stop and 1R, 2R and 3R lines with shaded boxes</li>
+<li>Shows a dashboard with the side, distance, higher timeframe and past flips beside what a random walk would give</li>
+<li>Turns the line and fill amber near the stop, colours the candles by side, and can show ZLSMA or EMA with grey marks against it</li>
+<li>Draws the stop from closes (default) or from highs and lows, with a status pill and the stop price at the right end</li>
+<li>Offers recommended starting settings and a theme and palette choice in both scripts</li>
+</ul>
+<h3>Settings you are likely to touch</h3>
+<ul>
+<li>Preset (recommended starting settings, not validated): Classic 22/22/3, Tight 22/22/2 or Wide 22/22/4; a Fast 1/1/2 scalping variant; or your own values</li>
+<li>Theme: Auto, Dark or Light. Palette: Soft Desk, classic green and red, colour-blind safe, monochrome or high contrast</li>
+<li>Higher timeframe: H4 by default</li>
+<li>Symbols and timeframes in the scanner</li>
+<li>Heikin Ashi input and ATR average: Wilder, simple or exponential</li>
+<li>Alerts: flips, near the stop, wick touch, agreement changes, and filtered flips</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download and add ChandelierExitPro.pine as a new indicator in the Pine Editor, save, Add to chart</li>
+<li>Do the same with ChandelierExitScanner.pine. Both go on one chart and use the two indicator slots of the free Basic plan</li>
+<li>Keep the same preset, settings and palette in both, and put the chart on your lowest table timeframe</li>
+</ol>
+<h3>Limits, and when marks appear</h3>
+<p>Values are written when a bar closes and then stay. A table cell reads the last closed bar of its own timeframe; a timeframe below the chart's shows n/a. Cells update when your chart's symbol ticks, so a 24-hour chart such as a crypto pair keeps them current at weekends.</p>
+<p>Flip history counts what happened after past flips on your chart. It is not a forecast, and it is shown next to the chance level so a figure near 50% reads as what it is. Renko and range charts are not supported.</p>
+<p>I compared the chart script with my own Python version of the rules in PineTS, a Pine runtime outside the charting platform. In twelve settings, on EURUSD 15 minutes, XAUUSD 4 hours and BTCUSD 1 hour, 414,000 values per setting matched, and cutting the history short changed none of 496,731 closed-bar values. That checks the code. It says nothing about where price goes next.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>Active stop, flip marks and a flip alert: both</li>
+<li>Scanner table with one alert: Pro only</li>
+<li>Higher-timeframe stop and agreement: Pro only</li>
+<li>R levels, dashboard and flip history: Pro only</li>
+<li>High and low extremes, state fill, stop label and status pill: Pro only</li>
+<li>Presets, themes and palettes, Heikin Ashi, ATR averages, ZLSMA or EMA filter: Pro only</li>
+<li>Price: Free is free, Pro is 39 USD once</li>
+</ul>
+<p><a href="/tools/chandelier-exit-pine/">Start with the free Chandelier Exit</a></p>
+<h3>What is new</h3>
+<p>27 December 2026, version 1.1: a theme and palette choice in both scripts, the presets are named as recommended starting settings, and the status pill, stop label and table cells are easier to read, mainly on light charts. The calculation is unchanged.</p>
+<p>26 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Why two scripts?</h3>
+<p>The table loads many symbols. Keeping it apart lets the chart script run on the full 5,000 bars, the same history as the free one, within TradingView's time limit.</p>
+<h3>Does it repaint?</h3>
+<p>No. The forming bar shows nothing, closed values do not change, and the higher-timeframe line and table cells read closed bars only.</p>
+<h3>How do the alerts work?</h3>
+<p>Add an alert, pick the chart script or the scanner and choose "Any alert() function call". The chart script also has five single conditions.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>The free Basic plan is enough to run both scripts; they use its two indicator slots. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. Personal use only; please do not share or republish the scripts.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Chandelier Exit Scanner for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/chandelier-exit-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="trend" data-seq="217282" data-name="chandelier exit for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/chandelier-exit-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/chandelier-exit-pine/">Chandelier Exit for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The Chandelier Exit trailing stop of the side you are on, a mark where it flips and one flip alert, on closed bars.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/chandelier-exit-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/chandelier-exit-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="39" data-types="trend|multi-timeframe|multicurrency" data-seq="214626" data-name="chandelier exit scanner">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/chandelier-exit-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/chandelier-exit-scanner/">Chandelier Exit Scanner</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">39 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds a choice of ATR average, a second stop from a higher timeframe (closed bars) with an agreement row, an amber warning near the stop, an optional ZLSMA or EMA filter, candle colours, flip statistics shown next to…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/chandelier-exit-scanner/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/214626" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="39" data-types="trend|multi-timeframe|multicurrency" data-seq="214622" data-name="chandelier exit scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/chandelier-exit-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/chandelier-exit-scanner-mt4/">Chandelier Exit Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">39 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds a choice of ATR average, a second stop from a higher timeframe (closed bars) with an agreement row, an amber warning near the stop, an optional ZLSMA or EMA filter, candle colours, flip statistics shown next to…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/chandelier-exit-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/214622" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Sat, 26 Dec 2026 22:17:55 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

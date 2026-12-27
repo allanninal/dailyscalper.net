@@ -1,0 +1,64 @@
+<p>Pine Script v6 Chandelier Exit scanner: 6 symbols on 4 timeframes in one table, plus a chart script with a higher-timeframe stop, R levels and a dashboard.</p>
+<p>A trailing stop on one chart tells you about one market on one timeframe. Before you act you usually want the other three timeframes and the other five pairs, and you want to know whether the bigger trend agrees. This package puts that on screen without switching charts.</p>
+<h3>What you get</h3>
+<ul>
+<li>Two Pine Script v6 files with readable source: the chart script and the scanner table</li>
+<li>A README with the install steps</li>
+<li>A personal-use licence, one price, 12 months of updates</li>
+</ul>
+<h3>What it does</h3>
+<ul>
+<li>Table of up to 6 symbols on M15, H1, H4 and D1: side, closed bars since the flip, distance to the stop in ATR, and which timeframes line up</li>
+<li>One alert covers every cell, and an optional one fires when all timeframes of a symbol turn the same way</li>
+<li>Draws the higher-timeframe stop as a dashed line that does not move after its bar closes, and says whether it agrees</li>
+<li>Draws the latest flip as entry, stop and 1R, 2R and 3R lines with shaded boxes</li>
+<li>Shows a dashboard with the side, distance, higher timeframe and past flips beside what a random walk would give</li>
+<li>Turns the line and fill amber near the stop, colours the candles by side, and can show ZLSMA or EMA with grey marks against it</li>
+<li>Draws the stop from closes (default) or from highs and lows, with a status pill and the stop price at the right end</li>
+<li>Offers recommended starting settings and a theme and palette choice in both scripts</li>
+</ul>
+<h3>Settings you are likely to touch</h3>
+<ul>
+<li>Preset (recommended starting settings, not validated): Classic 22/22/3, Tight 22/22/2 or Wide 22/22/4; a Fast 1/1/2 scalping variant; or your own values</li>
+<li>Theme: Auto, Dark or Light. Palette: Soft Desk, classic green and red, colour-blind safe, monochrome or high contrast</li>
+<li>Higher timeframe: H4 by default</li>
+<li>Symbols and timeframes in the scanner</li>
+<li>Heikin Ashi input and ATR average: Wilder, simple or exponential</li>
+<li>Alerts: flips, near the stop, wick touch, agreement changes, and filtered flips</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download and add ChandelierExitPro.pine as a new indicator in the Pine Editor, save, Add to chart</li>
+<li>Do the same with ChandelierExitScanner.pine. Both go on one chart and use the two indicator slots of the free Basic plan</li>
+<li>Keep the same preset, settings and palette in both, and put the chart on your lowest table timeframe</li>
+</ol>
+<h3>Limits, and when marks appear</h3>
+<p>Values are written when a bar closes and then stay. A table cell reads the last closed bar of its own timeframe; a timeframe below the chart's shows n/a. Cells update when your chart's symbol ticks, so a 24-hour chart such as a crypto pair keeps them current at weekends.</p>
+<p>Flip history counts what happened after past flips on your chart. It is not a forecast, and it is shown next to the chance level so a figure near 50% reads as what it is. Renko and range charts are not supported.</p>
+<p>I compared the chart script with my own Python version of the rules in PineTS, a Pine runtime outside the charting platform. In twelve settings, on EURUSD 15 minutes, XAUUSD 4 hours and BTCUSD 1 hour, 414,000 values per setting matched, and cutting the history short changed none of 496,731 closed-bar values. That checks the code. It says nothing about where price goes next.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>Active stop, flip marks and a flip alert: both</li>
+<li>Scanner table with one alert: Pro only</li>
+<li>Higher-timeframe stop and agreement: Pro only</li>
+<li>R levels, dashboard and flip history: Pro only</li>
+<li>High and low extremes, state fill, stop label and status pill: Pro only</li>
+<li>Presets, themes and palettes, Heikin Ashi, ATR averages, ZLSMA or EMA filter: Pro only</li>
+<li>Price: Free is free, Pro is 39 USD once</li>
+</ul>
+<p><a href="https://thecalmdeskco.gumroad.com/l/chandelier-exit-pine">Start with the free Chandelier Exit</a></p>
+<h3>What is new</h3>
+<p>27 December 2026, version 1.1: a theme and palette choice in both scripts, the presets are named as recommended starting settings, and the status pill, stop label and table cells are easier to read, mainly on light charts. The calculation is unchanged.</p>
+<p>26 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Why two scripts?</h3>
+<p>The table loads many symbols. Keeping it apart lets the chart script run on the full 5,000 bars, the same history as the free one, within TradingView's time limit.</p>
+<h3>Does it repaint?</h3>
+<p>No. The forming bar shows nothing, closed values do not change, and the higher-timeframe line and table cells read closed bars only.</p>
+<h3>How do the alerts work?</h3>
+<p>Add an alert, pick the chart script or the scanner and choose "Any alert() function call". The chart script also has five single conditions.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>The free Basic plan is enough to run both scripts; they use its two indicator slots. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. Personal use only; please do not share or republish the scripts.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>

@@ -1,0 +1,53 @@
+<p>Free Pine Script v6 trend band with swing points and a BUY or SELL arrow on each change of character, fixed when the bar closes.</p>
+<p>A trend band tells you which side price has been on. It does not tell you when the run of highs and lows actually turned. This one marks the swings, keeps the band on the side of the last break, and prints one arrow when a close goes beyond a swing against that direction.</p>
+<p><strong>Want more?</strong> <a href="https://thecalmdeskco.gumroad.com/l/character-band-pro-pine">Character Band Pro</a> is the Pro edition. It adds BOS and CHoCH lines, arrow filters that include three higher timeframes, a 0 to 10 setup score, stop and target lines, pullback marks, a panel and more alerts, for 39 USD once.</p>
+<h3>What you get</h3>
+<ul>
+<li>One .pine file with readable Pine Script v6 source</li>
+<li>A short README with the install steps</li>
+<li>The PolyForm Noncommercial licence, so it is for your own, non-commercial use</li>
+</ul>
+<h3>What it does</h3>
+<ul>
+<li>Marks each confirmed swing high and swing low with a grey dot</li>
+<li>Draws a volatility trend band on the trend side: green below price in an up trend, red above price in a down trend</li>
+<li>Prints a BUY or SELL arrow on each change of character</li>
+<li>Has one alert, sent when an arrow prints at the close of its bar</li>
+</ul>
+<h3>How an arrow is decided</h3>
+<p>A swing high is a high above the 10 bars before it and not below the 10 bars after it, and swing lows mirror that. A break is a close beyond the newest unbroken swing. When a break goes the other way from the one before it, that is a change of character, and the arrow prints on that bar.</p>
+<p>The band is a weighted average of the last 100 closes, plus or minus two times the 21 bar average of the 14 bar average true range.</p>
+<h3>Settings</h3>
+<p>There are none. Add it to the chart and it works on the chart's own symbol and timeframe.</p>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the .pine file in any text editor and copy everything</li>
+<li>Paste it over the text of a new indicator in the Pine Editor, then save</li>
+<li>Press Add to chart</li>
+</ol>
+<p>It runs on the free Basic plan and reads the newest 5,000 chart bars. It asks for no other symbol or timeframe.</p>
+<h3>Limits, and when marks appear</h3>
+<p>Arrows and the band appear when their bar closes and then stay. The forming bar shows nothing. A swing can only be known 10 bars after it happens, so its dot is placed back on the bar where it happened, 10 bars late.</p>
+<p>In a sideways market the direction flips often and many arrows go nowhere. An arrow describes what price did; it is not a forecast. Renko and range charts are not supported.</p>
+<p>I compared the script with my own Python version of the rules in PineTS, a Pine runtime outside the charting platform. On EURUSD, XAUUSD and BTCUSD on 15 minutes, 1 hour and 4 hours, 270,000 values matched, and cutting the history short changed none of 487,566 closed-bar values. That checks the code. It says nothing about where price goes next.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>Swing points, trend band and change of character arrows: both</li>
+<li>One alert when an arrow prints: both</li>
+<li>BOS and CHoCH lines, pullback marks: Pro only</li>
+<li>Higher-timeframe, ADX and volatility filters, 0 to 10 score: Pro only</li>
+<li>Stop and three target lines for the latest arrow: Pro only</li>
+<li>Panel, themes, colour sets, every setting and six more alert conditions: Pro only</li>
+<li>Price: this one is free, Pro is 39 USD once</li>
+</ul>
+<p><a href="https://thecalmdeskco.gumroad.com/l/character-band-pro-pine">See Character Band Pro</a></p>
+<h3>What is new</h3>
+<p>27 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. Arrows and band values of closed bars stay where they are. Swing dots are placed late, as described above, and then stay.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>Basic is enough to add and run the script. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. The licence is PolyForm Noncommercial: use and change it for yourself, but not commercially, and please do not republish it as your own.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>

@@ -1,0 +1,59 @@
+<p>Free Pine Script v6 SuperTrend indicator with closed-bar BUY and SELL marks, optional EMA and RSI filters, a status card and alerts.</p>
+<p>A SuperTrend flips the moment the close crosses its line. I wanted to see two more things at a glance: how far price is from that line, and which flips my filters threw away.</p>
+<p><strong>Want more?</strong> <a href="https://thecalmdeskco.gumroad.com/l/supertrend-pro-pine">SuperTrend Adaptive Scanner Pro</a> is the Pro edition. It adds a 6-symbol, 4-timeframe table, a higher-timeframe line, adaptive and pivot modes, and levels for the latest flip, for 30 USD once.</p>
+<h3>What you get</h3>
+<ul>
+<li>One .pine file with readable source</li>
+<li>A short install guide</li>
+<li>The PolyForm Noncommercial licence, so it is for your own, non-commercial use</li>
+</ul>
+<h3>What it does</h3>
+<ul>
+<li>Draws the SuperTrend line on price, green below it and red above it, with a soft fill</li>
+<li>Marks BUY or SELL on the closed bar where the side changes</li>
+<li>Can require the EMA trend, the RSI side, or both, and puts a grey dot on every flip it skips</li>
+<li>Keeps a small card: side, line price, distance in ATR (amber when close) and bars since the flip</li>
+<li>Sends an alert on each BUY or SELL</li>
+</ul>
+<h3>Settings you are likely to touch</h3>
+<ul>
+<li>ATR length 10 and multiplier 3, the common defaults</li>
+<li>ATR method: Wilder's average or a plain average</li>
+<li>EMA filter, length 200: off until you switch it on</li>
+<li>RSI filter, length 14: off until you switch it on</li>
+<li>"Near the line": half an ATR</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the .pine file and copy all of it</li>
+<li>Paste it into a new indicator in the Pine Editor and save</li>
+<li>Add it to a chart; it draws on price</li>
+</ol>
+<p>It runs on the free Basic plan and reads only the chart's own symbol and timeframe.</p>
+<h3>Limits, and when marks appear</h3>
+<p>A mark is written when its bar closes and stays put. The line itself moves with the forming bar, as any SuperTrend does. It flips late after a turn and can flip back and forth in a sideways market. It runs on the newest 5,000 chart bars.</p>
+<p>I checked the code against my own Python version of the rules, using PineTS, a Pine runtime outside the charting platform: 3,240,000 values over six settings on 12 price series, with no mismatch, and no closed value changed when the data was cut short.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>SuperTrend line, BUY and SELL marks, EMA and RSI filters, status card and flip alerts: both</li>
+<li>Table of 6 symbols on 4 timeframes with one alert: Pro only</li>
+<li>Higher-timeframe line, agreement and filter: Pro only</li>
+<li>Adaptive multiplier, pivot centre and presets: Pro only</li>
+<li>Entry, stop, 1R and 2R of the latest flip: Pro only</li>
+<li>Dashboard with flip statistics, candle colouring, gradient and glow: Pro only</li>
+<li>Price: Free is free, Pro is 30 USD once</li>
+</ul>
+<p><a href="https://thecalmdeskco.gumroad.com/l/supertrend-pro-pine">See SuperTrend Adaptive Scanner Pro, the Pro edition</a></p>
+<h3>What is new</h3>
+<p>First release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>Marks, card values and alerts use closed bars only and do not change afterwards. The line on the forming bar can still move until that bar closes.</p>
+<h3>Which plan do I need?</h3>
+<p>The free Basic plan is enough to add and run the script. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Which alerts are there?</h3>
+<p>"Any alert() function call" for a message with symbol, timeframe, close and line price, or a single condition for each direction.</p>
+<h3>How do I get updates?</h3>
+<p>If I change the script, I upload the new file to this same product, so you can download it again from your Gumroad library.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. You may use and change the file for personal, non-commercial use; please do not republish it as your own. Not financial advice: trading carries a high risk of losing money.</p>

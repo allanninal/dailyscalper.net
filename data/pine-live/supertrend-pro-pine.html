@@ -1,0 +1,66 @@
+<p>Pine Script v6 SuperTrend with a 6-symbol, 4-timeframe table, a higher-timeframe line, adaptive and pivot modes, and levels for the latest flip.</p>
+<p>One SuperTrend on one chart leaves you flipping through symbols and timeframes to see where it turned. Pro puts that in one table, and shows on the chart whether a bigger timeframe agrees.</p>
+<h3>What you get</h3>
+<ul>
+<li>Two .pine files with readable source: the chart script and the table script</li>
+<li>An install guide and a personal-use licence</li>
+<li>12 months of updates for a single payment</li>
+</ul>
+<h3>The table script</h3>
+<ul>
+<li>Up to 6 symbols on 4 timeframes: side, closed bars since the flip and distance to the line in ATR</li>
+<li>A "Together" column that lights up when the timeframes of a symbol point the same way</li>
+<li>Fresh flips in a stronger colour, distances near the line in amber</li>
+<li>One alert that lists the cells that flipped, optionally only when the whole row agrees</li>
+</ul>
+<h3>The chart script</h3>
+<ul>
+<li>Three modes: classic, adaptive (the multiplier follows where ATR ranks in its own history) and pivot centre, with presets 7 x 2, 10 x 3 and 21 x 4</li>
+<li>A dashed SuperTrend from a higher timeframe, drawn from closed bars, with an optional filter</li>
+<li>Entry, stop, 1R and 2R lines for the latest flip, marked when they are reached</li>
+<li>A dashboard: side, distance, higher timeframe, how three profiles agree, and results of past flips printed next to the chance level</li>
+<li>Gradient fill, glow line, coloured candles and BUY or SELL labels with the price, in a dark or light panel</li>
+<li>Alerts for flips, price near the line, higher-timeframe agreement, 1R and stop, as text or JSON for webhooks</li>
+<li>The EMA and RSI filters from the free edition, with a grey dot on skipped flips</li>
+</ul>
+<h3>Settings to check first</h3>
+<ul>
+<li>Use the same mode, preset, ATR length and multiplier in both scripts</li>
+<li>Symbols: EURUSD, GBPUSD, USDJPY, XAUUSD and BTCUSD are filled in, one slot is free</li>
+<li>Table timeframes: 15 minutes, 1 hour, 4 hours, 1 day. Put the table on your lowest timeframe</li>
+<li>Higher timeframe on the chart: 4 hours</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download and open each .pine file</li>
+<li>For each, paste it into a new indicator in the Pine Editor and save</li>
+<li>Add both to the same chart</li>
+</ol>
+<p>The two scripts use both indicator slots of the free Basic plan. If the table is slow or takes too long, use fewer symbols or lower "History per cell".</p>
+<h3>Limits, and when marks appear</h3>
+<p>Marks, levels, table cells and alerts use closed bars only. A cell reads the last closed bar of its own timeframe, and timeframes below the chart's show n/a. A cell calculates a limited history (600 bars by default), so a flip older than that is shown as "older" and values can differ slightly from the chart. The chart script runs on the newest 5,000 bars.</p>
+<p>The levels and flip statistics describe what already happened after past flips. They ignore spread and fees, place no trade and promise nothing. SuperTrend flips late after a turn and can flip back and forth in a sideways market.</p>
+<p>I checked both scripts against my own Python version of the rules, using PineTS, a Pine runtime outside the charting platform: 14.4 million chart values over eight settings and 1.2 million table cell values over four, with no mismatch. PineTS cannot load other symbols or timeframes, so the cells were compared on the chart's own data.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>SuperTrend line, BUY and SELL marks, EMA and RSI filters and flip alerts: both</li>
+<li>Table of 6 symbols on 4 timeframes: Pro only</li>
+<li>Higher timeframe, adaptive and pivot modes, presets: Pro only</li>
+<li>Levels, dashboard, candle colouring and the extra alerts: Pro only</li>
+</ul>
+<p>Not sure yet? Start with <a href="https://thecalmdeskco.gumroad.com/l/supertrend-pine">the free edition</a>.</p>
+<h3>What is new</h3>
+<p>First release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>Closed-bar marks, levels and table cells do not change afterwards. The line on the forming bar can still move until that bar closes.</p>
+<h3>Why are there two scripts?</h3>
+<p>The table asks for data from other symbols and timeframes, which takes time. Keeping it apart lets the chart script use the full 5,000 bars.</p>
+<h3>Which plan do I need?</h3>
+<p>The scripts are written to run on the free Basic plan, where the two of them fill both indicator slots. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>How long do updates last?</h3>
+<p>12 months from your purchase, with no subscription. The files you have keep working after that.</p>
+<h3>May I share the files?</h3>
+<p>No. The licence covers your own use. You may edit your copy.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. Not financial advice: trading carries a high risk of losing money.</p>

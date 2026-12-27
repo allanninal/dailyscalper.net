@@ -1,0 +1,68 @@
+<p>Pine Script v6 order block and supply and demand zones with higher timeframes, scores and a scanner.</p>
+<p>A zone on one chart says nothing about the timeframe above it, or about your other symbols. Pro puts the bigger zones on the chart you trade from, and the rest of your list in one table.</p>
+<h3>What you get</h3>
+<ul>
+<li>Two .pine files with readable source: the chart script and the scanner script</li>
+<li>An install guide and a personal-use licence</li>
+<li>12 months of updates for a single payment</li>
+</ul>
+<h3>The scanner script</h3>
+<ul>
+<li>Up to 8 symbols on 3 timeframes, 1 hour, 4 hours and 1 day by default</li>
+<li>Each cell: a first test, a new zone, price inside a zone, or the distance to the nearest zone in ATR, coloured for demand or supply</li>
+<li>A "+" when the last new zone on the next timeframe is on the same side, "++" when price is also inside a zone there</li>
+<li>One alert that lists every cell with a new event</li>
+</ul>
+<h3>The chart script</h3>
+<ul>
+<li>Three zone methods: order blocks, supply and demand (rally-base-rally, drop-base-rally, rally-base-drop, drop-base-drop) and breaker blocks</li>
+<li>Every rule is a setting: swing strength, displacement size and body, search depth, zone edges, test and break rules</li>
+<li>Zone labels, broken zones kept as dashed outlines, and new zone edges in the Data Window</li>
+<li>The nearest zones of two higher timeframes drawn as dashed bands, 4 hours and 1 day by default</li>
+<li>A strength bar on every zone: strong departure, a price gap, volume, still untested, inside a higher-timeframe zone</li>
+<li>Zones fade with age, the one price is near glows, candles that close inside a zone are coloured and first tests are marked on price</li>
+<li>Presets "More zones" and "Fewer, stronger", and filters for trend, reward-to-risk and zone build</li>
+<li>A dashboard: nearest demand and supply with their scores, the side of the last new zone on each higher timeframe, and how often zones held after their first test beside the same count for randomly placed zones</li>
+<li>Five colour themes</li>
+<li>Eight alert conditions, plus one "any event" alert as text or JSON for webhooks</li>
+</ul>
+<h3>Settings to check first</h3>
+<ul>
+<li>Scanner symbols: EURUSD, GBPUSD, USDJPY, AUDUSD, XAUUSD, BTCUSD, ETHUSD and the US 500 are filled in</li>
+<li>Put the scanner on a chart at or below its lowest timeframe; lower timeframes than the chart's show "-"</li>
+<li>Higher timeframes on the chart script: pick ones above your chart</li>
+<li>Use the same method and zone settings in both scripts</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open DisplacementOrderBlocksPro.pine and copy all of it</li>
+<li>Paste it into a new indicator in the Pine Editor, save and add it to the chart</li>
+<li>Do the same with DisplacementOrderBlockScannerPro.pine. On the free Basic plan the two scripts use both indicator slots</li>
+</ol>
+<h3>Limits, and when zones appear</h3>
+<p>Every zone and event uses closed bars. Higher-timeframe bands and scanner cells show the last closed bar of their timeframe, so a scanner alert arrives when your chart's bar closes after that, and a cell can be one bar behind the chart's dashboard, for example when the market is closed. The scanner moves with your chart's bars: to watch crypto through the weekend, put it on a crypto chart. The chart script works on the newest 3,000 bars, and so does the scanner cell for your chart's own symbol and timeframe. Other cells read 600 bars of their symbol by default (up to 1,500), so a cell can miss an old zone that the symbol's own chart still shows.</p>
+<p>I tested the order-block rules against zones placed at random distances, in Python on broker price history: 31,823 zones on 8 symbols, H1 and H4, 2015 to 2026. Both held after a first test about 55 to 60% of the time. The dashboard shows the same comparison for your chart, so you can check it yourself. The scores describe how a zone was built; they do not predict what price does next.</p>
+<p>The code matches my Python rules in PineTS, a Pine runtime outside the charting platform, with no mismatch: over five settings on five series, 45,000 scanner values and 780,000 chart values per setting, and no closed value changed on cut-short data.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>Order block zones at the default rule, tested shading and removal when broken: both</li>
+<li>Supply and demand, breaker blocks, rule settings, zone labels and broken zone outlines: Pro only</li>
+<li>Higher-timeframe zones and the scanner: Pro only</li>
+<li>Strength bar, fade, glow, candle colours, test marks and themes: Pro only</li>
+<li>Presets, filters and the dashboard: Pro only</li>
+<li>Alerts: one in Free; eight, plus the message or webhook alert and the scanner alert, in Pro</li>
+</ul>
+<p>Not sure yet? Start with <a href="https://thecalmdeskco.gumroad.com/l/displacement-order-blocks-pine">the free edition</a>.</p>
+<h3>What is new</h3>
+<p>26 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. A zone is written on the closed bar that makes it and its edges do not move. It can change state later: tested, then broken.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>Basic is enough to add and run the scripts, and the two of them use both of its indicator slots. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>How long do updates last?</h3>
+<p>12 months from your purchase, with no subscription. The files you have keep working after that.</p>
+<h3>May I share the files?</h3>
+<p>No. The licence covers your own use. You may edit your copy.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. Not financial advice: trading carries a high risk of losing money. Not affiliated with TradingView.</p>

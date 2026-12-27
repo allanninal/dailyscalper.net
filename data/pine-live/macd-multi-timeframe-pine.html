@@ -1,0 +1,51 @@
+<p>Free Pine Script v6 MACD from your chart's timeframe or a higher one, with closed-bar cross dots and one alert.</p>
+<p>A 15 minute chart tells you a lot about the last hour and very little about the trend around it. This script puts the MACD of one higher timeframe under your chart, and moves it only when that timeframe's bar has actually closed, so what you read at the time is what you see when you scroll back.</p>
+<p><strong>Want more?</strong> <a href="https://thecalmdeskco.gumroad.com/l/macd-multi-timeframe-pro-pine">MACD Multi Timeframe Pro</a> is the Pro edition. It adds a table of 6 symbols on 4 timeframes, divergences, zero-line marks, filters and your own settings, for 39 USD once.</p>
+<h3>What you get</h3>
+<ul>
+<li>One .pine file with readable Pine Script v6 source</li>
+<li>A short README with the install steps</li>
+<li>The PolyForm Noncommercial licence, so it is for your own, non-commercial use</li>
+</ul>
+<h3>What it does</h3>
+<ul>
+<li>Draws the MACD line, the signal line and the histogram in a separate pane, with the usual 12, 26 and 9</li>
+<li>Works on the chart's own timeframe or on one higher timeframe you choose, such as 4 hours on a 15 minute chart</li>
+<li>Puts a green dot where MACD crosses up through its signal line and a red dot where it crosses down</li>
+<li>Has one alert condition for that cross</li>
+</ul>
+<h3>One setting</h3>
+<p>Timeframe. Leave it empty for the chart's own, or pick a higher one. The lengths and colours are fixed. A timeframe lower than the chart is treated as the chart's own.</p>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the .pine file in any text editor and copy everything</li>
+<li>Paste it over the text of a new indicator in the Pine Editor, then save</li>
+<li>Press Add to chart. It opens in a new pane under the name MACD MTF</li>
+</ol>
+<p>It runs on the free Basic plan and reads the newest 5,000 chart bars.</p>
+<h3>Limits, and when dots appear</h3>
+<p>A dot appears when its bar closes and then stays. On a higher timeframe the lines change only when a bar of that timeframe has closed, so they are late by design. On the chart's own timeframe the lines of the forming bar move until it closes, like any moving average.</p>
+<p>In a sideways market MACD crosses often and many of those crosses come to nothing. A cross says what momentum did, not where price goes next. Renko and range charts are not supported.</p>
+<p>I compared the script with my own Python version of the rules in PineTS, a Pine runtime outside the charting platform. On EURUSD, XAUUSD and BTCUSD on 15 minutes, 1 hour and 4 hours, 975,000 values matched, including the higher-timeframe view, and cutting the history short changed none of 1,003,500 closed-bar values. That checks the code. It says nothing about the market.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>MACD, signal line and histogram, on the chart's timeframe or one higher: both</li>
+<li>Cross dots and one cross alert: both</li>
+<li>Your own lengths, source and an SMA signal line: Pro only</li>
+<li>Table of 6 symbols on 4 timeframes with its own alert: Pro only</li>
+<li>Regular and hidden divergences on price and MACD: Pro only</li>
+<li>Zero-line marks, four-colour histogram and other styles, colour sets and theme: Pro only</li>
+<li>Zero filter, higher-timeframe filter, status panel, more alerts: Pro only</li>
+<li>Price: this one is free, Pro is 39 USD once</li>
+</ul>
+<p><a href="https://thecalmdeskco.gumroad.com/l/macd-multi-timeframe-pro-pine">See MACD Multi Timeframe Pro</a></p>
+<h3>What is new</h3>
+<p>27 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. Dots on closed bars stay where they are, and a higher timeframe is shown only from its closed bars.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>Basic is enough to add and run the script. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. The licence is PolyForm Noncommercial: use and change it for yourself, but not commercially, and please do not republish it as your own.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>

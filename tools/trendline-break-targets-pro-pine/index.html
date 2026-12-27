@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Trendline Break Targets Pro indicator for… | DailyScalper</title>
+    <meta name="description" content="Pine Script v6 trend line breaks on your chart plus a scanner of 6 symbols on 3 timeframes, with retests and a higher timeframe.">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/trendline-break-targets-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Trendline Break Targets Pro indicator for… | DailyScalper">
+    <meta property="og:description" content="Pine Script v6 trend line breaks on your chart plus a scanner of 6 symbols on 3 timeframes, with retests and a higher timeframe.">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/trendline-break-targets-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/trendline-break-targets-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Trendline Break Targets Pro for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/trendline-break-targets-pro-pine/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Trendline Break Targets Pro for TradingView","item":"https://www.dailyscalper.net/tools/trendline-break-targets-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/trendline-break-targets-pro-pine/#app","name":"Trendline Break Targets Pro for TradingView","description":"Pine Script v6 trend line breaks on your chart plus a scanner of 6 symbols on 3 timeframes, with retests and a higher timeframe. One chart with trend lines is useful for about a day.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/trendline-break-targets-pro-pine","offers":{"@type":"Offer","price":"30","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/trendline-break-targets-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/trendline-break-targets-pro.png","screenshot":"https://www.dailyscalper.net/assets/products/trendline-break-targets-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/trendline-break-targets-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#trendline-break-targets-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/trendline-break-targets-pro.png" alt="Trendline Break Targets Pro for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Trendline Break Targets Pro for TradingView</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">TradingView</span><span class="tag">30 USD</span><span class="tag">Updated 2026-12-26</span></div>
+    <p class="lede" style="margin-top:1rem">Trend line breaks on your chart plus a scanner of 6 symbols on 3 timeframes, with retests and a higher timeframe.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/trendline-break-targets-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/trendline-break-targets-pine/">Free edition</a><a class="btn btn--ghost" href="/tools/trendline-break-targets-pro/">MT5 edition</a><a class="btn btn--ghost" href="/tools/trendline-break-targets-pro-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/trendline-break-targets-pro-pine/cover-01.webp"><img src="/assets/products/trendline-break-targets-pro-pine/cover-01.webp" alt="Trendline Break Targets Pro for TradingView: Breaks, higher timeframe and a plan" width="1200" height="675" loading="eager"></a><figcaption>Breaks, higher timeframe and a plan</figcaption></figure>
+      <figure><a href="/assets/products/trendline-break-targets-pro-pine/cover-02.webp"><img src="/assets/products/trendline-break-targets-pro-pine/cover-02.webp" alt="Trendline Break Targets Pro for TradingView: With the scanner script" width="1200" height="675" loading="lazy"></a><figcaption>With the scanner script</figcaption></figure>
+      <figure><a href="/assets/products/trendline-break-targets-pro-pine/cover-03.webp"><img src="/assets/products/trendline-break-targets-pro-pine/cover-03.webp" alt="Trendline Break Targets Pro for TradingView: A table of symbols and timeframes" width="1200" height="675" loading="lazy"></a><figcaption>A table of symbols and timeframes</figcaption></figure>
+      <figure><a href="/assets/products/trendline-break-targets-pro-pine/cover-04.webp"><img src="/assets/products/trendline-break-targets-pro-pine/cover-04.webp" alt="Trendline Break Targets Pro for TradingView: The dashboard" width="1200" height="675" loading="lazy"></a><figcaption>The dashboard</figcaption></figure>
+      <figure><a href="/assets/products/trendline-break-targets-pro-pine/cover-05.webp"><img src="/assets/products/trendline-break-targets-pro-pine/cover-05.webp" alt="Trendline Break Targets Pro for TradingView: BTCUSD 4h with three targets" width="1200" height="675" loading="lazy"></a><figcaption>BTCUSD 4h with three targets</figcaption></figure>
+      <figure><a href="/assets/products/trendline-break-targets-pro-pine/cover-06.webp"><img src="/assets/products/trendline-break-targets-pro-pine/cover-06.webp" alt="Trendline Break Targets Pro for TradingView on a light chart: theme, EURUSD 1h" width="1200" height="675" loading="lazy"></a><figcaption>Light theme, EURUSD 1h</figcaption></figure>
+      <figure><a href="/assets/products/trendline-break-targets-pro-pine/cover-07.webp"><img src="/assets/products/trendline-break-targets-pro-pine/cover-07.webp" alt="Trendline Break Targets Pro for TradingView: A failed retest, historical example" width="1200" height="675" loading="lazy"></a><figcaption>A failed retest, historical example</figcaption></figure>
+      <figure><a href="/assets/products/trendline-break-targets-pro-pine/cover-08.webp"><img src="/assets/products/trendline-break-targets-pro-pine/cover-08.webp" alt="Trendline Break Targets Pro for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p>Pine Script v6 trend line breaks on your chart plus a scanner of 6 symbols on 3 timeframes, with retests and a higher timeframe.</p>
+<p>One chart with trend lines is useful for about a day. Then you want to know which of your other markets just broke a line, whether the broken line was retested, and whether the bigger timeframe agrees. I built this for those three questions.</p>
+<h3>What you get</h3>
+<ul>
+<li>Two .pine files with readable Pine Script v6 source: the chart script and the scanner script</li>
+<li>A README with the install steps and a personal-use licence</li>
+<li>12 months of updates for a single payment</li>
+</ul>
+<h3>What the chart script does</h3>
+<ul>
+<li>Draws automatic support and resistance trend lines, breaks on closed candles, and targets with a stop on shaded zones</li>
+<li>Offers four target methods (measured move, channel width, multiple of the stop distance, earlier swing levels) and a third target</li>
+<li>Puts the higher-timeframe trend lines on the same chart, marks their breaks and can hide breaks against that timeframe's bias</li>
+<li>Follows each break into a retest: waiting, retested, failed or expired, with a shaded band around the broken line</li>
+<li>Gives each break a grade from touches, age and slope, and up to four confluence points (50-bar average, RSI, ATR, volume)</li>
+<li>Shows a dashboard with the plan of the last break and how often Target 1 came before the stop on your chart, beside the same levels measured from ordinary bars, with the number of samples</li>
+<li>Colours candles while levels are live, and can mark rejections at a line</li>
+<li>Offers three sets of recommended starting settings (swing strength 7, 14 or 20, not validated) and a theme and palette choice, in both scripts</li>
+</ul>
+<h3>How the measured move works</h3>
+<p>With the default target method, the distance is the widest gap between price and the line since the line's latest swing point. It is cut to 6 ATR (the Largest target distance input), and it is never so small that Target 1 is closer to the break close than the stop.</p>
+<h3>What the scanner script does</h3>
+<ul>
+<li>Reads up to 6 symbols on 3 timeframes in one table</li>
+<li>Each cell says whether there was a recent break, how many bars ago, whether it was retested or failed, or that price is near an unbroken line</li>
+<li>Sends one alert message listing what changed</li>
+</ul>
+<h3>Why two scripts?</h3>
+<p>The free TradingView plan limits how long a script may calculate. Keeping the table in its own script lets the chart script keep the same 5,000 bars of history as the free edition. Both use the two indicator slots of the Basic plan, and you can run either one alone.</p>
+<h3>Settings to check first</h3>
+<ul>
+<li>Scanner symbols: four are filled from the start, so replace them with the names your data source uses</li>
+<li>Scanner timeframes: 1 hour, 4 hours and daily by default, none lower than the chart</li>
+<li>Use the same swing and line settings, or the same preset, in both scripts</li>
+<li>Preset (recommended starting settings, not validated): your own inputs, or swing strength 7, 14 or 20 in place of the default 8</li>
+<li>Theme: Auto, Dark or Light. Palette: Soft Desk, classic green and red, colour-blind safe, monochrome, high contrast or your own colours</li>
+<li>Target method, higher timeframe and the break filters in the chart script</li>
+<li>Largest target distance: 6 ATR, the most the measured distance can be</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the chart script in any text editor, copy everything, paste it over a new indicator in the Pine Editor, save and add it to the chart</li>
+<li>Do the same with the scanner script</li>
+<li>Open the scanner's settings and type your symbols</li>
+</ol>
+<h3>Limits, and when marks appear</h3>
+<p>Lines, breaks, retests and table cells are fixed when their bar closes. The forming bar shows nothing. Swings are known late by nature, so lines start late. The higher-timeframe lines come from that timeframe's closed bars.</p>
+<p>The record row is the history of the loaded bars and is shown from 20 decided breaks. It is not a forecast, and a result near the ordinary-bar figure means the breaks did nothing special there. Renko and range charts are not supported.</p>
+<p>I compared the chart script and the scanner's cell calculation with my own Python version of the rules in PineTS, a Pine runtime outside the charting platform, on EURUSD, XAUUSD and BTCUSD: no differences, presets included, and no closed value changed when the history was cut short. The higher-timeframe calculation was checked with bars built from the chart bars. That checks the code. It says nothing about where price goes next.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>Auto lines, closed-bar breaks, Target 1 and one break alert: both</li>
+<li>Second target, stop and hit marks: Pro only</li>
+<li>Line, touch, margin and target settings, status panel and level labels: Pro only</li>
+<li>Four target methods, third target, grade, confluence, record dashboard: Pro only</li>
+<li>Higher-timeframe lines, retest tracking and their alerts: Pro only</li>
+<li>Scanner table of 6 symbols on 3 timeframes: Pro only</li>
+<li>Recommended starting settings, theme and palette, shaded zones, candle colouring, rejection marks, JSON alert text: Pro only</li>
+<li>Price: Free is free, Pro is 30 USD once</li>
+</ul>
+<p>Not sure you need all of it? Start with <a href="/tools/trendline-break-targets-pine/">the free trend line script</a>.</p>
+<h3>What is new</h3>
+<p>27 December 2026, version 1.1: three sets of recommended starting settings (not validated) and a theme and palette choice in both scripts. The colour settings now apply with the palette "My colours". With the default settings the lines, breaks and levels are the same as before.</p>
+<p>26 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. What was printed on a closed bar stays. The dashed rays and the dashboard describe the last closed bar, so they move forward as bars close.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>Basic is enough to run both scripts with the default settings; longer symbol lists take longer to calculate. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Do I get updates?</h3>
+<p>Yes, 12 months of updates on the same download.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. The licence covers one buyer's personal use: edit your copy, but do not share or republish it.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Trendline Break Targets Pro for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/trendline-break-targets-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="trend|levels" data-seq="217282" data-name="trendline break targets for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/trendline-break-targets.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/trendline-break-targets-pine/">Trendline Break Targets for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Levels</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Automatic trend lines with closed-bar breaks, a touch count and a measured-move target that is never moved back.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/trendline-break-targets-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/trendline-break-targets-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="30" data-types="trend|multi-timeframe|multicurrency" data-seq="215401" data-name="trendline break targets pro">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/trendline-break-targets-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/trendline-break-targets-pro/">Trendline Break Targets Pro</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">30 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds a third target, soft target and stop zones, the retest of the broken line followed through five states, the trend lines of a higher timeframe and their breaks, a grade for each break, statistics rows that…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/trendline-break-targets-pro/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/215401" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="30" data-types="trend|multi-timeframe|multicurrency" data-seq="215400" data-name="trendline break targets pro mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/trendline-break-targets-pro.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/trendline-break-targets-pro-mt4/">Trendline Break Targets Pro MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">30 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds a third target, soft target and stop zones, the retest of the broken line followed through five states, the trend lines of a higher timeframe and their breaks, a grade for each break, statistics rows that…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/trendline-break-targets-pro-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/215400" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Sat, 26 Dec 2026 22:17:55 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

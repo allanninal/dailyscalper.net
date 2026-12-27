@@ -1,0 +1,59 @@
+<p>Free Pine Script v6 auto trend lines: closed-bar breaks with a touch count and a measured-move target, never moved back.</p>
+<p>Automatic trend lines are easy to find. The awkward part comes later, when you scroll back and notice the line was redrawn to fit what happened next. This one records the line as it stood on each closed bar, counts how often it was touched, and writes down exactly how its target is measured.</p>
+<p><strong>Want more?</strong> <a href="https://thecalmdeskco.gumroad.com/l/trendline-break-targets-pro-pine">Trendline Break Targets Pro</a> is the Pro edition. It adds a second target and a stop with hit marks, line and target settings, a status panel, a third target and other target methods, higher-timeframe lines, retest tracking, a record dashboard, recommended starting settings, a theme and palette choice and a scanner of 6 symbols on 3 timeframes, for 30 USD once.</p>
+<h3>What you get</h3>
+<ul>
+<li>One .pine file with readable Pine Script v6 source</li>
+<li>A short README with the install steps</li>
+<li>The PolyForm Noncommercial licence, so it is for your own, non-commercial use</li>
+</ul>
+<h3>What it does</h3>
+<ul>
+<li>Draws a rising support line under the swing lows and a falling resistance line over the swing highs, as dashed rays with a history of where they stood</li>
+<li>Marks a break with BRK only when a candle closes beyond the line by a small ATR margin, and only on a line touched at least twice</li>
+<li>From the break it draws Target 1 for the next 60 bars, or until the next break</li>
+<li>Sends one alert message with the direction, the touch count and Target 1</li>
+</ul>
+<h3>How the target is measured</h3>
+<p>The distance is the widest gap between price and the line since the line's latest swing point. It is cut to 6 ATR, and it is never so small that Target 1 is nearer to the break close than a point one ATR back across the line. Target 1 is that distance from the line in the break direction.</p>
+<h3>Settings</h3>
+<ul>
+<li>Swing strength: 8</li>
+<li>Lookback: 300 bars</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the .pine file in any text editor and copy everything</li>
+<li>Paste it over the text of a new indicator in the Pine Editor, then save</li>
+<li>Press Add to chart. It sits on the price chart under the name TL Break Targets</li>
+</ol>
+<p>It runs on the free Basic plan and reads the newest 5,000 chart bars. It asks for no other symbol or timeframe.</p>
+<h3>Limits, and when marks appear</h3>
+<p>A swing is known only 8 bars after it happens, so a line starts late by nature. Breaks and the target appear when their bar closes and then stay. The forming bar shows nothing. The first 308 bars of a chart have no line at the default settings.</p>
+<p>The target is arithmetic from the chart, not a forecast and not a promise of a fill. In a choppy market lines break often and fail often. Renko and range charts are not supported.</p>
+<p>I compared the script with my own Python version of the rules in PineTS, a Pine runtime outside the charting platform. On EURUSD, XAUUSD and BTCUSD on 15 minutes, 1 hour and 4 hours, 486,000 values matched in three settings, and cutting the history short changed none of 388,746 closed-bar values. That checks the code. It says nothing about where price goes next.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>Auto lines, closed-bar breaks, Target 1 and one break alert: both</li>
+<li>Second target, stop and hit marks: Pro only</li>
+<li>Line, touch, margin and target settings, status panel and level labels: Pro only</li>
+<li>Other target methods, third target, higher-timeframe lines and retest tracking: Pro only</li>
+<li>Grade, confluence points, record dashboard, shaded zones and candle colouring: Pro only</li>
+<li>Recommended starting settings, theme and palette: Pro only</li>
+<li>Table of 6 symbols on 3 timeframes with one alert: Pro only</li>
+<li>Price: this one is free, Pro is 30 USD once</li>
+</ul>
+<p><a href="https://thecalmdeskco.gumroad.com/l/trendline-break-targets-pro-pine">See Trendline Break Targets Pro</a></p>
+<h3>What is new</h3>
+<p>27 December 2026, version 1.1: the free script is now the trend lines, the break marks and one target, with two settings and one alert. The second target, the stop and their hit marks, the status panel, the touch count pills and price labels, the line, margin, touch and target settings, the colour theme setting and the four single alert conditions are no longer in this free script. With the default settings the lines and break marks are the same as before. Target 1 is the same number, and it now stays for 60 bars or until the next break, also after price has reached it. If you made an alert on one of the old conditions, create it again with "Any alert() function call".</p>
+<p>26 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. The line history, break marks and targets of closed bars stay where they are. The dashed ray is the current line: it is redrawn when a new swing changes the line, and nothing is marked from it.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>Basic is enough to add and run the script. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>How does the alert work?</h3>
+<p>Add an alert, pick this script as the condition and choose "Any alert() function call". One message is sent when a break closes.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. The licence is PolyForm Noncommercial: use and change it for yourself, but not commercially, and please do not republish it as your own.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>

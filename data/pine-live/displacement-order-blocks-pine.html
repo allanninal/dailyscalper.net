@@ -1,0 +1,58 @@
+<p>Free Pine Script v6 order block zones: demand and supply drawn by one written rule, lighter once tested, removed when broken.</p>
+<p>I wanted order blocks whose rule I could read. Here a zone is made only when a strong candle closes through the last swing, it is written when that bar closes, and you can see whether price has been back.</p>
+<p><strong>Want more?</strong> <a href="https://thecalmdeskco.gumroad.com/l/displacement-order-blocks-pro-pine">Displacement Order Blocks Pro</a> adds a scanner for 8 symbols on 3 timeframes, zones from two higher timeframes, supply and demand and breaker block methods, all the rule settings, zone labels and more alerts, for 79 USD once.</p>
+<h3>What you get</h3>
+<ul>
+<li>One .pine file with readable Pine Script v6 source</li>
+<li>A short install guide</li>
+<li>The PolyForm Noncommercial licence, so it is for your own, non-commercial use</li>
+</ul>
+<h3>What it does</h3>
+<p>This free edition is the plain version: one method, fixed settings, nothing to tune.</p>
+<ul>
+<li>Draws demand (green) and supply (red) order block zones on the chart you are looking at</li>
+<li>A zone turns lighter once price has come back to it</li>
+<li>A zone leaves the chart when a candle closes beyond its far edge</li>
+<li>Shows the four zones nearest to price on each side, so the chart stays readable</li>
+<li>One alert condition: a new order block zone</li>
+</ul>
+<h3>The rule, in full</h3>
+<ul>
+<li>A swing high or low needs 3 bars on each side before it counts</li>
+<li>The first close beyond that swing must come from a displacement candle: its range at least 1.0 ATR (14 bars) and its body at least 55% of that range</li>
+<li>The zone is the whole range of the nearest candle of the opposite colour among the 12 bars before it</li>
+<li>A zone is tested when price reaches its near edge, from the next bar on</li>
+<li>At most 12 live zones are kept per side; the oldest leaves first</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the .pine file and copy all of it</li>
+<li>Paste it into a new indicator in the Pine Editor and save</li>
+<li>Add it to a chart</li>
+</ol>
+<p>It runs on the free Basic plan and reads only the chart's own symbol and timeframe.</p>
+<h3>Limits, and when zones appear</h3>
+<p>A zone appears on the bar that makes it, after that bar has closed, and its edges never move. A swing needs its bars on the right before it counts, so the level a candle breaks is always a few bars old. The script works on the newest 3,000 bars.</p>
+<p>I tested this order block rule against zones placed at random distances, in Python on broker price history: 31,823 zones on 8 symbols, H1 and H4, 2015 to 2026. Both kinds held after a first test about 55 to 60% of the time. So treat a zone as a place to watch, not as a reason to trade on its own.</p>
+<p>The script matches my own Python version of the rule in PineTS, a Pine runtime outside the charting platform: 660,000 values on 12 series of 5,000 bars, with no mismatch, and no closed value changed when the history was cut short. That checks the code. It says nothing about where price goes next.</p>
+<h3>Free and Pro</h3>
+<ul>
+<li>Order block zones, tested shading and removal when broken: both</li>
+<li>Supply and demand zones and breaker blocks: Pro only</li>
+<li>Settings for the swing, the displacement candle, the zone edges and the test and break rules: Pro only</li>
+<li>Zone labels, broken zone outlines, strength bar, colours and themes: Pro only</li>
+<li>Zones from two higher timeframes on your chart: Pro only</li>
+<li>Scanner for 8 symbols on 3 timeframes, with one alert for all of them: Pro only</li>
+<li>Filters, presets and a dashboard with the hold count beside randomly placed zones: Pro only</li>
+<li>Alerts: one in Free; eight, plus a message or webhook alert and the scanner alert, in Pro</li>
+<li>Price: this one is free, Pro is 79 USD once</li>
+</ul>
+<p><a href="https://thecalmdeskco.gumroad.com/l/displacement-order-blocks-pro-pine">See Displacement Order Blocks Pro</a></p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. The forming bar adds nothing, and a zone's edges do not move after it is made. A zone can change later: it turns lighter when tested and leaves the chart when broken.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>Basic is enough to add and run the script. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. The licence is PolyForm Noncommercial: use and change it for yourself, but not commercially, and please do not republish it as your own.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>

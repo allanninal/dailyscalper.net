@@ -1,0 +1,45 @@
+<p>Free Pine Script v6 Chandelier Exit: the trailing stop of the side you are on, a mark where it flips, and one flip alert, on closed bars.</p>
+<p>Most Chandelier Exit scripts show you a line. You still have to work out which side is active and whether the line you see will still be there after the bar closes. This one draws only the active side, and nothing it prints changes later.</p>
+<p><strong>Want more?</strong> <a href="https://thecalmdeskco.gumroad.com/l/chandelier-exit-pro-pine">Chandelier Exit Scanner</a> is the Pro edition. It adds high and low extremes, a state fill, a stop price label, a status pill, separate long and short alert conditions, presets, a theme and palette choice, a higher-timeframe stop, R levels, a dashboard with flip history and a table of 6 symbols on 4 timeframes, for 39 USD once.</p>
+<h3>What you get</h3>
+<ul>
+<li>One .pine file with readable Pine Script v6 source</li>
+<li>A short README with the install steps</li>
+<li>The PolyForm Noncommercial licence, so it is for your own, non-commercial use</li>
+</ul>
+<h3>What it does</h3>
+<ul>
+<li>Draws only the active stop: green under price while long, red above it while short</li>
+<li>Marks the bar where the side turns with a dot and a triangle</li>
+<li>Sends one alert message on each flip, long or short, with the new stop price</li>
+</ul>
+<h3>Settings</h3>
+<ul>
+<li>Lookback 22, ATR length 22 and multiplier 3.0, the common values</li>
+<li>A higher multiplier gives a wider stop and fewer flips</li>
+<li>The highest and lowest close set the stop</li>
+</ul>
+<h3>Install in three steps</h3>
+<ol>
+<li>Unzip the download, open the .pine file in any text editor and copy everything</li>
+<li>Paste it over the text of a new indicator in the Pine Editor, then save</li>
+<li>Press Add to chart. It sits on the price chart under the name Chandelier Exit</li>
+</ol>
+<p>It runs on the free Basic plan and reads the newest 5,000 chart bars. It asks for no other symbol or timeframe.</p>
+<h3>Limits, and when marks appear</h3>
+<p>A value is written when its bar closes and then stays. The forming bar plots nothing. The first 21 bars have no value at the default settings.</p>
+<p>A stop is a level, not a promise of a fill, and a gap can jump past it. In a sideways market the side turns often and late. Renko and range charts are not supported.</p>
+<p>I compared the script with my own Python version of the rules in PineTS, a Pine runtime outside the charting platform. On EURUSD, XAUUSD and BTCUSD on 15 minutes, 1 hour and 4 hours, 486,000 values matched in each of five settings, and cutting the history short changed none of 583,119 closed-bar values. That checks the code. It says nothing about where price goes next.</p>
+<h3>What is new</h3>
+<p>27 December 2026, version 1.1: the free script is now the plain Chandelier Exit with three settings and one alert. The fill, stop label, status pill, high and low option and display switches are no longer in it. With the default settings the stop line and flips are the same as before. If you made an alert on one of the two old conditions, create it again with "Any alert() function call".</p>
+<p>26 December 2026: first release.</p>
+<h3>Questions</h3>
+<h3>Does it repaint?</h3>
+<p>No. Closed values, dots and arrows stay where they are. The newest, unfinished bar shows nothing yet.</p>
+<h3>Which TradingView plan do I need?</h3>
+<p>Basic is enough to add and run the script. Alerts are the exception: TradingView's free Basic plan has no indicator alerts, so alerts need a paid TradingView plan (Essential or higher).</p>
+<h3>How is it different from the built-in Chandelier Exit?</h3>
+<p>The built-in version draws both lines all the time. This one shows only the side you are on and tells you when it changes.</p>
+<h3>Licence and support</h3>
+<p>Made by Allan Niñal. The licence is PolyForm Noncommercial: use and change it for yourself, but not commercially, and please do not republish it as your own.</p>
+<p>Not financial advice. This is an educational analysis tool: it promises no profit or win rate, and past results do not guarantee future ones. Trading carries a high risk of losing money. Not affiliated with TradingView.</p>
