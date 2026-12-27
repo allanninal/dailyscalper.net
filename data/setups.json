@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T08:30:09.978Z",
+ "generatedAt": "2026-12-27T08:37:39.295Z",
  "feedAt": "2026-12-27T08:25",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164464255083453",
-   "video": null
+   "video": {
+    "id": "zYCV5oKM4qo",
+    "title": "NZD/USD sell: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122164461795083453",
