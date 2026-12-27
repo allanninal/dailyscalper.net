@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-27T08:03:00.112Z",
- "feedAt": "2026-12-27T07:50",
+ "generatedAt": "2026-12-27T08:30:09.978Z",
+ "feedAt": "2026-12-27T08:25",
  "setups": [
+  {
+   "id": "884170384769932_122164464255083453",
+   "folder": "2026-12-28-weekly",
+   "key": "nzdusd",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "NZDUSD",
+   "title": "NZD/USD",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 5,
+   "entry": [
+    0.5438,
+    0.5449
+   ],
+   "sl": 0.5475,
+   "tp1": 0.5344,
+   "tp2": 0.5305,
+   "from_utc": "2026-12-21T00:00",
+   "to_utc": "2027-01-02T00:00",
+   "posted_utc": "2026-12-27T08:21",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122164464255083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122164461795083453",
    "folder": "2026-12-28-weekly",
