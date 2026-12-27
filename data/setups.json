@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T09:40:08.565Z",
+ "generatedAt": "2026-12-27T09:45:26.625Z",
  "feedAt": "2026-12-27T09:35",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164470213083453",
-   "video": null
+   "video": {
+    "id": "Rikq3J9I5sk",
+    "title": "USD/CHF buy: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122164467405083453",
