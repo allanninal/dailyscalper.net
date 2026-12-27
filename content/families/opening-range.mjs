@@ -37,7 +37,7 @@ export default {
       [MT5_FREE, 3, 'USDJPY, M15, the free edition on the Tokyo 09:00 open: one box, high and low, midline and a 1x target on each side.'],
     ],
     body: `
-<p><b>The opening range is the high and low of the first 30 minutes after a session opens.</b> My tool draws it for MetaTrader 5, MetaTrader 4 and Pine Script, free for one session and 45 USD for the Pro edition with three sessions, statistics and a scanner. Marks are set on closed bars only and do not move afterwards.</p>
+<p><b>The opening range is the high and low of the first 30 minutes after a session opens.</b> My tool draws it for MetaTrader 5, MetaTrader 4 and Pine Script, free for one session; the Pro edition is 45 USD on MQL5 and 55 USD in Pine Script, with three sessions, statistics and a scanner. Marks are set on closed bars only and do not move afterwards.</p>
 <table>
 <thead><tr><th>Fact</th><th>Detail</th></tr></thead>
 <tbody>
@@ -102,7 +102,7 @@ export default {
 
 <h2>Free or Pro</h2>
 <table>
-<thead><tr><th>Feature</th><th>Free: Levels</th><th>Pro: Scanner, 45 USD</th></tr></thead>
+<thead><tr><th>Feature</th><th>Free: Levels</th><th>Pro: Scanner, 45 USD (Pine 55 USD)</th></tr></thead>
 <tbody>
 <tr><td>Sessions on one chart</td><td>1</td><td>up to 3</td></tr>
 <tr><td>Box, high, low, midline, 1x targets</td><td>yes</td><td>yes</td></tr>
@@ -250,13 +250,13 @@ if(verdict != EMPTY_VALUE && verdict == 0.0)
 <p>It is a separate build from the MetaTrader editions and takes its session times from the chart platform, so there is no broker clock setting. For two or three sessions and statistics there is ${link('opening-range-pro-pine', 'Opening Range Pro')}; MetaTrader users want the ${link('opening-range-levels', 'free MT5 edition')}.</p>`,
     },
     [PINE_PRO]: {
-      title: 'Opening Range Pro Pine Script v6, 45 USD | DailyScalper',
-      meta: 'Opening Range Pro Pine Script source: three sessions, target ladder, statistics against other hours and an 8-symbol table. 45 USD, with its real limits.',
+      title: 'Opening Range Pro Pine Script v6, 55 USD | DailyScalper',
+      meta: 'Opening Range Pro Pine Script source: three sessions, target ladder, statistics against other hours and an 8-symbol table. 55 USD, with its real limits.',
       shots: ['Three sessions with the statistics panel and scanner table.', 'Light theme.', 'The history panel: it describes past days, not a forecast.', 'The target ladder.', 'EURUSD on M15.', 'Settings dialog.', 'Alerts on closed bars.', 'Free and Pro compared.'],
       body: `
 <p><b>Opening Range Pro adds two more sessions, a target ladder, a history panel and a symbol table to the Pine Script edition.</b></p>
 <table><tbody><tr><td>File</td><td>one .pine file, readable source</td></tr><tr><td>Sessions</td><td>three; London and New York 08:00 on</td></tr><tr><td>Days drawn</td><td>6 per session by default</td></tr><tr><td>Statistics</td><td>last 250 days within the bars kept</td></tr><tr><td>Symbol table</td><td>8 slots</td></tr><tr><td>Published</td><td>20 December 2026</td></tr></tbody></table>
-<p>The Pro script is 45 USD once, with 12 months of updates and a personal-use licence. You receive the readable source.</p>
+<p>The Pro script is 55 USD once, with 12 months of updates and a personal-use licence. You receive the readable source.</p>
 <h2>Set the statistics up before you judge them</h2>
 <p>By default the script reads the latest 1,500 bars for its comparison, to stay quick on a free plan. That is roughly 15 days on M15 and 5 days on M5, too few for a verdict, so the panel will say n/a. Raise "Bars kept for the statistics" (up to 20,000) until the days counted pass 30 broken ranges. If the chart then reports that the script takes too long, step back down.</p>
 <h2>The symbol table</h2>

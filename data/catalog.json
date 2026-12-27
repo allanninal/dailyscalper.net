@@ -98,7 +98,14 @@
     "A warning when price comes near the line",
     "Flip statistics shown next to their chance level",
     "A scanner of the side on other symbols and timeframes"
-   ]
+   ],
+   "pine_extras": [
+    "A table of 6 symbols on 4 timeframes",
+    "A higher-timeframe SuperTrend line",
+    "Adaptive and pivot-centre modes",
+    "Entry, stop, 1R and 2R lines for the latest flip"
+   ],
+   "pine_pro": "tv-supertrend-pro-pine"
   },
   {
    "id": "displacement-order-blocks",
@@ -111,7 +118,14 @@
     "A scanner of the zones across symbols and timeframes",
     "Zone bands from a higher timeframe",
     "The held rate shown next to the rate for randomly placed zones"
-   ]
+   ],
+   "pine_extras": [
+    "A scanner of 8 symbols on 3 timeframes",
+    "Zones from two higher timeframes",
+    "Supply and demand and breaker block methods",
+    "All the rule settings, zone labels and more alerts"
+   ],
+   "pine_pro": "tv-displacement-order-blocks-pro-pine"
   },
   {
    "id": "candlestick-signal-alerts",
@@ -265,7 +279,14 @@
     "Trend lines of a higher timeframe and their breaks",
     "A grade for each break and target statistics",
     "A scanner over symbols and timeframes"
-   ]
+   ],
+   "pine_extras": [
+    "A scanner of 6 symbols on 3 timeframes",
+    "Retest tracking",
+    "Higher-timeframe trend lines",
+    "Four target methods and a third target"
+   ],
+   "pine_pro": "tv-trendline-break-targets-pro-pine"
   },
   {
    "id": "zigzag-swing-labels",
@@ -392,7 +413,14 @@
     "A histogram of the gap between the two lines and a range zone",
     "A higher-timeframe trend and a statistics line",
     "A scanner of up to 40 symbols on M15, H1, H4 and D1"
-   ]
+   ],
+   "pine_extras": [
+    "Higher-timeframe and weak-zone filters on each cross",
+    "Regular and hidden divergences",
+    "A dashboard",
+    "A scanner of 6 symbols on 4 timeframes"
+   ],
+   "pine_pro": "tv-qqe-pro-pine"
   },
   {
    "id": "session-levels",
@@ -467,7 +495,14 @@
     "A panel of signal-line crosses on many symbols and timeframes",
     "A mark when the next timeframe agrees",
     "MACD divergences drawn on the chart, with alerts"
-   ]
+   ],
+   "pine_extras": [
+    "A table of 6 symbols on 4 timeframes",
+    "Regular and hidden divergences",
+    "Zero-line marks and filters",
+    "Your own MACD settings"
+   ],
+   "pine_pro": "tv-macd-multi-timeframe-pro-pine"
   },
   {
    "id": "vix-fix-signal-alerts",
@@ -516,7 +551,14 @@
     "Optional ZLSMA or EMA filter and candle colours",
     "Flip statistics next to their chance level",
     "A scanner of other symbols and timeframes"
-   ]
+   ],
+   "pine_extras": [
+    "A table of 6 symbols on 4 timeframes",
+    "A higher-timeframe stop",
+    "R levels and a dashboard with flip history",
+    "Stops from highs and lows, presets and a palette choice"
+   ],
+   "pine_pro": "tv-chandelier-exit-pro-pine"
   },
   {
    "id": "ma-ribbon-clouds-signals",
@@ -622,7 +664,14 @@
     "A score from 0 to 10 for each arrow",
     "A stop and three targets drawn",
     "A panel for the chart and three higher timeframes"
-   ]
+   ],
+   "pine_extras": [
+    "BOS and CHoCH lines",
+    "Filters including three higher timeframes",
+    "A 0 to 10 setup score",
+    "Stop and target lines and a panel"
+   ],
+   "pine_pro": "tv-character-band-pro-pine"
   },
   {
    "id": "repaint-and-signal-scorecard",
@@ -2327,7 +2376,7 @@
    "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break…",
    "page": null,
    "seq": 216707,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/donchian-channel-signals/"
   },
   {
    "id": "216709",
@@ -2376,7 +2425,7 @@
    "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break…",
    "page": null,
    "seq": 216706,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/donchian-channel-signals-mt4/"
   },
   {
    "id": "216708",
@@ -3586,7 +3635,7 @@
    "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or…",
    "page": null,
    "seq": 214288,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/ma-ribbon-clouds-signals/"
   },
   {
    "id": "214292",
@@ -3634,7 +3683,7 @@
    "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or…",
    "page": null,
    "seq": 214291,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/ma-ribbon-clouds-signals-mt4/"
   },
   {
    "id": "214293",
@@ -4972,7 +5021,7 @@
    "kind_label": "Indicator",
    "platform": "TV",
    "platform_label": "TradingView",
-   "price": 49,
+   "price": 55,
    "free": false,
    "url": "https://thecalmdeskco.gumroad.com/l/sequential-pro-pine",
    "store": "Gumroad",
@@ -5235,7 +5284,7 @@
    "kind_label": "Indicator",
    "platform": "TV",
    "platform_label": "TradingView",
-   "price": 45,
+   "price": 55,
    "free": false,
    "url": "https://thecalmdeskco.gumroad.com/l/opening-range-pro-pine",
    "store": "Gumroad",
@@ -5283,7 +5332,7 @@
    "kind_label": "Indicator",
    "platform": "TV",
    "platform_label": "TradingView",
-   "price": 49,
+   "price": 55,
    "free": false,
    "url": "https://thecalmdeskco.gumroad.com/l/reach-odds-pro-pine",
    "store": "Gumroad",
@@ -5424,7 +5473,7 @@
    "kind_label": "Indicator",
    "platform": "TV",
    "platform_label": "TradingView",
-   "price": 39,
+   "price": 49,
    "free": false,
    "url": "https://thecalmdeskco.gumroad.com/l/oscillator-zone-pro-pine",
    "store": "Gumroad",
@@ -5668,7 +5717,7 @@
    "kind_label": "Indicator",
    "platform": "TV",
    "platform_label": "TradingView",
-   "price": 39,
+   "price": 55,
    "free": false,
    "url": "https://thecalmdeskco.gumroad.com/l/connors-rsi-pro-pine",
    "store": "Gumroad",
@@ -5716,7 +5765,7 @@
    "kind_label": "Indicator",
    "platform": "TV",
    "platform_label": "TradingView",
-   "price": 39,
+   "price": 55,
    "free": false,
    "url": "https://thecalmdeskco.gumroad.com/l/vix-fix-pro-pine",
    "store": "Gumroad",
@@ -5764,7 +5813,7 @@
    "kind_label": "Indicator",
    "platform": "TV",
    "platform_label": "TradingView",
-   "price": 35,
+   "price": 39,
    "free": false,
    "url": "https://thecalmdeskco.gumroad.com/l/wavetrend-pro-pine",
    "store": "Gumroad",
@@ -5827,17 +5876,460 @@
    "page": null,
    "seq": 217234,
    "detail": "https://www.dailyscalper.net/tools/touch-strength-zones-pro-pine/"
+  },
+  {
+   "id": "tv-breakout-atlas-pro-pine",
+   "name": "Breakout Atlas for TradingView",
+   "family": "breakout-atlas",
+   "family_name": "Breakout Atlas",
+   "kind": "ea",
+   "kind_label": "Strategy",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 139,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/breakout-atlas-pro-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "MT5 twin",
+   "logo": "breakout-atlas",
+   "text": "Pine Script v6 strategy source for breakout rules on gold and other charts, to read, change and test yourself. The presets are recommended starting settings (not validated). No results are promised.",
+   "page": null,
+   "seq": 217282,
+   "detail": "https://www.dailyscalper.net/tools/breakout-atlas-pro-pine/"
+  },
+  {
+   "id": "tv-chandelier-exit-pine",
+   "name": "Chandelier Exit for TradingView",
+   "family": "chandelier-exit-signals",
+   "family_name": "Chandelier Exit Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/chandelier-exit-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "chandelier-exit-signals",
+   "text": "The Chandelier Exit trailing stop of the side you are on, a mark where it flips and one flip alert, on closed bars.",
+   "page": null,
+   "seq": 217282,
+   "detail": "https://www.dailyscalper.net/tools/chandelier-exit-pine/"
+  },
+  {
+   "id": "tv-chandelier-exit-pro-pine",
+   "name": "Chandelier Exit Scanner for TradingView",
+   "family": "chandelier-exit-signals",
+   "family_name": "Chandelier Exit Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/chandelier-exit-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "chandelier-exit-scanner",
+   "text": "Chandelier Exit on 6 symbols and 4 timeframes in one table, plus a chart script with a higher-timeframe stop, R levels and a dashboard.",
+   "page": null,
+   "seq": 217282,
+   "detail": "https://www.dailyscalper.net/tools/chandelier-exit-pro-pine/"
+  },
+  {
+   "id": "tv-qqe-pine",
+   "name": "QQE Momentum for TradingView",
+   "family": "qqe-signals",
+   "family_name": "QQE Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/qqe-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators",
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "qqe-signals",
+   "text": "Classic QQE with trend-coloured candles, BUY and SELL tags and alerts on closed bars.",
+   "page": null,
+   "seq": 217282,
+   "detail": "https://www.dailyscalper.net/tools/qqe-pine/"
+  },
+  {
+   "id": "tv-qqe-pro-pine",
+   "name": "QQE Scanner for TradingView",
+   "family": "qqe-signals",
+   "family_name": "QQE Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 55,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/qqe-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "qqe-scanner",
+   "text": "QQE with filtered crosses, divergences, a dashboard and a scanner for 6 symbols on 4 timeframes.",
+   "page": null,
+   "seq": 217282,
+   "detail": "https://www.dailyscalper.net/tools/qqe-pro-pine/"
+  },
+  {
+   "id": "tv-supertrend-pine",
+   "name": "SuperTrend Alerts for TradingView",
+   "family": "supertrend-signal-alerts",
+   "family_name": "SuperTrend Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/supertrend-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "supertrend-signal-alerts",
+   "text": "SuperTrend with closed-bar BUY and SELL marks, optional EMA and RSI filters and a status card.",
+   "page": null,
+   "seq": 217282,
+   "detail": "https://www.dailyscalper.net/tools/supertrend-pine/"
+  },
+  {
+   "id": "tv-supertrend-pro-pine",
+   "name": "SuperTrend Adaptive Scanner Pro for TradingView",
+   "family": "supertrend-signal-alerts",
+   "family_name": "SuperTrend Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 45,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/supertrend-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "supertrend-signal-alerts-pro",
+   "text": "SuperTrend with a table of 6 symbols on 4 timeframes, a higher-timeframe line, adaptive and pivot modes and levels for the latest flip.",
+   "page": null,
+   "seq": 217282,
+   "detail": "https://www.dailyscalper.net/tools/supertrend-pro-pine/"
+  },
+  {
+   "id": "tv-trendline-break-targets-pine",
+   "name": "Trendline Break Targets for TradingView",
+   "family": "trendline-break-targets",
+   "family_name": "Trendline Break Targets",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/trendline-break-targets-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Levels"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "trendline-break-targets",
+   "text": "Automatic trend lines with closed-bar breaks, a touch count and a measured-move target that is never moved back.",
+   "page": null,
+   "seq": 217282,
+   "detail": "https://www.dailyscalper.net/tools/trendline-break-targets-pine/"
+  },
+  {
+   "id": "tv-trendline-break-targets-pro-pine",
+   "name": "Trendline Break Targets Pro for TradingView",
+   "family": "trendline-break-targets",
+   "family_name": "Trendline Break Targets",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 45,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/trendline-break-targets-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "trendline-break-targets-pro",
+   "text": "Trend line breaks on your chart plus a scanner of 6 symbols on 3 timeframes, with retests and a higher timeframe.",
+   "page": null,
+   "seq": 217282,
+   "detail": "https://www.dailyscalper.net/tools/trendline-break-targets-pro-pine/"
+  },
+  {
+   "id": "tv-character-band-pine",
+   "name": "Character Band for TradingView",
+   "family": "character-band",
+   "family_name": "Character Band",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/character-band-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "character-band",
+   "text": "A trend band with swing points and a BUY or SELL arrow on each change of character, fixed when the bar closes.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/character-band-pine/"
+  },
+  {
+   "id": "tv-character-band-pro-pine",
+   "name": "Character Band Pro for TradingView",
+   "family": "character-band",
+   "family_name": "Character Band",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 39,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/character-band-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "character-band-pro",
+   "text": "Change of character arrows with a 0 to 10 setup score, three higher timeframes, stop and target lines and a panel.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/character-band-pro-pine/"
+  },
+  {
+   "id": "tv-displacement-order-blocks-pine",
+   "name": "Displacement Order Blocks for TradingView",
+   "family": "displacement-order-blocks",
+   "family_name": "Displacement Order Blocks",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/displacement-order-blocks-pine",
+   "store": "Gumroad",
+   "types": [
+    "Levels",
+    "Patterns"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "displacement-order-blocks",
+   "text": "Demand and supply order block zones drawn by one written rule, lighter once tested, removed when broken.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/displacement-order-blocks-pine/"
+  },
+  {
+   "id": "tv-displacement-order-blocks-pro-pine",
+   "name": "Displacement Order Blocks Pro for TradingView",
+   "family": "displacement-order-blocks",
+   "family_name": "Displacement Order Blocks",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 79,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/displacement-order-blocks-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Levels",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "displacement-order-block-scanner",
+   "text": "Order block and supply and demand zones with higher timeframes, scores and a scanner.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/displacement-order-blocks-pro-pine/"
+  },
+  {
+   "id": "tv-gold-breakout-sentinel-pro-pine",
+   "name": "Gold Breakout Sentinel Pro for TradingView",
+   "family": "gold-breakout-sentinel",
+   "family_name": "Gold Breakout Sentinel",
+   "kind": "ea",
+   "kind_label": "Strategy",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 69,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/gold-breakout-sentinel-pro-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "MT5 twin",
+   "logo": "gold-breakout-sentinel-pro",
+   "text": "Pine Script v6 strategy source for a previous-day breakout on gold (XAUUSD 1 hour), to read, change and test yourself. Default settings are recommended starting settings (not validated). No results are promised.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/gold-breakout-sentinel-pro-pine/"
+  },
+  {
+   "id": "tv-gold-trend-sentinel-pro-pine",
+   "name": "Gold Trend Sentinel Pro for TradingView",
+   "family": "gold-trend-sentinel",
+   "family_name": "Gold Trend Sentinel",
+   "kind": "ea",
+   "kind_label": "Strategy",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 69,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/gold-trend-sentinel-pro-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "MT5 twin",
+   "logo": "gold-trend-sentinel-pro",
+   "text": "Pine Script v6 strategy source for a gold trend rule on 4 hour charts, to read, change and test yourself. Default settings are recommended starting settings (not validated). No results are promised.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/gold-trend-sentinel-pro-pine/"
+  },
+  {
+   "id": "tv-macd-multi-timeframe-pine",
+   "name": "MACD Multi Timeframe for TradingView",
+   "family": "macd-multi-timeframe-signal-alerts",
+   "family_name": "MACD Multi Timeframe Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/macd-multi-timeframe-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "macd-multi-timeframe-signal-alerts",
+   "text": "MACD from your chart's timeframe or a higher one, with closed-bar cross dots and one alert.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/macd-multi-timeframe-pine/"
+  },
+  {
+   "id": "tv-macd-multi-timeframe-pro-pine",
+   "name": "MACD Multi Timeframe Pro for TradingView",
+   "family": "macd-multi-timeframe-signal-alerts",
+   "family_name": "MACD Multi Timeframe Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 39,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/macd-multi-timeframe-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Oscillators",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "macd-multi-timeframe-scanner-mt5",
+   "text": "MACD with a higher timeframe and divergences on your chart, plus a scanner of 6 symbols on 4 timeframes.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/macd-multi-timeframe-pro-pine/"
+  },
+  {
+   "id": "tv-prior-day-breakout-pro-pine",
+   "name": "Prior Day Breakout Pro for TradingView",
+   "family": "prior-day-breakout",
+   "family_name": "Prior Day Breakout",
+   "kind": "ea",
+   "kind_label": "Strategy",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 55,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/prior-day-breakout-pro-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "MT5 twin",
+   "logo": "prior-day-breakout-pro",
+   "text": "Pine Script v6 strategy source for a previous-day high and low breakout, to read, change and test yourself. The presets are recommended starting settings (not validated). No results are promised.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/prior-day-breakout-pro-pine/"
+  },
+  {
+   "id": "tv-signal-trader-pro-pine",
+   "name": "Signal Trader Pro for TradingView",
+   "family": "signal-trader",
+   "family_name": "Signal Trader",
+   "kind": "ea",
+   "kind_label": "Strategy",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 55,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/signal-trader-pro-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "MT5 twin",
+   "logo": "signal-trader-pro",
+   "text": "Pine Script v6 strategy source for SuperTrend or price level rules with a stop on every trade, to read, change and test yourself. The presets are recommended starting settings (not validated). No results are promised.",
+   "page": null,
+   "seq": 217305,
+   "detail": "https://www.dailyscalper.net/tools/signal-trader-pro-pine/"
   }
  ],
  "counts": {
-  "editions": 213,
-  "free": 102,
-  "paid": 111,
+  "editions": 232,
+  "free": 109,
+  "paid": 123,
   "platform:MT5": 88,
   "platform:MT4": 85,
-  "platform:TV": 40,
-  "kind:ea": 11,
-  "kind:indicator": 187,
+  "platform:TV": 59,
+  "kind:ea": 16,
+  "kind:indicator": 201,
   "kind:utility": 15
  }
 }
