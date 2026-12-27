@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:05:27.690Z",
+ "generatedAt": "2026-12-27T07:17:42.098Z",
  "feedAt": "2026-12-27T07:05",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164458381083453",
-   "video": null
+   "video": {
+    "id": "rtB5_IcaoTE",
+    "title": "Where I'm wrong on GBP/USD this week"
+   }
   },
   {
    "id": "884170384769932_122164455963083453",
