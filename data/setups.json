@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:55:09.570Z",
+ "generatedAt": "2026-12-27T08:03:00.112Z",
  "feedAt": "2026-12-27T07:50",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164461795083453",
-   "video": null
+   "video": {
+    "id": "SV_KgnI82p8",
+    "title": "Why I'm selling AUD/USD this week"
+   }
   },
   {
    "id": "884170384769932_122164458381083453",
