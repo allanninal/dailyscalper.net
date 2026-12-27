@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-27T06:22:35.591Z",
- "feedAt": "2026-12-27T05:55",
+ "generatedAt": "2026-12-27T06:47:49.884Z",
+ "feedAt": "2026-12-27T06:30",
  "setups": [
+  {
+   "id": "884170384769932_122164455963083453",
+   "folder": "2026-12-28-weekly",
+   "key": "eurusd",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "EURUSD",
+   "title": "EUR/USD",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 5,
+   "entry": [
+    1.0745,
+    1.0765
+   ],
+   "sl": 1.08,
+   "tp1": 1.0665,
+   "tp2": 1.06,
+   "from_utc": "2026-12-21T00:00",
+   "to_utc": "2027-01-02T00:00",
+   "posted_utc": "2026-12-27T06:27",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122164455963083453",
+   "video": {
+    "id": "BCfkle4VZQc",
+    "title": "Where I'm wrong on EUR/USD this week"
+   }
+  },
   {
    "id": "884170384769932_122164452627083453",
    "folder": "2026-12-28-weekly",
