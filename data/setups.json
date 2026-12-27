@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-27T09:45:26.625Z",
- "feedAt": "2026-12-27T09:35",
+ "generatedAt": "2026-12-27T10:15:08.790Z",
+ "feedAt": "2026-12-27T10:10",
  "setups": [
+  {
+   "id": "884170384769932_122164473003083453",
+   "folder": "2026-12-28-weekly",
+   "key": "usdjpy",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "USDJPY",
+   "title": "USD/JPY",
+   "side": "buy",
+   "tf": "H4",
+   "digits": 3,
+   "entry": [
+    161.36,
+    161.56
+   ],
+   "sl": 160.9,
+   "tp1": 162.3,
+   "tp2": 162.9,
+   "from_utc": "2026-12-21T00:00",
+   "to_utc": "2027-01-02T00:00",
+   "posted_utc": "2026-12-27T10:06",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122164473003083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122164470213083453",
    "folder": "2026-12-28-weekly",
