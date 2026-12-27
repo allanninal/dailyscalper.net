@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-27T05:38:19.091Z",
- "feedAt": "2026-12-27T05:20",
+ "generatedAt": "2026-12-27T06:05:10.638Z",
+ "feedAt": "2026-12-27T05:55",
  "setups": [
+  {
+   "id": "884170384769932_122164452627083453",
+   "folder": "2026-12-28-weekly",
+   "key": "xagusd",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "XAGUSD",
+   "title": "SILVER · XAGUSD",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 3,
+   "entry": [
+    43.1,
+    43.65
+   ],
+   "sl": 44.3,
+   "tp1": 41.95,
+   "tp2": 40.75,
+   "from_utc": "2026-12-21T00:00",
+   "to_utc": "2027-01-02T00:00",
+   "posted_utc": "2026-12-27T05:52",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122164452627083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122164450917083453",
    "folder": "2026-12-28-weekly",
