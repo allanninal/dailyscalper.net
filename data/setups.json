@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T06:05:10.638Z",
+ "generatedAt": "2026-12-27T06:22:35.591Z",
  "feedAt": "2026-12-27T05:55",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164452627083453",
-   "video": null
+   "video": {
+    "id": "JkV6cis1Rko",
+    "title": "Why I'm selling Silver this week"
+   }
   },
   {
    "id": "884170384769932_122164450917083453",
