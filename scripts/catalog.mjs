@@ -85,6 +85,8 @@ export function toTool(e) {
 const { catalog, source } = await loadCatalog();
 export const CATALOG_SOURCE = source;
 export const TOOLS = catalog.editions.map(toTool);
+/** Catalogue families by id (they carry the paid edition's extras, see upsell.mjs). */
+export const FAMILY_INFO = Object.fromEntries((catalog.families || []).map((f) => [f.id, f]));
 /** Indicator categories in the catalogue's order, with how many editions carry each. */
 export const TYPE_COUNTS = (() => {
   const counts = new Map();

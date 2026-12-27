@@ -6,6 +6,7 @@
 import { readdirSync } from 'node:fs';
 import { head, masthead, footer, esc } from './templates.mjs';
 import { checkPages } from './content-gates.mjs';
+import { upsellBlock } from './upsell.mjs';
 
 const DIR = new URL('../content/families/', import.meta.url);
 export const FAMILIES = await Promise.all(
@@ -190,7 +191,7 @@ ${changelogList(family, [id])}
           tags: [platLong(t), price(t), ...(p.version ? [`Version ${p.version}`] : []), `Updated ${day(changed)}`],
           buttons: `<a class="btn btn--primary" ${ext(t.url)}>${buyLabel(t)}</a><a class="btn btn--ghost" href="${famUrl}">Family page</a>`,
           body,
-          shots: gallery(p.shots.slice(0, c.shots.length).map((s, n) => figure(s, c.shots[n], `${name}: ${c.shots[n]}`, false)).join('')),
+          shots: upsellBlock(products, t) + gallery(p.shots.slice(0, c.shots.length).map((s, n) => figure(s, c.shots[n], `${name}: ${c.shots[n]}`, false)).join('')),
           generatedAt,
         }),
       });

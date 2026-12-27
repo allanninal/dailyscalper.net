@@ -10,6 +10,7 @@ import { readFile } from 'node:fs/promises';
 import { head, masthead, footer, esc } from './templates.mjs';
 import { TOOLS } from './catalog.mjs';
 import { familyOf, familyPages } from './families.mjs';
+import { upsellBlock, withoutStoreUpsell } from './upsell.mjs';
 
 export const GROUPS = [
   { key: 'ea', title: 'Expert Advisors', test: (t) => /expert advisor/i.test(t.kind) },
@@ -176,6 +177,7 @@ export function productPages(products, ctx) {
   </div>
 </section>`
       : '';
+    const more = upsellBlock(products, t);
     const html = `${head({
       title: titleFor(t),
       description: clip(p.lead, 155),
@@ -255,11 +257,11 @@ ${masthead('tools')}
           }.`
     }</p>
   </div>
-</section>
+</section>${more}
 ${shots}
 <section class="block rule-top">
   <div class="wrap prose product-body">
-    ${p.html}
+    ${more ? withoutStoreUpsell(p.html) : p.html}
   </div>
 </section>
 

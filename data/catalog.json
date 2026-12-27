@@ -55,7 +55,13 @@
    "kind": "indicator",
    "logo": "ut-bot-signal-alerts",
    "page": null,
-   "text": "The UT Bot ATR trailing-stop rule on one chart: a buy or sell arrow on the closed bar where price crosses the stop line, an optional EMA trend filter and Heikin Ashi source, and pop-up, sound, push and e-mail alerts."
+   "text": "The UT Bot ATR trailing-stop rule on one chart: a buy or sell arrow on the closed bar where price crosses the stop line, an optional EMA trend filter and Heikin Ashi source, and pop-up, sound, push and e-mail alerts.",
+   "pro_extras": [
+    "A panel that runs the same UT Bot rule on many symbols and timeframes",
+    "Buy or sell side and the number of closed bars since the last arrow, per cell",
+    "One alert for new arrows across the list",
+    "A click on a cell opens that chart"
+   ]
   },
   {
    "id": "confluence-signal-alerts",
@@ -63,7 +69,13 @@
    "kind": "indicator",
    "logo": "confluence-signal-alerts",
    "page": null,
-   "text": "Up to eight checks vote BUY or SELL on the chart you attach it to: EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend and Range Filter. A small card shows every vote and the verdict (BUY, SELL or WAIT), an arrow marks…"
+   "text": "Up to eight checks vote BUY or SELL on the chart you attach it to: EMA, ADX, MACD, RSI, SuperTrend, UT Bot, Half Trend and Range Filter. A small card shows every vote and the verdict (BUY, SELL or WAIT), an arrow marks…",
+   "pro_extras": [
+    "One row per symbol",
+    "Up to eight checks, including EMA, ADX, MACD, RSI, SuperTrend and UT Bot",
+    "A buy, sell or wait verdict when enough checks agree, with the number you choose",
+    "Alerts; closed bars only, no orders"
+   ]
   },
   {
    "id": "half-trend-adx",
@@ -79,7 +91,14 @@
    "kind": "indicator",
    "logo": "supertrend-signal-alerts",
    "page": null,
-   "text": "The SuperTrend line in green while up and red while down, with a light fill, a buy or sell arrow on every trend change, a status pill and alerts, with optional EMA and RSI filters and an optional higher-timeframe…"
+   "text": "The SuperTrend line in green while up and red while down, with a light fill, a buy or sell arrow on every trend change, a status pill and alerts, with optional EMA and RSI filters and an optional higher-timeframe…",
+   "pro_extras": [
+    "Three SuperTrend modes: Classic, Adaptive and Pivot",
+    "A second SuperTrend from a higher timeframe",
+    "A warning when price comes near the line",
+    "Flip statistics shown next to their chance level",
+    "A scanner of the side on other symbols and timeframes"
+   ]
   },
   {
    "id": "displacement-order-blocks",
@@ -87,7 +106,12 @@
    "kind": "indicator",
    "logo": "displacement-order-blocks",
    "page": null,
-   "text": "Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars…"
+   "text": "Draws demand and supply zones in three modes: displacement order blocks, supply and demand base-and-leg zones, and breakers where a broken zone flips role. Each zone is fresh, tested or broken, judged on closed bars…",
+   "pro_extras": [
+    "A scanner of the zones across symbols and timeframes",
+    "Zone bands from a higher timeframe",
+    "The held rate shown next to the rate for randomly placed zones"
+   ]
   },
   {
    "id": "candlestick-signal-alerts",
@@ -95,7 +119,20 @@
    "kind": "indicator",
    "logo": "candlestick-signal-alerts",
    "page": null,
-   "text": "Eighteen classic candlestick patterns on one chart (engulfing, hammer, shooting star, doji, morning and evening star, harami, piercing, dark cloud), each marked with an arrow and a short label on the closed bar that…"
+   "text": "Eighteen classic candlestick patterns on one chart (engulfing, hammer, shooting star, doji, morning and evening star, harami, piercing, dark cloud), each marked with an arrow and a short label on the closed bar that…",
+   "pro_extras": [
+    "26 candlestick patterns across many symbols and timeframes",
+    "Optional trend filter and level filter",
+    "A statistics table comparing each pattern's move with any bar",
+    "Alerts from the scanner"
+   ],
+   "pine_extras": [
+    "26 patterns instead of 18",
+    "An 'at a level' filter (recent high or low, EMA, previous day or week)",
+    "A statistics table of what followed each pattern (history, not a forecast)",
+    "A scanner of up to 8 symbols in 2 timeframes"
+   ],
+   "pine_pro": "tv-candlestick-pro-pine"
   },
   {
    "id": "divergence-signal-alerts",
@@ -103,7 +140,20 @@
    "kind": "indicator",
    "logo": "divergence-signal-alerts",
    "page": null,
-   "text": "Divergences between price and RSI, MACD, Stochastic, CCI, Awesome Oscillator and Momentum on one chart (RSI and MACD on by default, the other four to switch on), regular and hidden: a line between the two price pivots…"
+   "text": "Divergences between price and RSI, MACD, Stochastic, CCI, Awesome Oscillator and Momentum on one chart (RSI and MACD on by default, the other four to switch on), regular and hidden: a line between the two price pivots…",
+   "pro_extras": [
+    "Up to ten sources, including OBV, MFI, CMF and a volume-weighted MACD",
+    "A scanner of many symbols and timeframes",
+    "How many sources agree, per cell",
+    "Alerts, and a click to open the chart"
+   ],
+   "pine_extras": [
+    "Ten sources instead of six, with how many agree",
+    "SMT divergence between two symbols",
+    "A scanner of up to 8 symbols in 2 timeframes",
+    "Alerts that can wait until enough sources agree"
+   ],
+   "pine_pro": "tv-divergence-pro-pine"
   },
   {
    "id": "gann-hilo-swing",
@@ -111,7 +161,20 @@
    "kind": "indicator",
    "logo": "gann-hilo-swing",
    "page": null,
-   "text": "Two of W.D. Gann's tools on one chart: the HiLo Activator line (blue in an uptrend, red in a downtrend) and the 2-bar swing chart, with an arrow and an alert on the closed bar where a new trend starts."
+   "text": "Two of W.D. Gann's tools on one chart: the HiLo Activator line (blue in an uptrend, red in a downtrend) and the 2-bar swing chart, with an arrow and an alert on the closed bar where a new trend starts.",
+   "pro_extras": [
+    "Square of 9 levels around confirmed swings",
+    "Gann fan angles and the Gann box",
+    "A HiLo trend table for several symbols",
+    "Alerts. These are levels, not trade calls"
+   ],
+   "pine_extras": [
+    "Square of 9 levels",
+    "A Gann fan and a Gann box from the swings",
+    "A HiLo trend table for up to 8 symbols in 3 timeframes",
+    "A level-cross alert"
+   ],
+   "pine_pro": "tv-gann-toolkit-pro-pine"
   },
   {
    "id": "harmonic-signal-alerts",
@@ -119,7 +182,20 @@
    "kind": "indicator",
    "logo": "harmonic-signal-alerts",
    "page": null,
-   "text": "ABCD, Gartley and Bat harmonic patterns on one chart: the XABCD lines, the reversal zone and an arrow on the closed bar where price reached the zone, with alerts. Built only from confirmed swings, so a pattern never…"
+   "text": "ABCD, Gartley and Bat harmonic patterns on one chart: the XABCD lines, the reversal zone and an arrow on the closed bar where price reached the zone, with alerts. Built only from confirmed swings, so a pattern never…",
+   "pro_extras": [
+    "Eight harmonic patterns, adding Alternate Bat, Butterfly, Crab, Deep Crab and Cypher",
+    "A scanner of symbols and timeframes",
+    "Alerts before and at the reversal zone",
+    "A table of what price did after each pattern in your own history"
+   ],
+   "pine_extras": [
+    "Eight patterns instead of three",
+    "Forming patterns drawn dashed, with an alert",
+    "An outcome statistics table (history, not a forecast)",
+    "A scanner of up to 8 symbols in 2 timeframes"
+   ],
+   "pine_pro": "tv-harmonic-pro-pine"
   },
   {
    "id": "range-filter-signals",
@@ -127,7 +203,13 @@
    "kind": "indicator",
    "logo": "range-filter-signals",
    "page": null,
-   "text": "A range filter line that moves only when price travels further than its smoothed average range, so it stays flat through chop and follows real moves. Buy and sell arrows mark the turns, with alerts, all from closed bars."
+   "text": "A range filter line that moves only when price travels further than its smoothed average range, so it stays flat through chop and follows real moves. Buy and sell arrows mark the turns, with alerts, all from closed bars.",
+   "pro_extras": [
+    "The same filter on many symbols and timeframes in one table",
+    "Direction and bars since the last turn, per cell",
+    "A mark where the higher timeframe agrees",
+    "Alerts on new turns"
+   ]
   },
   {
    "id": "sequential-countdown",
@@ -135,7 +217,19 @@
    "kind": "indicator",
    "logo": "sequential-countdown",
    "page": null,
-   "text": "The 9-13 sequential count on the chart: setup numbers 1 to 9, countdown numbers 1 to 13, perfected 9s marked, with alerts on every 9 and 13. The rules are stated in full, and it counts closed bars only."
+   "text": "The 9-13 sequential count on the chart: setup numbers 1 to 9, countdown numbers 1 to 13, perfected 9s marked, with alerts on every 9 and 13. The rules are stated in full, and it counts closed bars only.",
+   "pro_extras": [
+    "The 9-13 count on many symbols and timeframes in one table",
+    "Current setup and countdown numbers per cell",
+    "Perfected 9s and fresh 13s",
+    "Alerts from the scanner"
+   ],
+   "pine_extras": [
+    "Setup resistance and support lines",
+    "Alerts one bar early as well as on 9 and 13",
+    "A scanner of up to 8 symbols in 2 timeframes"
+   ],
+   "pine_pro": "tv-sequential-pro-pine"
   },
   {
    "id": "smc-zones",
@@ -143,7 +237,20 @@
    "kind": "indicator",
    "logo": "smc-zones",
    "page": null,
-   "text": "Smart-money structure on the chart: break of structure (BOS) and change of character (CHoCH), liquidity sweeps, order blocks and fair value gaps drawn as zones until price fills them, with alerts. Closed bars only."
+   "text": "Smart-money structure on the chart: break of structure (BOS) and change of character (CHoCH), liquidity sweeps, order blocks and fair value gaps drawn as zones until price fills them, with alerts. Closed bars only.",
+   "pro_extras": [
+    "A panel of many symbols and timeframes",
+    "Fresh BOS and CHoCH and liquidity sweeps",
+    "Price inside a live order block or fair value gap",
+    "A session column for previous-day and Asia-range breaks"
+   ],
+   "pine_extras": [
+    "Scored setups: a sweep, then a CHoCH, with entry, stop and three targets (a written rule, not an order)",
+    "Liquidity pools ranked by distance",
+    "A scanner of up to 8 symbols in 3 timeframes with a session column",
+    "Alerts for new setups and swept pools"
+   ],
+   "pine_pro": "tv-smc-session-pro-pine"
   },
   {
    "id": "trendline-break-targets",
@@ -151,7 +258,14 @@
    "kind": "indicator",
    "logo": "trendline-break-targets",
    "page": null,
-   "text": "Trend lines drawn from swing points with fixed rules, a mark when a candle closes beyond a line, and two targets and a stop for each break from one of four target rules (measured move, channel width, R multiple, last…"
+   "text": "Trend lines drawn from swing points with fixed rules, a mark when a candle closes beyond a line, and two targets and a stop for each break from one of four target rules (measured move, channel width, R multiple, last…",
+   "pro_extras": [
+    "A third target and soft target and stop zones",
+    "The retest of the broken line, followed through five states",
+    "Trend lines of a higher timeframe and their breaks",
+    "A grade for each break and target statistics",
+    "A scanner over symbols and timeframes"
+   ]
   },
   {
    "id": "zigzag-swing-labels",
@@ -159,7 +273,20 @@
    "kind": "indicator",
    "logo": "zigzag-swing-labels",
    "page": null,
-   "text": "A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, and the market structure shown as up, down or mixed. Choose one of three swing rules (ATR reversal, pivot bars, or depth, deviation and backstep)…"
+   "text": "A ZigZag through confirmed swings, each swing tagged HH, HL, LH or LL, and the market structure shown as up, down or mixed. Choose one of three swing rules (ATR reversal, pivot bars, or depth, deviation and backstep)…",
+   "pro_extras": [
+    "Swing statistics: usual leg size and how far the forming leg has come back",
+    "Swings of a higher timeframe",
+    "Fibonacci levels of the last leg",
+    "A scanner of the newest swing across symbols and timeframes"
+   ],
+   "pine_extras": [
+    "Swings of a higher timeframe",
+    "The OTE pocket and Fibonacci levels of the last leg",
+    "A swing statistics table",
+    "A scanner of up to 8 symbols on 3 timeframes, with alerts"
+   ],
+   "pine_pro": "tv-zigzag-swing-pro-pine"
   },
   {
    "id": "donchian-channel-signals",
@@ -167,7 +294,13 @@
    "kind": "indicator",
    "logo": "donchian-channel-signals",
    "page": null,
-   "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break…"
+   "text": "The Donchian channel: the highest high and the lowest low of the last 20 bars, a dotted midline, a soft fill, and an arrow on the first close beyond the channel. The status line shows the trend side since the last break…",
+   "pro_extras": [
+    "Turtle System 1 and System 2 as virtual trades",
+    "N, the 2N stop, add levels and unit size at your risk",
+    "A statistics panel with a computed verdict",
+    "A scanner of both systems on up to 40 symbols"
+   ]
   },
   {
    "id": "opening-range-levels",
@@ -175,7 +308,20 @@
    "kind": "indicator",
    "logo": "opening-range-levels",
    "page": "/mql5/opening-range/",
-   "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks…"
+   "text": "The opening range is the high and low of the first 30 minutes after the London open, or New York, Frankfurt, Tokyo or a time you set. It draws the range high, low and midline with targets over the next four hours, marks…",
+   "pro_extras": [
+    "Opening ranges of up to three sessions at once",
+    "A target ladder",
+    "Per-session statistics against the same rules started at other hours",
+    "A scanner of today's state on up to 40 symbols"
+   ],
+   "pine_extras": [
+    "Up to three sessions on one chart",
+    "A ladder of up to five target multiples",
+    "Statistics per session (history, not a forecast)",
+    "A scanner of up to 8 symbols"
+   ],
+   "pine_pro": "tv-opening-range-pro-pine"
   },
   {
    "id": "reach-odds",
@@ -183,7 +329,20 @@
    "kind": "indicator",
    "logo": "reach-odds",
    "page": null,
-   "text": "For the last closed bar, how often the next bar reached its high and its low, and each step beyond them (half an ATR by default). The odds are split by the prior bar's colour, shown against a base rate for all bars…"
+   "text": "For the last closed bar, how often the next bar reached its high and its low, and each step beyond them (half an ATR by default). The odds are split by the prior bar's colour, shown against a base rate for all bars…",
+   "pro_extras": [
+    "Odds from a higher timeframe such as the prior day or week",
+    "Splits by close location or open position",
+    "Each number tested against the base rate",
+    "A scanner of up to 40 symbols on four timeframes"
+   ],
+   "pine_extras": [
+    "A verdict per level against the base rate",
+    "Four conditions for the prior bar and an optional higher-timeframe source",
+    "A ladder of up to 8 levels each side",
+    "A scanner of 8 symbols in 4 timeframes"
+   ],
+   "pine_pro": "tv-reach-odds-pro-pine"
   },
   {
    "id": "weis-wave-volume",
@@ -191,7 +350,21 @@
    "kind": "indicator",
    "logo": "weis-wave-volume",
    "page": null,
-   "text": "Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose…"
+   "text": "Adds up the tick volume of each price wave: a volume histogram in its own window, a wave line on the chart and a label with each wave's volume and move. A wave is confirmed only after price reverses by a size you choose…",
+   "pro_extras": [
+    "Auto wave size and a histogram shaded by each wave's rank",
+    "Three flags on the wave labels, including climax",
+    "Higher-timeframe waves",
+    "A statistics panel with sizes and counts, and no win rate",
+    "A scanner of up to 40 symbols on four timeframes"
+   ],
+   "pine_extras": [
+    "Auto wave size and a rank-shaded histogram",
+    "Three flags per wave, with alerts",
+    "Higher-timeframe waves and wave statistics (history, not a forecast)",
+    "A scanner of up to 6 symbols on 4 timeframes"
+   ],
+   "pine_pro": "tv-weis-wave-pro-pine"
   },
   {
    "id": "chart-pattern-signal-alerts",
@@ -199,7 +372,14 @@
    "kind": "indicator",
    "logo": "chart-pattern-signal-alerts",
    "page": null,
-   "text": "Nine classic chart patterns found from confirmed swing points: ascending, descending and symmetrical triangles, rising and falling wedges, head and shoulders, inverse head and shoulders, double top and double bottom.…"
+   "text": "Nine classic chart patterns found from confirmed swing points: ascending, descending and symmetrical triangles, rising and falling wedges, head and shoulders, inverse head and shoulders, double top and double bottom.…",
+   "pro_extras": [
+    "16 patterns, adding rectangles, channels, flags, pennants and triple tops and bottoms",
+    "An A, B or C grade for each pattern",
+    "Higher-timeframe agreement",
+    "How often each pattern family reached its first target on your chart",
+    "A scanner of up to 40 symbols and four timeframes"
+   ]
   },
   {
    "id": "qqe-signals",
@@ -207,7 +387,12 @@
    "kind": "indicator",
    "logo": "qqe-signals",
    "page": null,
-   "text": "The QQE oscillator in its own sub-window: a fast line and its trailing slow line, with levels at 30, 50 and 70. An arrow marks each cross, in the sub-window and on the price chart, with an alert on every cross. Signals…"
+   "text": "The QQE oscillator in its own sub-window: a fast line and its trailing slow line, with levels at 30, 50 and 70. An arrow marks each cross, in the sub-window and on the price chart, with an alert on every cross. Signals…",
+   "pro_extras": [
+    "A histogram of the gap between the two lines and a range zone",
+    "A higher-timeframe trend and a statistics line",
+    "A scanner of up to 40 symbols on M15, H1, H4 and D1"
+   ]
   },
   {
    "id": "session-levels",
@@ -215,7 +400,20 @@
    "kind": "indicator",
    "logo": "session-levels",
    "page": null,
-   "text": "The Asia, London and New York session ranges, the London and New York killzones (each in its own city's daylight saving) and the previous day and week highs and lows on any intraday chart, with a 50% midline in every…"
+   "text": "The Asia, London and New York session ranges, the London and New York killzones (each in its own city's daylight saving) and the previous day and week highs and lows on any intraday chart, with a 50% midline in every…",
+   "pro_extras": [
+    "Two pivot types at once, plus quarterly and yearly pivots",
+    "Untouched pivots and the next period's pivots",
+    "A band where levels bunch up",
+    "A status row comparing how often levels held with random levels",
+    "A scanner of up to 20 symbols"
+   ],
+   "pine_extras": [
+    "Smart money zones",
+    "Scored setups",
+    "A table of up to 8 symbols with sessions"
+   ],
+   "pine_pro": "tv-smc-session-pro-pine"
   },
   {
    "id": "squeeze-momentum-signals",
@@ -223,7 +421,20 @@
    "kind": "indicator",
    "logo": "squeeze-momentum-signals",
    "page": null,
-   "text": "Shows when volatility is compressed (a squeeze) and when it releases: amber dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram, an arrow on the first closed bar after…"
+   "text": "Shows when volatility is compressed (a squeeze) and when it releases: amber dots on the zero line while the Bollinger Bands sit inside the Keltner Channel, a momentum histogram, an arrow on the first closed bar after…",
+   "pro_extras": [
+    "The squeeze on many symbols and timeframes in one panel",
+    "How many bars each cell has been squeezing",
+    "Which way the latest squeeze fired and how long ago",
+    "An alert when a squeeze fires"
+   ],
+   "pine_extras": [
+    "A scanner of up to 6 symbols on 4 timeframes",
+    "Width and %B columns, sorted narrowest first",
+    "A next-timeframe marker",
+    "Scanner alerts"
+   ],
+   "pine_pro": "tv-squeeze-pro-pine"
   },
   {
    "id": "wavetrend-signals",
@@ -231,7 +442,19 @@
    "kind": "indicator",
    "logo": "wavetrend-signals",
    "page": null,
-   "text": "The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with…"
+   "text": "The WaveTrend oscillator (LazyBear's method) in its own window, with overbought and oversold zones at 53 and 60. A BUY or SELL dot and a price arrow mark the closed bar where the two lines cross inside a zone, with…",
+   "pro_extras": [
+    "A scanner of many symbols and timeframes",
+    "Latest buy or sell and bars ago, with the overbought or oversold zone",
+    "A '+' when the next timeframe agrees and DIV for a divergence",
+    "Alerts from the scanner"
+   ],
+   "pine_extras": [
+    "Regular and hidden divergences with alerts",
+    "A scanner of up to 6 symbols on 4 timeframes",
+    "An alert when a scanner cell changes, optionally only with next-timeframe agreement"
+   ],
+   "pine_pro": "tv-wavetrend-pro-pine"
   },
   {
    "id": "macd-multi-timeframe-signal-alerts",
@@ -239,7 +462,12 @@
    "kind": "indicator",
    "logo": "macd-multi-timeframe-signal-alerts",
    "page": null,
-   "text": "MACD from the chart's timeframe or any higher one, in its own window with a four-colour histogram. A BUY or SELL dot and a price arrow mark the closed bar where MACD crosses its signal line, a diamond marks zero-line…"
+   "text": "MACD from the chart's timeframe or any higher one, in its own window with a four-colour histogram. A BUY or SELL dot and a price arrow mark the closed bar where MACD crosses its signal line, a diamond marks zero-line…",
+   "pro_extras": [
+    "A panel of signal-line crosses on many symbols and timeframes",
+    "A mark when the next timeframe agrees",
+    "MACD divergences drawn on the chart, with alerts"
+   ]
   },
   {
    "id": "vix-fix-signal-alerts",
@@ -247,7 +475,19 @@
    "kind": "indicator",
    "logo": "vix-fix-signal-alerts",
    "page": null,
-   "text": "The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window, with its mirror for tops below zero. A spike is a bar at or above the Bollinger band or the range-high line; a BUY or…"
+   "text": "The Williams Vix Fix, a VIX-like fear gauge built from the chart's own prices, in its own window, with its mirror for tops below zero. A spike is a bar at or above the Bollinger band or the range-high line; a BUY or…",
+   "pro_extras": [
+    "The latest ended fear or top spike on many symbols and timeframes",
+    "A mark when the next timeframe agrees, and one while a new spike builds",
+    "Filters for longer spikes and with-trend events",
+    "Alerts from the scanner"
+   ],
+   "pine_extras": [
+    "A scanner of up to 6 symbols on 4 timeframes",
+    "Spike-length and trend EMA filters",
+    "Higher-timeframe agreement for the scanner alert"
+   ],
+   "pine_pro": "tv-vix-fix-pro-pine"
   },
   {
    "id": "smooth-ma-signals",
@@ -255,7 +495,13 @@
    "kind": "indicator",
    "logo": "smooth-ma-signals",
    "page": null,
-   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…"
+   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…",
+   "pro_extras": [
+    "Up to three smooth lines, each on its own timeframe",
+    "Three strength shades and a flat zone measured in ATR",
+    "A Hull-Suite-style band and optional candle colours",
+    "Dashboard rows and a slope scanner of symbols and timeframes"
+   ]
   },
   {
    "id": "chandelier-exit-signals",
@@ -263,7 +509,14 @@
    "kind": "indicator",
    "logo": "chandelier-exit-signals",
    "page": null,
-   "text": "Draws the Chandelier Exit: a trailing stop that hangs 3 ATRs below the highest close of the last 22 bars while the trend is up, and 3 ATRs above the lowest close while it is down. Green under price while long, red above…"
+   "text": "Draws the Chandelier Exit: a trailing stop that hangs 3 ATRs below the highest close of the last 22 bars while the trend is up, and 3 ATRs above the lowest close while it is down. Green under price while long, red above…",
+   "pro_extras": [
+    "A choice of ATR average and a second stop from a higher timeframe",
+    "A warning near the stop",
+    "Optional ZLSMA or EMA filter and candle colours",
+    "Flip statistics next to their chance level",
+    "A scanner of other symbols and timeframes"
+   ]
   },
   {
    "id": "ma-ribbon-clouds-signals",
@@ -271,7 +524,13 @@
    "kind": "indicator",
    "logo": "ma-ribbon-clouds-signals",
    "page": null,
-   "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or…"
+   "text": "Draws a ribbon of moving averages with filled clouds between pairs of them (by default the 5/12 and 34/50 EMA clouds), colours each line by its direction and shows one status: aligned up, aligned down, compressed or…",
+   "pro_extras": [
+    "Up to five graded clouds and a width score",
+    "The slowest cloud of a higher timeframe",
+    "Pullback and squeeze-to-expansion marks",
+    "A scanner of the ribbon state on other symbols and timeframes"
+   ]
   },
   {
    "id": "anchored-vwap-bands-signals",
@@ -279,7 +538,21 @@
    "kind": "indicator",
    "logo": "anchored-vwap-bands-signals",
    "page": null,
-   "text": "Draws the volume-weighted average price (VWAP) from the last confirmed swing, from the day, week or month open and from a line you drag, with a band of standard deviations around each line. Every value is written when a…"
+   "text": "Draws the volume-weighted average price (VWAP) from the last confirmed swing, from the day, week or month open and from a line you drag, with a band of standard deviations around each line. Every value is written when a…",
+   "pro_extras": [
+    "VWAP from up to nine anchors at once, with 1, 2 and 3 standard deviation bands",
+    "Pinch and confluence detection",
+    "A stretch-and-return alert",
+    "A dashboard and a scanner of other symbols"
+   ],
+   "pine_extras": [
+    "Eight VWAP lines instead of three",
+    "Two drawn bands with a Fibonacci multiplier preset",
+    "Stretch, pinch and confluence alerts",
+    "Pullback zones, targets and a dashboard",
+    "A scanner of up to 6 symbols on 3 timeframes"
+   ],
+   "pine_pro": "tv-anchored-vwap-pro-pine"
   },
   {
    "id": "session-value-area-profile",
@@ -287,7 +560,13 @@
    "kind": "indicator",
    "logo": "session-value-area-profile",
    "page": null,
-   "text": "Draws volume by price for each trading session and marks the point of control (POC) and the value area high and low (the band that holds 70% of the volume), with alerts. A session's profile is final when the session…"
+   "text": "Draws volume by price for each trading session and marks the point of control (POC) and the value area high and low (the band that holds 70% of the volume), with alerts. A session's profile is final when the session…",
+   "pro_extras": [
+    "Profiles for a session, a fixed range, a rolling window or the last sessions",
+    "Developing POC and untouched POCs",
+    "Session statistics",
+    "A scanner against each symbol's previous value area"
+   ]
   },
   {
    "id": "htf-candle-sweep-signals",
@@ -295,7 +574,20 @@
    "kind": "indicator",
    "logo": "htf-candle-sweep-signals",
    "page": null,
-   "text": "Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the…"
+   "text": "Draws higher-timeframe candles on your chart and marks the previous candle's high and low. It signals a sweep, a candle that went beyond that high or low and then closed back inside, with an arrow once the…",
+   "pro_extras": [
+    "Candles and sweeps on up to three higher timeframes",
+    "A change-of-delivery mark",
+    "A candle statistics panel",
+    "A scanner that looks for sweeps on other symbols"
+   ],
+   "pine_extras": [
+    "Up to three higher-timeframe candle sets with phase labels",
+    "Change of delivery with an entry, a stop and three targets",
+    "Statistics against a seeded random placebo",
+    "A scanner table of 8 symbols"
+   ],
+   "pine_pro": "tv-htf-candle-sweep-pro-pine"
   },
   {
    "id": "touch-strength-zones",
@@ -303,7 +595,20 @@
    "kind": "indicator",
    "logo": "touch-strength-zones",
    "page": null,
-   "text": "Support and resistance zones from swing points, with the number of touches as each zone's strength; also horizontal levels and Reclaim, Retest and Rejection setups at them, with alerts. Closed bars only, no repaint; it…"
+   "text": "Support and resistance zones from swing points, with the number of touches as each zone's strength; also horizontal levels and Reclaim, Retest and Rejection setups at them, with alerts. Closed bars only, no repaint; it…",
+   "pro_extras": [
+    "Tick-volume weighted zone strength",
+    "Zones from a higher timeframe",
+    "A volume-spike marker and alerts when price enters or breaks a zone",
+    "A zone scanner of up to 12 symbols and 3 timeframes"
+   ],
+   "pine_extras": [
+    "Optional tick-volume weighted zone strength",
+    "Zones of a higher timeframe",
+    "A volume-spike mark and enter or break alerts",
+    "A zone scanner of up to 8 symbols on 3 timeframes"
+   ],
+   "pine_pro": "tv-touch-strength-zones-pro-pine"
   },
   {
    "id": "character-band",
@@ -311,7 +616,13 @@
    "kind": "indicator",
    "logo": "character-band",
    "page": null,
-   "text": "Market structure (swing highs and lows, breaks of structure and changes of character) drawn with a volatility trend band. A buy or sell arrow marks every change of character, and pullbacks to the band are marked too…"
+   "text": "Market structure (swing highs and lows, breaks of structure and changes of character) drawn with a volatility trend band. A buy or sell arrow marks every change of character, and pullbacks to the band are marked too…",
+   "pro_extras": [
+    "Filters by higher timeframes, trend strength and volatility",
+    "A score from 0 to 10 for each arrow",
+    "A stop and three targets drawn",
+    "A panel for the chart and three higher timeframes"
+   ]
   },
   {
    "id": "repaint-and-signal-scorecard",
@@ -319,7 +630,13 @@
    "kind": "indicator",
    "logo": "repaint-and-signal-scorecard",
    "page": null,
-   "text": "Checks another indicator's buy and sell signals: you name the indicator and its signal buffers. It records each signal when its bar closes and marks any that appear, vanish or flip later, so you see whether the…"
+   "text": "Checks another indicator's buy and sell signals: you name the indicator and its signal buffers. It records each signal when its bar closes and marks any that appear, vanish or flip later, so you see whether the…",
+   "pro_extras": [
+    "Your own spread and commission taken off every result",
+    "Older and newer halves compared",
+    "A list of other symbols and timeframes scored in one table",
+    "CSV export of every scored and changed arrow"
+   ]
   },
   {
    "id": "ea-health-monitor",
@@ -327,7 +644,13 @@
    "kind": "utility",
    "logo": "ea-health-monitor",
    "page": null,
-   "text": "One row per Expert Advisor on your account, by magic number, plus manual trades and a total: closed trades, net result, win rate, profit factor, max drawdown of the realized result, today's result, open trades and…"
+   "text": "One row per Expert Advisor on your account, by magic number, plus manual trades and a total: closed trades, net result, win rate, profit factor, max drawdown of the realized result, today's result, open trades and…",
+   "pro_extras": [
+    "A period choice: today, week, month or all",
+    "Worst floating loss and a result curve per EA",
+    "Alarms for floating loss, drawdown, a silent EA or a lost connection",
+    "An HTML report with a CSV of the trades"
+   ]
   },
   {
    "id": "prop-rules-monitor",
@@ -335,7 +658,13 @@
    "kind": "utility",
    "logo": "prop-rules-monitor",
    "page": null,
-   "text": "A live view of a prop-firm account's daily loss limit and max loss, measured on equity the way the firm measures them, with the firm's reset time and time zone, and warning and breach alerts. It watches only and never…"
+   "text": "A live view of a prop-firm account's daily loss limit and max loss, measured on equity the way the firm measures them, with the firm's reset time and time zone, and warning and breach alerts. It watches only and never…",
+   "pro_extras": [
+    "Daily loss and max loss measured on equity the way the firm measures them",
+    "22 dated firm presets",
+    "Closes your trades at a safety buffer and keeps the account flat until the daily reset",
+    "It never opens a trade"
+   ]
   },
   {
    "id": "risk-position-tool",
@@ -343,7 +672,13 @@
    "kind": "utility",
    "logo": "risk-position-tool",
    "page": null,
-   "text": "A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only…"
+   "text": "A position size calculator on the chart: drag the entry, stop-loss and take-profit lines and the panel shows the lot for your risk, the money at the stop and target, the reward:risk ratio and the margin needed. It only…",
+   "pro_extras": [
+    "Turns three chart lines into a correctly sized order",
+    "One-click market or pending orders with checks before sending",
+    "Partial close, break-even, trailing stop and close buttons",
+    "It opens a trade only when you press OPEN"
+   ]
   },
   {
    "id": "vitals",
@@ -359,7 +694,20 @@
    "kind": "indicator",
    "logo": "connors-rsi",
    "page": null,
-   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…"
+   "text": "Connors RSI (3, 2, 100) in its own window: the average of a 3-bar RSI, an RSI of the up/down streak and the percent rank of the latest change, from 0 to 100. Levels 10 and 90, dots at the extremes, arrows when the value…",
+   "pro_extras": [
+    "A scanner of many symbols and timeframes",
+    "Bars for the three components",
+    "A higher-timeframe agreement mark",
+    "A what-followed block with its sample size and no win rate"
+   ],
+   "pine_extras": [
+    "A scanner of up to 6 symbols on 4 timeframes",
+    "The three parts as bars",
+    "A what-followed block (history, not a forecast)",
+    "Scanner alerts"
+   ],
+   "pine_pro": "tv-connors-rsi-pro-pine"
   },
   {
    "id": "oscillator-zone-map",
@@ -367,7 +715,20 @@
    "kind": "indicator",
    "logo": "oscillator-zone-map",
    "page": null,
-   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar…"
+   "text": "One oscillator of your choice (RSI, Stochastic, Stochastic RSI, Williams %R or CCI) in its own window with the overbought and oversold zones shaded. A dot marks the closed bar that enters a zone and an arrow the bar…",
+   "pro_extras": [
+    "Nine oscillators",
+    "A scanner of up to 40 symbols, 9 timeframes and 4 oscillators",
+    "An agreement column",
+    "A short history line for the chart you are on"
+   ],
+   "pine_extras": [
+    "Twelve oscillators instead of five, including volume-flow ones",
+    "A scanner of up to 6 symbols on 4 timeframes",
+    "A what-followed block (history, not a forecast)",
+    "Scanner alerts"
+   ],
+   "pine_pro": "tv-oscillator-zone-pro-pine"
   },
   {
    "id": "ichimoku-alignment-signals",
@@ -375,7 +736,20 @@
    "kind": "indicator",
    "logo": "ichimoku-alignment-signals",
    "page": null,
-   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every…"
+   "text": "Ichimoku (Tenkan, Kijun, the cloud ahead and Chikou) with a score from -5 to +5 that counts how many of its five facts agree. A pill shows the score and five dots show which facts are bullish, bearish or neutral; every…",
+   "pro_extras": [
+    "A scanner of up to 40 symbols on four timeframes",
+    "Five facts as dots under each score",
+    "A higher-timeframe Kijun",
+    "A facts panel for the chart you are on"
+   ],
+   "pine_extras": [
+    "A scanner of up to 6 symbols on 4 timeframes",
+    "The Kijun of a higher timeframe",
+    "A crypto set and cell alerts",
+    "A fact panel for the chart symbol"
+   ],
+   "pine_pro": "tv-ichimoku-alignment-pro-pine"
   },
   {
    "id": "linear-regression-channel-signals",
@@ -383,7 +757,14 @@
    "kind": "indicator",
    "logo": "linear-regression-channel-signals",
    "page": null,
-   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R²), its slope and where the last close sits; the endpoint…"
+   "text": "The straight line that fits the last 100 closed bars most closely, with lines 2 standard deviations above and below it. A pill shows how straight the line is (R²), its slope and where the last close sits; the endpoint…",
+   "pro_extras": [
+    "A best-fit length choice",
+    "Lines at 1, 2 and 3 standard deviations and a dashed extension",
+    "The channel of a higher timeframe",
+    "A scanner of up to 40 symbols on four timeframes",
+    "A small position oscillator"
+   ]
   }
  ],
  "editions": [
