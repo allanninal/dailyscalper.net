@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-27T10:23:05.972Z",
- "feedAt": "2026-12-27T10:10",
+ "generatedAt": "2026-12-27T10:50:09.000Z",
+ "feedAt": "2026-12-27T10:45",
  "setups": [
+  {
+   "id": "884170384769932_122164476345083453",
+   "folder": "2026-12-28-weekly",
+   "key": "nas100",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "NAS100",
+   "title": "NASDAQ 100 · NAS100",
+   "side": "buy",
+   "tf": "H4",
+   "digits": 1,
+   "entry": [
+    28150,
+    28250
+   ],
+   "sl": 27750,
+   "tp1": 28900,
+   "tp2": 29700,
+   "from_utc": "2026-12-21T00:00",
+   "to_utc": "2027-01-02T00:00",
+   "posted_utc": "2026-12-27T10:40",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122164476345083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122164473003083453",
    "folder": "2026-12-28-weekly",
