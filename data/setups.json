@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-27T07:17:42.098Z",
- "feedAt": "2026-12-27T07:05",
+ "generatedAt": "2026-12-27T07:55:09.570Z",
+ "feedAt": "2026-12-27T07:50",
  "setups": [
+  {
+   "id": "884170384769932_122164461795083453",
+   "folder": "2026-12-28-weekly",
+   "key": "audusd",
+   "kind": "weekly",
+   "session": "weekly",
+   "sym": "AUDUSD",
+   "title": "AUD/USD",
+   "side": "sell",
+   "tf": "H4",
+   "digits": 5,
+   "entry": [
+    0.6538,
+    0.655
+   ],
+   "sl": 0.658,
+   "tp1": 0.6453,
+   "tp2": 0.6375,
+   "from_utc": "2026-12-21T00:00",
+   "to_utc": "2027-01-02T00:00",
+   "posted_utc": "2026-12-27T07:47",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122164461795083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122164458381083453",
    "folder": "2026-12-28-weekly",
