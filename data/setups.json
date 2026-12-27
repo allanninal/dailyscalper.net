@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T09:05:07.271Z",
+ "generatedAt": "2026-12-27T09:14:10.464Z",
  "feedAt": "2026-12-27T09:00",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164467405083453",
-   "video": null
+   "video": {
+    "id": "XRQpx-vU-Ag",
+    "title": "USD/CAD buy: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122164464255083453",
