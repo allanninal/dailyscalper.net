@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T11:25:08.217Z",
+ "generatedAt": "2026-12-27T11:33:02.121Z",
  "feedAt": "2026-12-27T11:20",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164478991083453",
-   "video": null
+   "video": {
+    "id": "R2opuBp_PRA",
+    "title": "Tesla buy: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122164476345083453",
