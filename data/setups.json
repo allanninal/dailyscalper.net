@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T10:50:09.000Z",
+ "generatedAt": "2026-12-27T10:57:43.829Z",
  "feedAt": "2026-12-27T10:45",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164476345083453",
-   "video": null
+   "video": {
+    "id": "LvyuiSqFSCU",
+    "title": "Why I'm buying Nasdaq 100 this week"
+   }
   },
   {
    "id": "884170384769932_122164473003083453",
