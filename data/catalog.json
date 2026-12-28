@@ -1007,6 +1007,27 @@
    "detail": "https://www.dailyscalper.net/tools/breakout-atlas/"
   },
   {
+   "id": "222404",
+   "name": "Breakout Atlas MT4",
+   "family": "breakout-atlas",
+   "family_name": "Breakout Atlas",
+   "kind": "ea",
+   "kind_label": "Expert Advisor",
+   "platform": "MT4",
+   "platform_label": "MetaTrader 4",
+   "price": 139,
+   "free": false,
+   "url": "https://www.mql5.com/en/market/product/222404",
+   "store": "MQL5 Market",
+   "types": [],
+   "types_source": "none",
+   "logo": "breakout-atlas",
+   "text": "Three breakout entry models in one EA: pending stops beyond recent swing levels, a volatility candle much larger than the ATR, and a daily range breakout. Four built-in presets passed a Python backtest and the MT5…",
+   "page": null,
+   "seq": 222404,
+   "detail": null
+  },
+  {
    "id": "212217",
    "name": "Indicator Arrow Trader Pro",
    "family": "indicator-arrow-trader",
@@ -6322,13 +6343,13 @@
   }
  ],
  "counts": {
-  "editions": 232,
+  "editions": 233,
   "free": 109,
-  "paid": 123,
+  "paid": 124,
   "platform:MT5": 88,
-  "platform:MT4": 85,
+  "platform:MT4": 86,
   "platform:TV": 59,
-  "kind:ea": 16,
+  "kind:ea": 17,
   "kind:indicator": 201,
   "kind:utility": 15
  }

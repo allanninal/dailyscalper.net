@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Breakout Atlas EA for MT4 | DailyScalper</title>
+    <meta name="description" content="Breakout Atlas MT4 is an Expert Advisor for MetaTrader 4 that trades price breakouts with a stop and a target on every trade.">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/breakout-atlas-mt4/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Breakout Atlas EA for MT4 | DailyScalper">
+    <meta property="og:description" content="Breakout Atlas MT4 is an Expert Advisor for MetaTrader 4 that trades price breakouts with a stop and a target on every trade.">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/breakout-atlas-mt4/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/222404/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Breakout Atlas MT4: MT4 expert advisor for MetaTrader 4">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/222404/og.jpg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Independent screening of public copy-trading strategies on RoboForex and LiteFinance.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Breakout Atlas MT4","item":"https://www.dailyscalper.net/tools/breakout-atlas-mt4/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/breakout-atlas-mt4/#app","name":"Breakout Atlas MT4","description":"Breakout Atlas MT4 is an Expert Advisor for MetaTrader 4 that trades price breakouts with a stop and a target on every trade. It has three entry models: swing levels, a volatility candle and a daily range. Two more engines trade gold on H1.","applicationCategory":"FinanceApplication","applicationSubCategory":"Expert Advisor","operatingSystem":"MetaTrader 4","softwareVersion":"1.0","datePublished":"2026-12-27","dateModified":"2026-12-27","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://www.mql5.com/en/market/product/222404","offers":{"@type":"Offer","price":"139","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.mql5.com/en/market/product/222404"},"image":"https://www.dailyscalper.net/assets/tools/breakout-atlas.png","screenshot":"https://www.dailyscalper.net/assets/products/222404/01-summary.webp","url":"https://www.dailyscalper.net/tools/breakout-atlas-mt4/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+      <a href="/rankings/">Copy trading</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/rankings/">Copy trading</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · MT4 expert advisor · <a href="https://www.allanninal.dev/mql5/#breakout-atlas">All MQL5 products on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/breakout-atlas.png" alt="Breakout Atlas MT4 logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Breakout Atlas MT4</h1>
+    </div>
+    <div class="product__meta" style="margin-top:1rem"><span class="tag">MetaTrader 4</span><span class="tag">139 USD</span><span class="tag">Version 1.0</span><span class="tag">Updated 2026-12-27</span></div>
+    <p class="lede" style="margin-top:1rem">Three breakout entry models in one EA: pending stops beyond recent swing levels, a volatility candle much larger than the ATR, and a daily range breakout. Four built-in presets passed a Python backtest and the MT5…</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Platform: MetaTrader 4 · File: .ex4 compiled Expert Advisor · Install: from the MQL5 Market inside MetaTrader 4; it then appears in the Navigator's Market folder.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/222404" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/breakout-atlas/">MT5 edition</a><a class="btn btn--ghost" href="/tools/breakout-atlas-pro-pine/">TradingView edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by the MQL5 Market, MetaTrader's own store; paid products there can be tried free in the Strategy Tester first.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/222404/01-summary.webp"><img src="/assets/products/222404/01-summary.webp" alt="Breakout Atlas MT4: Summary" width="1200" height="675" loading="eager"></a><figcaption>Summary</figcaption></figure>
+      <figure><a href="/assets/products/222404/02-tester-xaueur-h1.webp"><img src="/assets/products/222404/02-tester-xaueur-h1.webp" alt="Breakout Atlas MT4: Tester xaueur h1" width="1200" height="675" loading="lazy"></a><figcaption>Tester xaueur h1</figcaption></figure>
+      <figure><a href="/assets/products/222404/03-tester-gold-session-h1.webp"><img src="/assets/products/222404/03-tester-gold-session-h1.webp" alt="Breakout Atlas MT4: Tester gold session h1" width="1200" height="675" loading="lazy"></a><figcaption>Tester gold session h1</figcaption></figure>
+      <figure><a href="/assets/products/222404/04-tester-gold-structure-h1.webp"><img src="/assets/products/222404/04-tester-gold-structure-h1.webp" alt="Breakout Atlas MT4: Tester gold structure h1" width="1200" height="675" loading="lazy"></a><figcaption>Tester gold structure h1</figcaption></figure>
+      <figure><a href="/assets/products/222404/05-tester-usdjpy-h1.webp"><img src="/assets/products/222404/05-tester-usdjpy-h1.webp" alt="Breakout Atlas MT4: Tester usdjpy h1" width="1200" height="675" loading="lazy"></a><figcaption>Tester usdjpy h1</figcaption></figure>
+      <figure><a href="/assets/products/222404/06-tester-solusd-h4.webp"><img src="/assets/products/222404/06-tester-solusd-h4.webp" alt="Breakout Atlas MT4: Tester solusd h4" width="1200" height="675" loading="lazy"></a><figcaption>Tester solusd h4</figcaption></figure>
+      <figure><a href="/assets/products/222404/07-tester-solusd-d1.webp"><img src="/assets/products/222404/07-tester-solusd-d1.webp" alt="Breakout Atlas MT4: Tester solusd d1" width="1200" height="675" loading="lazy"></a><figcaption>Tester solusd d1</figcaption></figure>
+      <figure><a href="/assets/products/222404/08-chart-xaueur-h1-dark.webp"><img src="/assets/products/222404/08-chart-xaueur-h1-dark.webp" alt="Breakout Atlas MT4 on a dark chart: Chart xaueur h1" width="1200" height="675" loading="lazy"></a><figcaption>Chart xaueur h1 dark</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p><b>Breakout Atlas MT4</b> is an Expert Advisor for MetaTrader 4 that trades price breakouts with a stop and a target on every trade. It has three entry models: swing levels, a volatility candle and a daily range. Two more engines trade gold on H1. Six presets are included for XAUUSD, XAUEUR, USDJPY and SOLUSD. Their .set files are in the Comments tab. Run the free demo in the Strategy Tester on your own symbol before you decide.</p>
+
+<div class="callout"><p><b>This EA promises no profit.</b> Every result below is a backtest on broker history, not live trading. Seven of 333 symbol, timeframe and model combinations passed my first screen. About 3.4 were expected by chance alone. Four of the seven also passed the MetaTrader 5 Strategy Tester. The two gold presets come from a second screen: 3 of 108 units passed (two on gold), and about 1.5 were expected by chance. Neither gold preset is proven.</p></div>
+
+<p><b>Standalone:</b> everything is built in. You do not need to buy or install any other product named on this page. The EA needs no Allowed URLs unless you switch on the free web news feed, which is off by default.</p>
+
+<h2>In plain words</h2>
+<p>A breakout is a move of price through a level it has not crossed before, such as a recent high. Some traders enter when that happens and bet that price keeps going.</p>
+<p>This EA does that by fixed rules. It finds a level, or a large candle, or a narrow range. It enters when price breaks out. It sets a stop loss and a take profit by the market's recent volatility, measured with the ATR.</p>
+<p>The rules were screened on 333 combinations of symbol, timeframe and model. Seven passed, and about 3.4 would pass by chance. So the presets are tested, but none is significant after correcting for the number of tests. The gold presets are in the same position.</p>
+
+<h2>What it does, step by step</h2>
+<p>With the swing levels model, which all three swing presets use:</p>
+<ol>
+<li>At each new bar the EA reads the closed bars. It finds the nearest unbroken swing high and swing low in the last 100 bars. Each must be at least 0.25 ATR from the close.</li>
+<li>It places a buy stop 0.05 ATR above the swing high and a sell stop 0.05 ATR below the swing low. It replaces them at every new bar while it is flat.</li>
+<li>When price breaks a level, one order fills. The EA cancels the other.</li>
+<li>The stop is a multiple of ATR from the fill. The target is a multiple of that stop distance, called R.</li>
+<li>A time exit closes the trade after a set number of bars: 120 on H1, 60 on H4 and 20 on D1 as tested.</li>
+</ol>
+
+<h2>Key facts</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><td><b>Type</b></td><td>Expert Advisor for MetaTrader 4. It opens and closes its own trades.</td></tr>
+<tr><td><b>Symbols and timeframes tested</b></td><td>XAUEUR H1, USDJPY H1, SOLUSD H4 and SOLUSD D1 (333 combinations screened), and XAUUSD H1 gold session and structure (a second screen of 108 units). Anything else has no testing behind it.</td></tr>
+<tr><td><b>Lot size</b></td><td>Fixed lot (default 0.01), risk % of balance, risk money per trade, or 0.01 lot per balance step. If even the minimum lot risks more than asked, the EA skips a live trade.</td></tr>
+<tr><td><b>Stop and target</b></td><td>Every trade has both, set from the ATR. The first four presets use stops of 1.5 or 3 ATR and targets of 1.5R or 3R. The gold presets use a 3 ATR stop, an 8 ATR target and a trailing stop. The EA never opens a trade whose stop would lose more than half of the equity.</td></tr>
+<tr><td><b>When a signal is final</b></td><td>Levels and candles come from closed bars and do not change afterwards. Pending stops are placed at a bar open and replaced at the next one.</td></tr>
+<tr><td><b>Restart, reload and timeframe change</b></td><td>The EA reads the closed bars again at the next new bar. Open trades keep their stop and target.</td></tr>
+</table></div>
+
+<h2>Quick start</h2>
+<ol>
+<li>Open a chart of one preset: XAUUSD H1, XAUEUR H1, USDJPY H1, SOLUSD H4 or SOLUSD D1. A prefixed or suffixed symbol name is fine. The .set files are in the Comments tab.</li>
+<li>Attach the EA from the Navigator and keep AutoTrading enabled. On XAUUSD H1 leave "Settings" on "Default". On the other charts set it to "Auto: this chart's tested preset". The Preset row on the panel then reads screened. That means the screened setting, not a proven one.</li>
+<li>Choose the size (default: fixed lot 0.01).</li>
+<li>Leave every extra off to run the rule as tested. Turn on the extras you want later, one at a time.</li>
+</ol>
+<h3>Account</h3>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Preset</th><th>Minimum balance at 0.01 lot</th><th>Recommended at 0.01 lot</th><th>Test at 0.10 lot: largest drawdown; largest loss</th></tr>
+<tr><td>XAUEUR H1</td><td>1,500 USD</td><td>3,000 USD</td><td>10,126 EUR; 1,125 EUR</td></tr>
+<tr><td>USDJPY H1</td><td>500 USD</td><td>1,000 USD</td><td>1,288 USD; 164 USD</td></tr>
+<tr><td>SOLUSD H4</td><td>1,500 USD</td><td>3,000 USD</td><td>7,509 USD; 1,375 USD</td></tr>
+<tr><td>SOLUSD D1</td><td>2,500 USD</td><td>5,000 USD</td><td>13,548 USD; 3,357 USD</td></tr>
+<tr><td>XAUUSD H1 gold session</td><td>1,500 USD</td><td>3,000 USD</td><td>5,967 USD; 1,884 USD</td></tr>
+<tr><td>XAUUSD H1 gold structure (marginal)</td><td>1,500 USD</td><td>3,000 USD</td><td>6,364 USD; 2,520 USD</td></tr>
+</table></div>
+<ul>
+<li><b>Read the last column at the right size:</b> the smallest lot on my test account is 0.10, so the tests traded ten times the default 0.01. Divide by ten for 0.01 lot. The largest drawdown is the fall in equity from its peak. These are backtest figures, not a limit on future losses.</li>
+<li><b>Leverage:</b> 1:100 or higher. The grid extra lets several trades be open at once.</li>
+</ul>
+<h2>Who it is for</h2>
+<p>For traders who want a breakout EA with tested presets for XAUUSD, XAUEUR, USDJPY and SOLUSD, and who read its backtest limits first.</p>
+<p>Not for you if you want a proven edge.</p>
+
+<h2>How it works under the hood</h2>
+<h3>Swing levels (pending stops)</h3>
+<p>A swing high is a bar with strictly lower highs on both sides. The swing strength sets how many bars that takes. The EA finds the nearest unbroken swing high and swing low in the last 100 bars, each at least 0.25 ATR from the close.</p>
+<h3>Volatility candle (market order)</h3>
+<p>The EA waits for a closed bar whose range is larger than a set multiple of the ATR of the bar before. It then buys or sells in the bar's direction at the next open. Stop and target work as above.</p>
+<h3>Daily range (pending stops)</h3>
+<p>At a set server time, the EA measures the range of the hours before it. If it is narrow against the daily ATR, the EA places a buy stop above it and a sell stop below it. Orders are cancelled and trades closed at a set hour. No preset uses this model.</p>
+<h3>Gold session engine (XAUUSD H1)</h3>
+<p>Each scan uses the last closed H1 bar. The nearest unbroken swing high above and swing low below the close count as levels. A swing high is higher than the 5 bars on each side (a swing low, lower). It must lie inside the last 60 bars and at least 0.25 ATR from the close. A level counts when the same nearest level was found on two scans in a row.</p>
+<p>It places a buy stop 0.25 ATR below the swing high and a sell stop 0.25 ATR above the swing low. It does this for each H1 bar that opens from 02:00 to 21:00 server time. Each level is traded once. Everything is closed at 22:15 server time, and the EA pauses 30 minutes after each close.</p>
+<h3>Gold structure engine (XAUUSD H1)</h3>
+<p>The same idea with longer swings: strength 8, the last 400 bars and levels at least 0.75 ATR from the close. It has no session window and no flat time. A trade closes after 24 hours at the latest.</p>
+<p>Both gold engines use a 3 ATR stop, an 8 ATR target and a trailing stop. The trail starts at 3 ATR of profit and follows 2 ATR behind the highest (for a sell, lowest) closed M1 bar. It moves once a minute, so a gap through the new stop closes the trade at the market.</p>
+<h3>Rules for every model</h3>
+<ul>
+<li>ATR is the simple average of the true range over 14 bars, as the iATR indicator, on closed bars.</li>
+<li>One position at a time, unless you turn on the grid.</li>
+<li>A trade is skipped if its stop is under eight times the spread.</li>
+<li>The EA runs an order check before each order and skips an order the broker would refuse.</li>
+</ul>
+<h3>Extras (all off by default)</h3>
+<p>Every extra is off by default. None is part of a preset, and each one changes the trades.</p>
+<ul>
+<li><b>Lot sizing:</b> fixed lot, risk %, risk money or a lot per balance step, with an optional maximum lot.</li>
+<li><b>Trade management:</b> break-even, a trailing stop, a trail behind the last swing, a delayed trail. A target escape moves the target closer once a trade is far against you.</li>
+<li><b>Direction, spread and hours:</b> buys or sells only and a maximum spread. Also an entry window in server time or GMT, Monday and Friday switches, and a Friday close hour.</li>
+<li><b>Higher-timeframe filter:</b> buys only above an EMA of a higher timeframe, sells only below it.</li>
+<li><b>Character Band filter:</b> trades only with the trend state of a built-in structure indicator. I tested it on the MetaTrader 5 presets and did not adopt it: it made them worse.</li>
+<li><b>Account protection:</b> a daily and a maximum loss limit in %, set like a prop firm's rules. Near a limit the EA closes its trades and stops.</li>
+<li><b>Group close:</b> close all positions at a total profit or loss in money.</li>
+<li><b>Hidden stops:</b> the EA keeps the stop and target itself. The broker only gets a wider emergency stop.</li>
+<li><b>Grid:</b> adds trades as price moves against the first one. See the warning below.</li>
+<li><b>Execution guard:</b> slippage statistics, keeping the stop after a slipped fill, paced order changes and a safe mode after bad fills.</li>
+<li><b>Time and margin guards:</b> no new entries before the weekend or on dates you list, and a check that pending orders still have margin.</li>
+</ul>
+<div class="quote"><p><b>Grid warning.</b> A grid adds to a losing trade. With a lot multiplier above 1 it becomes a martingale. It can turn a normal loss into a large one. The grid is off by default. To turn it on you must set a basket loss limit, from 0.1% to 50% of the balance, or the EA will not start. The grid was not part of any preset.</p></div>
+<h3>News filter</h3>
+<p>Off by default. MetaTrader 4 has no built-in economic calendar, so the EA brings its own sources. "Block" stops new trades from 30 minutes before to 15 minutes after a release. The other mode also closes open trades before it.</p>
+<ul>
+<li><b>Automatic (default source):</b> a built-in list of high-impact USD releases from 2020 to December 2027, plus your own CSV file if you add one. Nothing is downloaded.</li>
+<li><b>Free web feed:</b> a free weekly calendar for all major currencies. It needs one permission in MetaTrader (see the guide below).</li>
+<li><b>Strategy Tester:</b> the web feed is never used there. The tester reads the built-in list and the CSV file.</li>
+</ul>
+<p>The built-in list has an end. 60 days before it, the EA writes a warning in the Experts tab and shows it on the panel.</p>
+
+<h3>How to add or enable the news</h3>
+<ol>
+<li>Open the inputs and set "Economic calendar filter" to Block. This already uses the built-in USD list.</li>
+<li>Set the currencies you care about, the importance and the minutes before and after.</li>
+<li>For the web feed, set "Calendar source" to "Free web feed".</li>
+<li>Open Tools, Options, Expert Advisors. Tick "Allow WebRequest for listed URL" and add the address shown in the news inputs.</li>
+<li>Check the panel. The "News feed" row shows when the last download worked, or what went wrong.</li>
+<li>Without the web feed you can add events yourself. Put CkExecGuard_calendar.csv in the MQL4 Files folder. Each line is: 2027.03.10 14:30;USD;3;CPI, in server time.</li>
+</ol>
+<p>The web feed is a free community service. I have not checked its terms or limits, so you use it at your own risk. The EA sends no account or personal data.</p>
+
+<h3>Three trades per signal (optional)</h3>
+<p>Off by default. Each setup places up to three pending stops at one price with the same stop: TP1, TP2 and a trade 3 with no target that trails. Your sizing gives the total lot, split 33/33/34% (you can change the shares). Trade 3 trails by the trail you switched on, or ATR(14) x 3. Any other exit closes all three.</p>
+
+<h2>Inputs</h2>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Group</th><th>Inputs (defaults)</th></tr>
+<tr><td>Preset</td><td>Settings: Default (gold session on XAUUSD H1, own inputs elsewhere), own inputs, Auto, or one preset by name (Default)</td></tr>
+<tr><td>Entry model</td><td>Entry model (swing levels; or gold session, gold structure); signal timeframe (current); ATR period (14)</td></tr>
+<tr><td>Gold engines</td><td>Magic numbers (26122201, 26122202); swing strength (0 = engine default); order offset (0.25 ATR); stop (3.0 ATR); target (8.0 ATR); trail start (3.0 ATR) and distance (2.0 ATR); time exit (24 hours); session first order and flat (75 and 1,335 minutes after 00:00); pause (30 minutes); also run the structure engine (false); overlap limit (off), Spread-out (0.5 ATR), Single-level lock (0.25 ATR)</td></tr>
+<tr><td>Swing levels</td><td>Swing strength (6); right-side strength (0 = same); bars searched (100); minimum distance (0.25 ATR); order offset (0.05 ATR)</td></tr>
+<tr><td>Volatility candle, daily range</td><td>Bar range above x ATR of the bar before (3.0). Check hour and minute (10:00); range length (360 minutes); maximum height (0.7 daily ATR); close hour (23)</td></tr>
+<tr><td>Exits</td><td>Stop (3.0 ATR); target (3.0 R, 0 = none); time exit (-1 = as tested)</td></tr>
+<tr><td>Trade management</td><td>Break-even; trailing stop; structure trail; time-delayed trail; target escape (all off)</td></tr>
+<tr><td>Position size</td><td>Sizing (fixed lot); lot (0.01); risk % (1.0); risk money (100); balance step (1,000); maximum lot (0 = broker maximum)</td></tr>
+<tr><td>Filters</td><td>Allow buys, allow sells (true); maximum spread (off); trade live on charts that are not a preset (true)</td></tr>
+<tr><td>News filter</td><td>Web address to allow (information only); mode (off); currencies (USD); importance (high); words (empty); minutes before and after (30, 15); source (Automatic); feed address; minutes between downloads (240); pause when the feed is down (false)</td></tr>
+<tr><td>Time and margin guards</td><td>Minutes before the weekend (0); close on Friday (false); pause dates (none); early-close days (false); dates with no trading (empty); margin buffer (0)</td></tr>
+<tr><td>Execution guard</td><td>Slippage statistics, keep the stop, paced changes, hidden broker stop, safe mode after bad fills (all off)</td></tr>
+<tr><td>Trading hours</td><td>Limit entries (off); clock (server); hours (8 to 20); Monday, Friday (true); Friday close hour (off)</td></tr>
+<tr><td>Higher-timeframe filter</td><td>Trend timeframe (current = off); EMA (50)</td></tr>
+<tr><td>Character Band filter</td><td>Mode (off); swing size (10)</td></tr>
+<tr><td>Account protection</td><td>Daily loss % (off); measured from, % of, reset zone and hour. Maximum loss % (off) and type. Account size (0 = first deposit). Act at (90% of a limit)</td></tr>
+<tr><td>Group close</td><td>Positions counted (this EA); profit and loss in money (off)</td></tr>
+<tr><td>Hidden stops</td><td>On (false); broker emergency stop (2.0 x the stop)</td></tr>
+<tr><td>Grid</td><td>On (false); step (0.33 R); lot multiplier (1.0); maximum adds (2); basket target (1.0 R); basket loss limit (required when on)</td></tr>
+<tr><td>Other</td><td>Daily range: cancel unfilled orders after N minutes (0 = at the close hour). Optimisation criterion (steady balance curve). Magic number (26111601); maximum slippage (30 points). Show the panel; draw levels and ranges (true). Theme (Auto, follows the chart) and palette (Soft Desk) of the panel and chart lines. Dry run (false); pop-up alert, push to phone (true). Debug log for bug reports (false)</td></tr>
+<tr><td>Three trades (optional)</td><td>On (false); TP1 1.0 R, 33%; TP2 2.0 R, 33%; trade 3 34%, trails; break-even after TP1 (false)</td></tr>
+</table></div>
+
+<h2>Recommended starting settings (the presets)</h2>
+<p>"Settings" = "Default" runs the gold session preset on XAUUSD H1. On any other chart the inputs below it apply, and their defaults are the XAUEUR H1 preset. "Auto" picks the preset of the chart you attach it to.</p>
+<p>The rules are the same as in the MetaTrader 5 edition. They were chosen and frozen with data that ends before the test period.</p>
+<p>These are recommended starting settings (not validated): none is proven. The panel reads "screened" when a chart runs the exact screened setting, and "marginal" for gold structure. Passing my screen does not mean it will make money.</p>
+<div class="table-scroll"><table class="ledger table-text product-table">
+<tr><th>Preset</th><th>Stop; target</th><th>Trades</th><th>Profit factor</th><th>Net at 0.10 lot</th></tr>
+<tr><td>XAUEUR H1</td><td>3 ATR; 3R</td><td>324</td><td>1.48</td><td>24,667 EUR</td></tr>
+<tr><td>USDJPY H1</td><td>3 ATR; 1.5R</td><td>462</td><td>1.23</td><td>2,465 USD</td></tr>
+<tr><td>SOLUSD H4</td><td>1.5 ATR; 3R</td><td>208</td><td>1.47</td><td>33,606 USD</td></tr>
+<tr><td>SOLUSD D1</td><td>1.5 ATR; 1.5R</td><td>67</td><td>1.25</td><td>10,576 USD</td></tr>
+<tr><td>XAUUSD H1 gold session</td><td>3 ATR; 8 ATR, trail</td><td>781</td><td>1.39</td><td>26,388 USD</td></tr>
+<tr><td>XAUUSD H1 gold structure (marginal)</td><td>3 ATR; 8 ATR, trail</td><td>628</td><td>1.14</td><td>9,858 USD</td></tr>
+</table></div>
+<p><i>Backtest, not live trading:</i> MetaTrader 4 Strategy Tester, "Every tick" (ticks built from 1-minute bars), broker history, 1 July 2023 to 9 October 2026, 100,000 deposit, 0.10 lot, swap and spread included, no commission. Fixed spread in points: XAUEUR 32, USDJPY 19, SOLUSD 25, XAUUSD 18. XAUEUR ran with a EUR deposit, so its money is in EUR. Modelling quality was 90.00% on all six runs.</p>
+<p>Read the numbers with care:</p>
+<ul>
+<li><b>Chance:</b> seven first-screen passes is about twice what chance alone gives across 333 combinations. No single preset is significant after correcting for the number of tests. Neither gold preset is proven.</li>
+<li><b>Against MetaTrader 5:</b> the Profit factor and money here come from MetaTrader 4's own ticks and a fixed spread. They differ a little from the MetaTrader 5 figures.</li>
+<li><b>Before 2020:</b> the USDJPY preset had a profit factor of 0.98 on 2011 to 2019. The XAUEUR preset had 0.86 on 2013 to 2019. SOLUSD has no data before 2020.</li>
+<li><b>Gold:</b> most of the XAUEUR gain came from buys, in a period when gold rose strongly.</li>
+<li><b>SOLUSD:</b> SOLUSD D1 has few trades and a few wide-stop trades decide the result. Treat both SOLUSD presets as a rough guide.</li>
+<li><b>Ticks:</b> MetaTrader 4 builds ticks from 1-minute bars. It cannot replay real ticks, so tight trailing stops look better or worse than they would be.</li>
+<li><b>Spread:</b> MetaTrader 4 uses one fixed spread per test, so one run cannot follow a spread that changes over three years.</li>
+</ul>
+<p>Choose the preset in "Settings", or "Auto" on the preset's chart. Every swing preset also uses ATR 14, 100 bars searched, levels at least 0.25 ATR from the close, orders 0.05 ATR beyond the level, and the tested time exit. The volatility preset uses a bar range of 1.8 x ATR. Every other input stays at its default and all extras stay off.</p>
+<p>The gold presets refuse to start with three trades, the grid or hidden stops. Lot sizing, direction, maximum spread, news filter, trading hours and account protection still apply.</p>
+
+<h3>Optional: both gold engines in one EA</h3>
+<p>Set "Gold session: also run the structure engine" to true and one chart runs both engines, each with its own magic number. It is off by default, and the panel shows "not a preset". An overlap limit is a second option. It skips a new entry that sits too close to an open trade of the other engine. The pair is not a preset and not proven. It refuses to start with the news filter, account protection, group close or the Friday close on.</p>
+
+<h2>How to test in the Strategy Tester</h2>
+<p>Open the Strategy Tester (Ctrl+R) and choose Breakout Atlas MT4. Set Symbol and Period to the preset and the model to "Every tick". Use a date range such as 2023.07.01 to 2026.10.01, and download 1-minute history first. Load the preset's .set file in Expert properties, or set "Settings" to "Auto".</p>
+<p>XAUEUR in an offline tester needs the deposit currency set to EUR. Without a EURUSD quote, MetaTrader 4 refuses its pending orders with error 130. My XAUEUR runs used a EUR deposit.</p>
+<p>Set the spread to a value your broker really quotes. A spread of zero or "Current" can change the result a lot.</p>
+<p>Other settings are not presets. A backtest describes the past only.</p>
+
+<h2>Automatic trading or signals only</h2>
+<p>By default the EA trades automatically. If you would rather decide yourself, set "Dry run: alert each signal, open no trades" to true. Each signal arrives as a pop-up alert with sound, a push notification, or both. You decide whether to enter.</p>
+<ul>
+<li>"Dry run: pop-up alert with sound" and "Dry run: push to phone" are on by default and only work while Dry run is on.</li>
+</ul>
+
+<h2>How it was checked</h2>
+<ul>
+<li><b>Against MetaTrader 5:</b> the MT4 trades were compared with the MetaTrader 5 edition on the same rules, dates and preset. These MetaTrader 5 trades had a MetaTrader 4 trade on the same side within two bars: XAUEUR H1 314 of 318, USDJPY H1 456 of 459, SOLUSD H4 203 of 210, SOLUSD D1 70 of 70, gold session 779 of 780, gold structure 609 of 614. MetaTrader 4 also took some trades of its own, most on SOLUSD H4 (31) and gold structure (18). Of the matched trades, 98% or more ended the same way (stop, target or other exit). These comparison runs used the typical spread of each period.</li>
+<li><b>Feature tests:</b> the grid, the news filter, account protection, group close, three trades, hidden stops, the execution guard and the time and margin guards were each run in the MetaTrader 4 Strategy Tester. Test builds also forced slipped fills, refused order changes, a closed market and leftover pending orders.</li>
+<li><b>Other symbols and a small account:</b> EURUSD H1, D1 and M1 and GBPUSD M30 ran on a 10,000 deposit with no errors. On 100 USD (EURUSD H1) and the same amount in yen (GBPJPY H1) the EA skipped every order for lack of margin, again with no errors.</li>
+</ul>
+<p><b>Not tested:</b> live trading, execution delay, other brokers' spreads, real ticks on MetaTrader 4 and the news filter modes on the gold presets. Tests do not model commission, and no live result is claimed.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>By default the EA trades any symbol and timeframe, but only the six presets were tested; others show "not a preset". Set "Trade live on charts that are not a preset" to false to trade only the presets.</li>
+<li>A preset counts only with its tested setting. Changing the model inputs on that chart makes it "not a preset".</li>
+<li>XAUEUR and SOLUSD are offered by fewer brokers. Check that yours lists them.</li>
+<li>The EA deletes its pending orders when you remove it from the chart. Closing the chart or the terminal keeps them at the broker until the EA runs again.</li>
+<li>Three trades need at least three times the smallest lot. A fixed fee per order is charged three times.</li>
+</ul>
+
+<h2>FAQ</h2>
+<p><b>Does it repaint?</b> No. Signals use closed bars only.</p>
+<p><b>Why no trade today?</b> The EA needs a level to break, or a large enough candle or a narrow enough range. A spread limit, news window, trading hours or a protection limit can also block it. The panel shows the reason.</p>
+<p><b>Is it suitable for prop firm accounts?</b> It has daily and maximum loss limits you set yourself. It does not know any firm's rules, so check them yourself.</p>
+<p><b>Why is the three-trade mode off by default?</b> I tried 246 exit variants and none beat the current exit. Scaling out changes the shape of the results, not the average.</p>
+
+<h2>Try it first</h2>
+<p>Test any EA on a demo account before you use real money. A backtest describes the past only.</p>
+
+<h2>Works well with</h2>
+
+<p>Workflow suggestions only: no pair was found to trade better, and you need none of them.</p>
+
+<ul>
+<li><b><a href="/tools/ea-health-monitor-mt4/">EA Health Monitor MT4</a></b>: give the EA its own magic number and attach the monitor to one chart. It shows one row per magic number.</li>
+<li><b><a href="/tools/prop-rules-monitor-mt4/">Prop Rules Monitor MT4</a></b>: shows your distance to a prop firm's limits. It only watches and never closes anything.</li>
+</ul>
+
+<p>XAUEUR and XAUUSD are gold markets: other gold EAs add to the same exposure.</p>
+
+<h2>Related products</h2>
+
+<ul>
+<li><b><a href="/tools/breakout-atlas/">Breakout Atlas</a></b>: the MetaTrader 5 edition of this EA.</li>
+<li><b><a href="/tools/prior-day-breakout-pro-mt4/">Prior Day Breakout Pro MT4</a></b>: a different breakout rule, the previous-day high and low on XAUEUR. Both EAs trade XAUEUR H1 and often take the same direction on the same day. If you run both, keep their magic numbers different and count their risk together.</li>
+<li><b><a href="/tools/signal-trader-pro-mt4/">Signal Trader Pro MT4</a></b>: trades indicator signals such as SuperTrend, with tested presets.</li>
+<li><b><a href="https://www.mql5.com/en/users/allanninal/seller" target="_blank" rel="noopener">All my products on MQL5</a></b></li>
+</ul>
+
+<h2>Custom work</h2>
+
+<p>Want an indicator for this EA, a custom version of it, several of my indicators or EAs combined into one, an EA that trades another indicator you use (mine or another developer's), or a new indicator or EA of your own? Order it through MQL5 Freelance and choose me as the developer: <a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">order through Freelance</a>. Send your requirements, rules and the flow or algorithm you want. The whole order, payment and delivery stay inside MQL5 Freelance.</p>
+
+<h2>Found a problem?</h2>
+<ol>
+<li>In the inputs, set "Debug log for bug reports" to true.</li>
+<li>Leave the EA running until the problem happens.</li>
+<li>Open the Experts tab in the Terminal window, select the lines that start with "DBG", right-click and choose Copy.</li>
+<li>Send them as a comment on this product page, with the symbol, timeframe, EA version and what you expected.</li>
+</ol>
+<p>The debug log never contains your login, name, server, balance or equity. Set it back to false afterwards. I answer only through the comments on this page.</p>
+
+<p>If you find it useful, a short review on this page helps other traders find it.</p>
+
+<p>Questions: use the comments on this page or send me a message on MQL5.</p>
+
+<p><i>Trading carries a risk of loss, and past results do not predict future results.</i></p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Breakout Atlas MT4</h2>
+      <p>Installation, updates and licences are handled by the MQL5 Market inside MetaTrader.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.mql5.com/en/market/product/222404" target="_blank" rel="noopener">Buy on MQL5</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="mt5" data-kind="ea" data-price="139" data-types="" data-seq="209767" data-name="breakout atlas">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/breakout-atlas.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/breakout-atlas/">Breakout Atlas</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">139 USD</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Three breakout entry models in one EA: pending stops beyond recent swing levels, a volatility candle much larger than the ATR, and a daily range breakout. Four built-in presets passed a Python backtest and the MT5…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/breakout-atlas/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/209767" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="tradingview" data-kind="ea" data-price="139" data-types="" data-seq="217282" data-name="breakout atlas for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/breakout-atlas.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/breakout-atlas-pro-pine/">Breakout Atlas for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag">139 USD</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pine Script v6 strategy source for breakout rules on gold and other charts, to read, change and test yourself. The presets are recommended starting settings (not validated). No results are promised.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/breakout-atlas-pro-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/breakout-atlas-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through MQL5. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Copy trading</h4>
+        <ul>
+          <li><a href="/rankings/">This week's top 10</a></li>
+          <li><a href="/methodology/">How we screen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brokers</h4>
+        <ul>
+          <li><a href="https://my.roboforex.com/en/?a=vbes" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
+          <li><a href="https://www.litefinance.org/social-trading/?uid=135262069" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earn</h4>
+        <ul>
+          <li><a href="/partners/">Partner programmes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Updated</h4>
+        <ul><li class="num">Sun, 27 Dec 2026 22:17:53 UTC</li></ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals to copy blindly or financial advice; their results come from a demo account. The
+      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
+      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
+      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
+      Never copy with money you cannot afford to lose.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
+      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
+      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
