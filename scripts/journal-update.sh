@@ -89,8 +89,10 @@ if git diff --staged --quiet; then
 fi
 
 git commit --quiet -m "Journal: $(date -u '+%Y-%m-%d %H:%M') UTC"
+BASE="$(git rev-parse origin/main)"
 if git push --quiet origin main 2>>"$LOG"; then
   log "OK pushed — Pages will rebuild"
+  node scripts/indexnow.mjs "$BASE" HEAD >>"$LOG" 2>&1 || log "WARN IndexNow ping failed"
 else
   log "FAIL git push"
   exit 1

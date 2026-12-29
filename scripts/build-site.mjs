@@ -140,7 +140,7 @@ const catalogFilters = `
 const toolsPage = `${head({
   title: 'MetaTrader and TradingView tools from the author | DailyScalper',
   description:
-    `${TOOLS.length} editions by the author of DailyScalper (${MT_COUNT} MetaTrader on the MQL5 Market, ${TV_COUNT} TradingView on Gumroad), ${FREE_COUNT} free: indicators, scanners and paid Expert Advisors.`,
+    `${TOOLS.length} tools by the author: MetaTrader indicators and Expert Advisors on the MQL5 Market and TradingView scripts on Gumroad, ${FREE_COUNT} free.`,
   canonical: `${SITE}/tools/`,
   image: { src: '/assets/og/tools.jpg', width: 1200, height: 630, alt: 'MetaTrader and TradingView tools' },
   jsonLd: [
@@ -353,6 +353,10 @@ never triggered. They are examples for learning. Trading carries a high risk of 
 ${course.lessons.map((l) => `  - [Lesson ${l.n}: ${l.title}](${SITE}${l.url})`).join('\n')}
 - [Guides](${SITE}/guides/): step-by-step how-tos with phone screenshots:
 ${GUIDES.map((g) => `  - [${g.short}](${SITE}/guides/${g.slug}/): ${g.lead}`).join('\n')}
+
+## Product pages
+
+${toolPages.map((p) => `- [${p.title}](${SITE}${p.url}): ${p.summary}`).join('\n')}
 `;
 await emit('llms.txt', llms);
 

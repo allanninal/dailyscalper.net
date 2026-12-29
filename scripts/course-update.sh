@@ -44,5 +44,7 @@ git add -- "${PATHS[@]}"
 if git diff --staged --quiet -- "${PATHS[@]}"; then log "OK no change"; exit 0; fi
 OUT=$(ls course | grep -c '^lesson-'); LIVE=$(grep -c 'course/lesson-' sitemap.xml)
 git commit -q -m "Course: $LIVE of 28 lessons out" -- "${PATHS[@]}" || fail "git commit"
+BASE="$(git rev-parse origin/main)"
 git push --quiet origin HEAD:main 2>>"$LOG" || fail "git push"
+node scripts/indexnow.mjs "$BASE" HEAD >>"$LOG" 2>&1 || log "WARN IndexNow ping failed"
 log "OK pushed: $LIVE of 28 lessons in the sitemap ($OUT pages)"

@@ -57,6 +57,10 @@ export function metaDescription(text, max = 160) {
   return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\-–]+$/, '')}…`;
 }
 
+/** An <img> with its AVIF copy in a <picture> when the importer made one (shot.avif). */
+export const picture = (shot, img) =>
+  shot.avif ? `<picture><source type="image/avif" srcset="${esc(shot.avif)}">${img}</picture>` : img;
+
 export function head({ title, description, canonical, jsonLd = [], image = null, noindex = false, type = 'website' }) {
   // image: { src (site path), width, height, alt } for a per-page link preview; default is the shared og-image.png
   const og = image
@@ -112,7 +116,8 @@ export function head({ title, description, canonical, jsonLd = [], image = null,
     <meta property="og:image:height" content="${og.h}">
     <meta property="og:image:alt" content="${esc(og.alt)}">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="${esc(og.src)}">${noindex ? '\n    <meta name="robots" content="noindex, follow">' : ''}
+    <meta name="twitter:image" content="${esc(og.src)}">
+    <meta name="robots" content="${noindex ? 'noindex, follow' : 'max-snippet:-1, max-image-preview:large'}">
 
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}" crossorigin="anonymous"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>

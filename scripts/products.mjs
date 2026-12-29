@@ -7,7 +7,9 @@
  * card links straight to its store (MQL5 Market, or Gumroad for TradingView products).
  */
 import { readFile } from 'node:fs/promises';
-import { head, masthead, footer, esc, metaDescription, shareImage } from './templates.mjs';
+import { head, masthead, footer, esc, picture, shareImage } from './templates.mjs';
+import { family, platLong, isPineStrategy, titleFor, descriptionFor, h1For, factTable, placeSentence, labelResults } from './facts.mjs';
+export { titleFor };
 import { TOOLS } from './catalog.mjs';
 import { familyOf, familyPages } from './families.mjs';
 import { upsellBlock, withoutStoreUpsell } from './upsell.mjs';
@@ -19,10 +21,7 @@ export const GROUPS = [
 ];
 
 const platform = (t) => (t.platform === 'TV' ? 'TradingView' : t.platform);
-const family = (t) => t.name.replace(/ (MT4|MT5)$/, '').replace(/ for TradingView$/, '');
 const osName = (t) => (t.platform === 'TV' ? 'TradingView (Pine Script v6)' : `MetaTrader ${t.platform.slice(2)}`);
-/** The name of the platform as a person writes it: "MetaTrader 5", "MetaTrader 4", "TradingView". */
-const platLong = (t) => (t.platform === 'TV' ? 'TradingView' : `MetaTrader ${t.platform.slice(2)}`);
 
 /** Cut at a word boundary (never mid-word), with an ellipsis only when something was dropped. */
 export const clip = (s, n) => {
@@ -42,17 +41,15 @@ export const sentences = (s, n) => {
   if (dot > 60) return cut.slice(0, dot + 1);
   return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\-–]+$/, '');
 };
-const isPineStrategy = (t) => t.platform === 'TV' && t.kindKey === 'ea';
 export const STRATEGY_NOTE = 'Strategy script: its default settings and presets are recommended starting settings (not validated). No results are promised.';
-const kindWord = (t) => (isPineStrategy(t) ? 'strategy' : /expert advisor|strategy/i.test(t.kind) ? 'EA' : /utility|tool/i.test(t.kind) ? 'utility' : 'indicator');
-const platShort = (t) => (t.platform === 'TV' ? 'TradingView' : t.platform);
-/** Keyword-first title, about 60-65 characters with the brand. */
-export const titleFor = (t) => `${clip(`${t.price === 'Free' ? 'Free ' : ''}${family(t)} ${kindWord(t)} for ${platShort(t)}`, 50)} | DailyScalper`;
-/** Platform facts generated from the data: platform, file type, where it installs (every edition gets its own). */
-const factsLine = (t) =>
+/** Where it installs (every edition gets its own). */
+const installLine = (t) =>
   t.platform === 'TV'
-    ? 'Platform: TradingView · File: Pine Script v6 source (.pine) · Install: paste it into the Pine Editor and add it to the chart; it also works on the free Basic plan.'
-    : `Platform: ${platLong(t)} · File: ${t.platform === 'MT4' ? '.ex4' : '.ex5'} compiled ${/expert advisor/i.test(t.kind) ? 'Expert Advisor' : /utility/i.test(t.kind) ? 'utility' : 'indicator'} · Install: from the MQL5 Market inside MetaTrader ${t.platform.slice(2)}; it then appears in the Navigator's Market folder.`;
+    ? 'Install: paste the source into the Pine Editor and add it to the chart; it also works on the free Basic plan.'
+    : `Install: from the MQL5 Market inside ${platLong(t)}; it then appears in the Navigator's Market folder.`;
+
+/** Editions that also carry Product beside SoftwareApplication (a small test set, 29 Dec 2026). No ratings anywhere. */
+export const PRODUCT_TYPE_TEST = ['ut-bot-signal-alerts', 'ut-bot-signal-alerts-mt4', 'gold-breakout-sentinel-pro', 'confluence-signal-alerts', 'anchored-vwap-pine'];
 
 /** Free Expert Advisor editions taken off the site 2026-12-22 (only the paid EAs are live on MQL5): their old URLs. */
 export const RETIRED = {
@@ -170,7 +167,7 @@ export function productPages(products, ctx) {
     <div class="shots" tabindex="0">${p.shots
       .map(
         (s, i) => `
-      <figure><a href="${esc(s.src)}"><img src="${esc(s.src)}" alt="${esc(alts(s))}" width="${s.w}" height="${s.h}" loading="${i ? 'lazy' : 'eager'}"></a>${
+      <figure><a href="${esc(s.src)}">${picture(s, `<img src="${esc(s.src)}" alt="${esc(alts(s))}" width="${s.w}" height="${s.h}" loading="${i ? 'lazy' : 'eager'}">`)}</a>${
           s.alt ? `<figcaption>${esc(s.alt)}</figcaption>` : ''
         }</figure>`
       )
@@ -182,7 +179,7 @@ export function productPages(products, ctx) {
     const more = upsellBlock(products, t);
     const html = `${head({
       title: titleFor(t),
-      description: metaDescription(p.lead),
+      description: descriptionFor(t),
       canonical: `${SITE}${url}`,
       image: { src: p.og || shareImage(p.slug), width: 1200, height: 630, alt: `${t.name}: ${t.kind} for ${platLong(t)}` },
       jsonLd: [
@@ -195,7 +192,7 @@ export function productPages(products, ctx) {
             [t.name, url],
           ]),
           {
-            '@type': 'SoftwareApplication',
+            '@type': PRODUCT_TYPE_TEST.includes(p.slug) ? ['SoftwareApplication', 'Product'] : 'SoftwareApplication',
             '@id': `${SITE}${url}#app`,
             name: t.name,
             description: sentences(p.lead, 300),
@@ -229,13 +226,12 @@ ${masthead('tools')}
     <p class="eyebrow"><a href="/tools/">Tools</a> · ${esc(t.kind)} · <a href="${esc(catalogueLink(t).href)}">${esc(catalogueLink(t).label)}</a></p>
     <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
       <img src="${esc(t.logoSrc)}" alt="${esc(t.name)} logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
-      <h1 style="margin:0">${esc(t.name)}</h1>
+      <h1 style="margin:0">${esc(h1For(t))}</h1>
     </div>
-    <div class="product__meta" style="margin-top:1rem"><span class="tag">${platLong(t)}</span><span class="tag${
-      t.price === 'Free' ? ' tag--buy' : ''
-    }">${esc(priceLabel(t))}</span>${p.version ? `<span class="tag">Version ${esc(p.version)}</span>` : ''}<span class="tag">Updated ${esc(updated)}</span></div>
     <p class="lede" style="margin-top:1rem">${esc(t.text)}</p>
-    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">${esc(factsLine(t))}</p>${
+    ${factTable(t, p.version, updated)}
+    <p style="margin-top:0.75rem">${esc(placeSentence(t))}</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">${esc(installLine(t))}</p>${
       isPineStrategy(t) ? `\n    <p class="risk-note">${esc(STRATEGY_NOTE)}</p>` : ''
     }
     <div class="btn-row">${buy}${editions
@@ -265,7 +261,7 @@ ${masthead('tools')}
 ${shots}
 <section class="block rule-top">
   <div class="wrap prose product-body">
-    ${more ? withoutStoreUpsell(p.html) : p.html}
+    ${labelResults(p.slug, more ? withoutStoreUpsell(p.html) : p.html)}
   </div>
 </section>
 
@@ -292,7 +288,7 @@ ${shots}
 </section>
 
 ${footer(generatedAt)}`;
-    out.push({ path: `tools/${p.slug}/index.html`, html, url });
+    out.push({ path: `tools/${p.slug}/index.html`, html, url, lastmod: updated, title: `${h1For(t)}`, summary: descriptionFor(t) });
   }
   // Pages not rewritten yet print the store text as their body by design: warn in one line, do not fail.
   const copied = TOOLS.filter((t) => products[String(t.id)] && !familyOf(t.id)).length;

@@ -67,7 +67,7 @@ export default {
 <p>Leave it on Auto for a normal forex account. It compares Friday closes in winter, in the weeks when only the US has changed its clocks, and in summer, and works out which daylight saving rule your server follows. Crypto has no Friday close, so there it assumes European summer time and says so. If your broker runs on something unusual, choose Fixed and type the offset.</p>
 
 <h2>What I put next to it</h2>
-<p>The partner I would add first is ${link('session-levels', 'Session Levels')}, for yesterday's high and low on the same chart, because a range break straight into the previous day's high is a different picture from a break into open space. An ${link('anchored-vwap-signals', 'anchored VWAP')} from the session open is the other common partner. ${link('reach-odds', 'Reach Odds')} answers a related question for single bars. I have not tested any of these pairs for better results, and you need none of them.</p>
+<p>The partner I would add first is ${link('session-levels', 'Session Levels')}, for yesterday's high and low on the same chart, because a range break straight into the previous day's high is a different picture from a break into open space. An ${link('anchored-vwap-bands-signals', 'anchored VWAP')} from the session open is the other common partner. ${link('reach-odds', 'Reach Odds')} answers a related question for single bars. I have not tested any of these pairs for better results, and you need none of them.</p>
 
 <h2>What my own test found</h2>
 <p>Before I wrote the indicator I measured the idea on RoboForex M1 history from January 2021 to 10 December 2026, about 1,540 weekdays for each of EURUSD, GBPUSD, USDJPY, XAUUSD and BTCUSD. A break was the first one-minute close outside the range. The comparison was the same rules started at a random minute between 01:00 and 19:00 server time, one per day.</p>
@@ -133,7 +133,7 @@ export default {
 <p>Yes, on MetaTrader. Range high and low are buffers 0 and 1, the break is buffer 5. Read them from shift 1, the last closed bar. The edition pages below show the call.</p>
 <h3>Is the free edition a trial?</h3>
 <p>No, it does not expire. It is a smaller tool: one session and no panel or scanner.</p>`,
-    related: [['session-levels', 'Session Levels'], ['anchored-vwap-signals', 'Anchored VWAP'], ['reach-odds', 'Reach Odds']],
+    related: [['session-levels', 'Session Levels'], ['anchored-vwap-bands-signals', 'Anchored VWAP'], ['reach-odds', 'Reach Odds']],
   },
 
   pages: {

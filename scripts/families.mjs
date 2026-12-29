@@ -4,7 +4,8 @@
  * read only by the duplicate gate. Dates come from the family's changelog.
  */
 import { readdirSync } from 'node:fs';
-import { head, masthead, footer, esc, shareImage } from './templates.mjs';
+import { head, masthead, footer, esc, shareImage, picture } from './templates.mjs';
+import { factTable, h1For } from './facts.mjs';
 import { checkPages } from './content-gates.mjs';
 import { upsellBlock } from './upsell.mjs';
 
@@ -31,7 +32,7 @@ const ext = (url) => `href="${esc(url)}" target="_blank" rel="noopener"`;
 const LINKEDIN = 'https://www.linkedin.com/in/allanninal/';
 
 const figure = (s, caption, alt, eager) => `
-      <figure><a href="${esc(s.src)}"><img src="${esc(s.src)}" alt="${esc(alt.slice(0, 160))}" width="${s.w}" height="${s.h}" loading="${eager ? 'eager' : 'lazy'}"></a><figcaption>${esc(caption)}</figcaption></figure>`;
+      <figure><a href="${esc(s.src)}">${picture(s, `<img src="${esc(s.src)}" alt="${esc(alt.slice(0, 160))}" width="${s.w}" height="${s.h}" loading="${eager ? 'eager' : 'lazy'}">`)}</a><figcaption>${esc(caption)}</figcaption></figure>`;
 
 const changelogList = (family, ids) =>
   `<ul>${family.changelog
@@ -49,7 +50,7 @@ const tail = (store) => `
     on this page are tests of the code and of past prices, partly hypothetical, with no trading costs; they are not a
     record of trading and promise nothing. Trading CFDs and forex carries a high risk of losing money.</p>`;
 
-const shell = ({ title, meta, canonical, jsonLd, image, eyebrow, h1, tags, buttons, shots, body, generatedAt }) => `${head({
+const shell = ({ title, meta, canonical, jsonLd, image, eyebrow, h1, tags, facts = '', buttons, shots, body, generatedAt }) => `${head({
   title, description: meta, canonical, jsonLd, image,
 })}
 ${masthead('tools')}
@@ -59,7 +60,7 @@ ${masthead('tools')}
   <div class="wrap">
     <p class="eyebrow">${eyebrow}</p>
     <h1>${esc(h1)}</h1>
-    <div class="product__meta" style="margin-top:1rem">${tags.map((x) => `<span class="tag">${esc(x)}</span>`).join('')}</div>
+    ${facts || `<div class="product__meta" style="margin-top:1rem">${tags.map((x) => `<span class="tag">${esc(x)}</span>`).join('')}</div>`}
     <div class="btn-row">${buttons}</div>
   </div>
 </section>
@@ -130,6 +131,8 @@ ${changelogList(family, family.editions)}
       path: `tools/${family.slug}/index.html`,
       url: famUrl,
       lastmod: updated,
+      title: f.h1,
+      summary: f.meta,
       html: shell({
         title: f.title,
         meta: f.meta,
@@ -168,6 +171,8 @@ ${changelogList(family, [id])}
         path: `tools/${p.slug}/index.html`,
         url,
         lastmod: changed,
+        title: h1For(t),
+        summary: c.meta,
         html: shell({
           title: c.title,
           meta: c.meta,
@@ -187,8 +192,8 @@ ${changelogList(family, [id])}
             ),
           ],
           eyebrow: `<a href="/tools/">Tools</a> · <a href="${famUrl}">${esc(family.name)}</a> · by Allan Niñal`,
-          h1: name,
-          tags: [platLong(t), price(t), ...(p.version ? [`Version ${p.version}`] : []), `Updated ${day(changed)}`],
+          h1: h1For(t),
+          facts: factTable(t, p.version, changed),
           buttons: `<a class="btn btn--primary" ${ext(t.url)}>${buyLabel(t)}</a><a class="btn btn--ghost" href="${famUrl}">Family page</a>`,
           body,
           shots: upsellBlock(products, t) + gallery(p.shots.slice(0, c.shots.length).map((s, n) => figure(s, c.shots[n], `${name}: ${c.shots[n]}`, false)).join('')),

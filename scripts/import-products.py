@@ -11,7 +11,11 @@ Per MQL5 product id (from title.txt "MQL5 ID: n"):
                MQL5 freelance-job links become https://www.allanninal.dev/hire/
   screenshots  newest copy of each screenshot name across that product's bundles, up to 8, resized to 1200 px wide WebP;
                a bundle whose screenshots/ holds a ".replace" file (media refresh) drops all older screenshots
-  version      "Version:" from title.txt
+  version      "Version:" from title.txt, else data/live-versions.json (MetaTrader) or data/pine-versions.json (Pine: the
+               version line inside the delivered zip, refreshed by --fetch-live)
+  avif         an AVIF copy of each product's first screenshot, kept only when it is at least 10% smaller than the WebP
+  --enrich     versions and AVIF copies only, on the existing data/products.json (no listing text is re-read)
+  --no-avif    skip the AVIF encoding (with --enrich it takes seconds)
 Pine Script products (TradingView, sold on Gumroad) are a second source, same page template (SEO audit 2026-12-22):
   description  the Gumroad listing text: ~/Projects/gumroad-products/pine/descriptions/src/<slug>.html; when a listing has no local
                copy, data/pine-live/<slug>.html (a read-only copy of the live Gumroad description, refresh with --fetch-live)
@@ -157,7 +161,90 @@ def first_text(src, n=320):
     return cut[:dot + 1] if dot > 90 else cut.rsplit(" ", 1)[0]
 
 
+# ------------------------------------------------------------ versions, AVIF
+def vkey(v):
+    return tuple(int(x) for x in re.findall(r"\d+", v or "")) or (0,)
+
+
+def pine_versions():
+    """Version of the .pine file in the zip each Gumroad page delivers (read-only CLI calls)."""
+    import zipfile
+    found = {}
+    for slug, r in gumroad_rows().items():
+        out = subprocess.run(["gumroad", "products", "view", "--non-interactive", "--json", "--", r["id"]], capture_output=True, text=True, check=True).stdout
+        d = json.loads(out); d = d.get("product", d)
+        ids = re.findall(r'"fileEmbed", "attrs": \{"id": "([^"]+)"', json.dumps(d.get("rich_content")))
+        files = {f["id"]: f for f in d.get("files") or []}
+        sizes = [files[i]["size"] for i in ids if i in files and files[i]["name"].endswith(".zip")]
+        if len(sizes) != 1: continue
+        for z in list(PINE.glob(f"{slug}/*.zip")) + list(PINE.glob(f"free/{slug}/*.zip")):
+            if z.stat().st_size != sizes[0]: continue
+            with zipfile.ZipFile(z) as zf:
+                for n in zf.namelist():
+                    if n.endswith(".pine"):
+                        m = re.search(r"//@description[^\n]*?\b([1-9]\.\d)\b", zf.read(n).decode("utf8", "ignore"))
+                        if m: found[slug] = m.group(1)
+    return found
+
+
+def avif_for(webp):
+    """webp path -> avif path when it is at least 10% smaller, else None. Encoded once; a .noavif marker is not kept."""
+    a = webp.with_suffix(".avif")
+    if not a.exists() or a.stat().st_mtime < webp.stat().st_mtime:
+        tmp = webp.with_suffix(".tmp.png")
+        subprocess.run(["magick", str(webp), str(tmp)], check=True)
+        subprocess.run(["avifenc", "-q", "60", "-s", "7", "-j", "2", str(tmp), str(a)], check=True, capture_output=True)
+        tmp.unlink()
+    if a.stat().st_size > webp.stat().st_size * 0.9:
+        a.unlink(); return None
+    return a
+
+
+def enrich(products):
+    mql = json.loads((SITE / "data" / "live-versions.json").read_text())["versions"]
+    pf = SITE / "data" / "pine-versions.json"
+    tv = json.loads(pf.read_text())["versions"] if pf.exists() else {}
+    for key, p in products.items():
+        if p.get("source") == "gumroad-pine":
+            p["version"] = tv.get(p["slug"])
+        elif key in mql and vkey(mql[key]) > vkey(p["version"]):
+            p["version"] = mql[key]
+        if "--no-avif" in sys.argv: continue
+        keep = set()
+        for n, shot in enumerate(p["shots"]):
+            shot.pop("avif", None)
+            if n: continue  # only the first screenshot loads eagerly (the largest paint)
+            a = avif_for(SITE / shot["src"].lstrip("/"))
+            if a: shot["avif"] = f"{shot['src'].rsplit('/', 1)[0]}/{a.name}"; keep.add(a.name)
+        if p["shots"]:
+            for stale in (SITE / p["shots"][0]["src"].lstrip("/")).parent.glob("*.avif"):
+                if stale.name not in keep: stale.unlink()
+
+
+def save(products):
+    (SITE / "data" / "products.json").write_text(json.dumps({"products": products}, indent=1, ensure_ascii=False) + "\n")
+
+
 # ----------------------------------------------------------------- import
+def gumroad_rows():
+    import csv
+    rows = {}
+    for name in ("free-results.tsv", "pine-results.tsv"):
+        f = PINE / name
+        if f.exists():
+            for r in csv.DictReader(open(f, encoding="utf-8"), delimiter="\t"):
+                if r.get("slug"): rows[r["slug"]] = r
+    return rows
+
+
+PINE = HOME / "gumroad-products" / "pine"
+if "--enrich" in sys.argv:
+    existing = json.loads((SITE / "data" / "products.json").read_text())["products"]
+    enrich(existing); save(existing)
+    print(json.dumps({"enriched": len(existing), "no_version": sum(1 for p in existing.values() if not p["version"]),
+                      "avif": sum(1 for p in existing.values() for x in p["shots"] if "avif" in x)}))
+    sys.exit(0)
+
 products, missing, extra = {}, [], sorted(set(bundles) - set(catalogue))
 OUT_IMG.mkdir(parents=True, exist_ok=True)
 
@@ -172,7 +259,6 @@ def make_og(first, d):
 
 for pid in catalogue:
     # same-day bundles (upload-2026-12-20 and upload-1.1-2026-12-20): the higher version wins, then the folder name
-    vkey = lambda v: tuple(int(x) for x in re.findall(r"\d+", v or "")) or (0,)
     bl = sorted(bundles.get(pid, []), key=lambda b: (b["date"], vkey(b["version"]), b["dir"].parent.name))
     if not bl: missing.append(pid); continue
     newest = next((b for b in reversed(bl) if (b["dir"] / "listing-description.html").exists()), None)
@@ -204,19 +290,7 @@ for pid in catalogue:
                           "listed": newest["date"], "updated": newest["date"], "lead": first_text(desc), "html": desc, "shots": outs}
 
 # ------------------------------------------------------------------ Pine (Gumroad)
-PINE = HOME / "gumroad-products" / "pine"
 LIVE_DIR = SITE / "data" / "pine-live"
-
-
-def gumroad_rows():
-    import csv
-    rows = {}
-    for name in ("free-results.tsv", "pine-results.tsv"):
-        f = PINE / name
-        if f.exists():
-            for r in csv.DictReader(open(f, encoding="utf-8"), delimiter="\t"):
-                if r.get("slug"): rows[r["slug"]] = r
-    return rows
 
 
 if "--fetch-live" in sys.argv:  # read-only: Gumroad CLI `products view`; only for listings with no local description
@@ -227,6 +301,9 @@ if "--fetch-live" in sys.argv:  # read-only: Gumroad CLI `products view`; only f
             d = json.loads(out); d = d.get("product", d)
             (LIVE_DIR / f"{slug}.html").write_text(d["description"].strip() + "\n")
             print("fetched live description:", slug)
+    (SITE / "data" / "pine-versions.json").write_text(json.dumps({
+        "note": "Version line of the .pine file inside the zip the Gumroad page delivers (matched by file size).",
+        "versions": pine_versions()}, indent=1) + "\n")
 
 
 def spec_captions(slug):
@@ -265,7 +342,7 @@ for slug, cid in tv_slugs.items():
     products[cid] = {"og": og, "id": cid, "slug": slug, "version": None, "listed": created, "updated": max(created, mtime), "lead": first_text(desc),
                      "html": desc, "shots": outs, "source": "gumroad-pine"}
 
-(SITE / "data" / "products.json").write_text(json.dumps({"products": products}, indent=1, ensure_ascii=False) + "\n")
+enrich(products); save(products)
 print(json.dumps({"catalogue": len(catalogue), "imported": len(products), "no_local_bundle": missing, "pine_pages": len(pine_pages), "pine_without_description": pine_missing,
                   "no_version": sum(1 for p in products.values() if not p["version"]),
                   "local_not_in_catalogue": extra, "screenshots": sum(len(p["shots"]) for p in products.values())}))

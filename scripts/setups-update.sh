@@ -67,7 +67,9 @@ if git diff --cached --quiet; then ok "Nothing to commit."; fi
 git commit -q -m "Setups: $(printf '%s' "$OUT" | sed -n 's/.*"setups":\([0-9]*\).*"videos":\([0-9]*\).*/\1 setups, \2 videos/p')" -- "${PATHS[@]}" \
   || { fail "commit"; }
 if ! git pull --rebase --autostash --quiet origin main 2>>"$LOG"; then git rebase --abort 2>/dev/null; fail "git pull"; fi
+BASE="$(git rev-parse origin/main)"
 if ! git push --quiet origin HEAD:main 2>>"$LOG"; then fail "git push"; fi
+node scripts/indexnow.mjs "$BASE" HEAD >>"$LOG" 2>&1 || log "WARN IndexNow ping failed"
 touch "$STAMP"
 log "OK pushed $OUT"
 ok "Pushed $OUT."
