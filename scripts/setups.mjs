@@ -77,7 +77,7 @@ const levels = (s) => `
 // hqdefault frame, cropped to 9:16 by CSS. Without JavaScript the button is a plain link to the Short.
 const player = (s, eager = false) =>
   s.video
-    ? `<div class="short"><a class="short__btn" href="https://www.youtube.com/shorts/${esc(s.video.id)}" data-yt="${esc(s.video.id)}" aria-label="Play video: ${esc(s.video.title || label(s))}"><img src="https://i.ytimg.com/vi/${esc(s.video.id)}/hqdefault.jpg" alt="" width="480" height="360" ${eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}><span class="short__play"></span><span class="short__label">▶ Step by step, ${esc(marketName(s.sym))}</span></a></div>`
+    ? `<div class="short"><a class="short__btn" href="https://www.youtube.com/shorts/${esc(s.video.id)}" data-yt="${esc(s.video.id)}" aria-label="Play video: ${esc(s.video.title || label(s))}"><img src="https://i.ytimg.com/vi/${esc(s.video.id)}/hqdefault.jpg" alt="${esc(label(s))}: video thumbnail" width="480" height="360" ${eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}><span class="short__play"></span><span class="short__label">▶ Step by step, ${esc(marketName(s.sym))}</span></a></div>`
     : '';
 
 function card(s) {
