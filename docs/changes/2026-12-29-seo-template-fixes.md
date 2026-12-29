@@ -112,6 +112,25 @@ The 22 failing layout tests on Chromium were false alarms in the check. No page 
 - Open: on desktop the setups table is 16 px (home page) to 68 px (`/setups/`) wider than its box, so the "Demo result" column is
   partly hidden until the table is scrolled. Not changed here.
 
+## Opening Range edition pages: Market-install wording (2026-12-29, 20:06 PST)
+
+**Opening Range is the SEO pilot, so keep this time in mind when reading its search data.** Only the wording that called the
+MetaTrader editions files was changed, on four edition pages. The family page and the two Pine pages did not change.
+
+| Text | Before | After |
+|---|---|---|
+| Fact table row, 4 pages | "File: .ex5 (or .ex4) indicator from the MQL5 Market" | "Install: Indicator, installed from the MQL5 Market inside MetaTrader 5 (or 4)" |
+| MT5 free, introduction | "a compiled .ex5 indicator" | "an indicator installed from the MQL5 Market" |
+| MT5 Pro, introduction | "a 45 USD .ex5" | "a 45 USD indicator from the MQL5 Market" |
+| MT4 free, introduction | "a separate .ex4 build" | "a separate MT4 build" |
+| Mentions of another edition | "MT4 file", "MT5 file", "free file" | "MT4 edition", "MT5 edition", "free edition" |
+
+- `content/families/opening-range.mjs` and the four built pages: `/tools/opening-range-levels/`, `/tools/opening-range-scanner/`,
+  `/tools/opening-range-levels-mt4/` and `/tools/opening-range-scanner-mt4/`.
+- Titles, meta descriptions, headings, links and the page dates are the same as before. "Updated" and the sitemap date stay at
+  24 December, because no changelog entry was added.
+- Unit tests: 51 pass, 0 fail, 1 skip, the same as before.
+
 ## Rollback
 
 Revert the commit and push; nothing outside this repository changed, apart from the IndexNow ping.

@@ -143,8 +143,8 @@ export default {
       shots: ['EURUSD M15, London 08:00: the box, the up arrow on the first close outside it, and the 1x line on each side.', 'Gold M5: price reached the upper 1x level, marked with a tick. The status lines top right show the server offset.', 'GBPUSD M15 with the New York 08:00 open: a down break that reached 1x.', 'USDJPY M15 with the Tokyo 09:00 open.'],
       body: `
 <p><b>Opening Range Levels for MetaTrader 5 is a free indicator that draws one session's opening range and marks the break and its result on closed bars.</b></p>
-<table><tbody><tr><td>File</td><td>.ex5 indicator from the MQL5 Market</td></tr><tr><td>Sessions</td><td>one; London 08:00 by default</td></tr><tr><td>Inputs</td><td>21</td></tr><tr><td>Buffers</td><td>11</td></tr><tr><td>Alerts</td><td>break, as pop-up, push, sound or e-mail</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table>
-<p>This is the free MetaTrader 5 edition: a compiled .ex5 indicator, version 1.0, with one opening range a day. It suits one person watching one open. The ${link('opening-range', 'family page')} has the settings advice and my test results.</p>
+<table><tbody><tr><td>Install</td><td>Indicator, installed from the MQL5 Market inside MetaTrader 5</td></tr><tr><td>Sessions</td><td>one; London 08:00 by default</td></tr><tr><td>Inputs</td><td>21</td></tr><tr><td>Buffers</td><td>11</td></tr><tr><td>Alerts</td><td>break, as pop-up, push, sound or e-mail</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table>
+<p>This is the free MetaTrader 5 edition: an indicator installed from the MQL5 Market, version 1.0, with one opening range a day. It suits one person watching one open. The ${link('opening-range', 'family page')} has the settings advice and my test results.</p>
 <h2>Install and first run on MT5</h2>
 <ol>
 <li>In the terminal, open the Toolbox, go to Market, and search for Opening Range Levels. Press Free.</li>
@@ -160,7 +160,7 @@ if(CopyBuffer(h, 5, 1, 1, brk) == 1 && brk[0] == 1.0)
    Print("Upward break on the last closed bar");</code></pre>
 <p>Create the handle once in OnInit. A bar with no event returns EMPTY_VALUE.</p>
 <h2>Compared with the other editions</h2>
-<p>The ${link('opening-range-levels-mt4', 'MT4 file')} draws the same levels; MT5 adds grouped inputs and reads the server clock directly. Pro, the ${link('opening-range-scanner', 'Opening Range Scanner for MT5')}, adds two more sessions, the ladder, the comparison panel and the symbol table for 45 USD.</p>`,
+<p>The ${link('opening-range-levels-mt4', 'MT4 edition')} draws the same levels; MT5 adds grouped inputs and reads the server clock directly. Pro, the ${link('opening-range-scanner', 'Opening Range Scanner for MT5')}, adds two more sessions, the ladder, the comparison panel and the symbol table for 45 USD.</p>`,
     },
     [MT5_PRO]: {
       title: 'Opening Range Scanner for MT5, 45 USD | DailyScalper',
@@ -168,8 +168,8 @@ if(CopyBuffer(h, 5, 1, 1, brk) == 1 && brk[0] == 1.0)
       shots: ['EURUSD M15: scanner top left, statistics bottom left. With 66 days of history neither session differs clearly from other hours.', 'Gold M5 over 250 days: New York 08:00 reads "1x more often", London 08:00 does not.', 'GBPUSD M15 with all three sessions switched on. All three verdicts say no clear difference.', 'EURUSD M15 with Frankfurt 08:00 and New York 09:30, on a light chart.'],
       body: `
 <p><b>Opening Range Scanner for MetaTrader 5 draws up to three opening ranges, compares each with other hours of the same days, and watches other symbols.</b></p>
-<table><tbody><tr><td>File</td><td>.ex5 indicator from the MQL5 Market</td></tr><tr><td>Sessions</td><td>up to three; London 08:00 and New York 08:00 on</td></tr><tr><td>Inputs</td><td>39</td></tr><tr><td>Buffers</td><td>51</td></tr><tr><td>Scanner</td><td>up to 40 symbols</td></tr><tr><td>Alerts</td><td>break, target, failed, and scanner changes</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table>
-<p>The paid MetaTrader 5 edition is a 45 USD .ex5 with up to 10 activations. It is a one-time price with no rental option. It is the version I would use to decide whether an open is worth watching on a particular symbol before watching it.</p>
+<table><tbody><tr><td>Install</td><td>Indicator, installed from the MQL5 Market inside MetaTrader 5</td></tr><tr><td>Sessions</td><td>up to three; London 08:00 and New York 08:00 on</td></tr><tr><td>Inputs</td><td>39</td></tr><tr><td>Buffers</td><td>51</td></tr><tr><td>Scanner</td><td>up to 40 symbols</td></tr><tr><td>Alerts</td><td>break, target, failed, and scanner changes</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table>
+<p>The paid MetaTrader 5 edition is a 45 USD indicator from the MQL5 Market with up to 10 activations. It is a one-time price with no rental option. It is the version I would use to decide whether an open is worth watching on a particular symbol before watching it.</p>
 <h2>What to set up first</h2>
 <ol>
 <li>Try the demo in the Strategy Tester in visual mode. It has every feature, but the table only shows the tester symbol.</li>
@@ -185,16 +185,16 @@ double v[1];
 if(CopyBuffer(h, 38, 1, 1, v) == 1 && v[0] != EMPTY_VALUE)
    Print("Session 1 verdict: ", v[0]);</code></pre>
 <h2>Cost of the extras</h2>
-<p>The panel reruns the rules from many start hours, and the table reads other symbols, so it works harder than the free file. If your VPS is small, turn off the table or the panel; the boxes and marks do not depend on either. The same edition exists as an ${link('opening-range-scanner-mt4', 'MT4 file')}, and the ${link('opening-range-levels', 'free edition')} covers a single session.</p>`,
+<p>The panel reruns the rules from many start hours, and the table reads other symbols, so it works harder than the free edition. If your VPS is small, turn off the table or the panel; the boxes and marks do not depend on either. The same edition exists as an ${link('opening-range-scanner-mt4', 'MT4 edition')}, and the ${link('opening-range-levels', 'free edition')} covers a single session.</p>`,
     },
     [MT4_FREE]: {
       title: 'Free opening range indicator for MT4 | DailyScalper',
       meta: 'Opening Range Levels 1.0 for MetaTrader 4: free, one session, 11 buffers. Market install steps, an iCustom example and the MT4 clock caveat.',
       shots: ['EURUSD M15 in MT4, London 08:00 open.', 'Gold M5 in MT4 after the upper 1x level was reached.', 'GBPUSD M15, New York 08:00 open.', 'USDJPY M15, Tokyo 09:00 open.'],
       body: `
-<p><b>Opening Range Levels MT4 is the free one-session opening range for MetaTrader 4, with the same rules and buffer numbers as the MT5 file.</b></p>
-<table><tbody><tr><td>File</td><td>.ex4 indicator from the MQL5 Market</td></tr><tr><td>Inputs</td><td>21, in one list</td></tr><tr><td>Chart periods</td><td>M1 to M30 for a 30-minute range</td></tr><tr><td>Days drawn</td><td>20 by default</td></tr><tr><td>Target</td><td>1.0 x the range height</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table>
-<p>The free MetaTrader 4 edition is a separate .ex4 build of the same rules, version 1.0. I compared its values with the Python version on its own: 22.8 million of them on MT4 history, none different.</p>
+<p><b>Opening Range Levels MT4 is the free one-session opening range for MetaTrader 4, with the same rules and buffer numbers as the MT5 edition.</b></p>
+<table><tbody><tr><td>Install</td><td>Indicator, installed from the MQL5 Market inside MetaTrader 4</td></tr><tr><td>Inputs</td><td>21, in one list</td></tr><tr><td>Chart periods</td><td>M1 to M30 for a 30-minute range</td></tr><tr><td>Days drawn</td><td>20 by default</td></tr><tr><td>Target</td><td>1.0 x the range height</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table>
+<p>The free MetaTrader 4 edition is a separate MT4 build of the same rules, version 1.0. I compared its values with the Python version on its own: 22.8 million of them on MT4 history, none different.</p>
 <h2>Install on MT4</h2>
 <ol>
 <li>Open the Terminal window at the bottom, choose the Market tab and get Opening Range Levels.</li>
@@ -216,8 +216,8 @@ if(brk == -1.0) Print("Downward break");</code></pre>
       shots: ['MT4: two sessions with the symbol table and the statistics panel on EURUSD M15.', 'Gold M5 in MT4 with 250 days counted.', 'Three sessions on GBPUSD M15.', 'Frankfurt and New York 09:30 on a light MT4 chart.'],
       body: `
 <p><b>Opening Range Scanner MT4 is the paid MetaTrader 4 build: three sessions, a comparison panel and a symbol table.</b></p>
-<table><tbody><tr><td>File</td><td>.ex4 indicator from the MQL5 Market</td></tr><tr><td>Inputs</td><td>39</td></tr><tr><td>Panel</td><td>250 days counted by default, 30 broken days needed</td></tr><tr><td>Table</td><td>12 symbols by default, 40 at most</td></tr><tr><td>Panel corners</td><td>table top left, statistics bottom left</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table>
-<p>Opening Range Scanner for MetaTrader 4 costs 45 USD and is its own purchase: an MQL5 Market licence for the MT4 file does not cover the MT5 one. It carries 39 inputs and 51 buffers.</p>
+<table><tbody><tr><td>Install</td><td>Indicator, installed from the MQL5 Market inside MetaTrader 4</td></tr><tr><td>Inputs</td><td>39</td></tr><tr><td>Panel</td><td>250 days counted by default, 30 broken days needed</td></tr><tr><td>Table</td><td>12 symbols by default, 40 at most</td></tr><tr><td>Panel corners</td><td>table top left, statistics bottom left</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table>
+<p>Opening Range Scanner for MetaTrader 4 costs 45 USD and is its own purchase: an MQL5 Market licence for the MT4 edition does not cover the MT5 one. It carries 39 inputs and 51 buffers.</p>
 <h2>Getting useful statistics on MT4</h2>
 <p>MT4 only calculates from the bars it has. Before trusting the panel, raise Max bars in chart under Tools, Options, Charts, scroll the chart back and wait for the history to arrive. On a fresh account you may see a few dozen days, or "few days" instead of a verdict. For the table, open each listed symbol's chart once on the same timeframe so the terminal downloads its history.</p>
 <h2>What I checked on this build</h2>

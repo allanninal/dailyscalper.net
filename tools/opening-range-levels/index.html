@@ -103,8 +103,8 @@
   <div class="wrap prose product-body">
     
 <p><b>Opening Range Levels for MetaTrader 5 is a free indicator that draws one session's opening range and marks the break and its result on closed bars.</b></p>
-<div class="table-scroll"><table class="ledger table-text product-table"><tbody><tr><td>File</td><td>.ex5 indicator from the MQL5 Market</td></tr><tr><td>Sessions</td><td>one; London 08:00 by default</td></tr><tr><td>Inputs</td><td>21</td></tr><tr><td>Buffers</td><td>11</td></tr><tr><td>Alerts</td><td>break, as pop-up, push, sound or e-mail</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table></div>
-<p>This is the free MetaTrader 5 edition: a compiled .ex5 indicator, version 1.0, with one opening range a day. It suits one person watching one open. The <a href="/tools/opening-range/">family page</a> has the settings advice and my test results.</p>
+<div class="table-scroll"><table class="ledger table-text product-table"><tbody><tr><td>Install</td><td>Indicator, installed from the MQL5 Market inside MetaTrader 5</td></tr><tr><td>Sessions</td><td>one; London 08:00 by default</td></tr><tr><td>Inputs</td><td>21</td></tr><tr><td>Buffers</td><td>11</td></tr><tr><td>Alerts</td><td>break, as pop-up, push, sound or e-mail</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table></div>
+<p>This is the free MetaTrader 5 edition: an indicator installed from the MQL5 Market, version 1.0, with one opening range a day. It suits one person watching one open. The <a href="/tools/opening-range/">family page</a> has the settings advice and my test results.</p>
 <h2>Install and first run on MT5</h2>
 <ol>
 <li>In the terminal, open the Toolbox, go to Market, and search for Opening Range Levels. Press Free.</li>
@@ -120,7 +120,7 @@ if(CopyBuffer(h, 5, 1, 1, brk) == 1 && brk[0] == 1.0)
    Print("Upward break on the last closed bar");</code></pre>
 <p>Create the handle once in OnInit. A bar with no event returns EMPTY_VALUE.</p>
 <h2>Compared with the other editions</h2>
-<p>The <a href="/tools/opening-range-levels-mt4/">MT4 file</a> draws the same levels; MT5 adds grouped inputs and reads the server clock directly. Pro, the <a href="/tools/opening-range-scanner/">Opening Range Scanner for MT5</a>, adds two more sessions, the ladder, the comparison panel and the symbol table for 45 USD.</p>
+<p>The <a href="/tools/opening-range-levels-mt4/">MT4 edition</a> draws the same levels; MT5 adds grouped inputs and reads the server clock directly. Pro, the <a href="/tools/opening-range-scanner/">Opening Range Scanner for MT5</a>, adds two more sessions, the ladder, the comparison panel and the symbol table for 45 USD.</p>
 <h2>Changelog for this edition</h2>
 <ul><li><time datetime="2026-12-24">24 December 2026</time>: Rewrote these pages from my test records, including the base-rate table and what the tests do not cover.</li><li><time datetime="2026-12-14">14 December 2026</time>: Version 1.0 of all four MetaTrader editions went live on the MQL5 Market.</li><li><time datetime="2026-12-13">13 December 2026</time>: Version 1.0 finished its tests: Python comparison, repaint probe and the MT5 validator-style runs.</li></ul>
 <p><a href="/tools/opening-range/">Settings, test results and limits for the whole opening range family</a></p>

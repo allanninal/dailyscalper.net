@@ -103,8 +103,8 @@
   <div class="wrap prose product-body">
     
 <p><b>Opening Range Scanner for MetaTrader 5 draws up to three opening ranges, compares each with other hours of the same days, and watches other symbols.</b></p>
-<div class="table-scroll"><table class="ledger table-text product-table"><tbody><tr><td>File</td><td>.ex5 indicator from the MQL5 Market</td></tr><tr><td>Sessions</td><td>up to three; London 08:00 and New York 08:00 on</td></tr><tr><td>Inputs</td><td>39</td></tr><tr><td>Buffers</td><td>51</td></tr><tr><td>Scanner</td><td>up to 40 symbols</td></tr><tr><td>Alerts</td><td>break, target, failed, and scanner changes</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table></div>
-<p>The paid MetaTrader 5 edition is a 45 USD .ex5 with up to 10 activations. It is a one-time price with no rental option. It is the version I would use to decide whether an open is worth watching on a particular symbol before watching it.</p>
+<div class="table-scroll"><table class="ledger table-text product-table"><tbody><tr><td>Install</td><td>Indicator, installed from the MQL5 Market inside MetaTrader 5</td></tr><tr><td>Sessions</td><td>up to three; London 08:00 and New York 08:00 on</td></tr><tr><td>Inputs</td><td>39</td></tr><tr><td>Buffers</td><td>51</td></tr><tr><td>Scanner</td><td>up to 40 symbols</td></tr><tr><td>Alerts</td><td>break, target, failed, and scanner changes</td></tr><tr><td>Published</td><td>14 December 2026</td></tr></tbody></table></div>
+<p>The paid MetaTrader 5 edition is a 45 USD indicator from the MQL5 Market with up to 10 activations. It is a one-time price with no rental option. It is the version I would use to decide whether an open is worth watching on a particular symbol before watching it.</p>
 <h2>What to set up first</h2>
 <ol>
 <li>Try the demo in the Strategy Tester in visual mode. It has every feature, but the table only shows the tester symbol.</li>
@@ -120,7 +120,7 @@ double v[1];
 if(CopyBuffer(h, 38, 1, 1, v) == 1 && v[0] != EMPTY_VALUE)
    Print("Session 1 verdict: ", v[0]);</code></pre>
 <h2>Cost of the extras</h2>
-<p>The panel reruns the rules from many start hours, and the table reads other symbols, so it works harder than the free file. If your VPS is small, turn off the table or the panel; the boxes and marks do not depend on either. The same edition exists as an <a href="/tools/opening-range-scanner-mt4/">MT4 file</a>, and the <a href="/tools/opening-range-levels/">free edition</a> covers a single session.</p>
+<p>The panel reruns the rules from many start hours, and the table reads other symbols, so it works harder than the free edition. If your VPS is small, turn off the table or the panel; the boxes and marks do not depend on either. The same edition exists as an <a href="/tools/opening-range-scanner-mt4/">MT4 edition</a>, and the <a href="/tools/opening-range-levels/">free edition</a> covers a single session.</p>
 <h2>Changelog for this edition</h2>
 <ul><li><time datetime="2026-12-24">24 December 2026</time>: Rewrote these pages from my test records, including the base-rate table and what the tests do not cover.</li><li><time datetime="2026-12-14">14 December 2026</time>: Version 1.0 of all four MetaTrader editions went live on the MQL5 Market.</li><li><time datetime="2026-12-13">13 December 2026</time>: Version 1.0 finished its tests: Python comparison, repaint probe and the MT5 validator-style runs.</li></ul>
 <p><a href="/tools/opening-range/">Settings, test results and limits for the whole opening range family</a></p>
