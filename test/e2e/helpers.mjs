@@ -14,19 +14,32 @@ export const test = base.extend({
 });
 export { expect } from '@playwright/test';
 
-/** Everything that overflows: the page itself, side-scrolling boxes, clipped boxes, off-screen elements. */
+/**
+ * The only boxes meant to scroll sideways inside themselves (screenshot strip, filter chips, wide tables, code).
+ * Any other side-scrolling box is still reported, and so is one of these when the box itself leaves the screen.
+ */
+export const SIDE_SCROLLERS = '.shots, .chips, .table-scroll, .product-body pre';
+
+/**
+ * Everything that overflows: the page itself, side-scrolling boxes, clipped boxes, off-screen elements.
+ * Not reported: content inside a SIDE_SCROLLERS box, and content that is not rendered (the closed "More" menu).
+ */
 export function overflowReport(page) {
-  return page.evaluate(() => {
+  return page.evaluate((sideScrollers) => {
     const vw = document.documentElement.clientWidth;
     const name = (el) => `${el.tagName.toLowerCase()}.${String(el.className || '').split(' ')[0]}`;
     const scrollsX = (el) => ['auto', 'scroll', 'hidden'].includes(getComputedStyle(el).overflowX);
+    const rendered = (el) => el.checkVisibility({ visibilityProperty: true });
     const out = [];
     if (document.documentElement.scrollWidth > vw) out.push(`page ${document.documentElement.scrollWidth}px wide in ${vw}px`);
+    window.scrollTo({ left: 100000, behavior: 'instant' });
+    if (window.scrollX > 0) out.push(`page scrolls sideways by ${window.scrollX}px`);
+    window.scrollTo({ left: 0, behavior: 'instant' });
     for (const el of document.querySelectorAll('body *')) {
       if (el.closest('ins, iframe, script, style')) continue;
       const cs = getComputedStyle(el);
-      if (cs.display === 'none') continue;
-      if (el.scrollWidth > el.clientWidth + 1 && ['auto', 'scroll'].includes(cs.overflowX)) out.push(`side-scroll ${name(el)}`);
+      if (!rendered(el)) continue;
+      if (el.scrollWidth > el.clientWidth + 1 && ['auto', 'scroll'].includes(cs.overflowX) && !el.matches(sideScrollers)) out.push(`side-scroll ${name(el)}`);
       if (el.clientHeight > 0 && el.scrollHeight > el.clientHeight + 1 && ['auto', 'scroll', 'hidden'].includes(cs.overflowY)) out.push(`clipped ${name(el)}`);
       const r = el.getBoundingClientRect();
       if (r.width > 0 && r.right > vw + 1 && cs.position !== 'fixed') {
@@ -39,7 +52,7 @@ export function overflowReport(page) {
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     for (let n = walker.nextNode(); n; n = walker.nextNode()) {
       const host = n.parentElement;
-      if (!n.textContent.trim() || !host || host.closest('ins, iframe, script, style, .table-scroll')) continue;
+      if (!n.textContent.trim() || !host || !rendered(host) || host.closest(`ins, iframe, script, style, ${sideScrollers}`)) continue;
       const range = document.createRange();
       range.selectNodeContents(n);
       for (const b of range.getClientRects()) {
@@ -47,5 +60,5 @@ export function overflowReport(page) {
       }
     }
     return [...new Set(out)];
-  });
+  }, SIDE_SCROLLERS);
 }

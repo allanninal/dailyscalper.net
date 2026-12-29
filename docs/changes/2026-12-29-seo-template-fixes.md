@@ -91,6 +91,27 @@ presets for 10 firms and 44 presets for 13 firms (counted in the source: list en
 - Old counts left in the built Prop Rules pages: 0. Unit tests: 51 pass, 0 fail, 1 skip, the same as before.
 - The browser layout tests were not run: only text changed.
 
+## Browser layout tests (later on 2026-12-29)
+
+The 22 failing layout tests on Chromium were false alarms in the check. No page was changed. On all 14 tested pages at 360, 412,
+1280 and 1920 px the document is exactly as wide as the screen and cannot be scrolled sideways.
+
+| Reported box | Failing tests it appears in | Evidence |
+|---|---|---|
+| Closed "More" menu (`.sheet`) | 14 Android | inside a closed `<details>`, not rendered |
+| Screenshot strip (`.shots`) | 2 per project | scrolls inside a box that fits the screen |
+| Wide tables (`.table-scroll`) | 1 Android, 2 desktop, 2 wide desktop | same |
+| Filter chips (`.chips`), code block (`pre`) | 1 Android each | same |
+
+- `test/e2e/helpers.mjs`: the check skips content that is not rendered and the four named side-scrolling boxes. Any other
+  side-scrolling box still fails, and so does a named one that leaves the screen. It now also tries to scroll the page sideways.
+- `test/e2e/layout.spec.mjs`: three new tests: a strip wider than the screen is reported, an unknown side-scrolling box is
+  reported, and the open "More" menu fits a 360 px phone.
+- Layout tests: 26 pass, 22 fail before; 57 pass, 0 fail after. With the navigation tests: 66 pass, 0 fail. Unit tests: 51 pass,
+  0 fail, 1 skip, the same as before. The iPhone and iPad projects did not run (WebKit is not installed).
+- Open: on desktop the setups table is 16 px (home page) to 68 px (`/setups/`) wider than its box, so the "Demo result" column is
+  partly hidden until the table is scrolled. Not changed here.
+
 ## Rollback
 
 Revert the commit and push; nothing outside this repository changed, apart from the IndexNow ping.
