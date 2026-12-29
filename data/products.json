@@ -10055,6 +10055,1246 @@
     }
    ],
    "source": "gumroad-pine"
+  },
+  "tv-donchian-channel-pine": {
+   "og": "/assets/products/donchian-channel-pine/og.jpg",
+   "id": "tv-donchian-channel-pine",
+   "slug": "donchian-channel-pine",
+   "version": null,
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "Richard Donchian's channel needs no formula: mark the highest high and the lowest low of the last 20 bars and join them up. This script does exactly that, adds the midline and points out the first close beyond an edge. Why the edges hold still The 20 bars counted are the ones before the current bar.",
+   "html": "<p>Richard Donchian's channel needs no formula: mark the highest high and the lowest low of the last 20 bars and join them up. This script does exactly that, adds the midline and points out the first close beyond an edge.</p>\n<h2>Why the edges hold still</h2>\n<p>The 20 bars counted are the ones before the current bar. A spike in the bar now forming cannot push the edge away from itself, so a breakout is measured against a level you could already see.</p>\n<h2>What is drawn</h2>\n<ul>\n<li>Upper and lower edges, and the middle between them</li>\n<li>One arrow for the first close outside, not for each bar that follows</li>\n</ul>\n<h2>What a breakout is worth</h2>\n<p>The author checked closes beyond 20-bar and 55-bar channels on five markets between 2021 and 2026. They travelled one average range in their direction about as often as randomly chosen bars. The channel is a clear picture of the recent range, and a breakout arrow is a place to start looking, not a reason to buy.</p>\n<h2>Who should look at the paid edition</h2>\n<p>Traders who want the full Turtle method built on this channel, with exits, stops and add levels kept as virtual trades. For the channel alone, this free script is complete.</p>\n<h2>Plan and alerts</h2>\n<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/donchian-channel-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "The 20 bar channel, drawn",
+     "avif": "/assets/products/donchian-channel-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/donchian-channel-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "An arrow on the first close outside"
+    },
+    {
+     "src": "/assets/products/donchian-channel-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "The rules"
+    },
+    {
+     "src": "/assets/products/donchian-channel-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Any time-based chart"
+    },
+    {
+     "src": "/assets/products/donchian-channel-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Light charts, same rules"
+    },
+    {
+     "src": "/assets/products/donchian-channel-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Source you can read and change"
+    },
+    {
+     "src": "/assets/products/donchian-channel-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Install in three steps"
+    },
+    {
+     "src": "/assets/products/donchian-channel-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One alert"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-half-trend-adx-pro-pine": {
+   "og": "/assets/products/half-trend-adx-pro-pine/og.jpg",
+   "id": "tv-half-trend-adx-pro-pine",
+   "slug": "half-trend-adx-pro-pine",
+   "version": null,
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "Half Trend draws a step-shaped line that holds still while price drifts. Its weakness is a flat market, where it turns repeatedly. Half Trend ADX Pro asks how strong the trend was at each turn and shows an arrow only above the ADX level you choose. What happens to weak turns They remain visible as grey dots.",
+   "html": "<p>Half Trend draws a step-shaped line that holds still while price drifts. Its weakness is a flat market, where it turns repeatedly. Half Trend ADX Pro asks how strong the trend was at each turn and shows an arrow only above the ADX level you choose.</p>\n<h2>What happens to weak turns</h2>\n<p>They remain visible as grey dots. That matters, because a filter that hides its rejects cannot be judged. You can also require a larger timeframe to be on the same side, or add an ATR channel around the line.</p>\n<h2>Starting settings by timeframe</h2>\n<ul>\n<li>15 minutes: amplitude 3, ADX 30</li>\n<li>1 hour: amplitude 2, ADX 25</li>\n<li>4 hours: amplitude 2, ADX 20</li>\n<li>Daily: amplitude 1, ADX 20</li>\n</ul>\n<p>These come with the script as presets. They are suggestions that alter how many arrows you see, and no test shows one is better than another.</p>\n<h2>Watching other markets</h2>\n<p>The second script covers up to six symbols on four timeframes. A cell reads UP or DOWN with the age of the turn, adds \"weak\" when ADX was low, and a plus sign when the next timeframe matches. Its alert lists only turns that pass the ADX level.</p>\n<h2>Limits</h2>\n<p>ADX itself lags, so a strong reading often arrives when part of the move is over. The line also needs 100 bars of history before the first arrow.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/half-trend-adx-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One line, arrows with strength",
+     "avif": "/assets/products/half-trend-adx-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/half-trend-adx-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "With the scanner script"
+    },
+    {
+     "src": "/assets/products/half-trend-adx-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Symbols and timeframes"
+    },
+    {
+     "src": "/assets/products/half-trend-adx-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A 4h filter"
+    },
+    {
+     "src": "/assets/products/half-trend-adx-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Light chart, EURUSD 1h"
+    },
+    {
+     "src": "/assets/products/half-trend-adx-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A preset by timeframe"
+    },
+    {
+     "src": "/assets/products/half-trend-adx-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Candle colouring"
+    },
+    {
+     "src": "/assets/products/half-trend-adx-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Colour-blind safe set"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-linear-regression-pine": {
+   "og": "/assets/products/linear-regression-pine/og.jpg",
+   "id": "tv-linear-regression-pine",
+   "slug": "linear-regression-pine",
+   "version": null,
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "Draw a trend line by hand and two people will draw two lines. A regression line has only one answer, and this free script draws it through the last 100 closed bars.",
+   "html": "<p>Draw a trend line by hand and two people will draw two lines. A regression line has only one answer, and this free script draws it through the last 100 closed bars.</p>\n<h2>Three things to look at</h2>\n<ul>\n<li>The slope: green when the line rises, red when it falls</li>\n<li>R2: near 1 the closes hugged the line, near 0 there was no line worth drawing</li>\n<li>The position note: how many standard deviations the last close is from the middle</li>\n</ul>\n<p>The two outer lines sit 2 standard deviations away on each side.</p>\n<h2>The channel will move</h2>\n<p>This surprises people the first time. The fit always covers the newest 100 bars, so each closed bar shifts it slightly and older positions are not kept. That is how regression channels work in general and is not a fault. Do not judge the past by where today's line sits.</p>\n<h2>Does leaving the band mean anything?</h2>\n<p>The author looked at six markets and found that what followed a close outside the band was no better than what followed random bars. Use the script to describe direction and tidiness.</p>\n<h2>Settings</h2>\n<p>None. A different length, log price or a scanner belongs to Linear Regression Pro.</p>\n<h2>Plan and alerts</h2>\n<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/linear-regression-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "The line that fits the closes",
+     "avif": "/assets/products/linear-regression-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/linear-regression-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A band 2 sd wide"
+    },
+    {
+     "src": "/assets/products/linear-regression-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "R2 says how clean it is"
+    },
+    {
+     "src": "/assets/products/linear-regression-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A low R2: no clean line"
+    },
+    {
+     "src": "/assets/products/linear-regression-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What it draws"
+    },
+    {
+     "src": "/assets/products/linear-regression-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What moves and what stays"
+    },
+    {
+     "src": "/assets/products/linear-regression-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Install in four steps"
+    },
+    {
+     "src": "/assets/products/linear-regression-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Free vs Pro"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-linear-regression-pro-pine": {
+   "og": "/assets/products/linear-regression-pro-pine/og.jpg",
+   "id": "tv-linear-regression-pro-pine",
+   "slug": "linear-regression-pro-pine",
+   "version": null,
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "A regression channel answers one question: how straight has this market been, and how far from that straight line is price now? The answer depends on the window. Linear Regression Pro can compare six window lengths on every closed bar and keep the one that fits best, and it always prints which length is in use.",
+   "html": "<p>A regression channel answers one question: how straight has this market been, and how far from that straight line is price now? The answer depends on the window. Linear Regression Pro can compare six window lengths on every closed bar and keep the one that fits best, and it always prints which length is in use.</p>\n<h2>On the chart</h2>\n<ul>\n<li>The fitted line with bands at 1, 2 and 3 standard deviations, or a width you set</li>\n<li>A panel with R2, slope and where the last close sits inside the band</li>\n<li>The channel of a larger timeframe, taken from finished bars and switched off until you want it</li>\n<li>A separate pane that plots each close as a distance from its own line</li>\n<li>A choice of ordinary or log price; log suits crypto and charts that span years</li>\n</ul>\n<h2>In the scanner</h2>\n<p>Six symbols by four timeframes. A cell gives the distance from the line in standard deviations, and its colour fades to grey when the fit is too poor to call a trend.</p>\n<h2>Read this before using it</h2>\n<p>Every regression channel is refitted as bars arrive, so yesterday's lines will not be where you saw them. Only the recorded path, the oscillator and the circles and arrows stay fixed. The author tested trading the band and it did no better than picking bars at random, so treat the channel as a description. Its three presets are starting points, not tested settings.</p>\n<h2>Do you need the paid one?</h2>\n<p>The free channel is enough if you watch one chart and are happy with 100 bars and 2 deviations. Pay for this one if you want the length chosen for you or need to watch several markets.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/linear-regression-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Regression channel and oscillator",
+     "avif": "/assets/products/linear-regression-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/linear-regression-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "With the scanner script"
+    },
+    {
+     "src": "/assets/products/linear-regression-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Log price, 150 bars"
+    },
+    {
+     "src": "/assets/products/linear-regression-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A 4h channel on a 15m chart"
+    },
+    {
+     "src": "/assets/products/linear-regression-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Filters and blue / orange"
+    },
+    {
+     "src": "/assets/products/linear-regression-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Light chart, XAUUSD 4h"
+    },
+    {
+     "src": "/assets/products/linear-regression-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What Pro adds"
+    },
+    {
+     "src": "/assets/products/linear-regression-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Three starting settings"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-range-filter-pine": {
+   "og": "/assets/products/range-filter-pine/og.jpg",
+   "id": "tv-range-filter-pine",
+   "slug": "range-filter-pine",
+   "version": null,
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "The Range Filter script draws a single line that refuses to react to small moves. It is a good first look at the idea, with the usual values of 100 bars and a multiplier of 3 already fixed. How to read it A rising line is green and a falling one is red.",
+   "html": "<p>The Range Filter script draws a single line that refuses to react to small moves. It is a good first look at the idea, with the usual values of 100 bars and a multiplier of 3 already fixed.</p>\n<h2>How to read it</h2>\n<p>A rising line is green and a falling one is red. Between moves it lies flat, which is the point: price is still inside its normal step. BUY is printed at the first close above a rising line after a SELL, and SELL works the other way round, so you never get two of the same kind in a row.</p>\n<h2>What to expect on your timeframe</h2>\n<ul>\n<li>15 minutes: around 60 arrows a month</li>\n<li>1 hour: around 15</li>\n<li>4 hours: around 4</li>\n</ul>\n<p>Those are the author's counts on gold and currency pairs. Your market may differ.</p>\n<h2>Limits</h2>\n<p>The part of the line under the current bar can shift until that bar closes, while printed arrows do not. Choppy periods still produce arrows that fail. An arrow reports what price has done and is not a prediction.</p>\n<h2>If you want to tune it</h2>\n<p>There are no inputs here. Range Filter Pro opens the period and multiplier and adds a check against a larger timeframe.</p>\n<h2>Plan and alerts</h2>\n<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/range-filter-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A line that ignores small moves",
+     "avif": "/assets/products/range-filter-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/range-filter-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Arrows when direction turns"
+    },
+    {
+     "src": "/assets/products/range-filter-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "How an arrow is decided"
+    },
+    {
+     "src": "/assets/products/range-filter-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Flat in noise, moving in pushes"
+    },
+    {
+     "src": "/assets/products/range-filter-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Light charts, same rules"
+    },
+    {
+     "src": "/assets/products/range-filter-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Source you can read and change"
+    },
+    {
+     "src": "/assets/products/range-filter-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Install in three steps"
+    },
+    {
+     "src": "/assets/products/range-filter-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One alert"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-range-filter-pro-pine": {
+   "og": "/assets/products/range-filter-pro-pine/og.jpg",
+   "id": "tv-range-filter-pro-pine",
+   "slug": "range-filter-pro-pine",
+   "version": null,
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "A range filter ignores a move until it is larger than the market's usual step. That removes much of the noise, but one filter on one chart still cannot tell you whether the larger timeframe agrees. Range Filter Pro adds that check and repeats it across a watchlist.",
+   "html": "<p>A range filter ignores a move until it is larger than the market's usual step. That removes much of the noise, but one filter on one chart still cannot tell you whether the larger timeframe agrees. Range Filter Pro adds that check and repeats it across a watchlist.</p>\n<h2>What you can change</h2>\n<ul>\n<li>Sampling period, multiplier and the price it follows (close, HL2, HLC3 or OHLC4)</li>\n<li>Two presets, 100 x 3 and a quicker 50 x 3, offered as starting points without validation</li>\n<li>A larger timeframe that has to move the same way before an arrow counts</li>\n<li>Bands, shading, candle colours, theme and a colour-blind safe set</li>\n</ul>\n<p>Arrows that fail the timeframe check are not deleted. They shrink to grey dots, so you can judge what the check removed.</p>\n<h2>Reading the scanner</h2>\n<p>Each of the 24 cells names the last arrow and its age in closed bars. A plus sign means the filter in the column to its right runs the same way. Fill in your own symbols first, because the default names may not exist at your data source.</p>\n<h2>How often it speaks</h2>\n<p>At 100 x 3, the author counted roughly 60 arrows a month on 15-minute charts, 15 on hourly charts and 4 on 4-hour charts for currency pairs and gold. On a daily chart it can stay silent for weeks. In a sideways market many arrows lead nowhere, with or without the timeframe check.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/range-filter-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Filter, bands and a panel",
+     "avif": "/assets/products/range-filter-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/range-filter-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "With the scanner script"
+    },
+    {
+     "src": "/assets/products/range-filter-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Symbols and timeframes"
+    },
+    {
+     "src": "/assets/products/range-filter-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A 4h filter, weak arrows greyed"
+    },
+    {
+     "src": "/assets/products/range-filter-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Candles coloured by direction"
+    },
+    {
+     "src": "/assets/products/range-filter-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "The faster preset, light theme"
+    },
+    {
+     "src": "/assets/products/range-filter-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Classic colour set"
+    },
+    {
+     "src": "/assets/products/range-filter-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Colour-blind safe set"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-session-levels-pro-pine": {
+   "og": "/assets/products/session-levels-pro-pine/og.jpg",
+   "id": "tv-session-levels-pro-pine",
+   "slug": "session-levels-pro-pine",
+   "version": "1.0",
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "Most intraday traders redraw the same lines every morning. Session and Pivot Levels Pro draws them from the clock and the price history, and its scanner tells you which of your symbols is sitting next to one.",
+   "html": "<p>Most intraday traders redraw the same lines every morning. Session and Pivot Levels Pro draws them from the clock and the price history, and its scanner tells you which of your symbols is sitting next to one.</p>\n<h2>Levels it can draw</h2>\n<ul>\n<li>Boxes for Asia, London and New York, with midlines, opens and killzones</li>\n<li>Highs and lows of the previous day, week, month, quarter and year</li>\n<li>Pivots in the Traditional, Fibonacci, Camarilla, Woodie and DeMark styles, including pivots price has not returned to</li>\n<li>Zones where several levels crowd together, each with a score</li>\n<li>Average daily range and how much of it today has already used</li>\n</ul>\n<p>Turn on a few groups, not all of them. A chart with every level visible is hard to read.</p>\n<h2>The scanner table</h2>\n<p>One row for each of up to eight symbols: nearest level, distance measured in ATR, pivot range width and the share of the daily range used. It works from closed one-hour bars, so changing the chart timeframe does not change the answer.</p>\n<h2>What the levels are worth</h2>\n<p>Less than many guides suggest. In the author's test over years of data, price held at these levels about as often as at random prices. Use them to plan and to name where price is, not as a reason to enter.</p>\n<h2>Practical notes</h2>\n<p>Session times follow New York, and the trading day runs from 17:00 to 17:00 there. Fakeout marks need a chart of one hour or lower.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/session-levels-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Sessions, pivots and key levels",
+     "avif": "/assets/products/session-levels-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/session-levels-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "8-symbol level scanner"
+    },
+    {
+     "src": "/assets/products/session-levels-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Scored key-level zones"
+    },
+    {
+     "src": "/assets/products/session-levels-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Sessions, killzones and midlines"
+    },
+    {
+     "src": "/assets/products/session-levels-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Overnight-range fakeout marker"
+    },
+    {
+     "src": "/assets/products/session-levels-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Expected range bands"
+    },
+    {
+     "src": "/assets/products/session-levels-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Five pivot types, light theme"
+    },
+    {
+     "src": "/assets/products/session-levels-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Round numbers, five colour sets"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-turtle-channel-pro-pine": {
+   "og": "/assets/products/turtle-channel-pro-pine/og.jpg",
+   "id": "tv-turtle-channel-pro-pine",
+   "slug": "turtle-channel-pro-pine",
+   "version": null,
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "The Turtle rules from the 1980s fit on one page, yet following them by hand means tracking two entry channels, two exits, a volatility stop, add levels and a rule for skipping trades. Turtle Channel Pro keeps that record on the chart.",
+   "html": "<p>The Turtle rules from the 1980s fit on one page, yet following them by hand means tracking two entry channels, two exits, a volatility stop, add levels and a rule for skipping trades. Turtle Channel Pro keeps that record on the chart.</p>\n<h2>The rules it follows</h2>\n<ul>\n<li>System 1 enters on a 20-bar breakout, leaves on a 10-bar one and skips a signal after a winning breakout</li>\n<li>System 2 enters on 55 bars and leaves on 20, with no skipping</li>\n<li>The stop sits 2 N from entry, where N is the average range the original rules used</li>\n<li>Up to three add levels are drawn, half an N apart</li>\n</ul>\n<p>You can use your own lengths, add a small entry buffer or ask for a trend filter.</p>\n<h2>A statistics panel that can disagree with you</h2>\n<p>For breakouts on your chart, the panel counts how often price travelled 1 N in the breakout direction before 1 N against it. It then runs the same count from every bar and says plainly whether breakouts did better. In the author's tests on five markets from 2021 to 2026 they came out about the same.</p>\n<h2>Scanner</h2>\n<p>Up to ten symbols on one timeframe, showing for each system whether a virtual trade is open, its age and its distance from the stop.</p>\n<h2>Limits</h2>\n<p>Nothing is sent to a broker. The trades are drawn only, and spread, commission and slippage are left out. The original rules were written for daily bars, so choose lower timeframes deliberately.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/turtle-channel-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Both Turtle systems on the chart",
+     "avif": "/assets/products/turtle-channel-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/turtle-channel-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "With the scanner script"
+    },
+    {
+     "src": "/assets/products/turtle-channel-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Up to 10 symbols in one table"
+    },
+    {
+     "src": "/assets/products/turtle-channel-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Breakouts against every bar"
+    },
+    {
+     "src": "/assets/products/turtle-channel-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Stops, exits, skipped breakouts"
+    },
+    {
+     "src": "/assets/products/turtle-channel-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "The filtered preset, light theme"
+    },
+    {
+     "src": "/assets/products/turtle-channel-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Plain wick breakout marks"
+    },
+    {
+     "src": "/assets/products/turtle-channel-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Classic colour set"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-ut-bot-pine": {
+   "og": "/assets/products/ut-bot-pine/og.jpg",
+   "id": "tv-ut-bot-pine",
+   "slug": "ut-bot-pine",
+   "version": null,
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "This is UT Bot in its simplest form: one line, two kinds of arrow and no settings window to study. It suits anyone who wants to see what the rule does before deciding whether to use it. The rule in plain words The line trails price at a distance of one average true range, measured over 10 bars.",
+   "html": "<p>This is UT Bot in its simplest form: one line, two kinds of arrow and no settings window to study. It suits anyone who wants to see what the rule does before deciding whether to use it.</p>\n<h2>The rule in plain words</h2>\n<p>The line trails price at a distance of one average true range, measured over 10 bars. While price stays on one side, the line may move closer but never away. When a bar closes on the other side, the line switches over and an arrow is printed.</p>\n<h2>Colours and marks</h2>\n<ul>\n<li>Green line: the close is above it</li>\n<li>Red line: the close is below it</li>\n<li>An arrow only once the bar has finished, and it is never withdrawn</li>\n</ul>\n<h2>Where it struggles</h2>\n<p>A tight trailing line in a sideways market is crossed often. Expect clusters of arrows that go nowhere, and expect fewer on higher timeframes. Renko and range charts are not suitable.</p>\n<h2>Can you change the settings?</h2>\n<p>Not from a menu. The source is open for non-commercial use, though, and the two numbers are easy to find near the top. If you would like inputs, filters or a table of several markets, that is what the paid edition is for.</p>\n<h2>Plan and alerts</h2>\n<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/ut-bot-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A trailing line with arrows",
+     "avif": "/assets/products/ut-bot-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/ut-bot-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "The line ratchets, then flips"
+    },
+    {
+     "src": "/assets/products/ut-bot-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "XAUUSD 15m"
+    },
+    {
+     "src": "/assets/products/ut-bot-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Light chart, EURUSD 1h"
+    },
+    {
+     "src": "/assets/products/ut-bot-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One arrow per cross"
+    },
+    {
+     "src": "/assets/products/ut-bot-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Daily bars"
+    },
+    {
+     "src": "/assets/products/ut-bot-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What the script shows"
+    },
+    {
+     "src": "/assets/products/ut-bot-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "When arrows appear"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-ut-bot-pro-pine": {
+   "og": "/assets/products/ut-bot-pro-pine/og.jpg",
+   "id": "tv-ut-bot-pro-pine",
+   "slug": "ut-bot-pro-pine",
+   "version": null,
+   "listed": "2026-12-28",
+   "updated": "2026-12-28",
+   "lead": "UT Bot is a trailing stop with arrows: when a bar closes through the line, the side flips. UT Bot Pro keeps that rule and adds the parts people usually bolt on afterwards.",
+   "html": "<p>UT Bot is a trailing stop with arrows: when a bar closes through the line, the side flips. UT Bot Pro keeps that rule and adds the parts people usually bolt on afterwards.</p>\n<h2>Added to the basic line</h2>\n<ul>\n<li>Key value and ATR length of your choice, on normal or Heikin Ashi closes</li>\n<li>An EMA filter and a second filter from a larger timeframe</li>\n<li>A stop and a target drawn from the newest arrow and followed until price touches one</li>\n<li>A status panel, themes and candle colouring</li>\n</ul>\n<p>An arrow that a filter turns down stays on the chart as a grey dot.</p>\n<h2>A table for the watchlist</h2>\n<p>Up to six symbols by four timeframes. You see which side of its line each market is on, how long ago it crossed, and a plus sign where the next column agrees. The table can report every new arrow or only those with agreement.</p>\n<h2>About the preset list</h2>\n<p>Presets change the number of arrows, nothing more. The first uses key value 2 on charts up to 15 minutes and 1 above that. None has been validated, and Custom leaves everything to you.</p>\n<h2>Before you rely on it</h2>\n<p>Ranging markets cross the line again and again, and filters only remove some of those crossings. The stop and target are drawings, so the script places no orders. Run the chart script and the table with identical settings, or the two will disagree.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/ut-bot-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Arrows, marks and a panel",
+     "avif": "/assets/products/ut-bot-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/ut-bot-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "With the scanner script"
+    },
+    {
+     "src": "/assets/products/ut-bot-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Symbols and timeframes"
+    },
+    {
+     "src": "/assets/products/ut-bot-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A 4h filter, arrows greyed"
+    },
+    {
+     "src": "/assets/products/ut-bot-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "The EMA filter"
+    },
+    {
+     "src": "/assets/products/ut-bot-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A preset by timeframe"
+    },
+    {
+     "src": "/assets/products/ut-bot-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Candle colouring"
+    },
+    {
+     "src": "/assets/products/ut-bot-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Colour-blind safe set"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-chart-patterns-pine": {
+   "og": "/assets/products/chart-patterns-pine/og.jpg",
+   "id": "tv-chart-patterns-pine",
+   "slug": "chart-patterns-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "This free script looks for nine classic shapes and draws one only when its measurements fit. There is no strictness slider: the same numbers apply to every chart.",
+   "html": "<p>This free script looks for nine classic shapes and draws one only when its measurements fit. There is no strictness slider: the same numbers apply to every chart.</p>\n<h2>What it looks for</h2>\n<ul>\n<li>Ascending, descending and symmetrical triangles</li>\n<li>Rising and falling wedges</li>\n<li>Head and shoulders and the inverted version</li>\n<li>Double tops and double bottoms</li>\n</ul>\n<h2>From shape to breakout</h2>\n<p>Swings are set by a reversal of two ATR, so small wiggles are skipped. A breakout counts only when a candle closes past the line by a tenth of an ATR. Then you see an arrow, a stop level and two targets, at one and two pattern heights. Finished patterns fade, and the newest five stay on the chart.</p>\n<h2>Why it seems slow</h2>\n<p>A swing can only be confirmed after price has turned. The name therefore appears a few bars after the last point of the pattern, sometimes close to the breakout. Any tool that shows it sooner is guessing or redrawing.</p>\n<h2>How far to trust a target</h2>\n<p>A target is a measured distance and nothing else. The free script does not tell you how often such targets were reached on your chart. The paid Chart Pattern Scanner has a history table for that, along with flags, channels and more shapes.</p>\n<h2>Plan and alerts</h2>\n<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/chart-patterns-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Chart patterns, marked for you",
+     "avif": "/assets/products/chart-patterns-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Double tops with their necklines"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Breakout arrow, stop and target"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Double bottoms, found from swings"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Nine pattern types"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "How to read it"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Two settings, one alert"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What moves and what stays"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-chart-patterns-pro-pine": {
+   "og": "/assets/products/chart-patterns-pro-pine/og.jpg",
+   "id": "tv-chart-patterns-pro-pine",
+   "slug": "chart-patterns-pro-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "Two people rarely agree on where a wedge starts. Chart Pattern Scanner applies fixed measurements to confirmed swings instead, for sixteen shapes, and then answers the questions that follow the drawing.",
+   "html": "<p>Two people rarely agree on where a wedge starts. Chart Pattern Scanner applies fixed measurements to confirmed swings instead, for sixteen shapes, and then answers the questions that follow the drawing.</p>\n<h2>Shapes covered</h2>\n<ul>\n<li>Triangles, wedges, flags, pennants, rectangles and channels</li>\n<li>Head and shoulders, upright and inverted</li>\n<li>Double and triple tops and bottoms</li>\n</ul>\n<h2>After the shape is found</h2>\n<p>Each pattern gets a letter. Three things earn a point: enough swings, enough length and enough height against ATR. An A means the shape is clean, and it says nothing about whether the breakout will work. When a candle closes beyond the line, the script draws two targets and a stop level, and a tick or cross tells you if the larger timeframe pointed the same way.</p>\n<h2>The history table</h2>\n<p>For each family it counts how often the first target came before the stop on your chart, next to the same distances measured from earlier bars. Fewer than 20 finished cases and it declines to judge. \"No clear edge\" is a common and useful answer.</p>\n<h2>Table for eight symbols</h2>\n<p>Four timeframes per symbol, showing the newest pattern and whether it has broken out. This is the heaviest part: up to 32 data feeds. If TradingView complains, clear a few symbol rows.</p>\n<h2>Expect patterns to arrive late</h2>\n<p>A swing must be confirmed before it counts, so a pattern appears several bars after its last point.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/chart-patterns-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Graded patterns and a scanner table",
+     "avif": "/assets/products/chart-patterns-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "History table: no clear edge is normal"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Sixteen pattern types"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Grade A to C rates shape, not success"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Table: up to 8 symbols × 4 TFs"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Settings you can change"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What Pro adds"
+    },
+    {
+     "src": "/assets/products/chart-patterns-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Presets, not validated"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-confluence-dashboard-pro-pine": {
+   "og": "/assets/products/confluence-dashboard-pro-pine/og.jpg",
+   "id": "tv-confluence-dashboard-pro-pine",
+   "slug": "confluence-dashboard-pro-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "Some traders check the same five or six indicators on every market before doing anything. Confluence Dashboard Pro does that round for up to 20 symbols and puts one row per market in a table.",
+   "html": "<p>Some traders check the same five or six indicators on every market before doing anything. Confluence Dashboard Pro does that round for up to 20 symbols and puts one row per market in a table.</p>\n<h2>The checks</h2>\n<ul>\n<li>Trend and direction: EMA 200, MACD, RSI against 50</li>\n<li>Strength: ADX, which abstains when the reading is weak</li>\n<li>Trailing lines: SuperTrend, UT Bot and, if you add them, Half Trend and Range Filter</li>\n</ul>\n<p>Each can be switched off, retuned or given up to three votes. With enough votes on one side the row reads BUY or SELL; otherwise it reads WAIT. The table also shows how many closed bars ago that reading last changed.</p>\n<h2>The companion chart script</h2>\n<p>It lists the same checks for the chart in front of you, can draw the lines behind them and repeats the verdict for three other timeframes.</p>\n<h2>Why agreement is not proof</h2>\n<p>All eight checks are computed from the same prices. When a market trends, most of them will agree simply because they measure similar things. The verdict is a count that saves you clicking, not evidence of an edge, and none of the presets has been shown to work better than the others.</p>\n<h2>Good to know</h2>\n<p>There is no free Pine edition of this one. The dashboard uses one timeframe at a time and one data feed per row, so shorter symbol lists load faster.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/confluence-dashboard-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One row per market",
+     "avif": "/assets/products/confluence-dashboard-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/confluence-dashboard-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Checks and marks on your chart"
+    },
+    {
+     "src": "/assets/products/confluence-dashboard-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A 1h table on a 15m chart"
+    },
+    {
+     "src": "/assets/products/confluence-dashboard-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Same checks on 1h and 4h"
+    },
+    {
+     "src": "/assets/products/confluence-dashboard-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Marks where the verdict turns"
+    },
+    {
+     "src": "/assets/products/confluence-dashboard-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Settings you can change"
+    },
+    {
+     "src": "/assets/products/confluence-dashboard-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Eight checks, you pick"
+    },
+    {
+     "src": "/assets/products/confluence-dashboard-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Presets, not validated"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-half-trend-pine": {
+   "og": "/assets/products/half-trend-pine/og.jpg",
+   "id": "tv-half-trend-pine",
+   "slug": "half-trend-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "Half Trend is a line for people who dislike wiggly averages. In an up trend it can only step up or rest, in a down trend only step down or rest, and each change of side prints an arrow. When does it change sides? Two things have to happen.",
+   "html": "<p>Half Trend is a line for people who dislike wiggly averages. In an up trend it can only step up or rest, in a down trend only step down or rest, and each change of side prints an arrow.</p>\n<h2>When does it change sides?</h2>\n<p>Two things have to happen. The last two bars must have moved through the level the line was holding, and the close must be past the previous bar. That small delay keeps single spikes from flipping it.</p>\n<h2>On the chart</h2>\n<ul>\n<li>A green line in an up trend and a red one in a down trend</li>\n<li>Buy and Sell arrows, printed after the bar has closed</li>\n<li>One alert that carries the close and the value of the line</li>\n</ul>\n<h2>The price of a short window</h2>\n<p>Two bars is a fast setting. It reacts quickly, so in a sideways market it swaps sides often and many of those arrows come to nothing. The first arrows appear after 100 bars of history have loaded, and only the newest piece of the line can move while its bar is open.</p>\n<h2>Where the ADX filter went</h2>\n<p>This edition has none. The paid Half Trend ADX Pro uses ADX to thin out weak turns and adds a scanner. Compare both on a sideways stretch of your own chart before paying.</p>\n<h2>Plan and alerts</h2>\n<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/half-trend-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A stepped line, Buy and Sell",
+     "avif": "/assets/products/half-trend-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/half-trend-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A turn up: Buy"
+    },
+    {
+     "src": "/assets/products/half-trend-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "After a turn down: Sell"
+    },
+    {
+     "src": "/assets/products/half-trend-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "From a turn up, the line climbs"
+    },
+    {
+     "src": "/assets/products/half-trend-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "How to read it"
+    },
+    {
+     "src": "/assets/products/half-trend-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Nothing to set up"
+    },
+    {
+     "src": "/assets/products/half-trend-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One alert"
+    },
+    {
+     "src": "/assets/products/half-trend-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What moves, what is final"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-ma-ribbon-pine": {
+   "og": "/assets/products/ma-ribbon-pine/og.jpg",
+   "id": "tv-ma-ribbon-pine",
+   "slug": "ma-ribbon-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "Twelve moving averages on one chart look impressive and are tiring to interpret. This free ribbon does the reading for you and prints the result in a small box.",
+   "html": "<p>Twelve moving averages on one chart look impressive and are tiring to interpret. This free ribbon does the reading for you and prints the result in a small box.</p>\n<h2>The four readings</h2>\n<ul>\n<li>Aligned up: each line is above the next slower one</li>\n<li>Aligned down: the reverse</li>\n<li>Compressed: the whole ribbon fits inside half an ATR</li>\n<li>Tangled: anything else</li>\n</ul>\n<p>Tangled is a real answer too: it says the short and long averages disagree.</p>\n<h2>Choosing the lines</h2>\n<p>Start with the default clouds, EMA 5/12 and 34/50. If you prefer the Guppy method, pick GMMA. There is also a 20-line fan, the familiar 20/50/100/200 group, and a field for 2 to 20 periods of your own. SMA, SMMA and LWMA can replace the EMA.</p>\n<h2>Marks and alert</h2>\n<p>A dot appears where the slowest cloud changes colour. The single alert covers both that and a new alignment, always after the bar has closed.</p>\n<h2>Keep in mind</h2>\n<p>Slow averages reach alignment late. The reading tells you that a trend has existed for a while, not that it will continue. Higher-timeframe clouds and a table of symbols are in MA Ribbon Scanner.</p>\n<h2>Plan and alerts</h2>\n<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/ma-ribbon-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A moving average ribbon, EMA clouds",
+     "avif": "/assets/products/ma-ribbon-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Green while the fast line is above"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A dot where the slow cloud flips"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Red while the fast line is below"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "The ribbon, in words"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Pick your lines"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One alert"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What moves and what stays"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-ma-ribbon-pro-pine": {
+   "og": "/assets/products/ma-ribbon-pro-pine/og.jpg",
+   "id": "tv-ma-ribbon-pro-pine",
+   "slug": "ma-ribbon-pro-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "A ribbon is only useful if you can read it quickly. MA Ribbon Scanner turns the picture into one of a few states, aligned up, aligned down, compressed or tangled, and gives it a width score, first for your chart and then for a watchlist.",
+   "html": "<p>A ribbon is only useful if you can read it quickly. MA Ribbon Scanner turns the picture into one of a few states, aligned up, aligned down, compressed or tangled, and gives it a width score, first for your chart and then for a watchlist.</p>\n<h2>Ribbons included</h2>\n<ul>\n<li>EMA clouds such as 5/12 with 34/50, and a five-cloud set running up to 180/200</li>\n<li>GMMA, the twelve-line Guppy ribbon</li>\n<li>A dense ribbon from 5 to 100, and the common 20/50/100/200 group</li>\n<li>Your own periods, using SMA, EMA, SMMA, LWMA, Hull, DEMA or TEMA</li>\n</ul>\n<h2>Marks worth knowing</h2>\n<p>A dot shows the slowest cloud changing side. An arrow shows the fast lines dipping into the slow ones and coming out again. A diamond shows a narrow ribbon opening into order. A separate trend pullback layer, with its own zone box, can be added on top.</p>\n<h2>Table</h2>\n<p>Up to eight symbols on three timeframes, with the state and score in each cell. A new alignment is coloured more strongly than an old one.</p>\n<h2>What has not been tested</h2>\n<p>The author has not tested the states, marks or pullbacks as trading rules and says so. Averages describe the past, and by the time every line is in order the move may be well advanced. The table asks TradingView for up to 24 data feeds, so give it a moment to load.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/ma-ribbon-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "H1 cloud, squeeze marks and rows",
+     "avif": "/assets/products/ma-ribbon-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Ribbon table, up to 8 symbols × 3 TFs"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "The H1 cloud on a 15m chart"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Trend pullback preset, 4h chart"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A triangle and its zone box"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Dashboard rows"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Settings you can change"
+    },
+    {
+     "src": "/assets/products/ma-ribbon-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What Pro adds"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-session-va-profile-pine": {
+   "og": "/assets/products/session-va-profile-pine/og.jpg",
+   "id": "tv-session-va-profile-pine",
+   "slug": "session-va-profile-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "A price chart tells you where the market went. A volume profile tells you where it spent its business. This free script draws one per day or per week and carries the last session's key prices into the present.",
+   "html": "<p>A price chart tells you where the market went. A volume profile tells you where it spent its business. This free script draws one per day or per week and carries the last session's key prices into the present.</p>\n<h2>The three prices</h2>\n<ul>\n<li>POC, the row with the most volume</li>\n<li>VAH, the top of the range that held 70% of it</li>\n<li>VAL, the bottom of that range</li>\n</ul>\n<p>You see them for the last three finished sessions, plus a lighter profile marked as forming for the current one. The previous session's three prices run on to the right edge with their values.</p>\n<h2>Choosing the day</h2>\n<p>Crypto days are cut at midnight UTC. For other markets the default is the Athens clock, because its midnight matches the 17:00 New York close for most of the year. You can choose another zone.</p>\n<h2>How exact is it?</h2>\n<p>It is an estimate. Each bar's volume is shared evenly across its range, so a 5-minute chart gives a finer profile than an hourly one for the same day. Forex volume is normally a tick count.</p>\n<h2>Free or paid?</h2>\n<p>Stay with this one for daily and weekly value areas. Session VA Profile Pro adds custom hours, untouched points of control, statistics and a scanner.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/session-va-profile-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Where the volume traded",
+     "avif": "/assets/products/session-va-profile-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "POC and the value area"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Previous levels carried forward"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Today's profile, forming"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A profile for each session"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "How to read it"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "About the volume"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Few settings, one alert"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-session-va-profile-pro-pine": {
+   "og": "/assets/products/session-va-profile-pro-pine/og.jpg",
+   "id": "tv-session-va-profile-pro-pine",
+   "slug": "session-va-profile-pro-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "A session profile shows where trading piled up and where it hurried through. Session VA Profile Pro draws one for each day, week or set of hours, and keeps track of what later sessions do with those prices.",
+   "html": "<p>A session profile shows where trading piled up and where it hurried through. Session VA Profile Pro draws one for each day, week or set of hours, and keeps track of what later sessions do with those prices.</p>\n<h2>More than the basic profile</h2>\n<ul>\n<li>The point of control as it moves during the session</li>\n<li>Earlier points of control that no candle has touched since</li>\n<li>Single prints, the thin rows only one candle crossed</li>\n<li>A profile between two times you pick, one for the last N bars, and a composite of recent sessions</li>\n<li>Weighting by time spent at a price as well as by volume</li>\n</ul>\n<h2>Session statistics</h2>\n<p>A small table counts how often a session opened inside the previous value area, reached the previous point of control or finished inside the area. It covers the history loaded on your chart and is not a forecast.</p>\n<h2>Scanner</h2>\n<p>Eight symbols on three timeframes, each cell stating where the last close stands against the previous value area: above, below, or inside on either side of the point of control.</p>\n<h2>Check your volume first</h2>\n<p>Forex and CFD feeds usually report tick volume, a count of price changes. The profile is still consistent with itself, but it is not traded size, and a symbol with no volume at all shows nothing. Drawing limits on TradingView also mean that more rows leave room for fewer sessions.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/session-va-profile-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Developing and rolling levels",
+     "avif": "/assets/products/session-va-profile-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Value area scanner table"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Developing POC, as dots"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Rolling profile, last 200 bars"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Statistics of past sessions"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Settings you can change"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What Pro adds"
+    },
+    {
+     "src": "/assets/products/session-va-profile-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Presets, not validated"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-smooth-ma-pine": {
+   "og": "/assets/products/smooth-ma-pine/og.jpg",
+   "id": "tv-smooth-ma-pine",
+   "slug": "smooth-ma-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "If you want one clean line instead of a crowded chart, this free script gives you a choice of eleven averages, a colour for direction and a dot at each turn. Which average should you try?",
+   "html": "<p>If you want one clean line instead of a crowded chart, this free script gives you a choice of eleven averages, a colour for direction and a dot at each turn.</p>\n<h2>Which average should you try?</h2>\n<ul>\n<li>Hull is quick and still smooth, and is the default at 55 bars</li>\n<li>McGinley changes its speed with the market</li>\n<li>ALMA and T3 are calmer and react later</li>\n<li>Kalman tracks a level and a velocity, and ignores the length setting</li>\n<li>SMA, EMA and LWMA are there for comparison</li>\n</ul>\n<p>There is no best one. Put two copies on the chart, look at the same turning point and see which delay you can live with.</p>\n<h2>Reading the colour</h2>\n<p>Green says the line is higher than it was a bar ago. Red says it is not. The dot marks the first finished bar in the new colour, and the 30 most recent dots are kept.</p>\n<h2>What it cannot do</h2>\n<p>A moving average is a summary of prices that have already printed. A new colour confirms that something has happened, and in a flat market it will change often. Several lines, a flat zone and other timeframes are part of the paid Smooth MA Scanner.</p>\n<h2>Plan and alerts</h2>\n<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/smooth-ma-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One smooth line, green or red",
+     "avif": "/assets/products/smooth-ma-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Green while the line rises"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A dot where it turns"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Red while the line falls"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Eleven averages"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Three settings"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What moves and what stays"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One alert"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-smooth-ma-pro-pine": {
+   "og": "/assets/products/smooth-ma-pro-pine/og.jpg",
+   "id": "tv-smooth-ma-pro-pine",
+   "slug": "smooth-ma-pro-pine",
+   "version": null,
+   "listed": "2026-12-29",
+   "updated": "2026-12-29",
+   "lead": "Smoothing always costs delay. Hull, McGinley, T3 and Kalman lines each make that trade differently, and Smooth MA Scanner lets you put up to three of them on one chart and compare their slope across a watchlist.",
+   "html": "<p>Smoothing always costs delay. Hull, McGinley, T3 and Kalman lines each make that trade differently, and Smooth MA Scanner lets you put up to three of them on one chart and compare their slope across a watchlist.</p>\n<h2>Lines and timeframes</h2>\n<ul>\n<li>Eleven averages, chosen separately for each line</li>\n<li>Any line can come from a larger timeframe, using that timeframe's finished bars</li>\n<li>The first line has three strengths of colour and turns grey when its slope is close to flat</li>\n<li>Dots for turns of line 1 and arrows where it crosses line 2</li>\n</ul>\n<p>By default you get Hull 55, a McGinley 14 from the 4-hour chart, and an EMA 200 you can switch on.</p>\n<h2>The Kalman option</h2>\n<p>A Kalman filter predicts the next close, so the script can draw a band around its own prediction. Closes outside that band get a small square, and the panel counts them over 20 bars. This works only when line 1 uses the chart's own timeframe.</p>\n<h2>The slope table</h2>\n<p>Eight symbols on three timeframes, with direction and the number of closed bars since the last turn.</p>\n<h2>An honest result</h2>\n<p>The author compared Kalman turns with an ordinary EMA of equal delay on six markets and found nothing extra in them. Choose a line because it is easier to read, not because it predicts. Turns and crosses have not been tested as trading rules.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/smooth-ma-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Two lines, a band and a table",
+     "avif": "/assets/products/smooth-ma-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Kalman band with breach marks"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "A 4h line on a 15m chart"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Strength shades, grey when flat"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Slope table, up to 8 symbols × 3 TFs"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Settings you can change"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "What Pro adds"
+    },
+    {
+     "src": "/assets/products/smooth-ma-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Presets, not validated"
+    }
+   ],
+   "source": "gumroad-pine"
   }
  }
 }

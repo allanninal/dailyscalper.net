@@ -1,0 +1,17 @@
+<p>Smoothing always costs delay. Hull, McGinley, T3 and Kalman lines each make that trade differently, and Smooth MA Scanner lets you put up to three of them on one chart and compare their slope across a watchlist.</p>
+<h2>Lines and timeframes</h2>
+<ul>
+<li>Eleven averages, chosen separately for each line</li>
+<li>Any line can come from a larger timeframe, using that timeframe's finished bars</li>
+<li>The first line has three strengths of colour and turns grey when its slope is close to flat</li>
+<li>Dots for turns of line 1 and arrows where it crosses line 2</li>
+</ul>
+<p>By default you get Hull 55, a McGinley 14 from the 4-hour chart, and an EMA 200 you can switch on.</p>
+<h2>The Kalman option</h2>
+<p>A Kalman filter predicts the next close, so the script can draw a band around its own prediction. Closes outside that band get a small square, and the panel counts them over 20 bars. This works only when line 1 uses the chart's own timeframe.</p>
+<h2>The slope table</h2>
+<p>Eight symbols on three timeframes, with direction and the number of closed bars since the last turn.</p>
+<h2>An honest result</h2>
+<p>The author compared Kalman turns with an ordinary EMA of equal delay on six markets and found nothing extra in them. Choose a line because it is easier to read, not because it predicts. Turns and crosses have not been tested as trading rules.</p>
+<h2>Plan and alerts</h2>
+<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>

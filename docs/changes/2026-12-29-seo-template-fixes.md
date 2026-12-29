@@ -131,6 +131,27 @@ MetaTrader editions files was changed, on four edition pages. The family page an
   24 December, because no changelog entry was added.
 - Unit tests: 51 pass, 0 fail, 1 skip, the same as before.
 
+## 20 new Pine pages with their own text (2026-12-29, evening)
+
+Twenty TradingView (Pine Script) products that went live on Gumroad on 28 and 29 December now have a page under `/tools/`:
+
+- Paid: Linear Regression Pro, Session and Pivot Levels Pro, Range Filter Pro, Turtle Channel Pro, UT Bot Pro, Half Trend ADX Pro,
+  Smooth MA Scanner, MA Ribbon Scanner, Chart Pattern Scanner, Session VA Profile Pro, Confluence Dashboard Pro.
+- Free: UT Bot, Range Filter, Donchian Channel, Linear Regression Channel, Smooth MA Signals, MA Ribbon Signals, Chart Pattern
+  Signal Alerts, Session VA Profile, Half Trend Signals.
+
+How it was done:
+
+- `data/pine-own/<slug>.html` holds text written for this site. The importer uses it before any Gumroad text, and `--fetch-live`
+  skips those products. Measured with `scripts/content-gates.mjs`: at most 6.3% of the 5-word runs match the store text (limit
+  30%), and at least 168 unique words per page (minimum 150).
+- `scripts/import-products.py --new-pine` adds only Pine products that have no entry yet. No existing entry in
+  `data/products.json` changed, so no unreleased listing text or screenshot was read in.
+- `data/catalog.json` was refreshed from allanninal.dev: 253 editions, 118 free, 79 for TradingView. The free Pine pages of these
+  families now show what their paid edition adds, and Session Levels points at Session and Pivot Levels Pro.
+- The new pages have no version line: `data/pine-versions.json` was not refreshed.
+- Unit tests: 51 pass, 0 fail, 1 skip, the same as before. The browser layout tests were not run: the page template did not change.
+
 ## Rollback
 
 Revert the commit and push; nothing outside this repository changed, apart from the IndexNow ping.

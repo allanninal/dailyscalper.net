@@ -16,8 +16,10 @@ Per MQL5 product id (from title.txt "MQL5 ID: n"):
   avif         an AVIF copy of each product's first screenshot, kept only when it is at least 10% smaller than the WebP
   --enrich     versions and AVIF copies only, on the existing data/products.json (no listing text is re-read)
   --no-avif    skip the AVIF encoding (with --enrich it takes seconds)
+  --new-pine   add only the Pine products that have no entry in data/products.json yet; every existing entry stays as it is
 Pine Script products (TradingView, sold on Gumroad) are a second source, same page template (SEO audit 2026-12-22):
-  description  the Gumroad listing text: ~/Projects/gumroad-products/pine/descriptions/src/<slug>.html; when a listing has no local
+  description  this site's own text, data/pine-own/<slug>.html, when there is one (every Pine page added since 2026-12-29: the page
+               must not repeat the store text); older pages: the Gumroad listing text, ~/Projects/gumroad-products/pine/descriptions/src/<slug>.html; when a listing has no local
                copy, data/pine-live/<slug>.html (a read-only copy of the live Gumroad description, refresh with --fetch-live)
   screenshots  covers/out/<slug>/cover-NN.png (up to 8), with each cover's caption from covers/specs/<slug>.json as alt text
   updated      the newer of the Gumroad created_at date and the description file's date
@@ -253,6 +255,8 @@ def gumroad_rows():
 
 
 PINE = HOME / "gumroad-products" / "pine"
+OWN_DIR = SITE / "data" / "pine-own"
+NEW_PINE = "--new-pine" in sys.argv
 if "--enrich" in sys.argv:
     existing = json.loads((SITE / "data" / "products.json").read_text())["products"]
     enrich(existing); save(existing)
@@ -260,7 +264,8 @@ if "--enrich" in sys.argv:
                       "avif": sum(1 for p in existing.values() for x in p["shots"] if "avif" in x)}))
     sys.exit(0)
 
-products, missing, extra = {}, [], sorted(set(bundles) - set(catalogue))
+kept = json.loads((SITE / "data" / "products.json").read_text())["products"] if NEW_PINE else {}
+products, missing, extra = dict(kept), [], sorted(set(bundles) - set(catalogue))
 OUT_IMG.mkdir(parents=True, exist_ok=True)
 
 
@@ -272,7 +277,7 @@ def make_og(first, d):
     return f"/assets/products/{d.name}/og.jpg" if o.exists() and first is not None else None
 
 
-for pid in catalogue:
+for pid in [] if NEW_PINE else catalogue:
     # same-day bundles (upload-2026-12-20 and upload-1.1-2026-12-20): the higher version wins, then the folder name
     bl = sorted(bundles.get(pid, []), key=lambda b: (b["date"], vkey(b["version"]), b["dir"].parent.name))
     if not bl: missing.append(pid); continue
@@ -312,7 +317,7 @@ LIVE_DIR = SITE / "data" / "pine-live"
 if "--fetch-live" in sys.argv:  # read-only: Gumroad CLI `products view`; only for listings with no local description
     LIVE_DIR.mkdir(exist_ok=True)
     for slug, r in gumroad_rows().items():
-        if not (PINE / "descriptions" / "src" / f"{slug}.html").exists():
+        if not (OWN_DIR / f"{slug}.html").exists() and not (PINE / "descriptions" / "src" / f"{slug}.html").exists():
             out = subprocess.run(["gumroad", "products", "view", "--non-interactive", "--json", "--", r["id"]], capture_output=True, text=True, check=True).stdout
             d = json.loads(out); d = d.get("product", d)
             (LIVE_DIR / f"{slug}.html").write_text(d["description"].strip() + "\n")
@@ -334,10 +339,12 @@ def spec_captions(slug):
 import datetime
 pine_rows = gumroad_rows()
 pine_missing = []
-pine_pages.update(slug for slug in tv_slugs if slug in pine_rows and ((PINE / "descriptions" / "src" / f"{slug}.html").exists() or (LIVE_DIR / f"{slug}.html").exists()))
+pine_pages.update(slug for slug in tv_slugs if slug in pine_rows and ((OWN_DIR / f"{slug}.html").exists() or (PINE / "descriptions" / "src" / f"{slug}.html").exists() or (LIVE_DIR / f"{slug}.html").exists()))
 for slug, cid in tv_slugs.items():
+    if cid in kept: continue
     if slug not in pine_pages: pine_missing.append(slug); continue
-    src = PINE / "descriptions" / "src" / f"{slug}.html"
+    src = OWN_DIR / f"{slug}.html"
+    if not src.exists(): src = PINE / "descriptions" / "src" / f"{slug}.html"
     if not src.exists(): src = LIVE_DIR / f"{slug}.html"
     desc = clean(src.read_text(errors="ignore"))
     created = (pine_rows[slug].get("created_at") or "")[:10] or "0000-00-00"
@@ -358,7 +365,7 @@ for slug, cid in tv_slugs.items():
     products[cid] = {"og": og, "id": cid, "slug": slug, "version": None, "listed": created, "updated": max(created, mtime), "lead": first_text(desc),
                      "html": desc, "shots": outs, "source": "gumroad-pine"}
 
-enrich(products); save(products)
+enrich({k: v for k, v in products.items() if k not in kept}); save(products)
 print(json.dumps({"catalogue": len(catalogue), "imported": len(products), "no_local_bundle": missing, "pine_pages": len(pine_pages), "pine_without_description": pine_missing,
                   "no_version": sum(1 for p in products.values() if not p["version"]),
                   "local_not_in_catalogue": extra, "screenshots": sum(len(p["shots"]) for p in products.values())}))

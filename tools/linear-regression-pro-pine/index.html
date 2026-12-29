@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Linear Regression Pro indicator for TradingView</title>
+    <meta name="description" content="Linear Regression Pro for TradingView: 55 USD indicator. A regression channel whose length can follow the closest fit, with log price.">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/linear-regression-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="DailyScalper">
+    <meta property="og:title" content="Linear Regression Pro indicator for TradingView">
+    <meta property="og:description" content="Linear Regression Pro for TradingView: 55 USD indicator. A regression channel whose length can follow the closest fit, with log price.">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/linear-regression-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/linear-regression-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Linear Regression Pro for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/linear-regression-pro-pine/og.jpg">
+    <meta name="robots" content="max-snippet:-1, max-image-preview:large">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Free trading education (a 28-lesson video course and step-by-step guides), daily educational trade setups with every result tracked, and MT4, MT5 and Pine Script indicators and tools.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Linear Regression Pro for TradingView","item":"https://www.dailyscalper.net/tools/linear-regression-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/linear-regression-pro-pine/#app","name":"Linear Regression Pro for TradingView","description":"A regression channel answers one question: how straight has this market been, and how far from that straight line is price now? The answer depends on the window.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-28","dateModified":"2026-12-28","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/linear-regression-pro-pine","offers":{"@type":"Offer","price":"55","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/linear-regression-pro-pine"},"image":"https://www.allanninal.dev/mql5/assets/linear-regression-scanner.png","screenshot":"https://www.dailyscalper.net/assets/products/linear-regression-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/linear-regression-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#linear-regression-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="https://www.allanninal.dev/mql5/assets/linear-regression-scanner.png" alt="Linear Regression Pro for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Linear Regression Pro for TradingView</h1>
+    </div>
+    <p class="lede" style="margin-top:1rem">A regression channel whose length can follow the closest fit, with log price, an oscillator and a higher-timeframe channel, plus a scanner of up to 6 symbols on 4 timeframes.</p>
+    <div class="table-scroll facts"><table class="ledger table-text product-table fact-table"><tbody><tr><th scope="row">Platform</th><td>TradingView</td></tr><tr><th scope="row">File type</th><td>Pine Script v6 source (.pine)</td></tr><tr><th scope="row">Price</th><td>55 USD</td></tr><tr><th scope="row">Updated</th><td><time datetime="2026-12-28">2026-12-28</time></td></tr><tr><th scope="row">Store</th><td><a href="https://thecalmdeskco.gumroad.com/l/linear-regression-pro-pine" target="_blank" rel="noopener">Gumroad</a></td></tr></tbody></table></div>
+    <p style="margin-top:0.75rem">This is the paid TradingView edition of the Linear Regression Channel family. The free one on the same platform is Linear Regression Channel. The family is also made for MetaTrader 5 and MetaTrader 4.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Install: paste the source into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/linear-regression-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/linear-regression-pine/">Free edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/linear-regression-pro-pine/cover-01.webp"><picture><source type="image/avif" srcset="/assets/products/linear-regression-pro-pine/cover-01.avif"><img src="/assets/products/linear-regression-pro-pine/cover-01.webp" alt="Linear Regression Pro for TradingView: Regression channel and oscillator" width="1200" height="675" loading="eager"></picture></a><figcaption>Regression channel and oscillator</figcaption></figure>
+      <figure><a href="/assets/products/linear-regression-pro-pine/cover-02.webp"><img src="/assets/products/linear-regression-pro-pine/cover-02.webp" alt="Linear Regression Pro for TradingView: With the scanner script" width="1200" height="675" loading="lazy"></a><figcaption>With the scanner script</figcaption></figure>
+      <figure><a href="/assets/products/linear-regression-pro-pine/cover-03.webp"><img src="/assets/products/linear-regression-pro-pine/cover-03.webp" alt="Linear Regression Pro for TradingView: Log price, 150 bars" width="1200" height="675" loading="lazy"></a><figcaption>Log price, 150 bars</figcaption></figure>
+      <figure><a href="/assets/products/linear-regression-pro-pine/cover-04.webp"><img src="/assets/products/linear-regression-pro-pine/cover-04.webp" alt="Linear Regression Pro for TradingView: A 4h channel on a 15m chart" width="1200" height="675" loading="lazy"></a><figcaption>A 4h channel on a 15m chart</figcaption></figure>
+      <figure><a href="/assets/products/linear-regression-pro-pine/cover-05.webp"><img src="/assets/products/linear-regression-pro-pine/cover-05.webp" alt="Linear Regression Pro for TradingView: Filters and blue / orange" width="1200" height="675" loading="lazy"></a><figcaption>Filters and blue / orange</figcaption></figure>
+      <figure><a href="/assets/products/linear-regression-pro-pine/cover-06.webp"><img src="/assets/products/linear-regression-pro-pine/cover-06.webp" alt="Linear Regression Pro for TradingView on a light chart: chart, XAUUSD 4h" width="1200" height="675" loading="lazy"></a><figcaption>Light chart, XAUUSD 4h</figcaption></figure>
+      <figure><a href="/assets/products/linear-regression-pro-pine/cover-07.webp"><img src="/assets/products/linear-regression-pro-pine/cover-07.webp" alt="Linear Regression Pro for TradingView: What Pro adds" width="1200" height="675" loading="lazy"></a><figcaption>What Pro adds</figcaption></figure>
+      <figure><a href="/assets/products/linear-regression-pro-pine/cover-08.webp"><img src="/assets/products/linear-regression-pro-pine/cover-08.webp" alt="Linear Regression Pro for TradingView: Three starting settings" width="1200" height="675" loading="lazy"></a><figcaption>Three starting settings</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p>A regression channel answers one question: how straight has this market been, and how far from that straight line is price now? The answer depends on the window. Linear Regression Pro can compare six window lengths on every closed bar and keep the one that fits best, and it always prints which length is in use.</p>
+<h2>On the chart</h2>
+<ul>
+<li>The fitted line with bands at 1, 2 and 3 standard deviations, or a width you set</li>
+<li>A panel with R2, slope and where the last close sits inside the band</li>
+<li>The channel of a larger timeframe, taken from finished bars and switched off until you want it</li>
+<li>A separate pane that plots each close as a distance from its own line</li>
+<li>A choice of ordinary or log price; log suits crypto and charts that span years</li>
+</ul>
+<h2>In the scanner</h2>
+<p>Six symbols by four timeframes. A cell gives the distance from the line in standard deviations, and its colour fades to grey when the fit is too poor to call a trend.</p>
+<h2>Read this before using it</h2>
+<p>Every regression channel is refitted as bars arrive, so yesterday's lines will not be where you saw them. Only the recorded path, the oscillator and the circles and arrows stay fixed. The author tested trading the band and it did no better than picking bars at random, so treat the channel as a description. Its three presets are starting points, not tested settings.</p>
+<h2>Do you need the paid one?</h2>
+<p>The free channel is enough if you watch one chart and are happy with 100 bars and 2 deviations. Pay for this one if you want the length chosen for you or need to watch several markets.</p>
+<h2>Plan and alerts</h2>
+<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Linear Regression Pro for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/linear-regression-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="trend|channels" data-seq="217329" data-name="linear regression channel for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/linear-regression-channel-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/linear-regression-pine/">Linear Regression Channel for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Channels</span></div>
+          </div>
+        </div>
+        <p style="margin:0">The straight line that fits the last 100 closed bars, a band 2 standard deviations wide, the R2 of the fit, and one alert.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/linear-regression-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/linear-regression-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="35" data-types="channels|multi-timeframe|multicurrency" data-seq="219613" data-name="linear regression scanner">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/linear-regression-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/linear-regression-scanner/">Linear Regression Scanner</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">35 USD</span><span class="tag tag--type">Channels</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds a best-fit length choice, lines at 1, 2 and 3 standard deviations, a dashed extension, the channel of a higher timeframe, a scanner panel for up to 40 symbols on four timeframes and a small position oscillator.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/linear-regression-scanner/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/219613" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="35" data-types="channels|multi-timeframe|multicurrency" data-seq="219615" data-name="linear regression scanner mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="https://www.allanninal.dev/mql5/assets/linear-regression-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/linear-regression-scanner-mt4/">Linear Regression Scanner MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">35 USD</span><span class="tag tag--type">Channels</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Pro adds a best-fit length choice, lines at 1, 2 and 3 standard deviations, a dashed extension, the channel of a higher timeframe, a scanner panel for up to 40 symbols on four timeframes and a small position oscillator.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/linear-regression-scanner-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/219615" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals or financial advice; their results come from a demo account. DailyScalper does not
+      manage money or hold client funds.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to FXVM (forex VPS) are affiliate links: if you buy through them we
+      may earn a commission, at no extra cost to you. The tools on /tools/ are the author's own products.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

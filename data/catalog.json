@@ -61,7 +61,14 @@
     "Buy or sell side and the number of closed bars since the last arrow, per cell",
     "One alert for new arrows across the list",
     "A click on a cell opens that chart"
-   ]
+   ],
+   "pine_extras": [
+    "Your own key value, ATR length and Heikin Ashi source",
+    "An EMA filter and a higher-timeframe filter",
+    "Stop and target marks",
+    "A scanner of 6 symbols on 4 timeframes"
+   ],
+   "pine_pro": "tv-ut-bot-pro-pine"
   },
   {
    "id": "confluence-signal-alerts",
@@ -83,7 +90,14 @@
    "kind": "indicator",
    "logo": "half-trend-adx",
    "page": null,
-   "text": "A Half Trend line with buy and sell arrows on the bar where the trend turns, an optional ATR channel, and an ADX filter that skips weak trends. Alerts on closed bars; starting settings for M15 to D1."
+   "text": "A Half Trend line with buy and sell arrows on the bar where the trend turns, an optional ATR channel, and an ADX filter that skips weak trends. Alerts on closed bars; starting settings for M15 to D1.",
+   "pine_extras": [
+    "An ADX filter for the arrows",
+    "A higher-timeframe filter and an ATR channel",
+    "A scanner of 6 symbols on 4 timeframes",
+    "A status panel and your own settings"
+   ],
+   "pine_pro": "tv-half-trend-adx-pro-pine"
   },
   {
    "id": "supertrend-signal-alerts",
@@ -223,7 +237,14 @@
     "Direction and bars since the last turn, per cell",
     "A mark where the higher timeframe agrees",
     "Alerts on new turns"
-   ]
+   ],
+   "pine_extras": [
+    "Your own period, multiplier and price source",
+    "A higher-timeframe filter and range bands",
+    "A scanner of 6 symbols on 4 timeframes",
+    "A status panel and more alerts"
+   ],
+   "pine_pro": "tv-range-filter-pro-pine"
   },
   {
    "id": "sequential-countdown",
@@ -321,7 +342,14 @@
     "N, the 2N stop, add levels and unit size at your risk",
     "A statistics panel with a computed verdict",
     "A scanner of both systems on up to 40 symbols"
-   ]
+   ],
+   "pine_extras": [
+    "Both Turtle systems as virtual trades",
+    "The 2 N stop and add levels",
+    "A statistics panel compared with every bar",
+    "A scanner of up to 10 symbols"
+   ],
+   "pine_pro": "tv-turtle-channel-pro-pine"
   },
   {
    "id": "opening-range-levels",
@@ -400,7 +428,14 @@
     "Higher-timeframe agreement",
     "How often each pattern family reached its first target on your chart",
     "A scanner of up to 40 symbols and four timeframes"
-   ]
+   ],
+   "pine_extras": [
+    "Flags, pennants, rectangles, channels and triple tops and bottoms",
+    "A grade for each shape and the higher timeframe's pattern",
+    "A history table for the chart",
+    "A table of 8 symbols on 4 timeframes"
+   ],
+   "pine_pro": "tv-chart-patterns-pro-pine"
   },
   {
    "id": "qqe-signals",
@@ -437,11 +472,12 @@
     "A scanner of up to 20 symbols"
    ],
    "pine_extras": [
-    "Smart money zones",
-    "Scored setups",
-    "A table of up to 8 symbols with sessions"
+    "Pivot points in five types, up to yearly",
+    "Key-level zones with a score",
+    "Average daily range and expected range bands",
+    "A scanner of the nearest level on up to 8 symbols"
    ],
-   "pine_pro": "tv-smc-session-pro-pine"
+   "pine_pro": "tv-session-levels-pro-pine"
   },
   {
    "id": "squeeze-momentum-signals",
@@ -538,7 +574,14 @@
     "A Hull-Suite-style band and optional candle colours",
     "Dashboard rows and a slope scanner of symbols and timeframes",
     "A Kalman innovation band, adaptive noise and two Kalman presets"
-   ]
+   ],
+   "pine_extras": [
+    "Up to three lines, each on its own timeframe",
+    "A Kalman band with marks for closes outside it",
+    "A flat zone and three strength shades",
+    "A table of 8 symbols on 3 timeframes"
+   ],
+   "pine_pro": "tv-smooth-ma-pro-pine"
   },
   {
    "id": "chandelier-exit-signals",
@@ -574,7 +617,14 @@
     "The slowest cloud of a higher timeframe",
     "Pullback and squeeze-to-expansion marks",
     "A scanner of the ribbon state on other symbols and timeframes"
-   ]
+   ],
+   "pine_extras": [
+    "Up to five graded clouds, and Hull, DEMA and TEMA",
+    "A higher-timeframe cloud",
+    "Pullback and squeeze marks",
+    "A table of 8 symbols on 3 timeframes"
+   ],
+   "pine_pro": "tv-ma-ribbon-pro-pine"
   },
   {
    "id": "anchored-vwap-bands-signals",
@@ -610,7 +660,14 @@
     "Developing POC and untouched POCs",
     "Session statistics",
     "A scanner against each symbol's previous value area"
-   ]
+   ],
+   "pine_extras": [
+    "Developing levels, untouched POCs and single prints",
+    "Fixed-range, rolling and composite profiles",
+    "A time-count (TPO) weight and session statistics",
+    "A scanner of 8 symbols on 3 timeframes"
+   ],
+   "pine_pro": "tv-session-va-profile-pro-pine"
   },
   {
    "id": "htf-candle-sweep-signals",
@@ -815,7 +872,14 @@
     "The channel of a higher timeframe",
     "A scanner of up to 40 symbols on four timeframes",
     "A small position oscillator"
-   ]
+   ],
+   "pine_extras": [
+    "A length chosen by the closest fit, and log price",
+    "Lines at 1 and 3 standard deviations and a regression oscillator",
+    "A higher-timeframe channel",
+    "A scanner of 6 symbols on 4 timeframes"
+   ],
+   "pine_pro": "tv-linear-regression-pro-pine"
   }
  ],
  "editions": [
@@ -6342,17 +6406,501 @@
    "page": null,
    "seq": 217305,
    "detail": "https://www.dailyscalper.net/tools/signal-trader-pro-pine/"
+  },
+  {
+   "id": "tv-donchian-channel-pine",
+   "name": "Donchian Channel for TradingView",
+   "family": "donchian-channel-signals",
+   "family_name": "Donchian Channel Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/donchian-channel-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Levels"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "donchian-channel-signals",
+   "text": "The highest high and lowest low of the last 20 bars with a midline, an arrow on the first close outside the channel, and one alert.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-half-trend-adx-pro-pine",
+   "name": "Half Trend ADX Pro for TradingView",
+   "family": "half-trend-adx",
+   "family_name": "Half Trend ADX",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 55,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/half-trend-adx-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "half-trend-adx",
+   "text": "The Half Trend line with arrows only where ADX shows enough trend strength, plus a scanner of up to 6 symbols on 4 timeframes.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-linear-regression-pine",
+   "name": "Linear Regression Channel for TradingView",
+   "family": "linear-regression-channel-signals",
+   "family_name": "Linear Regression Channel",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/linear-regression-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Channels"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "linear-regression-channel-signals",
+   "text": "The straight line that fits the last 100 closed bars, a band 2 standard deviations wide, the R2 of the fit, and one alert.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-linear-regression-pro-pine",
+   "name": "Linear Regression Pro for TradingView",
+   "family": "linear-regression-channel-signals",
+   "family_name": "Linear Regression Channel",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 55,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/linear-regression-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Channels",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "linear-regression-scanner",
+   "text": "A regression channel whose length can follow the closest fit, with log price, an oscillator and a higher-timeframe channel, plus a scanner of up to 6 symbols on 4 timeframes.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-range-filter-pine",
+   "name": "Range Filter for TradingView",
+   "family": "range-filter-signals",
+   "family_name": "Range Filter Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/range-filter-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "range-filter-signals",
+   "text": "A line that stays flat until price moves further than its usual bar-to-bar change, with BUY and SELL arrows on closed bars and one alert.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-range-filter-pro-pine",
+   "name": "Range Filter Pro for TradingView",
+   "family": "range-filter-signals",
+   "family_name": "Range Filter Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/range-filter-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "range-filter-scanner-mt5",
+   "text": "The range filter with your own period and multiplier, a higher-timeframe filter and range bands, plus a scanner of up to 6 symbols on 4 timeframes.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-session-levels-pro-pine",
+   "name": "Session and Pivot Levels Pro for TradingView",
+   "family": "session-levels",
+   "family_name": "Session Levels",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 39,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/session-levels-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Levels",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "session-levels-pro",
+   "text": "Session boxes, five pivot types, key-level zones and the average daily range on your chart, plus a scanner that names the level each of up to 8 symbols is nearest to.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-turtle-channel-pro-pine",
+   "name": "Turtle Channel Pro for TradingView",
+   "family": "donchian-channel-signals",
+   "family_name": "Donchian Channel Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 55,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/turtle-channel-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "donchian-channel-scanner",
+   "text": "Both Turtle systems followed as virtual trades on closed bars, with stops and add levels in N and a statistics panel, plus a scanner of up to 10 symbols.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-ut-bot-pine",
+   "name": "UT Bot for TradingView",
+   "family": "ut-bot-signal-alerts",
+   "family_name": "UT Bot Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/ut-bot-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "ut-bot-signal-alerts",
+   "text": "An ATR trailing stop line on the chart with a Buy or Sell arrow on the closed bar that crosses it, and one alert.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-ut-bot-pro-pine",
+   "name": "UT Bot Pro for TradingView",
+   "family": "ut-bot-signal-alerts",
+   "family_name": "UT Bot Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/ut-bot-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "ut-bot-scanner-mt5",
+   "text": "The UT Bot trailing stop with an EMA filter, a higher-timeframe filter and stop and target marks, plus a scanner of up to 6 symbols on 4 timeframes.",
+   "page": null,
+   "seq": 217329,
+   "detail": null
+  },
+  {
+   "id": "tv-chart-patterns-pine",
+   "name": "Chart Pattern Signal Alerts for TradingView",
+   "family": "chart-pattern-signal-alerts",
+   "family_name": "Chart Pattern Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/chart-patterns-pine",
+   "store": "Gumroad",
+   "types": [
+    "Patterns",
+    "Levels"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "chart-pattern-signal-alerts",
+   "text": "Triangles, wedges, head and shoulders and double tops and bottoms found from confirmed swings, with a breakout arrow, two measured targets, a stop level and one alert.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
+  },
+  {
+   "id": "tv-chart-patterns-pro-pine",
+   "name": "Chart Pattern Scanner for TradingView",
+   "family": "chart-pattern-signal-alerts",
+   "family_name": "Chart Pattern Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/chart-patterns-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Patterns",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "chart-pattern-scanner",
+   "text": "Sixteen chart pattern types from confirmed swings with breakouts, two targets, a stop level and a grade for the shape, plus a table of up to 8 symbols on 4 timeframes.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
+  },
+  {
+   "id": "tv-confluence-dashboard-pro-pine",
+   "name": "Confluence Dashboard Pro for TradingView",
+   "family": "confluence-signal-alerts",
+   "family_name": "Confluence Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/confluence-dashboard-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "confluence-dashboard",
+   "text": "Up to eight indicator checks on up to 20 markets in one table, with a BUY, SELL or WAIT verdict when enough of them agree, and a second script with the same checks on your chart.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
+  },
+  {
+   "id": "tv-half-trend-pine",
+   "name": "Half Trend Signals for TradingView",
+   "family": "half-trend-adx",
+   "family_name": "Half Trend ADX",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/half-trend-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "half-trend-adx",
+   "text": "A stepped trend line that only rises in an up trend and only falls in a down trend, with Buy and Sell arrows on closed bars and one alert.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
+  },
+  {
+   "id": "tv-ma-ribbon-pine",
+   "name": "MA Ribbon Signals for TradingView",
+   "family": "ma-ribbon-clouds-signals",
+   "family_name": "MA Ribbon Clouds Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/ma-ribbon-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "ma-ribbon-clouds-signals",
+   "text": "A moving average ribbon with up to two clouds and a box that says whether it is aligned, compressed or tangled, with one alert.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
+  },
+  {
+   "id": "tv-ma-ribbon-pro-pine",
+   "name": "MA Ribbon Scanner for TradingView",
+   "family": "ma-ribbon-clouds-signals",
+   "family_name": "MA Ribbon Clouds Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/ma-ribbon-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "ma-ribbon-clouds-scanner",
+   "text": "A moving average ribbon with up to five clouds, a higher-timeframe cloud and pullback and squeeze marks, plus a table of the ribbon state on up to 8 symbols and 3 timeframes.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
+  },
+  {
+   "id": "tv-session-va-profile-pine",
+   "name": "Session VA Profile for TradingView",
+   "family": "session-value-area-profile",
+   "family_name": "Session Value Area Profile",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/session-va-profile-pine",
+   "store": "Gumroad",
+   "types": [
+    "Volumes",
+    "Levels"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "session-value-area-profile",
+   "text": "A volume profile for each day or week with the point of control and value area, the previous session's levels carried forward, and one alert.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
+  },
+  {
+   "id": "tv-session-va-profile-pro-pine",
+   "name": "Session VA Profile Pro for TradingView",
+   "family": "session-value-area-profile",
+   "family_name": "Session Value Area Profile",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/session-va-profile-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Volumes",
+    "Levels",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "session-value-area-profile-pro",
+   "text": "A volume or time profile per session with developing levels, untouched POCs, single prints and fixed-range and composite profiles, plus a scanner of up to 8 symbols on 3 timeframes.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
+  },
+  {
+   "id": "tv-smooth-ma-pine",
+   "name": "Smooth MA Signals for TradingView",
+   "family": "smooth-ma-signals",
+   "family_name": "Smooth MA Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/smooth-ma-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "smooth-ma-signals",
+   "text": "One smooth moving average of your choice, green while it rises and red while it falls, with a dot on the closed bar where it turns and one alert.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
+  },
+  {
+   "id": "tv-smooth-ma-pro-pine",
+   "name": "Smooth MA Scanner for TradingView",
+   "family": "smooth-ma-signals",
+   "family_name": "Smooth MA Signals",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/smooth-ma-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend",
+    "Multi-timeframe",
+    "Multicurrency"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "smooth-ma-scanner",
+   "text": "Up to three smooth moving averages, each on its own timeframe, and a Kalman filter with its own band, plus a table of the slope on up to 8 symbols and 3 timeframes.",
+   "page": null,
+   "seq": 217353,
+   "detail": null
   }
  ],
  "counts": {
-  "editions": 233,
-  "free": 109,
-  "paid": 124,
+  "editions": 253,
+  "free": 118,
+  "paid": 135,
   "platform:MT5": 88,
   "platform:MT4": 86,
-  "platform:TV": 59,
+  "platform:TV": 79,
   "kind:ea": 17,
-  "kind:indicator": 201,
+  "kind:indicator": 221,
   "kind:utility": 15
  }
 }

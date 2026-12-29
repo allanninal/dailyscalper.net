@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Half Trend ADX Pro indicator for TradingView | DailyScalper</title>
+    <meta name="description" content="Half Trend ADX Pro for TradingView: 55 USD indicator. The Half Trend line with arrows only where ADX shows enough trend strength.">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/half-trend-adx-pro-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="DailyScalper">
+    <meta property="og:title" content="Half Trend ADX Pro indicator for TradingView | DailyScalper">
+    <meta property="og:description" content="Half Trend ADX Pro for TradingView: 55 USD indicator. The Half Trend line with arrows only where ADX shows enough trend strength.">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/half-trend-adx-pro-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/half-trend-adx-pro-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Half Trend ADX Pro for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/half-trend-adx-pro-pine/og.jpg">
+    <meta name="robots" content="max-snippet:-1, max-image-preview:large">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Free trading education (a 28-lesson video course and step-by-step guides), daily educational trade setups with every result tracked, and MT4, MT5 and Pine Script indicators and tools.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Half Trend ADX Pro for TradingView","item":"https://www.dailyscalper.net/tools/half-trend-adx-pro-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/half-trend-adx-pro-pine/#app","name":"Half Trend ADX Pro for TradingView","description":"Half Trend draws a step-shaped line that holds still while price drifts. Its weakness is a flat market, where it turns repeatedly. Half Trend ADX Pro asks how strong the trend was at each turn and shows an arrow only above the ADX level you choose.","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-28","dateModified":"2026-12-28","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/half-trend-adx-pro-pine","offers":{"@type":"Offer","price":"55","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/half-trend-adx-pro-pine"},"image":"https://www.dailyscalper.net/assets/tools/half-trend-adx.png","screenshot":"https://www.dailyscalper.net/assets/products/half-trend-adx-pro-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/half-trend-adx-pro-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#half-trend-adx-pro">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/half-trend-adx.png" alt="Half Trend ADX Pro for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Half Trend ADX Pro for TradingView</h1>
+    </div>
+    <p class="lede" style="margin-top:1rem">The Half Trend line with arrows only where ADX shows enough trend strength, plus a scanner of up to 6 symbols on 4 timeframes.</p>
+    <div class="table-scroll facts"><table class="ledger table-text product-table fact-table"><tbody><tr><th scope="row">Platform</th><td>TradingView</td></tr><tr><th scope="row">File type</th><td>Pine Script v6 source (.pine)</td></tr><tr><th scope="row">Price</th><td>55 USD</td></tr><tr><th scope="row">Updated</th><td><time datetime="2026-12-28">2026-12-28</time></td></tr><tr><th scope="row">Store</th><td><a href="https://thecalmdeskco.gumroad.com/l/half-trend-adx-pro-pine" target="_blank" rel="noopener">Gumroad</a></td></tr></tbody></table></div>
+    <p style="margin-top:0.75rem">This is the paid TradingView edition of the Half Trend ADX family. The free one on the same platform is Half Trend Signals. The family is also made for MetaTrader 5 and MetaTrader 4.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Install: paste the source into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/half-trend-adx-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/half-trend-pine/">Free edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/half-trend-adx-pro-pine/cover-01.webp"><picture><source type="image/avif" srcset="/assets/products/half-trend-adx-pro-pine/cover-01.avif"><img src="/assets/products/half-trend-adx-pro-pine/cover-01.webp" alt="Half Trend ADX Pro for TradingView: One line, arrows with strength" width="1200" height="675" loading="eager"></picture></a><figcaption>One line, arrows with strength</figcaption></figure>
+      <figure><a href="/assets/products/half-trend-adx-pro-pine/cover-02.webp"><img src="/assets/products/half-trend-adx-pro-pine/cover-02.webp" alt="Half Trend ADX Pro for TradingView: With the scanner script" width="1200" height="675" loading="lazy"></a><figcaption>With the scanner script</figcaption></figure>
+      <figure><a href="/assets/products/half-trend-adx-pro-pine/cover-03.webp"><img src="/assets/products/half-trend-adx-pro-pine/cover-03.webp" alt="Half Trend ADX Pro for TradingView: Symbols and timeframes" width="1200" height="675" loading="lazy"></a><figcaption>Symbols and timeframes</figcaption></figure>
+      <figure><a href="/assets/products/half-trend-adx-pro-pine/cover-04.webp"><img src="/assets/products/half-trend-adx-pro-pine/cover-04.webp" alt="Half Trend ADX Pro for TradingView: A 4h filter" width="1200" height="675" loading="lazy"></a><figcaption>A 4h filter</figcaption></figure>
+      <figure><a href="/assets/products/half-trend-adx-pro-pine/cover-05.webp"><img src="/assets/products/half-trend-adx-pro-pine/cover-05.webp" alt="Half Trend ADX Pro for TradingView on a light chart: chart, EURUSD 1h" width="1200" height="675" loading="lazy"></a><figcaption>Light chart, EURUSD 1h</figcaption></figure>
+      <figure><a href="/assets/products/half-trend-adx-pro-pine/cover-06.webp"><img src="/assets/products/half-trend-adx-pro-pine/cover-06.webp" alt="Half Trend ADX Pro for TradingView: A preset by timeframe" width="1200" height="675" loading="lazy"></a><figcaption>A preset by timeframe</figcaption></figure>
+      <figure><a href="/assets/products/half-trend-adx-pro-pine/cover-07.webp"><img src="/assets/products/half-trend-adx-pro-pine/cover-07.webp" alt="Half Trend ADX Pro for TradingView: Candle colouring" width="1200" height="675" loading="lazy"></a><figcaption>Candle colouring</figcaption></figure>
+      <figure><a href="/assets/products/half-trend-adx-pro-pine/cover-08.webp"><img src="/assets/products/half-trend-adx-pro-pine/cover-08.webp" alt="Half Trend ADX Pro for TradingView: Colour-blind safe set" width="1200" height="675" loading="lazy"></a><figcaption>Colour-blind safe set</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p>Half Trend draws a step-shaped line that holds still while price drifts. Its weakness is a flat market, where it turns repeatedly. Half Trend ADX Pro asks how strong the trend was at each turn and shows an arrow only above the ADX level you choose.</p>
+<h2>What happens to weak turns</h2>
+<p>They remain visible as grey dots. That matters, because a filter that hides its rejects cannot be judged. You can also require a larger timeframe to be on the same side, or add an ATR channel around the line.</p>
+<h2>Starting settings by timeframe</h2>
+<ul>
+<li>15 minutes: amplitude 3, ADX 30</li>
+<li>1 hour: amplitude 2, ADX 25</li>
+<li>4 hours: amplitude 2, ADX 20</li>
+<li>Daily: amplitude 1, ADX 20</li>
+</ul>
+<p>These come with the script as presets. They are suggestions that alter how many arrows you see, and no test shows one is better than another.</p>
+<h2>Watching other markets</h2>
+<p>The second script covers up to six symbols on four timeframes. A cell reads UP or DOWN with the age of the turn, adds "weak" when ADX was low, and a plus sign when the next timeframe matches. Its alert lists only turns that pass the ADX level.</p>
+<h2>Limits</h2>
+<p>ADX itself lags, so a strong reading often arrives when part of the move is over. The line also needs 100 bars of history before the first arrow.</p>
+<h2>Plan and alerts</h2>
+<p>Both scripts run on TradingView's free Basic plan, where they fill the two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Half Trend ADX Pro for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/half-trend-adx-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="0" data-types="trend" data-seq="217353" data-name="half trend signals for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/half-trend-adx.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/half-trend-pine/">Half Trend Signals for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">A stepped trend line that only rises in an up trend and only falls in a down trend, with Buy and Sell arrows on closed bars and one alert.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/half-trend-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/half-trend-pine" target="_blank" rel="noopener">Download free on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="35" data-types="trend" data-seq="201564" data-name="half trend adx">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/half-trend-adx.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/half-trend-adx/">Half Trend ADX</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag">35 USD</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">A Half Trend line with buy and sell arrows on the bar where the trend turns, an optional ATR channel, and an ADX filter that skips weak trends. Alerts on closed bars; starting settings for M15 to D1.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/half-trend-adx/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/201564" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="35" data-types="trend" data-seq="202401" data-name="half trend adx mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/half-trend-adx.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/half-trend-adx-mt4/">Half Trend ADX MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag">35 USD</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">A Half Trend line with buy and sell arrows on the bar where the trend turns, an optional ATR channel, and an ADX filter that skips weak trends. Alerts on closed bars; starting settings for M15 to D1.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/half-trend-adx-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/202401" target="_blank" rel="noopener">Buy on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals or financial advice; their results come from a demo account. DailyScalper does not
+      manage money or hold client funds.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to FXVM (forex VPS) are affiliate links: if you buy through them we
+      may earn a commission, at no extra cost to you. The tools on /tools/ are the author's own products.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

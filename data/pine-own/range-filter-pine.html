@@ -1,0 +1,16 @@
+<p>The Range Filter script draws a single line that refuses to react to small moves. It is a good first look at the idea, with the usual values of 100 bars and a multiplier of 3 already fixed.</p>
+<h2>How to read it</h2>
+<p>A rising line is green and a falling one is red. Between moves it lies flat, which is the point: price is still inside its normal step. BUY is printed at the first close above a rising line after a SELL, and SELL works the other way round, so you never get two of the same kind in a row.</p>
+<h2>What to expect on your timeframe</h2>
+<ul>
+<li>15 minutes: around 60 arrows a month</li>
+<li>1 hour: around 15</li>
+<li>4 hours: around 4</li>
+</ul>
+<p>Those are the author's counts on gold and currency pairs. Your market may differ.</p>
+<h2>Limits</h2>
+<p>The part of the line under the current bar can shift until that bar closes, while printed arrows do not. Choppy periods still produce arrows that fail. An arrow reports what price has done and is not a prediction.</p>
+<h2>If you want to tune it</h2>
+<p>There are no inputs here. Range Filter Pro opens the period and multiplier and adds a check against a larger timeframe.</p>
+<h2>Plan and alerts</h2>
+<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>

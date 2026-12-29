@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
+         a stored choice from the cookie banner (/js/consent.js) overrides both -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var DENY = {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'};
+      var ALLOW = {'ad_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted', 'analytics_storage': 'granted'};
+      gtag('consent', 'default', Object.assign({}, DENY, {'wait_for_update': 500, 'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}));
+      gtag('consent', 'default', ALLOW);
+      var choice = null;
+      try { choice = localStorage.getItem('cookie_consent'); } catch (e) {}
+      if (choice === 'granted') gtag('consent', 'update', ALLOW);
+      if (choice === 'denied') gtag('consent', 'update', DENY);
+    </script>
+
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com;
+        img-src 'self' data: https: blob:;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
+    ">
+
+    <title>Free Smooth MA Signals indicator for TradingView</title>
+    <meta name="description" content="Smooth MA Signals for TradingView: free indicator. One smooth moving average of your choice, green while it rises and red while it falls.">
+    <link rel="canonical" href="https://www.dailyscalper.net/tools/smooth-ma-pine/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="DailyScalper">
+    <meta property="og:title" content="Free Smooth MA Signals indicator for TradingView">
+    <meta property="og:description" content="Smooth MA Signals for TradingView: free indicator. One smooth moving average of your choice, green while it rises and red while it falls.">
+    <meta property="og:url" content="https://www.dailyscalper.net/tools/smooth-ma-pine/">
+    <meta property="og:image" content="https://www.dailyscalper.net/assets/products/smooth-ma-pine/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Smooth MA Signals for TradingView: TradingView indicator for TradingView">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dailyscalper.net/assets/products/smooth-ma-pine/og.jpg">
+    <meta name="robots" content="max-snippet:-1, max-image-preview:large">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3474747237489350" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M52H10GCH6"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-M52H10GCH6');
+    </script>
+
+    <meta name="theme-color" content="#f7f5f0">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dailyscalper.net/#org","name":"DailyScalper","url":"https://www.dailyscalper.net/","logo":"https://www.dailyscalper.net/og-image.png","description":"Free trading education (a 28-lesson video course and step-by-step guides), daily educational trade setups with every result tracked, and MT4, MT5 and Pine Script indicators and tools.","founder":{"@id":"https://www.dailyscalper.net/#allan"},"sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"Person","@id":"https://www.dailyscalper.net/#allan","name":"Allan Niñal","url":"https://www.allanninal.dev/","sameAs":["https://www.allanninal.dev/","https://www.linkedin.com/in/allanninal/","https://github.com/allanninal","https://www.mql5.com/en/users/allanninal/seller","https://thecalmdeskco.gumroad.com/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dailyscalper.net/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.dailyscalper.net/tools/"},{"@type":"ListItem","position":3,"name":"Smooth MA Signals for TradingView","item":"https://www.dailyscalper.net/tools/smooth-ma-pine/"}]},{"@type":"SoftwareApplication","@id":"https://www.dailyscalper.net/tools/smooth-ma-pine/#app","name":"Smooth MA Signals for TradingView","description":"If you want one clean line instead of a crowded chart, this free script gives you a choice of eleven averages, a colour for direction and a dot at each turn. Which average should you try?","applicationCategory":"FinanceApplication","applicationSubCategory":"Indicator","operatingSystem":"TradingView (Pine Script v6)","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@id":"https://www.dailyscalper.net/#allan"},"publisher":{"@id":"https://www.dailyscalper.net/#org"},"downloadUrl":"https://thecalmdeskco.gumroad.com/l/smooth-ma-pine","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thecalmdeskco.gumroad.com/l/smooth-ma-pine"},"image":"https://www.dailyscalper.net/assets/tools/smooth-ma-signals.png","screenshot":"https://www.dailyscalper.net/assets/products/smooth-ma-pine/cover-01.webp","url":"https://www.dailyscalper.net/tools/smooth-ma-pine/"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="wordmark" href="/">Daily<span>Scalper</span></a>
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="/">Setups</a>
+      <a href="/setups/">Results</a>
+      <a href="/course/">Free course</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/" aria-current="page">EAs &amp; Indicators</a>
+      <a href="https://www.allanninal.dev/hire/">Hire a developer</a>
+    </nav>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/></svg><span>Setups</span></a>
+  <a href="/setups/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Results</span></a>
+  <a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg><span>EAs</span></a>
+  <a href="https://www.allanninal.dev/hire/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><span>Hire</span></a>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><span>More</span></summary>
+    <div class="sheet">
+        <a href="/course/">Free course</a>
+        <a href="/guides/">Guides</a>
+        <a href="/#follow">Follow the setups</a>
+    </div>
+  </details>
+</nav>
+
+<section class="hero" style="padding-block:clamp(2rem,6vw,4rem) 1.5rem">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · TradingView indicator · <a href="https://www.allanninal.dev/tradingview/#smooth-ma">All TradingView scripts on allanninal.dev</a></p>
+    <div style="display:flex;gap:1rem;align-items:center;margin-top:0.5rem">
+      <img src="/assets/tools/smooth-ma-signals.png" alt="Smooth MA Signals for TradingView logo" width="80" height="80" style="border-radius:16px;flex:0 0 auto">
+      <h1 style="margin:0">Smooth MA Signals for TradingView</h1>
+    </div>
+    <p class="lede" style="margin-top:1rem">One smooth moving average of your choice, green while it rises and red while it falls, with a dot on the closed bar where it turns and one alert.</p>
+    <div class="table-scroll facts"><table class="ledger table-text product-table fact-table"><tbody><tr><th scope="row">Platform</th><td>TradingView</td></tr><tr><th scope="row">File type</th><td>Pine Script v6 source (.pine)</td></tr><tr><th scope="row">Price</th><td>Free</td></tr><tr><th scope="row">Updated</th><td><time datetime="2026-12-29">2026-12-29</time></td></tr><tr><th scope="row">Store</th><td><a href="https://thecalmdeskco.gumroad.com/l/smooth-ma-pine" target="_blank" rel="noopener">Gumroad</a></td></tr></tbody></table></div>
+    <p style="margin-top:0.75rem">This is the free TradingView edition of the Smooth MA Signals family. The paid one on the same platform is Smooth MA Scanner at 49 USD. The family is also made for MetaTrader 5 and MetaTrader 4.</p>
+    <p class="dim" style="margin-top:0.5rem;font-size:0.95rem">Install: paste the source into the Pine Editor and add it to the chart; it also works on the free Basic plan.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/smooth-ma-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/smooth-ma-pro-pine/">Pro edition</a><a class="btn btn--ghost" href="/tools/smooth-ma-signals/">MT5 edition</a><a class="btn btn--ghost" href="/tools/smooth-ma-signals-mt4/">MT4 edition</a></div>
+    <p class="dim" style="margin-top:0.75rem;font-size:0.95rem">Sold and delivered by Gumroad: you download the Pine Script source and add it in TradingView.</p>
+  </div>
+</section>
+<section class="block rule-top" id="more" aria-label="Paid edition">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Want more? Smooth MA Scanner</h2>
+      <p>Smooth MA Scanner is the paid edition. It adds:</p>
+      <ul><li>Up to three lines, each on its own timeframe</li><li>A Kalman band with marks for closes outside it</li><li>A flat zone and three strength shades</li><li>A table of 8 symbols on 3 timeframes</li></ul>
+      <p><b>49 USD</b> on Gumroad.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/smooth-ma-pro-pine" target="_blank" rel="noopener">Smooth MA Scanner on Gumroad</a><a class="btn btn--ghost" href="/tools/smooth-ma-pro-pine/">Details on this site</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="block rule-top" aria-label="Screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0">
+      <figure><a href="/assets/products/smooth-ma-pine/cover-01.webp"><picture><source type="image/avif" srcset="/assets/products/smooth-ma-pine/cover-01.avif"><img src="/assets/products/smooth-ma-pine/cover-01.webp" alt="Smooth MA Signals for TradingView: One smooth line, green or red" width="1200" height="675" loading="eager"></picture></a><figcaption>One smooth line, green or red</figcaption></figure>
+      <figure><a href="/assets/products/smooth-ma-pine/cover-02.webp"><img src="/assets/products/smooth-ma-pine/cover-02.webp" alt="Smooth MA Signals for TradingView: Green while the line rises" width="1200" height="675" loading="lazy"></a><figcaption>Green while the line rises</figcaption></figure>
+      <figure><a href="/assets/products/smooth-ma-pine/cover-03.webp"><img src="/assets/products/smooth-ma-pine/cover-03.webp" alt="Smooth MA Signals for TradingView: A dot where it turns" width="1200" height="675" loading="lazy"></a><figcaption>A dot where it turns</figcaption></figure>
+      <figure><a href="/assets/products/smooth-ma-pine/cover-04.webp"><img src="/assets/products/smooth-ma-pine/cover-04.webp" alt="Smooth MA Signals for TradingView: Red while the line falls" width="1200" height="675" loading="lazy"></a><figcaption>Red while the line falls</figcaption></figure>
+      <figure><a href="/assets/products/smooth-ma-pine/cover-05.webp"><img src="/assets/products/smooth-ma-pine/cover-05.webp" alt="Smooth MA Signals for TradingView: Eleven averages" width="1200" height="675" loading="lazy"></a><figcaption>Eleven averages</figcaption></figure>
+      <figure><a href="/assets/products/smooth-ma-pine/cover-06.webp"><img src="/assets/products/smooth-ma-pine/cover-06.webp" alt="Smooth MA Signals for TradingView: Three settings" width="1200" height="675" loading="lazy"></a><figcaption>Three settings</figcaption></figure>
+      <figure><a href="/assets/products/smooth-ma-pine/cover-07.webp"><img src="/assets/products/smooth-ma-pine/cover-07.webp" alt="Smooth MA Signals for TradingView: What moves and what stays" width="1200" height="675" loading="lazy"></a><figcaption>What moves and what stays</figcaption></figure>
+      <figure><a href="/assets/products/smooth-ma-pine/cover-08.webp"><img src="/assets/products/smooth-ma-pine/cover-08.webp" alt="Smooth MA Signals for TradingView: One alert" width="1200" height="675" loading="lazy"></a><figcaption>One alert</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block rule-top">
+  <div class="wrap prose product-body">
+    <p>If you want one clean line instead of a crowded chart, this free script gives you a choice of eleven averages, a colour for direction and a dot at each turn.</p>
+<h2>Which average should you try?</h2>
+<ul>
+<li>Hull is quick and still smooth, and is the default at 55 bars</li>
+<li>McGinley changes its speed with the market</li>
+<li>ALMA and T3 are calmer and react later</li>
+<li>Kalman tracks a level and a velocity, and ignores the length setting</li>
+<li>SMA, EMA and LWMA are there for comparison</li>
+</ul>
+<p>There is no best one. Put two copies on the chart, look at the same turning point and see which delay you can live with.</p>
+<h2>Reading the colour</h2>
+<p>Green says the line is higher than it was a bar ago. Red says it is not. The dot marks the first finished bar in the new colour, and the 30 most recent dots are kept.</p>
+<h2>What it cannot do</h2>
+<p>A moving average is a summary of prices that have already printed. A new colour confirms that something has happened, and in a flat market it will change often. Several lines, a flat zone and other timeframes are part of the paid Smooth MA Scanner.</p>
+<h2>Plan and alerts</h2>
+<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>
+  </div>
+</section>
+
+<section class="block rule-top">
+  <div class="wrap">
+    <div class="panel">
+      <h2 style="margin-top:0">Get Smooth MA Signals for TradingView</h2>
+      <p>Delivery and updates are handled by Gumroad; the source works on every TradingView plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://thecalmdeskco.gumroad.com/l/smooth-ma-pine" target="_blank" rel="noopener">Download free on Gumroad</a><a class="btn btn--ghost" href="/tools/">All tools</a></div>
+    </div>
+    <h2 style="margin-top:2.5rem">Related</h2>
+    <div class="product-grid" style="margin-top:1rem">
+      <article class="product" data-platform="tradingview" data-kind="indicator" data-price="49" data-types="trend|multi-timeframe|multicurrency" data-seq="217353" data-name="smooth ma scanner for tradingview">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smooth-ma-scanner.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smooth-ma-pro-pine/">Smooth MA Scanner for TradingView</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">TradingView</span><span class="tag">49 USD</span><span class="tag tag--type">Trend</span><span class="tag tag--type">Multi-timeframe</span><span class="tag tag--type">Multicurrency</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Up to three smooth moving averages, each on its own timeframe, and a Kalman filter with its own band, plus a table of the slope on up to 8 symbols and 3 timeframes.</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smooth-ma-pro-pine/">Details</a><a class="btn btn--ghost" href="https://thecalmdeskco.gumroad.com/l/smooth-ma-pro-pine" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+      </article>
+      <article class="product" data-platform="mt5" data-kind="indicator" data-price="0" data-types="trend" data-seq="214481" data-name="smooth ma signals">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smooth-ma-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smooth-ma-signals/">Smooth MA Signals</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT5</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, a Kalman filter, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smooth-ma-signals/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/214481" target="_blank" rel="noopener">Get it free on MQL5</a></div>
+      </article>
+      <article class="product" data-platform="mt4" data-kind="indicator" data-price="0" data-types="trend" data-seq="214482" data-name="smooth ma signals mt4">
+        <div style="display:flex;gap:0.9rem;align-items:center">
+          <img src="/assets/tools/smooth-ma-signals.png" alt="" width="56" height="56" loading="lazy" style="border-radius:12px;flex:0 0 auto">
+          <div>
+            <h3 style="margin:0;font-size:1.05rem"><a href="/tools/smooth-ma-signals-mt4/">Smooth MA Signals MT4</a></h3>
+            <div class="product__meta" style="margin-top:0.3rem"><span class="tag">MT4</span><span class="tag tag--buy">Free</span><span class="tag tag--type">Trend</span></div>
+          </div>
+        </div>
+        <p style="margin:0">Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, a Kalman filter, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an…</p>
+        <div class="btn-row" style="margin-top:auto"><a class="btn btn--primary" href="/tools/smooth-ma-signals-mt4/">Details</a><a class="btn btn--ghost" href="https://www.mql5.com/en/market/product/214482" target="_blank" rel="noopener">Get it free on MQL5</a></div>
+      </article>
+    </div>
+    <p class="risk-note" style="margin-top:2rem">
+      This is the author's own product: buying a paid one pays the author through Gumroad. Indicators and Expert
+      Advisors describe or act on past prices; no result shown is a promise of future results. Trading CFDs and
+      forex carries a high risk of losing money.
+    </p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>Setups</h4>
+        <ul>
+          <li><a href="/">Open setups</a></li>
+          <li><a href="/setups/">All setups &amp; results</a></li>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">Step-by-step videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/course/">Free 28-lesson course</a></li>
+          <li><a href="/guides/">Step-by-step guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/tools/">MetaTrader tools</a></li>
+          <li><a href="/tools/#vps">Forex VPS</a></li>
+          <li><a href="https://fxvm.net/?aff=30702" rel="sponsored nofollow" target="_blank">FXVM</a></li>
+          <li><a href="https://www.allanninal.dev/hire/" target="_blank" rel="noopener">Hire an MQL developer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@dailyscalperfx" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/61582503606992" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/1856560345417571/" target="_blank" rel="noopener">Facebook group</a></li>
+          <li><a href="https://www.instagram.com/dailyscalper.fx/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.threads.com/@dailyscalper.fx" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.tiktok.com/@dailyscalper.fx" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://x.com/dailyscalperfx" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="risk-note">
+      <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
+      result in the loss of all of your capital. Past performance is not indicative of future results:
+      every figure on this site describes what has already happened, not what will. The trade setups are
+      education, not signals or financial advice; their results come from a demo account. DailyScalper does not
+      manage money or hold client funds.
+    </p>
+    <p class="risk-note" style="border:0;padding-top:0.75rem">
+      <strong>Affiliate disclosure.</strong> Links to FXVM (forex VPS) are affiliate links: if you buy through them we
+      may earn a commission, at no extra cost to you. The tools on /tools/ are the author's own products.
+      &nbsp;·&nbsp; &copy; 2026 DailyScalper
+      &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
+      &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>
+    </p>
+  </div>
+</footer>
+<script src="/js/consent.js" defer></script>
+<script src="/js/shorts.js" defer></script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
