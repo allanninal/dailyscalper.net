@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { stackTables, masthead, footer, esc } from '../../scripts/templates.mjs';
+import { stackTables, masthead, footer, esc, head, metaDescription } from '../../scripts/templates.mjs';
 import { LINKS, AFFILIATE } from '../../scripts/config.mjs';
 
 test('stackTables labels every cell with its column header', () => {
@@ -29,9 +29,27 @@ test('masthead has the desktop nav and the phone tab bar, both with Setups and R
   assert.equal((html.match(/aria-current="page"/g) ?? []).length, 2);
 });
 
-test('the footer still links the secondary pages', () => {
-  const html = footer();
-  for (const path of ['/rankings/', '/tools/', '/partners/', '/setups/']) assert.match(html, new RegExp(`href="${path}"`));
+// 29 Dec 2026: copy trading retired. Neither the menus nor the footer may offer it, or a broker.
+test('menus and footer carry no copy-trading, partner or broker links', () => {
+  const html = masthead('home') + footer('2026-12-29T00:00:00Z');
+  assert.doesNotMatch(html, /rankings|methodology|partner|copy[- ]trad|roboforex|litefinance/i);
+  for (const path of ['/tools/', '/course/', '/setups/', '/guides/']) assert.match(html, new RegExp(`href="${path}"`));
+  assert.doesNotMatch(footer(), /Updated|not yet generated/);
+});
+
+test('meta descriptions end on a whole sentence, never mid-word', () => {
+  const long = 'A first sentence that is complete. ' + 'Another one that runs on and on '.repeat(8);
+  assert.equal(metaDescription(long), 'A first sentence that is complete.');
+  assert.equal(metaDescription('Short.'), 'Short.');
+  const one = 'One very long sentence with a clause break after sixty characters of plain words, ' + 'and then more words '.repeat(8);
+  assert.equal(metaDescription(one), 'One very long sentence with a clause break after sixty characters of plain words.');
+});
+
+test('head sets the site name, and article type when asked', () => {
+  const base = { title: 't', description: 'd', canonical: 'https://www.dailyscalper.net/x/' };
+  assert.match(head(base), /og:type" content="website"/);
+  assert.match(head({ ...base, type: 'article' }), /og:type" content="article"/);
+  assert.match(head(base), /og:site_name" content="DailyScalper"/);
 });
 
 test('every RoboForex link builder carries the partner code', () => {

@@ -4,7 +4,7 @@
  * read only by the duplicate gate. Dates come from the family's changelog.
  */
 import { readdirSync } from 'node:fs';
-import { head, masthead, footer, esc } from './templates.mjs';
+import { head, masthead, footer, esc, shareImage } from './templates.mjs';
 import { checkPages } from './content-gates.mjs';
 import { upsellBlock } from './upsell.mjs';
 
@@ -134,7 +134,7 @@ ${changelogList(family, family.editions)}
         title: f.title,
         meta: f.meta,
         canonical: `${SITE}${famUrl}`,
-        image: products[String(f.shots[0][0])].og ? { src: products[String(f.shots[0][0])].og, width: 1200, height: 630, alt: f.h1 } : null,
+        image: products[String(f.shots[0][0])].og ? { src: products[String(f.shots[0][0])].og, width: 1200, height: 630, alt: f.h1 } : { src: shareImage(family.slug), width: 1200, height: 630, alt: f.h1 },
         jsonLd: [
           graph(
             ORG,
@@ -172,7 +172,7 @@ ${changelogList(family, [id])}
           title: c.title,
           meta: c.meta,
           canonical: `${SITE}${url}`,
-          image: p.og ? { src: p.og, width: 1200, height: 630, alt: `${name} screenshot` } : null,
+          image: { src: p.og || shareImage(p.slug), width: 1200, height: 630, alt: p.og ? `${name} screenshot` : name },
           jsonLd: [
             graph(
               ORG,

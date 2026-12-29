@@ -1,4 +1,7 @@
 # Generated files
+# Broker ranking data (29 Dec 2026): kept locally, never published
+data/rankings.json
+data/snapshots/
 analyze_trades.py
 trade_analysis.txt
 

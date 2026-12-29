@@ -17,7 +17,7 @@
  */
 import { readFileSync } from 'node:fs';
 import { LINKS } from './config.mjs';
-import { esc, head, masthead, footer } from './templates.mjs';
+import { esc, head, masthead, footer, metaDescription } from './templates.mjs';
 
 const HIRE = 'https://www.allanninal.dev/hire/';
 const SELLER = 'https://www.mql5.com/en/users/allanninal/seller';
@@ -40,7 +40,7 @@ const OUTCOMES = [
 ];
 
 const FAQ = [
-  ['Is it really free?', 'Yes. Every lesson is a free YouTube video, and this page adds the notes and transcripts. There is no signup and nothing to pay. Some links on the page are partner links or the author’s own MetaTrader tools; they are labelled, and you never need them to finish the course.'],
+  ['Is it really free?', 'Yes. Every lesson is a free YouTube video, and this page adds the notes and transcripts. There is no signup and nothing to pay. Some links on the page are an affiliate link for a VPS or the author’s own MetaTrader tools; they are labelled, and you never need them to finish the course.'],
   ['Do I need an account to save my progress?', 'No. Ticking a lesson saves it in this browser only. Nothing is sent anywhere, so it will not follow you to another phone or computer, and clearing your browser data resets it.'],
   ['When do new lessons come out?', 'One a day at 14:00 UTC (10 PM in the Philippines), from 15 December 2026 to 11 January 2027. Lessons that are not out yet show their release time in your own time zone.'],
   ['I am a complete beginner. Is this for me?', 'Yes. Week 1 starts from pips and lot sizes. If you already trade, skim week 1 and start at week 2 or 3; every lesson stands on its own.'],
@@ -165,7 +165,9 @@ export function coursePages({ SITE, ORG, graph, breadcrumbs, generatedAt }) {
       : null;
     const html = `${head({
       title: `Lesson ${l.n}: ${l.title} | Free Trading Course | DailyScalper`,
-      description: l.summary.slice(0, 158),
+      description: metaDescription(l.summary),
+      type: 'article',
+      image: { src: `/assets/og/lesson-${String(l.n).padStart(2, '0')}.jpg`, width: 1200, height: 630, alt: `Lesson ${l.n}: ${l.title}` },
       canonical: `${SITE}${l.url}`,
       jsonLd: [
         graph(
@@ -189,7 +191,7 @@ ${masthead('course')}
 
     <div class="player${l.out ? '' : ' is-soon'}" data-yt="${l.yt}" data-release="${l.release}">
       <button type="button" class="player__btn" aria-label="Play lesson ${l.n}: ${esc(l.title)}"${l.out ? '' : ' disabled'}>
-        <img src="${l.thumb}" alt="" width="960" height="540" fetchpriority="high">
+        <img src="${l.thumb}" alt="Lesson ${l.n} thumbnail: ${esc(l.title)}" width="960" height="540" fetchpriority="high">
         <span class="player__play" aria-hidden="true"></span>
       </button>
       <div class="player__soon" aria-live="polite">
@@ -236,7 +238,7 @@ ${masthead('course')}
     </section>` : ''}
 
     ${next ? `<a class="next-card" href="${next.url}">
-      <img src="${next.thumb}" alt="" width="320" height="180" loading="lazy">
+      <img src="${next.thumb}" alt="Lesson ${next.n} thumbnail: ${esc(next.title)}" width="320" height="180" loading="lazy">
       <span><span class="eyebrow">Up next · lesson ${next.n}</span><strong>${esc(next.title)}</strong>${l.tomorrow ? `<span class="dim">${esc(l.tomorrow)}</span>` : ''}</span>
     </a>` : `<div class="action-card"><span class="eyebrow">You finished the course</span><p>Thank you for learning with us. Keep your two pages next to your platform, and come back to any lesson when a rule needs a refresh. The <a href="/">daily setups</a> show the same process applied to live charts.</p></div>`}
 
@@ -274,7 +276,7 @@ ${withScript(footer(generatedAt))}`;
             (x) => `
           <li class="lesson-card" data-lesson="${x.n}" data-release="${x.release}">
             <a href="${x.url}">
-              <span class="lesson-card__img"><img src="${x.thumb}" alt="" width="960" height="540" loading="lazy"><span class="lesson-card__len">${clock(x.seconds)}</span></span>
+              <span class="lesson-card__img"><img src="${x.thumb}" alt="Lesson ${x.n} thumbnail: ${esc(x.title)}" width="960" height="540" loading="lazy"><span class="lesson-card__len">${clock(x.seconds)}</span></span>
               <span class="lesson-card__body">
                 <span class="lesson-card__n">Lesson ${x.n} <span class="lesson-row__check" aria-hidden="true"></span></span>
                 <strong>${esc(x.title)}</strong>
@@ -293,6 +295,7 @@ ${withScript(footer(generatedAt))}`;
     description:
       'Free, no signup: 28 short video lessons on trading gold and forex. Risk and position size, price action, indicators tested on 12 years of gold data, psychology and automation.',
     canonical: `${SITE}/course/`,
+    image: { src: '/assets/og/course.jpg', width: 1200, height: 630, alt: 'Free 28-lesson trading course' },
     jsonLd: [
       graph(
         ORG,
@@ -349,7 +352,7 @@ ${masthead('course')}
     </div>
     <div class="player" data-yt="${first.yt}" data-release="${first.release}">
       <button type="button" class="player__btn" aria-label="Play lesson 1: ${esc(first.title)}">
-        <img src="${first.thumb}" alt="" width="960" height="540" fetchpriority="high">
+        <img src="${first.thumb}" alt="Lesson 1 thumbnail: ${esc(first.title)}" width="960" height="540" fetchpriority="high">
         <span class="player__play" aria-hidden="true"></span>
       </button>
       <p class="player__cap">Lesson 1 · ${esc(first.title)} · ${clock(first.seconds)}</p>
@@ -393,8 +396,8 @@ ${masthead('course')}
       <ul class="soft-links">
         <li><a href="${SELLER}" target="_blank" rel="noopener">The MetaTrader indicators and EAs used in the lessons</a><span class="dim small">Many are free on the MQL5 Market</span></li>
         <li><a href="${HIRE}" target="_blank" rel="noopener">Turn your rules into an EA</a><span class="dim small">Custom MT4/MT5 robots, indicators and trading APIs</span></li>
-        <li><a href="/guides/">Step-by-step guides</a><span class="dim small">Copy trading, forex VPS, installing tools</span></li>
-        <li class="partners"><a href="${LINKS.roboforexSignup()}" target="_blank" rel="sponsored nofollow noopener">RoboForex</a> · <a href="${LINKS.litefinanceSignup()}" target="_blank" rel="sponsored nofollow noopener">LiteFinance</a> · <a href="${LINKS.fxvm()}" target="_blank" rel="sponsored nofollow noopener">FXVM VPS</a><span class="dim small">Partner links: we may earn a commission at no extra cost to you</span></li>
+        <li><a href="/guides/">Step-by-step guides</a><span class="dim small">Forex VPS, installing tools</span></li>
+        <li class="partners"><a href="${LINKS.fxvm()}" target="_blank" rel="sponsored nofollow noopener">FXVM VPS</a><span class="dim small">Affiliate link: we may earn a commission at no extra cost to you</span></li>
       </ul>
     </div>
   </div>

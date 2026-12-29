@@ -758,8 +758,8 @@ ${notesList(notes)}
       copied.
     </p>
     <div class="btn-row">
-      <a class="btn btn--primary" href="/rankings/">See screened strategies you can copy today</a>
-      <a class="btn btn--ghost" href="${esc(LINKS.roboforexSignup())}" rel="sponsored nofollow" target="_blank">Open a RoboForex account</a>
+      <a class="btn btn--primary" href="/course/">Learn the basics in the free course</a>
+      <a class="btn btn--ghost" href="/setups/">Setups and results</a>
     </div>
   </div>
 </section>

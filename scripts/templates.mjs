@@ -2,7 +2,11 @@
  * Shared HTML partials. Everything user-visible is generated from these so the
  * head (consent mode, CSP, analytics) can never drift between pages.
  */
-import { LINKS, SOCIAL } from './config.mjs';
+import { existsSync } from 'node:fs';
+import { SOCIAL, LINKS } from './config.mjs';
+
+/** The share image made for a tool page by scripts/make-share-images.mjs, else the tools card (a new product). */
+export const shareImage = (slug) => (existsSync(`assets/og/tool-${slug}.jpg`) ? `/assets/og/tool-${slug}.jpg` : '/assets/og/tools.jpg');
 
 // Link-preview image (og-image.png, source scripts/og-image.html). Bump after re-rendering it so Facebook/X refetch.
 const OG_VERSION = '20261208';
@@ -20,7 +24,7 @@ const ADSENSE = 'ca-pub-3474747237489350';
 /**
  * `jsonLd` takes an array of schema.org objects. They are emitted in one
  * <script type="application/ld+json"> block so search and AI answer engines can
- * read the rankings as structured data rather than re-parsing the HTML table.
+ * read the pages as structured data.
  */
 export const CONSENT_HEAD = `    <!-- Google Consent Mode v2 (7 Dec 2026): denied by default in the EEA, UK and Switzerland, granted elsewhere;
          a stored choice from the cookie banner (/js/consent.js) overrides both -->
@@ -37,7 +41,23 @@ export const CONSENT_HEAD = `    <!-- Google Consent Mode v2 (7 Dec 2026): denie
       if (choice === 'denied') gtag('consent', 'update', DENY);
     </script>`;
 
-export function head({ title, description, canonical, jsonLd = [], image = null, noindex = false }) {
+/**
+ * A meta description of at most `max` characters that ends on a whole sentence. When the first sentence alone is
+ * longer, it ends at the last clause break (with a full stop); failing that, at a whole word with an ellipsis.
+ */
+export function metaDescription(text, max = 160) {
+  const t = String(text ?? '').replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  let end = 0;
+  for (const m of t.matchAll(/[.!?](?=\s)/g)) if (m.index < max) end = m.index + 1;
+  if (end) return t.slice(0, end);
+  const cut = t.slice(0, max - 1);
+  const clause = Math.max(cut.lastIndexOf(', '), cut.lastIndexOf('; '), cut.lastIndexOf(': '));
+  if (clause >= 60) return `${cut.slice(0, clause)}.`;
+  return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\-–]+$/, '')}…`;
+}
+
+export function head({ title, description, canonical, jsonLd = [], image = null, noindex = false, type = 'website' }) {
   // image: { src (site path), width, height, alt } for a per-page link preview; default is the shared og-image.png
   const og = image
     ? { src: `https://www.dailyscalper.net${image.src}`, w: image.width, h: image.height, alt: image.alt }
@@ -74,7 +94,7 @@ export function head({ title, description, canonical, jsonLd = [], image = null,
         style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
         font-src 'self' https://fonts.gstatic.com;
         img-src 'self' data: https: blob:;
-        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://staticmy.roboforex.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
+        frame-src https://www.youtube-nocookie.com https://www.youtube.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com;
         connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;
     ">
 
@@ -82,7 +102,8 @@ export function head({ title, description, canonical, jsonLd = [], image = null,
     <meta name="description" content="${esc(description)}">
     <link rel="canonical" href="${esc(canonical)}">
 
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="${type}">
+    <meta property="og:site_name" content="DailyScalper">
     <meta property="og:title" content="${esc(title)}">
     <meta property="og:description" content="${esc(description)}">
     <meta property="og:url" content="${esc(canonical)}">
@@ -109,7 +130,7 @@ export function head({ title, description, canonical, jsonLd = [], image = null,
 <body>`;
 }
 
-// 7 Dec 2026: the site is about the trade setups now; rankings, journal, learn and partners stay as secondary pages.
+// 29 Dec 2026: the copy-trading rankings, methodology and partner pages were retired (education and own tools only).
 // Light redesign, 7 Dec 2026: phone/tablet get a bottom tab bar (Allan chose it), desktop a top menu.
 const HIRE = 'https://www.allanninal.dev/hire/';
 const NAV = [
@@ -119,7 +140,6 @@ const NAV = [
   ['/guides/', 'Guides', 'guides'],  // published 8 Dec 2026
   ['/tools/', 'EAs &amp; Indicators', 'tools'],
   [HIRE, 'Hire a developer', 'hire'],
-  ['/rankings/', 'Copy trading', 'rankings'],
 ];
 const ICON = {
   home: '<path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/>',
@@ -184,9 +204,7 @@ export function stackTables(html) {
 }
 
 export function footer(generatedAt) {
-  const stamp = generatedAt
-    ? new Date(generatedAt).toUTCString().replace('GMT', 'UTC')
-    : 'not yet generated';
+  const stamp = generatedAt ? new Date(generatedAt).toUTCString().replace('GMT', 'UTC') : '';
   return `
 <footer class="footer">
   <div class="wrap">
@@ -207,20 +225,6 @@ export function footer(generatedAt) {
         </ul>
       </div>
       <div>
-        <h4>Copy trading</h4>
-        <ul>
-          <li><a href="/rankings/">This week's top 10</a></li>
-          <li><a href="/methodology/">How we screen</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Brokers</h4>
-        <ul>
-          <li><a href="${LINKS.roboforexSignup()}" rel="sponsored nofollow" target="_blank">RoboForex</a></li>
-          <li><a href="${LINKS.litefinanceSignup()}" rel="sponsored nofollow" target="_blank">LiteFinance</a></li>
-        </ul>
-      </div>
-      <div>
         <h4>Tools</h4>
         <ul>
           <li><a href="/tools/">MetaTrader tools</a></li>
@@ -235,32 +239,22 @@ export function footer(generatedAt) {
           ${SOCIAL.map(([name, href]) => `<li><a href="${href}" target="_blank" rel="noopener">${name}</a></li>`).join('\n          ')}
         </ul>
       </div>
-      <div>
-        <h4>Earn</h4>
-        <ul>
-          <li><a href="/partners/">Partner programmes</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Updated</h4>
-        <ul><li class="num">${esc(stamp)}</li></ul>
-      </div>
-    </div>
+${
+        generatedAt
+          ? `      <div>\n        <h4>Updated</h4>\n        <ul><li class="num">${esc(stamp)}</li></ul>\n      </div>\n`
+          : ''
+      }    </div>
 
     <p class="risk-note">
       <strong>Risk warning.</strong> Trading leveraged products carries a high level of risk and can
       result in the loss of all of your capital. Past performance is not indicative of future results:
       every figure on this site describes what has already happened, not what will. The trade setups are
-      education, not signals to copy blindly or financial advice; their results come from a demo account. The
-      rankings are produced mechanically from data published by RoboForex and LiteFinance and are not
-      investment advice, a recommendation, or an endorsement of any trader. DailyScalper does not manage
-      money, does not hold client funds, and cannot verify the brokers' underlying numbers independently.
-      Never copy with money you cannot afford to lose.
+      education, not signals or financial advice; their results come from a demo account. DailyScalper does not
+      manage money or hold client funds.
     </p>
     <p class="risk-note" style="border:0;padding-top:0.75rem">
-      <strong>Affiliate disclosure.</strong> Links to RoboForex, LiteFinance and FXVM are affiliate links. If you
-      open an account or buy a VPS through them we may earn a commission — at no extra cost to you. The
-      MetaTrader tools on /tools/ are the author's own products. This never affects the screening rules, which are applied mechanically and published in full.
+      <strong>Affiliate disclosure.</strong> Links to FXVM (forex VPS) are affiliate links: if you buy through them we
+      may earn a commission, at no extra cost to you. The tools on /tools/ are the author's own products.
       &nbsp;·&nbsp; &copy; ${new Date().getUTCFullYear()} DailyScalper
       &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a>
       &nbsp;·&nbsp; <button type="button" class="linkish" data-cookie-choices>Cookie choices</button>

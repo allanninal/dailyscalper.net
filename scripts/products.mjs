@@ -7,7 +7,7 @@
  * card links straight to its store (MQL5 Market, or Gumroad for TradingView products).
  */
 import { readFile } from 'node:fs/promises';
-import { head, masthead, footer, esc } from './templates.mjs';
+import { head, masthead, footer, esc, metaDescription, shareImage } from './templates.mjs';
 import { TOOLS } from './catalog.mjs';
 import { familyOf, familyPages } from './families.mjs';
 import { upsellBlock, withoutStoreUpsell } from './upsell.mjs';
@@ -182,9 +182,9 @@ export function productPages(products, ctx) {
     const more = upsellBlock(products, t);
     const html = `${head({
       title: titleFor(t),
-      description: clip(p.lead, 155),
+      description: metaDescription(p.lead),
       canonical: `${SITE}${url}`,
-      image: p.og ? { src: p.og, width: 1200, height: 630, alt: `${t.name}: ${t.kind} for ${platLong(t)}` } : null,
+      image: { src: p.og || shareImage(p.slug), width: 1200, height: 630, alt: `${t.name}: ${t.kind} for ${platLong(t)}` },
       jsonLd: [
         graph(
           ORG,

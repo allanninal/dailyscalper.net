@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 #
-# Daily rankings rebuild, run on this machine rather than in CI.
+# Daily site rebuild (picks up catalogue changes), run on this machine rather than in CI.
+# 29 Dec 2026: the copy-trading rankings were retired, so this no longer fetches broker data.
 #
 # GitHub Actions is unavailable while the account carries a billing lock, and
 # publishing instead relies on the legacy GitHub Pages builder, which fires on
@@ -57,11 +58,6 @@ fi
 
 git pull --rebase --autostash --quiet origin main 2>>"$LOG" || { log "FAIL git pull"; exit 1; }
 
-if ! node scripts/fetch-rankings.mjs >>"$LOG" 2>&1; then
-  log "FAIL fetch-rankings — both broker sources unavailable, nothing overwritten"
-  exit 1
-fi
-
 if ! node scripts/build-site.mjs >>"$LOG" 2>&1; then
   log "FAIL build-site"
   exit 1
@@ -80,7 +76,7 @@ if git diff --staged --quiet; then
   exit 0
 fi
 
-git commit --quiet -m "Rankings: $(date -u +%Y-%m-%d)"
+git commit --quiet -m "Site: daily rebuild $(date -u +%Y-%m-%d)"
 if git push --quiet origin main 2>>"$LOG"; then
   log "OK pushed — Pages will rebuild"
 else

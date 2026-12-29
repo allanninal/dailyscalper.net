@@ -1,68 +1,22 @@
 # DailyScalper
 
-> Independent weekly screening of public copy-trading strategies on RoboForex and
-> LiteFinance. 546 strategies screened, 125 flagged as martingale,
-> 16 published. Last updated 2026-12-28.
+> Free trading education (a 28-lesson video course and step-by-step guides), daily educational
+> trade setups with every result tracked, and MT4, MT5 and Pine Script indicators and tools.
+> By Allan Niñal. Education only, not financial advice.
 
-DailyScalper ranks copy-trading strategies by return per unit of drawdown
-(yield divided by maximum drawdown) rather than by headline profit, because
-broker leaderboards sorted by profit place martingale accounts at the top.
+## Trade setups
 
-## Method
-
-- Eligibility gates, RoboForex: at least 90 days live,
-  max drawdown at or below 40%, at least 50 trades,
-  at least 3 copiers, yield between 0% and 1000%.
-- Eligibility gates, LiteFinance: broker risk score at or below 5/10,
-  derived drawdown at or below 40%, at least 3 copiers,
-  at least 12 curve points.
-- Martingale rejection: a worst period at least 12x the typical move and at least
-  8% deep, or a win rate above 90% alongside a drawdown over 20%.
-- Score: yield divided by maximum drawdown. For LiteFinance the divisor is floored
-  at 5% because its published curve is too sparse to resolve smaller dips.
-
-## Current rankings
-
-### RoboForex (yield over a rolling 3-month window, broker-published drawdown)
-1. JAPAN GOLD — yield 45.1%, max drawdown 7.83%, 278 trades, 9 copiers, score 5.76
-2. SIMONIQ — yield 44.14%, max drawdown 8.5%, 10664 trades, 16 copiers, score 5.19
-3. Investment Fund — yield 67.74%, max drawdown 16.14%, 1811 trades, 4 copiers, score 4.2
-4. Lone Wolf — yield 40.96%, max drawdown 17.7%, 120 trades, 9 copiers, score 2.31
-5. Bitcoin SET6 — yield 54.49%, max drawdown 25.14%, 190 trades, 6 copiers, score 2.17
-6. Artanis Alatariel — yield 40.92%, max drawdown 37.54%, 210 trades, 3 copiers, score 1.09
-
-### LiteFinance (yield all-time, drawdown derived from the published curve, lower bound)
-1. EkoCapital — yield 4307.87%, drawdown at least 21.32%, risk 5/10, 3 copiers, score 202.06
-2. TS_ISP — yield 1997.15%, drawdown at least 11.67%, risk 5/10, 7 copiers, score 171.14
-3. TradingSCapital — yield 610.72%, drawdown at least 2.51%, risk 2/10, 362 copiers, score 122.14
-4. Blue_Dragon — yield 135.31%, drawdown at least 2.38%, risk 3/10, 19 copiers, score 27.06
-5. Super_ProfitX2 — yield 83.47%, drawdown at least 0%, risk 3/10, 6 copiers, score 16.69
-6. Golden_Eye — yield 150.82%, drawdown at least 11.89%, risk 3/10, 83 copiers, score 12.68
-7. World of EA — yield 63.1%, drawdown at least 4.68%, risk 2/10, 4 copiers, score 12.62
-8. Atlas_Capital — yield 44.94%, drawdown at least 5.31%, risk 3/10, 65 copiers, score 8.46
-9. QUANTA — yield 166.6%, drawdown at least 25.19%, risk 5/10, 14 copiers, score 6.61
-10. steady_pips — yield 66.6%, drawdown at least 10.3%, risk 2/10, 7 copiers, score 6.47
-
-## Limitations (please quote these alongside the rankings)
-
-- Every input is backward-looking. A clean history is not a forecast.
-- Figures are whatever the brokers publish; we check internal consistency, not truth.
-- Martingale detection removes obvious cases, not every case.
-- The two broker lists use different fields, windows and gates and are NOT comparable.
-- LiteFinance exposes only about 46 strategies publicly.
-- The site is funded by broker and VPS affiliate links. Gates are mechanical and identical
-  for every strategy, but the incentive exists and should be weighed.
-- Most retail traders lose money. Copy trading does not remove that risk.
+Daily and weekly setups on gold, forex, indices and stocks, each with an entry zone, a stop, two targets and a
+step-by-step explanation. Every one is tracked on a demo account until it ends, including losses and the ones that
+never triggered. They are examples for learning. Trading carries a high risk of loss.
 
 ## Pages
 
-- [Rankings](https://www.dailyscalper.net/rankings/): the current screened top 10 for both brokers.
-- [Methodology](https://www.dailyscalper.net/methodology/): every gate, threshold and known limitation.
-- [Partners](https://www.dailyscalper.net/partners/): RoboForex and LiteFinance affiliate programmes compared.
+- [Setups](https://www.dailyscalper.net/): today's open setups.
+- [Setups and results](https://www.dailyscalper.net/setups/): every setup and how it ended.
 - [Tools](https://www.dailyscalper.net/tools/): the author's own MetaTrader Expert Advisors, indicators and utilities on the MQL5 Market
-  and TradingView scripts on Gumroad (233, 109 free, filterable by platform, type, price
-  and indicator category; details at https://www.allanninal.dev/mql5/; data https://www.allanninal.dev/mql5/catalog.json) and forex VPS options.
-  The page also shows the author's own RoboForex strategy, screened with the same gates; it is never ranked by hand.
+  and TradingView scripts on Gumroad (233 editions, 109 free, filterable by platform, type, price
+  and indicator category; details at https://www.allanninal.dev/mql5/; data https://www.allanninal.dev/mql5/catalog.json).
 - [Free course](https://www.dailyscalper.net/course/): 28 short video lessons on trading gold and forex (risk, price action, indicators tested on gold 2015–2026, psychology, automation), one a day from 15 Dec 2026:
   - [Lesson 1: Pips, Lots & Leverage: How a $1 Gold Move Becomes $100](https://www.dailyscalper.net/course/lesson-01-pips-lots-and-leverage-how-a-1-gold-move-becomes-100/)
   - [Lesson 2: Every Trade Starts Negative: 3 Hidden Costs Explained](https://www.dailyscalper.net/course/lesson-02-every-trade-starts-negative-3-hidden-costs-explained/)
@@ -94,8 +48,6 @@ broker leaderboards sorted by profit place martingale accounts at the top.
   - [Lesson 28: Your Trading Plan & Journal: The Whole Series on Two Pages](https://www.dailyscalper.net/course/lesson-28-your-trading-plan-and-journal-the-whole-series-on-two-pages/)
 - [Guides](https://www.dailyscalper.net/guides/): step-by-step how-tos with phone screenshots:
   - [Follow our setups](https://www.dailyscalper.net/guides/follow-our-setups/): Where each setup is posted, how to read the entry zone, stop and targets, how to check how it ended, and how to follow one pair with a hashtag.
-  - [Copy a trader on RoboForex](https://www.dailyscalper.net/guides/copy-a-trader-on-roboforex/): Pick a strategy from our screened list, read its risk on the broker’s own page, open a RoboForex account and start copying, with what to check before you put money in.
-  - [Copy a trader on LiteFinance](https://www.dailyscalper.net/guides/copy-a-trader-on-litefinance/): Find a screened LiteFinance trader, read the risk score, the trader’s own money at stake and the monthly results, then register and copy.
-  - [Get a forex VPS](https://www.dailyscalper.net/guides/forex-vps-for-your-ea/): Why an EA needs a computer that never sleeps, the free RoboForex VPS and its conditions, a paid FXVM server, and how to put MetaTrader on it.
+  - [Get a forex VPS](https://www.dailyscalper.net/guides/forex-vps-for-your-ea/): Why an EA needs a computer that never sleeps, how to choose a forex VPS, and how to put MetaTrader on it.
   - [Install our EAs and indicators](https://www.dailyscalper.net/guides/install-mql5-indicators-and-eas/): Find a tool on this site, try it free in the Strategy Tester, buy or download it on the MQL5 Market, and put it on a chart in MetaTrader.
   - [Hire a developer](https://www.dailyscalper.net/guides/hire-a-developer/): What to write down before you order a custom MetaTrader robot or indicator, or an API integration for your website, and how the order and payment work.

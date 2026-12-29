@@ -13,6 +13,8 @@
  */
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 
+throw new Error("Retired: blog/ holds redirect stubs only; running this would overwrite data/blog.json with nothing.");
+
 const pick = (re, s) => (s.match(re) ?? [])[1] ?? null;
 const stripTags = (s) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 

@@ -1852,7 +1852,7 @@
   {
    "n": 23,
    "title": "Why −50% Needs +100%: Losing Streaks & Drawdown Maths",
-   "summary": "A 50% drawdown needs a 100% gain to recover. Losing streaks of 5+ are almost certain over 100 trades, even with a fair system. How risk per trade turns the same streak into a scratch or a disaster, why overtrading makes it worse, and four rules to survive.",
+   "summary": "A 50% drawdown needs a 100% gain to recover. Losing streaks of 5+ are very likely (about 81%) over 100 trades, even with a fair system. How risk per trade turns the same streak into a scratch or a disaster, why overtrading makes it worse, and four rules to survive.",
    "tomorrow": "A perfect backtest is usually a mistake.",
    "yt": "FkL_r-LmIXA",
    "release": "2027-01-06T14:00:00Z",
@@ -1896,7 +1896,7 @@
    ],
    "takeaways": [
     "Deep losses need much bigger gains to recover. Half the account needs a hundred percent.",
-    "Long losing streaks are normal, even in a fair system. Five or more in a row is almost certain over a hundred trades.",
+    "Long losing streaks are normal, even in a fair system. Five or more in a row is very likely over a hundred trades, about eighty-one percent for a fair coin.",
     "Your risk per trade decides whether that streak is a scratch or a disaster. And overtrading adds cost and streaks without adding edge."
    ],
    "action": "Write down your risk per trade, your daily limit, and the drawdown where you halve your size.",
@@ -1929,7 +1929,7 @@
     "So how do professionals survive streaks they know will come? Four rules you can copy. One. Keep risk per trade small, around one percent or less, so ten losses is a dent, not a crater. Two. Set a daily and a weekly loss limit, and stop when you hit it. Three. After a drawdown of, say, ten percent, cut your risk in half until you recover. Smaller bets while you're cold. Four. Review the streak with your journal. Were the losing trades inside your rules?",
     "If yes, it's variance. If no, it's a discipline problem, and that's fixable. Let's turn rule two into dollars. Say a two-thousand-dollar account, risking one percent. That's twenty dollars per trade. A daily limit of three percent is sixty dollars, so three full losses and you're done for the day. A weekly limit of six percent is a hundred and twenty dollars. Even a terrible week then costs six percent, which needs less than seven percent to recover.",
     "That's a week you can come back from. Here's rule three in action. The account slides into a ten percent drawdown. Risk drops from one percent to half a percent. The next losses hurt half as much. When the account climbs back to its high, risk goes back to normal. You bet small while cold, and normal while healthy. Part six. Recap. Let's lock it in. Deep losses need much bigger gains to recover. Half the account needs a hundred percent. Long losing streaks are normal, even in a fair system.",
-    "Five or more in a row is almost certain over a hundred trades. Your risk per trade decides whether that streak is a scratch or a disaster. And overtrading adds cost and streaks without adding edge. One action. Write down your risk per trade, your daily limit, and the drawdown where you halve your size. Tomorrow: why a perfect backtest is usually a mistake, and how to test a strategy honestly in the MetaTrader five strategy tester. Education only, not financial advice.",
+    "Five or more in a row is very likely over a hundred trades, about eighty-one percent for a fair coin. Your risk per trade decides whether that streak is a scratch or a disaster. And overtrading adds cost and streaks without adding edge. One action. Write down your risk per trade, your daily limit, and the drawdown where you halve your size. Tomorrow: why a perfect backtest is usually a mistake, and how to test a strategy honestly in the MetaTrader five strategy tester. Education only, not financial advice.",
     "Save this one, and I'll see you in episode twenty-four."
    ]
   },

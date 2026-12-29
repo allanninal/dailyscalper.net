@@ -2,11 +2,11 @@
   "name": "dailyscalper",
   "version": "2.0.0",
   "private": true,
-  "description": "Weekly screened copy-trading rankings for RoboForex and LiteFinance",
+  "description": "Free trading education, tracked educational trade setups and MT4/MT5/Pine Script tools",
   "scripts": {
     "rankings": "node scripts/fetch-rankings.mjs",
     "build": "node scripts/build-site.mjs",
-    "update": "npm run rankings && npm run build",
+    "update": "npm run build",
     "serve": "python3 -m http.server 8899",
     "test": "node --test test/unit/",
     "test:e2e": "playwright test",

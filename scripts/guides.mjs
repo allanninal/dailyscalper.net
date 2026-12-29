@@ -6,14 +6,17 @@
  * Broker/VPS facts are "as of" GUIDE_DATE; re-check the pages before changing a figure.
  */
 import { LINKS } from './config.mjs';
-import { esc, head, masthead, footer } from './templates.mjs';
+import { esc, head, masthead, footer, metaDescription } from './templates.mjs';
+import { TOOLS, FREE_COUNT } from './catalog.mjs';
 
 export const GUIDE_DATE = '8 December 2026';
+/** Guides retired on 29 Dec 2026 (copy trading): their URLs serve the retired page. */
+export const RETIRED_GUIDES = ['copy-a-trader-on-roboforex', 'copy-a-trader-on-litefinance'];
 const HIRE = 'https://www.allanninal.dev/hire/';
 const out = (href, text, sponsored = true) =>
   `<a href="${esc(href)}" target="_blank" rel="${sponsored ? 'sponsored nofollow ' : ''}noopener">${text}</a>`;
 const DISCLOSE =
-  'Some links in this guide are affiliate links: if you open an account or buy through them, DailyScalper may earn a commission at no extra cost to you. It never changes which strategies are ranked or how.';
+  'Some links in this guide are affiliate links: if you buy through them, DailyScalper may earn a commission at no extra cost to you.';
 
 export const GUIDES = [
   {
@@ -56,92 +59,10 @@ export const GUIDES = [
     after: `<p>The setups are education, not advice. Use them to learn how a trade is planned, and test any idea on a demo account first.</p>`,
   },
   {
-    slug: 'copy-a-trader-on-roboforex',
-    title: 'How to copy a trader on RoboForex, step by step',
-    short: 'Copy a trader on RoboForex',
-    lead: 'Pick a strategy from our screened list, read its risk on the broker’s own page, open a RoboForex account and start copying, with what to check before you put money in.',
-    minutes: 6,
-    affiliate: true,
-    steps: [
-      {
-        h: 'Pick a strategy from the screened list',
-        img: 'ds-rankings-rf',
-        alt: 'DailyScalper rankings on a phone: Top 10 RoboForex with yield, max drawdown, trades, copiers, minimum deposit, fee and a Copy button',
-        html: `<p>Open <a href="/rankings/">Copy trading</a>. Every strategy on it has already passed our gates: at least 90 days of history, 50 or more trades, real copiers, no martingale pattern and a maximum drawdown under 40% (<a href="/methodology/">how the screening works</a>). Since 8 December that 40% limit also applies to the strategy’s whole history, on every tab. The broker page still shows more than our list, which is why step 3 matters. Note the <b>Min dep.</b> (smallest deposit) and <b>Fee</b> (the trader’s share of your profit), then tap <b>Copy</b>.</p>`,
-      },
-      {
-        h: 'Read the strategy page on RoboForex',
-        img: 'rf-strategy-top',
-        alt: 'RoboForex strategy page in Filipino showing the subscription conditions: 20% of profit commission, payout every 4 weeks, 200 USD minimum deposit',
-        html: `<p>Copy opens the strategy on RoboForex’s own site. In the Philippines RoboForex shows the page in Filipino. The key box is <b>“Mga kundisyon ng subscription”</b> (subscription conditions):</p>
-<ul><li><b>Komisyon</b>: the commission, here 20% of the profit made for you.</li>
-<li><b>Dalas ng payout</b>: how often the commission is paid, here every 4 weeks.</li>
-<li><b>Min deposit, USD</b>: the least you can copy with, here 200 USD.</li></ul>
-<p>The tabs <b>Lahat / Linggo / Buwan</b> switch the chart between all time, week and month.</p>`,
-      },
-      {
-        h: 'Check the full history, not only the last weeks',
-        img: 'rf-strategy-copy',
-        alt: 'RoboForex yield chart for the whole history with 197.75% yield and a maximum drawdown of minus 46.34%, plus the Kopyahin ngayon (Copy now) button',
-        html: `<p>Set the chart to <b>Lahat</b> (all) and read <b>Max drawdown</b>, the deepest fall from a peak. This example (shown for the steps only, not as a recommendation) looked calm in its recent weeks, yet its whole history shows a −46.34% drawdown; since 8 December our lists reject it for exactly that reason. Ask yourself whether you could sit through a fall that size. Below the chart, <b>“Mga instrumento”</b> shows what it trades; here more than half is gold (XAUUSD).</p>`,
-      },
-      {
-        h: 'Open a RoboForex account',
-        html: `<p>Tap <b>“Kopyahin ngayon”</b> (Copy now). If you have no account yet, RoboForex asks you to register: you can also start from ${out(LINKS.roboforexSignup(), 'the RoboForex sign-up page')}. RoboForex may first show a “verify you are human” check. Register with your email or phone, then verify your identity in the Members Area (a photo ID and a proof of address), which RoboForex needs before you can deposit and withdraw.</p>`,
-      },
-      {
-        h: 'Fund the account and start copying',
-        html: `<p>Deposit at least the strategy’s minimum (200 USD in this example) in the Members Area, go back to the strategy page and tap <b>“Kopyahin ngayon”</b> again. RoboForex then asks which account to copy into and how much. From then on every trade the trader opens is opened in your account in proportion to your money, and the commission is taken only from profit.</p>`,
-      },
-      {
-        h: 'Watch it, and know how to stop',
-        html: `<p>Your copied trades show in the Members Area under copy trading. You can stop copying at any time from there; open trades are then closed or left to you depending on the option you choose. Check the strategy against <a href="/rankings/">our list</a> each week: if it drops off because it failed a gate, find out why before you leave money in it.</p>`,
-      },
-    ],
-    after: `<p>Copy trading is still trading: past results do not repeat on demand, and you can lose the money you put in. Start with an amount you can afford to lose.</p>`,
-  },
-  {
-    slug: 'copy-a-trader-on-litefinance',
-    title: 'How to copy a trader on LiteFinance, step by step',
-    short: 'Copy a trader on LiteFinance',
-    lead: 'Find a screened LiteFinance trader, read the risk score, the trader’s own money at stake and the monthly results, then register and copy.',
-    minutes: 5,
-    affiliate: true,
-    steps: [
-      {
-        h: 'Pick a trader from the screened list',
-        img: 'ds-rankings-lf',
-        alt: 'DailyScalper Top 10 LiteFinance with all-time yield, derived drawdown, risk 5 of 10, copiers, money managed and a Copy button',
-        html: `<p>On <a href="/rankings/">Copy trading</a>, scroll to <b>Top 10 · LiteFinance</b>. LiteFinance publishes all-time yield and its own 1–10 risk score but no drawdown, so our drawdown is worked out from the published curve and shown as a minimum (“≥”). Tap <b>Copy</b>.</p>`,
-      },
-      {
-        h: 'Read the trader page',
-        img: 'lf-trader-top',
-        alt: 'LiteFinance trader page with all-time profitability of 1904.47% and commission fees of 50%',
-        html: `<p>The page opens on <b>Info about trader</b>. The big number is the all-time profitability. Under it, <b>commission fees</b> is the share of your profit the trader takes (here 50%, which is high). The tabs <b>Portfolio</b> and <b>Trading history</b> show what the trader holds and every closed trade.</p>`,
-      },
-      {
-        h: 'Check the risk and the trader’s own money',
-        img: 'lf-trader-summary',
-        alt: 'LiteFinance summary: 562 days in ranking, about 285 USD personal assets, about 12,000 USD of copiers’ assets, 8 copiers, risk 5, and the monthly profitability list',
-        html: `<p>In <b>Summary</b>, compare <b>personal assets</b> (the trader’s own money) with <b>copying traders’ assets</b>. In this example the trader has about 285 USD of their own in the account while copiers have about 12,000 USD, so copiers carry most of the risk. <b>Risk</b> is LiteFinance’s score: 5 or more is aggressive on its scale. The <b>Profitability</b> list shows every month: look for the losing months and how deep they were.</p>`,
-      },
-      {
-        h: 'Register and verify',
-        html: `<p>Tap <b>Registration</b> at the top of the trader page, or start from ${out(LINKS.litefinanceSignup(), 'LiteFinance social trading')}. Sign up with your email or phone and complete the identity check in your client profile so you can deposit and withdraw.</p>`,
-      },
-      {
-        h: 'Deposit and copy',
-        html: `<p>Deposit in the client area, open the same trader page while signed in and start copying, choosing how much of your balance to give this trader. Keep it to money you can afford to lose, and spread it over more than one trader if you can.</p>`,
-      },
-    ],
-    after: `<p>LiteFinance yield is all-time, so it is not comparable with RoboForex’s 3-month figure. Past results are not a promise of future results.</p>`,
-  },
-  {
     slug: 'forex-vps-for-your-ea',
     title: 'How to get a forex VPS for your Expert Advisor',
     short: 'Get a forex VPS',
-    lead: 'Why an EA needs a computer that never sleeps, the free RoboForex VPS and its conditions, a paid FXVM server, and how to put MetaTrader on it.',
+    lead: 'Why an EA needs a computer that never sleeps, how to choose a forex VPS, and how to put MetaTrader on it.',
     minutes: 6,
     affiliate: true,
     steps: [
@@ -150,28 +71,10 @@ export const GUIDES = [
         html: `<p>An Expert Advisor only trades while its MetaTrader is open and online. A laptop that sleeps, loses Wi-Fi or restarts for updates stops the EA, sometimes in the middle of a trade. A VPS (virtual private server) is a Windows computer in a data centre that stays on 24/7; you connect to it from your phone or PC and leave MetaTrader running there.</p>`,
       },
       {
-        h: 'Option 1: the free VPS from RoboForex',
-        img: 'inf-vps-top',
-        alt: 'RoboForex free VPS server page with the Open an account and enable VPS button',
-        html: `<p>RoboForex offers a ${out(LINKS.roboforexFreeVps(), 'free VPS server')} to its clients. It is a small machine (1 CPU core, 1 GB RAM, 30 GB disk, Windows Server 2019, connected by Remote Desktop), enough for one MetaTrader with a few EAs.</p>`,
-      },
-      {
-        h: 'Read the conditions before you count on it',
-        img: 'inf-vps-tc',
-        alt: 'RoboForex free VPS terms: equity above 300 USD and at least 3 standard lots traded a month, otherwise 5 USD a month',
-        html: `<p>As of ${GUIDE_DATE} the terms say the VPS stays free only while your account <b>equity is above 300 USD</b> (bonuses excluded) <b>and</b> you trade <b>at least 3 standard lots a month</b> (trades on CFDs, including US stocks, do not count). If you trade less, it costs 5 USD a month, taken from your wallet if you chose “Renew automatically”, otherwise the server is switched off. The banner at the top of the same page still shows an older offer (deposit 500 USD, free until 31 December 2025), so trust the terms section.</p>`,
-      },
-      {
-        h: 'Apply in the Members Area',
-        img: 'inf-vps-how',
-        alt: 'Three steps on the RoboForex page: open and verify an account, apply for free VPS, get the details by email',
-        html: `<p>Open and verify a RoboForex account, keep at least 300 USD on it, then apply in the <b>“Your VPS 2.0 server”</b> section of the Members Area. The server address, login and password arrive by email.</p>`,
-      },
-      {
-        h: 'Option 2: a paid VPS from FXVM',
+        h: 'A forex VPS from FXVM',
         img: 'fxvm-home',
         alt: 'FXVM home page with the Launch VPS now button',
-        html: `<p>If you are not with RoboForex, or you run several terminals, a paid server is simpler: no trading-volume conditions and it works with any broker. ${out(LINKS.fxvm(), 'FXVM')} is a forex-only VPS host with servers next to the brokers’ own (Equinix data centres in London, New York and others), which keeps the delay between your EA and the broker low.</p>`,
+        html: `<p>A paid forex VPS works with any broker. Some brokers also offer one to their own clients, so ask yours first and read the conditions. ${out(LINKS.fxvm(), 'FXVM')} is a forex-only VPS host with servers next to the brokers’ own (Equinix data centres in London, New York and others), which keeps the delay between your EA and the broker low.</p>`,
       },
       {
         h: 'Choose a plan',
@@ -200,8 +103,8 @@ export const GUIDES = [
       {
         h: 'Find the tool',
         img: 'ds-tools',
-        alt: 'The DailyScalper tools page listing 125 tools, 63 of them free, grouped into Expert Advisors, Indicators and Utilities',
-        html: `<p><a href="/tools/">EAs &amp; Indicators</a> lists all 125 tools, 63 of them free, grouped into Expert Advisors, Indicators and Utilities. Each one comes in an MT4 and an MT5 edition: pick the one that matches your MetaTrader.</p>`,
+        alt: 'The DailyScalper tools page on a phone, with tools grouped into Expert Advisors, Indicators and Utilities',
+        html: `<p><a href="/tools/">EAs &amp; Indicators</a> lists all ${TOOLS.length} editions, ${FREE_COUNT} of them free, grouped into Expert Advisors, Indicators and Utilities. MetaTrader tools come as MT4 or MT5 editions: pick the one that matches your MetaTrader.</p>`,
       },
       {
         h: 'Read the page and the backtest',
@@ -281,7 +184,9 @@ export function guidePages({ SITE, ORG, graph, breadcrumbs, generatedAt }) {
       .join('');
     const html = `${head({
       title: `${g.title} | DailyScalper`,
-      description: g.lead.slice(0, 158),
+      description: metaDescription(g.lead),
+      type: 'article',
+      image: { src: `/assets/og/guide-${g.slug}.jpg`, width: 1200, height: 630, alt: g.title },
       canonical: `${SITE}${url}`,
       jsonLd: [
         graph(
@@ -338,9 +243,10 @@ ${footer(generatedAt)}`;
   }
 
   const index = `${head({
-    title: 'Guides: copy trading, forex VPS, MT4/MT5 tools, our setups | DailyScalper',
+    title: 'Guides: our setups, forex VPS, MT4/MT5 tools | DailyScalper',
+    image: { src: '/assets/og/guides.jpg', width: 1200, height: 630, alt: 'DailyScalper step-by-step guides' },
     description:
-      'Step-by-step guides with phone screenshots: follow our setups, copy a trader on RoboForex or LiteFinance, get a forex VPS, install MT4/MT5 tools, hire a developer.',
+      'Step-by-step guides with phone screenshots: follow our setups, get a forex VPS, install MT4/MT5 tools, hire a developer.',
     canonical: `${SITE}/guides/`,
     jsonLd: [
       graph(

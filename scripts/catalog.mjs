@@ -85,6 +85,10 @@ export function toTool(e) {
 const { catalog, source } = await loadCatalog();
 export const CATALOG_SOURCE = source;
 export const TOOLS = catalog.editions.map(toTool);
+/** The counts every page quotes, so they cannot disagree. */
+export const TV_COUNT = TOOLS.filter((t) => t.platform === 'TV').length;
+export const MT_COUNT = TOOLS.length - TV_COUNT;
+export const FREE_COUNT = TOOLS.filter((t) => t.price === 'Free').length;
 /** Catalogue families by id (they carry the paid edition's extras, see upsell.mjs). */
 export const FAMILY_INFO = Object.fromEntries((catalog.families || []).map((f) => [f.id, f]));
 /** Indicator categories in the catalogue's order, with how many editions carry each. */

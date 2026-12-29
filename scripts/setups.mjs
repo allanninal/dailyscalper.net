@@ -8,6 +8,7 @@ import { readFileSync } from 'node:fs';
 import { slugify } from './course.mjs';
 import { head, masthead, footer, esc } from './templates.mjs';
 import { LINKS, SOCIAL } from './config.mjs';
+import { TOOLS, MT_COUNT, TV_COUNT, FREE_COUNT } from './catalog.mjs';
 
 const SITE = 'https://www.dailyscalper.net';
 const YT_CHANNEL = 'https://www.youtube.com/@dailyscalperfx';
@@ -123,18 +124,8 @@ function offers() {
 <section class="block rule-top" id="trade">
   <div class="wrap">
     <p class="eyebrow">Trade it, automate it</p>
-    <h2>Where the author trades, and the tools behind the setups</h2>
+    <h2>The tools behind the setups</h2>
     <div class="grid-3 offers">
-      <div class="panel">
-        <h3>RoboForex</h3>
-        <p>The broker the demo results are priced on: MT5 contract sizes, live spreads and swaps, Pro account (no commission).</p>
-        <p><a class="btn btn--primary" href="${LINKS.roboforexSignup()}" rel="sponsored nofollow" target="_blank">Open a RoboForex account</a></p>
-      </div>
-      <div class="panel">
-        <h3>LiteFinance</h3>
-        <p>An MT4/MT5 broker with social trading built in: follow and copy other traders from the same account.</p>
-        <p><a class="btn btn--ghost" href="${LINKS.litefinanceSignup()}" rel="sponsored nofollow" target="_blank">Open a LiteFinance account</a></p>
-      </div>
       <div class="panel">
         <h3>FXVM forex VPS</h3>
         <p>Keep MetaTrader and your EAs running 24/5 on a VPS close to the broker's servers, even with your computer off.</p>
@@ -176,7 +167,7 @@ function courseBanner() {
   return `
 <section class="wrap course-banner-wrap" aria-label="Free trading course">
   <a class="course-banner" href="${url(l)}" data-cta="course_banner_lesson">
-    <img src="/assets/course/ep${String(l.n).padStart(2, '0')}.webp" alt="" width="960" height="540" loading="lazy">
+    <img src="/assets/course/ep${String(l.n).padStart(2, '0')}.webp" alt="Lesson ${l.n} thumbnail: ${esc(l.title)}" width="960" height="540" loading="lazy">
     <span class="course-banner__text">
       <span class="eyebrow">${kicker}</span>
       <strong>${done ? 'Learn to trade gold and forex in 28 short video lessons' : esc(l.title)}</strong>
@@ -192,7 +183,7 @@ function courseBanner() {
 // setups: ready-made MQL5 tools, a custom EA/indicator via MQL5 Freelance, or a trading app / API integration.
 const MQL5_SELLER = 'https://www.mql5.com/en/users/allanninal/seller';
 const MQL5_JOB = 'https://www.mql5.com/en/job/new?prefered=allanninal';
-function builderBoard(nTools) {
+function builderBoard() {
   // Copy rules (research 10 Dec 2026): free first; say what a tool does, never what it earns; one bold button;
   // tell people the link opens MQL5.com; the escrow line in MQL5's own terms. Clicks -> GA4 "board_click" (js/analytics.js).
   return `
@@ -207,10 +198,10 @@ function builderBoard(nTools) {
         <div class="panel board__card">
           <p class="board__tag">Free to try</p>
           <h3>Try free MT4 &amp; MT5 tools</h3>
-          <p>${nTools} indicators, Expert Advisors and utilities on the official MQL5 Market, many of them free. They install
-            straight into MetaTrader, with updates included.</p>
+          <p>${MT_COUNT} MetaTrader indicators, Expert Advisors and utilities on the official MQL5 Market, and ${TV_COUNT}
+            TradingView scripts on Gumroad. ${FREE_COUNT} of the ${TOOLS.length} are free.</p>
           <p><a class="btn btn--primary" data-cta="market" href="${MQL5_SELLER}" target="_blank" rel="noopener">See the free tools</a></p>
-          <p class="board__more">Opens MQL5.com in a new tab · <a data-cta="tools_page" href="/tools/">or browse all ${nTools} here</a></p>
+          <p class="board__more">Opens MQL5.com in a new tab · <a data-cta="tools_page" href="/tools/">or browse all ${TOOLS.length} here</a></p>
         </div>
         <div class="panel board__card">
           <p class="board__tag">Custom build · MQL4 / MQL5</p>
@@ -223,8 +214,8 @@ function builderBoard(nTools) {
         </div>
         <div class="panel board__card">
           <p class="board__tag">Beyond MetaTrader</p>
-          <h3>Bots, copiers and dashboards</h3>
-          <p>Broker and exchange API connections, trade copiers, Telegram or Discord alerts, and dashboards or web apps
+          <h3>Bots, alerts and dashboards</h3>
+          <p>Broker and exchange API connections, Telegram or Discord alerts, and dashboards or web apps
             for your trading accounts.</p>
           <p><a class="btn btn--ghost" data-cta="apps" href="${MQL5_JOB}" target="_blank" rel="noopener">Start a project</a></p>
           <p class="board__more">Opens an MQL5 job form · <a data-cta="hire" href="${HIRE}" target="_blank" rel="noopener">more about my work</a></p>
@@ -275,8 +266,6 @@ export async function setupsSite() {
   const open = all.filter(isOpen);
   const withVideo = all.filter((s) => s.video);
   const updated = when(data.feedAt);
-  let nTools = 125;
-  try { const pr = JSON.parse(await readFile('data/products.json', 'utf8')); const v = pr.products ?? pr; nTools = Array.isArray(v) ? v.length : Object.keys(v).length; } catch {}
   const pages = [];
 
   const sumMeta = `
@@ -300,7 +289,7 @@ export async function setupsSite() {
       jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, url: `${SITE}/`, name: 'DailyScalper' }],
     })}
 ${masthead('home')}
-${builderBoard(nTools)}
+${builderBoard()}
 ${courseBanner()}
 
 <section class="hero">

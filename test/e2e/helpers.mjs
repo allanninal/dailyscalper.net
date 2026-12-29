@@ -1,8 +1,8 @@
 import { test as base } from '@playwright/test';
 
 export const PAGES = [
-  '/', '/journal/', '/rankings/', '/rankings/daily/', '/rankings/weekly/', '/rankings/monthly/',
-  '/rankings/all-time/', '/methodology/', '/partners/', '/tools/', '/blog/', '/blog/day-026-drawdown/', '/404.html',
+  '/', '/setups/', '/course/', '/guides/',
+  '/guides/forex-vps-for-your-ea/', '/tools/', '/rankings/', '/partners/', '/privacy/', '/terms/', '/404.html',
 ];
 
 /** Only the local site loads: ads, analytics and fonts are blocked so runs are repeatable. */
