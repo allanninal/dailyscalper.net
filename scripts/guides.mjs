@@ -97,7 +97,7 @@ export const GUIDES = [
     slug: 'install-mql5-indicators-and-eas',
     title: 'How to buy, try and install our MT4/MT5 tools from the MQL5 Market',
     short: 'Install our EAs and indicators',
-    lead: 'Find a tool on this site, try it free in the Strategy Tester, buy or download it on the MQL5 Market, and put it on a chart in MetaTrader.',
+    lead: 'Find a tool on this site, try it free in the Strategy Tester, get it on the MQL5 Market, and put it on a chart in MetaTrader.',
     minutes: 5,
     steps: [
       {
@@ -110,19 +110,19 @@ export const GUIDES = [
         h: 'Read the page and the backtest',
         img: 'ds-product',
         alt: 'A product page with the logo, MetaTrader 4 and Paid tags, the Buy on MQL5 button and screenshots',
-        html: `<p>The product page explains what it does, shows screenshots and the inputs. <b>Buy on MQL5</b> (or <b>Download free on MQL5</b>) opens the product on the MQL5 Market, MetaTrader’s own store, which handles payment, licences and updates.</p>`,
+        html: `<p>The product page explains what it does, shows screenshots and the inputs. <b>Buy on MQL5</b> (or <b>Get it free on MQL5</b>) opens the product on the MQL5 Market, MetaTrader’s own store, which handles payment, licences and updates.</p>`,
       },
       {
         h: 'Try it free first',
         html: `<p>On the MQL5 product page choose <b>Free Demo</b>. The demo downloads into MetaTrader’s <b>Strategy Tester</b> (Ctrl+R in MetaTrader), where you can run it on past prices for any symbol and timeframe. Do this before buying a paid tool.</p>`,
       },
       {
-        h: 'Buy or download, signed in to MQL5',
-        html: `<p>You need a free MQL5.com account. Sign in to it in MetaTrader as well: <b>Tools → Options → Community</b>, enter the same login. Then buy or download on the product page; MQL5 sends it straight to the terminal that is signed in. Each purchase includes several activations (one per computer or VPS).</p>`,
+        h: 'Buy or get it free, signed in to MQL5',
+        html: `<p>You need a free MQL5.com account. Sign in to it in MetaTrader as well: <b>Tools → Options → Community</b>, enter the same login. Then buy the tool, or get the free one, on its product page or in the terminal’s own <b>Market</b> tab. The terminal installs it for you: there is no file to download or copy. Each new computer or VPS uses one activation; our paid tools come with 10.</p>`,
       },
       {
         h: 'Install and add it to a chart',
-        html: `<ol><li>Open the <b>Toolbox</b> (Ctrl+T), tab <b>Market</b> → <b>Purchased</b>, and click <b>Install</b> if it is not installed yet.</li>
+        html: `<ol><li>Open the <b>Toolbox</b> in MT5 or the <b>Terminal</b> window in MT4 (Ctrl+T), tab <b>Market</b> → <b>Purchased</b>, and click <b>Install</b> if it is not installed yet.</li>
 <li>In the <b>Navigator</b> (Ctrl+N), open <b>Indicators → Market</b> or <b>Expert Advisors → Market</b>.</li>
 <li>Drag the tool onto a chart, set the inputs and click OK.</li>
 <li>For an Expert Advisor, tick <b>Allow Algo Trading</b> in its settings and switch on <b>Algo Trading</b> in the toolbar. To keep it running all day, put it on a <a href="/guides/forex-vps-for-your-ea/">VPS</a>.</li></ol>`,

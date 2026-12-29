@@ -96,7 +96,7 @@ const catalogueLink = (t) =>
   t.platform === 'TV'
     ? { href: `https://www.allanninal.dev/tradingview/#${String(t.id).replace(/^tv-/, '').replace(/-pine$/, '')}`, label: 'All TradingView scripts on allanninal.dev' }
     : { href: `https://www.allanninal.dev/mql5/#${t.family}`, label: 'All MQL5 products on allanninal.dev' };
-const buyLabel = (t) => (t.price === 'Free' ? `Download free on ${storeName(t)}` : `Buy on ${storeName(t)}`);
+const buyLabel = (t) => (t.price === 'Free' ? `${t.platform === 'TV' ? 'Download' : 'Get it'} free on ${storeName(t)}` : `Buy on ${storeName(t)}`);
 
 /** data-* attributes the /tools/ filters read (js/tools-filter.js). */
 const attrs = (t) =>

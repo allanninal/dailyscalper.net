@@ -139,7 +139,7 @@ export default {
   pages: {
     [MT5_FREE]: {
       title: 'Free opening range indicator for MT5 | DailyScalper',
-      meta: 'Opening Range Levels 1.0 for MetaTrader 5: free .ex5, 21 inputs, one session. How to install it, the buffers an EA can read, and what Pro adds.',
+      meta: 'Opening Range Levels 1.0 for MetaTrader 5: free, 21 inputs, one session. How to install it from the Market, the buffers an EA can read, and what Pro adds.',
       shots: ['EURUSD M15, London 08:00: the box, the up arrow on the first close outside it, and the 1x line on each side.', 'Gold M5: price reached the upper 1x level, marked with a tick. The status lines top right show the server offset.', 'GBPUSD M15 with the New York 08:00 open: a down break that reached 1x.', 'USDJPY M15 with the Tokyo 09:00 open.'],
       body: `
 <p><b>Opening Range Levels for MetaTrader 5 is a free indicator that draws one session's opening range and marks the break and its result on closed bars.</b></p>
@@ -189,7 +189,7 @@ if(CopyBuffer(h, 38, 1, 1, v) == 1 && v[0] != EMPTY_VALUE)
     },
     [MT4_FREE]: {
       title: 'Free opening range indicator for MT4 | DailyScalper',
-      meta: 'Opening Range Levels 1.0 for MetaTrader 4: free .ex4, one session, 11 buffers. Install steps, an iCustom example and the MT4 clock caveat.',
+      meta: 'Opening Range Levels 1.0 for MetaTrader 4: free, one session, 11 buffers. Market install steps, an iCustom example and the MT4 clock caveat.',
       shots: ['EURUSD M15 in MT4, London 08:00 open.', 'Gold M5 in MT4 after the upper 1x level was reached.', 'GBPUSD M15, New York 08:00 open.', 'USDJPY M15, Tokyo 09:00 open.'],
       body: `
 <p><b>Opening Range Levels MT4 is the free one-session opening range for MetaTrader 4, with the same rules and buffer numbers as the MT5 file.</b></p>
@@ -212,7 +212,7 @@ if(brk == -1.0) Print("Downward break");</code></pre>
     },
     [MT4_PRO]: {
       title: 'Opening Range Scanner for MT4, 45 USD | DailyScalper',
-      meta: 'Opening Range Scanner 1.0 for MetaTrader 4: three sessions, a statistics panel and a multi-symbol table in one .ex4 for 45 USD. Setup and limits on MT4.',
+      meta: 'Opening Range Scanner 1.0 for MetaTrader 4: three sessions, a statistics panel and a multi-symbol table for 45 USD. Setup and limits on MT4.',
       shots: ['MT4: two sessions with the symbol table and the statistics panel on EURUSD M15.', 'Gold M5 in MT4 with 250 days counted.', 'Three sessions on GBPUSD M15.', 'Frankfurt and New York 09:30 on a light MT4 chart.'],
       body: `
 <p><b>Opening Range Scanner MT4 is the paid MetaTrader 4 build: three sessions, a comparison panel and a symbol table.</b></p>

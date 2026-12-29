@@ -25,6 +25,11 @@ test('descriptions are complete, unique and at most 160 characters', () => {
   assert.equal(new Set(all).size, all.length);
 });
 
+test('MetaTrader pages say Market install, never a file download', () => {
+  for (const t of TOOLS.filter((x) => x.platform !== 'TV')) assert.doesNotMatch(descriptionFor(t), /\.ex[45]|compiled|\bfile from\b/i, t.name);
+  for (const [name, s] of pages) assert.doesNotMatch(s, /Download free on MQL5|\.ex[45], compiled|Compiled \.ex[45] file/, name);
+});
+
 test('a result figure in copied text keeps its method beside it', () => {
   const out = labelResults('breakout-atlas', '<ul><li>Profit factor 1.13.</li><li>No figure here.</li></ul>');
   assert.match(out, /Profit factor 1\.13\. <small class="method-note">Past results \(.*\), not a forecast\./);

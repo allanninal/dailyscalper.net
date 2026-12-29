@@ -56,6 +56,27 @@ second change point, on top of the 24 December pilot and the same day's copy-tra
   messages on the commit before this change. They report the side-scrolling menu, screenshot strips and tables. The iPhone
   and iPad projects did not run: the WebKit browser they need is not installed.
 
+## Market-install wording (later on 2026-12-29)
+
+MetaTrader products are installed by the terminal from the MQL5 Market. Nobody downloads or copies an .ex5 or .ex4 file, but
+the generated text said so. Pine wording is unchanged: Gumroad does deliver a file.
+
+| Text | Before | After |
+|---|---|---|
+| "Compiled .ex5/.ex4 file from the MQL5 Market" (descriptions, llms.txt) | 129 in 44 files | 0 |
+| Fact table row "File type: .ex5, compiled indicator" | 172 pages | 0; now "Install: Indicator, installed from the MQL5 Market inside MetaTrader 5" |
+| Button "Download free on MQL5" | 447 in 183 files | 0; now "Get it free on MQL5" |
+| "free .ex5" / "free .ex4" in the Opening Range edition descriptions | 8 in 3 files | 0 |
+
+- `scripts/facts.mjs`, `scripts/products.mjs`: the description sentence, the fact table row and the button.
+- `scripts/guides.mjs`: the install guide says where the Market tab is in MT5 and MT4, that there is no file to copy, and
+  that each new computer uses one of 10 activations.
+- `content/families/opening-range.mjs`: three edition meta descriptions only. The family page is unchanged.
+- `test/unit/facts.test.mjs`: a new test fails if the old wording comes back. Unit tests: 51 pass, 0 fail, 1 skip (before:
+  50 pass, 0 fail, 1 skip).
+- Left alone: copied listing text about indicators the reader supplies (Indicator Arrow Trader, Repaint and Signal
+  Scorecard), where the MQL5\Indicators folder is correct.
+
 ## Rollback
 
 Revert the commit and push; nothing outside this repository changed, apart from the IndexNow ping.

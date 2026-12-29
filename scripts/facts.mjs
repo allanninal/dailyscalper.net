@@ -46,7 +46,7 @@ export function descriptionFor(t, max = MAX_DESCRIPTION) {
   const price = t.price === 'Free' ? 'free' : `${t.amount} USD`;
   const head = `${family(t)} for ${platLong(t)}: ${price} ${kindWord(t)}.`;
   const store =
-    t.platform === 'TV' ? 'Pine Script v6 source, sold through Gumroad.' : `Compiled ${t.platform === 'MT4' ? '.ex4' : '.ex5'} file from the MQL5 Market.`;
+    t.platform === 'TV' ? 'Pine Script v6 source, sold through Gumroad.' : `Installs from the MQL5 Market inside ${platLong(t)}.`;
   let out = head;
   const [first, ...rest] = blurb(t);
   if (first) {
@@ -68,23 +68,25 @@ export function descriptionFor(t, max = MAX_DESCRIPTION) {
     }
   }
   if (`${out} ${store}`.length <= max) out += ` ${store}`;
-  const install = t.platform === 'TV' ? 'Works on the free TradingView Basic plan.' : `Installs from inside ${platLong(t)}.`;
+  else if (t.platform !== 'TV' && `${out} From the MQL5 Market.`.length <= max) out += ' From the MQL5 Market.';
+  const install = t.platform === 'TV' ? 'Works on the free TradingView Basic plan.' : 'No file to download or copy.';
   if (out.length < 110 && `${out} ${install}`.length <= max) out += ` ${install}`;
   return out;
 }
 
 export const h1For = (t) => `${family(t)} for ${platLong(t)}`;
 
-const fileType = (t) =>
+/** Pine editions are a source file; MetaTrader editions are installed by the terminal from the MQL5 Market. */
+const delivery = (t) =>
   t.platform === 'TV'
     ? 'Pine Script v6 source (.pine)'
-    : `${t.platform === 'MT4' ? '.ex4' : '.ex5'}, compiled ${/expert advisor/i.test(t.kind) ? 'Expert Advisor' : /utility/i.test(t.kind) ? 'utility' : 'indicator'}`;
+    : `${/expert advisor/i.test(t.kind) ? 'Expert Advisor' : /utility/i.test(t.kind) ? 'Utility' : 'Indicator'}, installed from the MQL5 Market inside ${platLong(t)}`;
 const storeName = (t) => (t.store === 'Gumroad' ? 'Gumroad' : 'MQL5 Market');
 
 export function factTable(t, version, updated) {
   const rows = [
     ['Platform', platLong(t)],
-    ['File type', fileType(t)],
+    [t.platform === 'TV' ? 'File type' : 'Install', delivery(t)],
     ['Price', t.price === 'Free' ? 'Free' : `${t.amount} USD`],
     ...(version ? [['Version', version]] : []),
     ['Updated', `<time datetime="${esc(updated)}">${esc(updated)}</time>`],
