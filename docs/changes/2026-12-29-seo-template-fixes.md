@@ -24,7 +24,7 @@ second change point, on top of the 24 December pilot and the same day's copy-tra
 | Links | the broken anchored VWAP link on the Opening Range page |
 | IndexNow | key file at the root, `scripts/indexnow.mjs`, called by all four update scripts after a push |
 | llms.txt, /tools/ | every product page listed; shorter hub description |
-| Images | the importer can make an AVIF copy of each page's first screenshot (`<picture>`); not encoded yet, see below |
+| Images | the importer can make an AVIF copy of each page's first screenshot (`<picture>`); encoded later the same day, see "AVIF images" below |
 
 ## Before and after (232 indexable tool pages)
 
@@ -41,10 +41,20 @@ second change point, on top of the 24 December pilot and the same day's copy-tra
 
 ## Not done
 
-- AVIF files: the Mac was under heavy memory pressure. Run `python3 scripts/import-products.py --enrich` through the
-  job queue, then rebuild.
 - 29 editions, mostly first Pine releases, have no version line in the delivered file, so none is shown.
 - Pine pages keep their current source text.
+
+## AVIF images (finished later on 2026-12-29)
+
+- 140 tool pages now serve an AVIF copy of their first screenshot through `<picture>`, with the original WebP as the
+  fallback. Together those files went from 5,470,566 to 4,559,954 bytes: 910,612 bytes (16.6%) less.
+- The other 42 products with screenshots keep WebP only, because the AVIF copy was not at least 10% smaller.
+- `assets/site.css`: the rule that makes image links full-size tap areas now also covers a link around a `<picture>`.
+- Checks: 140 of 140 files decode at the stated size, every page pairs the right AVIF and WebP, no broken image in the
+  495 built pages. Unit tests: 50 pass, 0 fail, 1 skip, the same as before.
+- Browser layout tests (Chromium: Android, desktop, wide desktop): 35 pass and 22 fail, with the same 22 failures and
+  messages on the commit before this change. They report the side-scrolling menu, screenshot strips and tables. The iPhone
+  and iPad projects did not run: the WebKit browser they need is not installed.
 
 ## Rollback
 

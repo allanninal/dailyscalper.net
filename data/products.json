@@ -14,7 +14,8 @@
      "src": "/assets/products/200903/01-pro-lot-sizing.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Pro lot sizing"
+     "alt": "Pro lot sizing",
+     "avif": "/assets/products/200903/01-pro-lot-sizing.avif"
     },
     {
      "src": "/assets/products/200903/02-pro-risk-levels.webp",
@@ -62,7 +63,8 @@
      "src": "/assets/products/211631/01-pro-lot-sizing.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Pro lot sizing"
+     "alt": "Pro lot sizing",
+     "avif": "/assets/products/211631/01-pro-lot-sizing.avif"
     },
     {
      "src": "/assets/products/211631/02-pro-risk-levels.webp",
@@ -116,7 +118,8 @@
      "src": "/assets/products/201334/01-pro-lot-sizing.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Pro lot sizing"
+     "alt": "Pro lot sizing",
+     "avif": "/assets/products/201334/01-pro-lot-sizing.avif"
     },
     {
      "src": "/assets/products/201334/02-risk-level-guide.webp",
@@ -170,7 +173,8 @@
      "src": "/assets/products/211645/01-pro-lot-sizing.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Pro lot sizing"
+     "alt": "Pro lot sizing",
+     "avif": "/assets/products/211645/01-pro-lot-sizing.avif"
     },
     {
      "src": "/assets/products/211645/02-risk-level-guide.webp",
@@ -410,7 +414,8 @@
      "src": "/assets/products/205541/13-three-trades.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Three trades"
+     "alt": "Three trades",
+     "avif": "/assets/products/205541/13-three-trades.avif"
     }
    ]
   },
@@ -428,7 +433,8 @@
      "src": "/assets/products/209767/01-summary.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Summary"
+     "alt": "Summary",
+     "avif": "/assets/products/209767/01-summary.avif"
     },
     {
      "src": "/assets/products/209767/01-xaueur-h1-chart.webp",
@@ -488,7 +494,8 @@
      "src": "/assets/products/222404/01-summary.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Summary"
+     "alt": "Summary",
+     "avif": "/assets/products/222404/01-summary.avif"
     },
     {
      "src": "/assets/products/222404/02-tester-xaueur-h1.webp",
@@ -548,7 +555,8 @@
      "src": "/assets/products/212217/01-dark-eurusd-h1.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Dark eurusd h1"
+     "alt": "Dark eurusd h1",
+     "avif": "/assets/products/212217/01-dark-eurusd-h1.avif"
     },
     {
      "src": "/assets/products/212217/02-light-xauusd-h4.webp",
@@ -602,7 +610,8 @@
      "src": "/assets/products/212220/01-dark-eurusd-h1.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Dark eurusd h1"
+     "alt": "Dark eurusd h1",
+     "avif": "/assets/products/212220/01-dark-eurusd-h1.avif"
     },
     {
      "src": "/assets/products/212220/02-how-it-reads.webp",
@@ -760,7 +769,8 @@
      "src": "/assets/products/201882/01-chart-a1.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Chart a1"
+     "alt": "Chart a1",
+     "avif": "/assets/products/201882/01-chart-a1.avif"
     },
     {
      "src": "/assets/products/201882/02-how-the-line-works.webp",
@@ -814,7 +824,8 @@
      "src": "/assets/products/214827/01-chart-b1.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Chart b1"
+     "alt": "Chart b1",
+     "avif": "/assets/products/214827/01-chart-b1.avif"
     },
     {
      "src": "/assets/products/214827/02-how-the-line-works.webp",
@@ -928,7 +939,8 @@
      "src": "/assets/products/214828/01-chart-b1.webp",
      "w": 1200,
      "h": 987,
-     "alt": "Chart b1"
+     "alt": "Chart b1",
+     "avif": "/assets/products/214828/01-chart-b1.avif"
     },
     {
      "src": "/assets/products/214828/02-how-the-line-works.webp",
@@ -1024,7 +1036,8 @@
      "src": "/assets/products/215006/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 652,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/215006/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/215006/02-xauusd-h1-light.webp",
@@ -1132,7 +1145,8 @@
      "src": "/assets/products/201775/01-patterns-on-chart.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Patterns on chart"
+     "alt": "Patterns on chart",
+     "avif": "/assets/products/201775/01-patterns-on-chart.avif"
     },
     {
      "src": "/assets/products/201775/02-gold-h4.webp",
@@ -1168,7 +1182,8 @@
      "src": "/assets/products/201779/01-scanner-on-chart.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Scanner on chart"
+     "alt": "Scanner on chart",
+     "avif": "/assets/products/201779/01-scanner-on-chart.avif"
     },
     {
      "src": "/assets/products/201779/02-reading-a-cell.webp",
@@ -1360,7 +1375,8 @@
      "src": "/assets/products/201796/01-scanner-on-chart.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Scanner on chart"
+     "alt": "Scanner on chart",
+     "avif": "/assets/products/201796/01-scanner-on-chart.avif"
     },
     {
      "src": "/assets/products/201796/02-reading-a-cell.webp",
@@ -1480,7 +1496,8 @@
      "src": "/assets/products/202403/01-scanner-on-chart.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Scanner on chart"
+     "alt": "Scanner on chart",
+     "avif": "/assets/products/202403/01-scanner-on-chart.avif"
     },
     {
      "src": "/assets/products/202403/02-reading-a-cell.webp",
@@ -1540,7 +1557,8 @@
      "src": "/assets/products/201806/01-xauusd-h4.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Xauusd h4"
+     "alt": "Xauusd h4",
+     "avif": "/assets/products/201806/01-xauusd-h4.avif"
     },
     {
      "src": "/assets/products/201806/02-eurusd-d1.webp",
@@ -1594,7 +1612,8 @@
      "src": "/assets/products/201807/01-toolkit-xauusd-h4.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Toolkit xauusd h4"
+     "alt": "Toolkit xauusd h4",
+     "avif": "/assets/products/201807/01-toolkit-xauusd-h4.avif"
     },
     {
      "src": "/assets/products/201807/02-square-of-9.webp",
@@ -1654,7 +1673,8 @@
      "src": "/assets/products/202367/01-xauusd-h4.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Xauusd h4"
+     "alt": "Xauusd h4",
+     "avif": "/assets/products/202367/01-xauusd-h4.avif"
     },
     {
      "src": "/assets/products/202367/02-eurusd-d1.webp",
@@ -1708,7 +1728,8 @@
      "src": "/assets/products/202424/01-toolkit-xauusd-h4.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Toolkit xauusd h4"
+     "alt": "Toolkit xauusd h4",
+     "avif": "/assets/products/202424/01-toolkit-xauusd-h4.avif"
     },
     {
      "src": "/assets/products/202424/02-square-of-9.webp",
@@ -1900,7 +1921,8 @@
      "src": "/assets/products/201880/01-eurusd-m15-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd m15 dark"
+     "alt": "Eurusd m15 dark",
+     "avif": "/assets/products/201880/01-eurusd-m15-dark.avif"
     },
     {
      "src": "/assets/products/201880/02-xauusd-h1-light.webp",
@@ -1936,7 +1958,8 @@
      "src": "/assets/products/201879/01-gbpjpy-m15-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Gbpjpy m15 dark"
+     "alt": "Gbpjpy m15 dark",
+     "avif": "/assets/products/201879/01-gbpjpy-m15-dark.avif"
     },
     {
      "src": "/assets/products/201879/02-xauusd-h1-light.webp",
@@ -2008,7 +2031,8 @@
      "src": "/assets/products/202425/01-gbpjpy-m15-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Gbpjpy m15 dark"
+     "alt": "Gbpjpy m15 dark",
+     "avif": "/assets/products/202425/01-gbpjpy-m15-dark.avif"
     },
     {
      "src": "/assets/products/202425/02-xauusd-h1-light.webp",
@@ -2152,7 +2176,8 @@
      "src": "/assets/products/215400/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 333,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/215400/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/215400/02-xauusd-h1-light.webp",
@@ -2224,7 +2249,8 @@
      "src": "/assets/products/216040/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216040/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216040/02-xauusd-h1-light.webp",
@@ -2296,7 +2322,8 @@
      "src": "/assets/products/216046/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216046/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216046/02-xauusd-h1-light.webp",
@@ -2368,7 +2395,8 @@
      "src": "/assets/products/216706/01-eurusd-h4-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Eurusd h4 dark"
+     "alt": "Eurusd h4 dark",
+     "avif": "/assets/products/216706/01-eurusd-h4-dark.avif"
     },
     {
      "src": "/assets/products/216706/02-xauusd-d1-light.webp",
@@ -2440,7 +2468,8 @@
      "src": "/assets/products/216717/01-eurusd-m15-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd m15 dark"
+     "alt": "Eurusd m15 dark",
+     "avif": "/assets/products/216717/01-eurusd-m15-dark.avif"
     },
     {
      "src": "/assets/products/216717/02-xauusd-m5-light.webp",
@@ -2512,7 +2541,8 @@
      "src": "/assets/products/216716/01-eurusd-m15-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Eurusd m15 dark"
+     "alt": "Eurusd m15 dark",
+     "avif": "/assets/products/216716/01-eurusd-m15-dark.avif"
     },
     {
      "src": "/assets/products/216716/02-xauusd-m5-light.webp",
@@ -2548,7 +2578,8 @@
      "src": "/assets/products/216720/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216720/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216720/02-xauusd-h4-light.webp",
@@ -2584,7 +2615,8 @@
      "src": "/assets/products/216722/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216722/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216722/02-xauusd-h4-light.webp",
@@ -2620,7 +2652,8 @@
      "src": "/assets/products/216719/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216719/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216719/02-xauusd-h4-light.webp",
@@ -2656,7 +2689,8 @@
      "src": "/assets/products/216721/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216721/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216721/02-xauusd-h4-light.webp",
@@ -2692,7 +2726,8 @@
      "src": "/assets/products/217021/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/217021/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/217021/02-xauusd-h4-light.webp",
@@ -2728,7 +2763,8 @@
      "src": "/assets/products/217024/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/217024/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/217024/02-xauusd-h4-light.webp",
@@ -2764,7 +2800,8 @@
      "src": "/assets/products/217019/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 796,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/217019/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/217019/02-xauusd-h4-light.webp",
@@ -2800,7 +2837,8 @@
      "src": "/assets/products/217023/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 796,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/217023/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/217023/02-xauusd-h4-light.webp",
@@ -2836,7 +2874,8 @@
      "src": "/assets/products/216320/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216320/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216320/02-xauusd-h4-light.webp",
@@ -2872,7 +2911,8 @@
      "src": "/assets/products/216322/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216322/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216322/02-xauusd-h4-light.webp",
@@ -2944,7 +2984,8 @@
      "src": "/assets/products/216323/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216323/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216323/02-xauusd-h4-light.webp",
@@ -3016,7 +3057,8 @@
      "src": "/assets/products/216328/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216328/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216328/02-xauusd-h1-light.webp",
@@ -3088,7 +3130,8 @@
      "src": "/assets/products/216330/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 899,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/216330/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/216330/02-xauusd-h1-light.webp",
@@ -3124,7 +3167,8 @@
      "src": "/assets/products/201881/01-eurusd-m15-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd m15 dark"
+     "alt": "Eurusd m15 dark",
+     "avif": "/assets/products/201881/01-eurusd-m15-dark.avif"
     },
     {
      "src": "/assets/products/201881/02-gbpjpy-h1-light.webp",
@@ -3184,7 +3228,8 @@
      "src": "/assets/products/215393/01-eurusd-m15-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd m15 dark"
+     "alt": "Eurusd m15 dark",
+     "avif": "/assets/products/215393/01-eurusd-m15-dark.avif"
     },
     {
      "src": "/assets/products/215393/02-xauusd-h1-light.webp",
@@ -3220,7 +3265,8 @@
      "src": "/assets/products/202384/01-eurusd-m15-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Eurusd m15 dark"
+     "alt": "Eurusd m15 dark",
+     "avif": "/assets/products/202384/01-eurusd-m15-dark.avif"
     },
     {
      "src": "/assets/products/202384/02-gbpjpy-h1-light.webp",
@@ -3280,7 +3326,8 @@
      "src": "/assets/products/215395/01-eurusd-m15-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Eurusd m15 dark"
+     "alt": "Eurusd m15 dark",
+     "avif": "/assets/products/215395/01-eurusd-m15-dark.avif"
     },
     {
      "src": "/assets/products/215395/02-xauusd-h1-light.webp",
@@ -3316,7 +3363,8 @@
      "src": "/assets/products/211681/01-how-to-read-it.webp",
      "w": 1200,
      "h": 675,
-     "alt": "How to read it"
+     "alt": "How to read it",
+     "avif": "/assets/products/211681/01-how-to-read-it.avif"
     },
     {
      "src": "/assets/products/211681/02-inputs.webp",
@@ -3358,7 +3406,8 @@
      "src": "/assets/products/211684/01-scanner-on-chart.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Scanner on chart"
+     "alt": "Scanner on chart",
+     "avif": "/assets/products/211684/01-scanner-on-chart.avif"
     },
     {
      "src": "/assets/products/211684/01-settings.webp",
@@ -3418,7 +3467,8 @@
      "src": "/assets/products/211682/01-how-to-read-it.webp",
      "w": 1200,
      "h": 675,
-     "alt": "How to read it"
+     "alt": "How to read it",
+     "avif": "/assets/products/211682/01-how-to-read-it.avif"
     },
     {
      "src": "/assets/products/211682/02-inputs.webp",
@@ -3460,7 +3510,8 @@
      "src": "/assets/products/211686/01-scanner-on-chart.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Scanner on chart"
+     "alt": "Scanner on chart",
+     "avif": "/assets/products/211686/01-scanner-on-chart.avif"
     },
     {
      "src": "/assets/products/211686/01-settings.webp",
@@ -3652,7 +3703,8 @@
      "src": "/assets/products/214481/01-chart-a1.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Chart a1"
+     "alt": "Chart a1",
+     "avif": "/assets/products/214481/01-chart-a1.avif"
     },
     {
      "src": "/assets/products/214481/02-how-the-line-is-coloured.webp",
@@ -3712,7 +3764,8 @@
      "src": "/assets/products/214485/01-chart-b1.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Chart b1"
+     "alt": "Chart b1",
+     "avif": "/assets/products/214485/01-chart-b1.avif"
     },
     {
      "src": "/assets/products/214485/02-how-the-line-is-coloured.webp",
@@ -3772,7 +3825,8 @@
      "src": "/assets/products/214482/01-chart-a1.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Chart a1"
+     "alt": "Chart a1",
+     "avif": "/assets/products/214482/01-chart-a1.avif"
     },
     {
      "src": "/assets/products/214482/02-how-the-line-is-coloured.webp",
@@ -3832,7 +3886,8 @@
      "src": "/assets/products/214486/01-chart-b1.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Chart b1"
+     "alt": "Chart b1",
+     "avif": "/assets/products/214486/01-chart-b1.avif"
     },
     {
      "src": "/assets/products/214486/02-how-the-line-is-coloured.webp",
@@ -3892,7 +3947,8 @@
      "src": "/assets/products/214620/01-chart-a1.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Chart a1"
+     "alt": "Chart a1",
+     "avif": "/assets/products/214620/01-chart-a1.avif"
     },
     {
      "src": "/assets/products/214620/02-how-the-stop-works.webp",
@@ -3946,7 +4002,8 @@
      "src": "/assets/products/214626/01-chart-b1.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Chart b1"
+     "alt": "Chart b1",
+     "avif": "/assets/products/214626/01-chart-b1.avif"
     },
     {
      "src": "/assets/products/214626/02-how-the-stop-works.webp",
@@ -4060,7 +4117,8 @@
      "src": "/assets/products/214622/01-chart-b1.webp",
      "w": 1200,
      "h": 987,
-     "alt": "Chart b1"
+     "alt": "Chart b1",
+     "avif": "/assets/products/214622/01-chart-b1.avif"
     },
     {
      "src": "/assets/products/214622/02-how-the-stop-works.webp",
@@ -4120,7 +4178,8 @@
      "src": "/assets/products/214288/01-chart-a1.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Chart a1"
+     "alt": "Chart a1",
+     "avif": "/assets/products/214288/01-chart-a1.avif"
     },
     {
      "src": "/assets/products/214288/02-how-the-clouds-are-built.webp",
@@ -4180,7 +4239,8 @@
      "src": "/assets/products/214292/01-chart-c1.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Chart c1"
+     "alt": "Chart c1",
+     "avif": "/assets/products/214292/01-chart-c1.avif"
     },
     {
      "src": "/assets/products/214292/02-trend-pullback.webp",
@@ -4240,7 +4300,8 @@
      "src": "/assets/products/214291/01-chart-a1.webp",
      "w": 1200,
      "h": 987,
-     "alt": "Chart a1"
+     "alt": "Chart a1",
+     "avif": "/assets/products/214291/01-chart-a1.avif"
     },
     {
      "src": "/assets/products/214291/02-how-the-clouds-are-built.webp",
@@ -4300,7 +4361,8 @@
      "src": "/assets/products/214293/01-chart-c1.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Chart c1"
+     "alt": "Chart c1",
+     "avif": "/assets/products/214293/01-chart-c1.avif"
     },
     {
      "src": "/assets/products/214293/02-trend-pullback.webp",
@@ -4360,7 +4422,8 @@
      "src": "/assets/products/213786/01-hero-dark.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Hero dark"
+     "alt": "Hero dark",
+     "avif": "/assets/products/213786/01-hero-dark.avif"
     },
     {
      "src": "/assets/products/213786/02-hero-light.webp",
@@ -4420,7 +4483,8 @@
      "src": "/assets/products/213789/01-hero-dark.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Hero dark"
+     "alt": "Hero dark",
+     "avif": "/assets/products/213789/01-hero-dark.avif"
     },
     {
      "src": "/assets/products/213789/02-hero-light.webp",
@@ -4480,7 +4544,8 @@
      "src": "/assets/products/213787/01-hero-dark.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Hero dark"
+     "alt": "Hero dark",
+     "avif": "/assets/products/213787/01-hero-dark.avif"
     },
     {
      "src": "/assets/products/213787/02-hero-light.webp",
@@ -4540,7 +4605,8 @@
      "src": "/assets/products/213791/01-hero-dark.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Hero dark"
+     "alt": "Hero dark",
+     "avif": "/assets/products/213791/01-hero-dark.avif"
     },
     {
      "src": "/assets/products/213791/02-hero-light.webp",
@@ -4660,7 +4726,8 @@
      "src": "/assets/products/212746/01-chart-b1.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Chart b1"
+     "alt": "Chart b1",
+     "avif": "/assets/products/212746/01-chart-b1.avif"
     },
     {
      "src": "/assets/products/212746/01-chart-c1.webp",
@@ -4900,7 +4967,8 @@
      "src": "/assets/products/212739/01-chart-b1.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Chart b1"
+     "alt": "Chart b1",
+     "avif": "/assets/products/212739/01-chart-b1.avif"
     },
     {
      "src": "/assets/products/212739/02-how-a-sweep-works.webp",
@@ -5140,7 +5208,8 @@
      "src": "/assets/products/212353/01-dark-gbpjpy-h1.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Dark gbpjpy h1"
+     "alt": "Dark gbpjpy h1",
+     "avif": "/assets/products/212353/01-dark-gbpjpy-h1.avif"
     },
     {
      "src": "/assets/products/212353/01-scanner-dark-eurusd-h1.webp",
@@ -5200,7 +5269,8 @@
      "src": "/assets/products/212354/01-dark-eurusd-h1.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Dark eurusd h1"
+     "alt": "Dark eurusd h1",
+     "avif": "/assets/products/212354/01-dark-eurusd-h1.avif"
     },
     {
      "src": "/assets/products/212354/02-dark-gbpjpy-h1.webp",
@@ -5260,7 +5330,8 @@
      "src": "/assets/products/212356/01-dark-eurusd-h1.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Dark eurusd h1"
+     "alt": "Dark eurusd h1",
+     "avif": "/assets/products/212356/01-dark-eurusd-h1.avif"
     },
     {
      "src": "/assets/products/212356/01-scanner-dark-eurusd-h1.webp",
@@ -5342,7 +5413,8 @@
      "src": "/assets/products/212312/01-light-eurusd-h1.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Light eurusd h1"
+     "alt": "Light eurusd h1",
+     "avif": "/assets/products/212312/01-light-eurusd-h1.avif"
     },
     {
      "src": "/assets/products/212312/02-how-the-repaint-check-works.webp",
@@ -5390,7 +5462,8 @@
      "src": "/assets/products/212316/01-light-gbpjpy-h4.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Light gbpjpy h4"
+     "alt": "Light gbpjpy h4",
+     "avif": "/assets/products/212316/01-light-gbpjpy-h4.avif"
     },
     {
      "src": "/assets/products/212316/02-how-the-repaint-check-works.webp",
@@ -5498,7 +5571,8 @@
      "src": "/assets/products/212317/01-dark-gbpjpy-h1.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Dark gbpjpy h1"
+     "alt": "Dark gbpjpy h1",
+     "avif": "/assets/products/212317/01-dark-gbpjpy-h1.avif"
     },
     {
      "src": "/assets/products/212317/02-how-the-repaint-check-works.webp",
@@ -5673,7 +5747,8 @@
      "src": "/assets/products/211719/01-buy-setup.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Buy setup"
+     "alt": "Buy setup",
+     "avif": "/assets/products/211719/01-buy-setup.avif"
     },
     {
      "src": "/assets/products/211719/02-sell-setup.webp",
@@ -5755,7 +5830,8 @@
      "src": "/assets/products/218978/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/218978/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/218978/02-xauusd-h4-light.webp",
@@ -5791,7 +5867,8 @@
      "src": "/assets/products/218984/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/218984/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/218984/02-xauusd-h4-light.webp",
@@ -5863,7 +5940,8 @@
      "src": "/assets/products/218985/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 796,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/218985/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/218985/02-xauusd-h4-light.webp",
@@ -5935,7 +6013,8 @@
      "src": "/assets/products/219599/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/219599/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/219599/02-xauusd-h4-light.webp",
@@ -6007,7 +6086,8 @@
      "src": "/assets/products/219602/01-eurusd-h1-dark.webp",
      "w": 1200,
      "h": 796,
-     "alt": "Eurusd h1 dark"
+     "alt": "Eurusd h1 dark",
+     "avif": "/assets/products/219602/01-eurusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/219602/02-xauusd-h4-light.webp",
@@ -6043,7 +6123,8 @@
      "src": "/assets/products/219605/01-xauusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Xauusd h1 dark"
+     "alt": "Xauusd h1 dark",
+     "avif": "/assets/products/219605/01-xauusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/219605/02-xauusd-h1-light.webp",
@@ -6079,7 +6160,8 @@
      "src": "/assets/products/219608/01-xauusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Xauusd h1 dark"
+     "alt": "Xauusd h1 dark",
+     "avif": "/assets/products/219608/01-xauusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/219608/02-xauusd-h1-light.webp",
@@ -6115,7 +6197,8 @@
      "src": "/assets/products/219607/01-xauusd-h1-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Xauusd h1 dark"
+     "alt": "Xauusd h1 dark",
+     "avif": "/assets/products/219607/01-xauusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/219607/02-xauusd-h1-light.webp",
@@ -6151,7 +6234,8 @@
      "src": "/assets/products/219609/01-xauusd-h1-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Xauusd h1 dark"
+     "alt": "Xauusd h1 dark",
+     "avif": "/assets/products/219609/01-xauusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/219609/02-xauusd-h1-light.webp",
@@ -6223,7 +6307,8 @@
      "src": "/assets/products/219613/01-xauusd-h1-dark.webp",
      "w": 1200,
      "h": 623,
-     "alt": "Xauusd h1 dark"
+     "alt": "Xauusd h1 dark",
+     "avif": "/assets/products/219613/01-xauusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/219613/02-xauusd-h1-light.webp",
@@ -6295,7 +6380,8 @@
      "src": "/assets/products/219615/01-xauusd-h1-dark.webp",
      "w": 1200,
      "h": 541,
-     "alt": "Xauusd h1 dark"
+     "alt": "Xauusd h1 dark",
+     "avif": "/assets/products/219615/01-xauusd-h1-dark.avif"
     },
     {
      "src": "/assets/products/219615/02-xauusd-h1-light.webp",
@@ -6331,7 +6417,8 @@
      "src": "/assets/products/candlestick-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "26 candlestick patterns"
+     "alt": "26 candlestick patterns",
+     "avif": "/assets/products/candlestick-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/candlestick-pro-pine/cover-02.webp",
@@ -6392,7 +6479,8 @@
      "src": "/assets/products/divergence-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "How many sources agree"
+     "alt": "How many sources agree",
+     "avif": "/assets/products/divergence-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/divergence-pro-pine/cover-02.webp",
@@ -6453,7 +6541,8 @@
      "src": "/assets/products/gann-toolkit-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Gann levels, fan, box and HiLo"
+     "alt": "Gann levels, fan, box and HiLo",
+     "avif": "/assets/products/gann-toolkit-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/gann-toolkit-pro-pine/cover-02.webp",
@@ -6514,7 +6603,8 @@
      "src": "/assets/products/harmonic-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Eight harmonic patterns"
+     "alt": "Eight harmonic patterns",
+     "avif": "/assets/products/harmonic-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/harmonic-pro-pine/cover-02.webp",
@@ -6575,7 +6665,8 @@
      "src": "/assets/products/sequential-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "The 9-13 count, on closed bars"
+     "alt": "The 9-13 count, on closed bars",
+     "avif": "/assets/products/sequential-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/sequential-pro-pine/cover-02.webp",
@@ -6636,7 +6727,8 @@
      "src": "/assets/products/smc-session-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Zones, setups and a scanner table"
+     "alt": "Zones, setups and a scanner table",
+     "avif": "/assets/products/smc-session-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/smc-session-pro-pine/cover-02.webp",
@@ -6697,7 +6789,8 @@
      "src": "/assets/products/candlestick-signal-alerts-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "18 candlestick patterns"
+     "alt": "18 candlestick patterns",
+     "avif": "/assets/products/candlestick-signal-alerts-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/candlestick-signal-alerts-pine/cover-02.webp",
@@ -6758,7 +6851,8 @@
      "src": "/assets/products/divergence-signal-alerts-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "RSI and MACD divergence"
+     "alt": "RSI and MACD divergence",
+     "avif": "/assets/products/divergence-signal-alerts-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/divergence-signal-alerts-pine/cover-02.webp",
@@ -6941,7 +7035,8 @@
      "src": "/assets/products/gann-hilo-swing-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Gann HiLo trend line"
+     "alt": "Gann HiLo trend line",
+     "avif": "/assets/products/gann-hilo-swing-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/gann-hilo-swing-pine/cover-02.webp",
@@ -7002,7 +7097,8 @@
      "src": "/assets/products/harmonic-signal-alerts-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Harmonic patterns, drawn for you"
+     "alt": "Harmonic patterns, drawn for you",
+     "avif": "/assets/products/harmonic-signal-alerts-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/harmonic-signal-alerts-pine/cover-02.webp",
@@ -7063,7 +7159,8 @@
      "src": "/assets/products/htf-candle-sweep-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "HTF candles, sweeps marked"
+     "alt": "HTF candles, sweeps marked",
+     "avif": "/assets/products/htf-candle-sweep-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/htf-candle-sweep-pine/cover-02.webp",
@@ -7124,7 +7221,8 @@
      "src": "/assets/products/htf-candle-sweep-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Sets, sweeps, setups, scanner"
+     "alt": "Sets, sweeps, setups, scanner",
+     "avif": "/assets/products/htf-candle-sweep-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/htf-candle-sweep-pro-pine/cover-02.webp",
@@ -7185,7 +7283,8 @@
      "src": "/assets/products/opening-range-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "The opening range, break and target"
+     "alt": "The opening range, break and target",
+     "avif": "/assets/products/opening-range-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/opening-range-pine/cover-02.webp",
@@ -7246,7 +7345,8 @@
      "src": "/assets/products/opening-range-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Three sessions, statistics and scanner"
+     "alt": "Three sessions, statistics and scanner",
+     "avif": "/assets/products/opening-range-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/opening-range-pro-pine/cover-02.webp",
@@ -7307,7 +7407,8 @@
      "src": "/assets/products/reach-odds-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Bars that reached each level"
+     "alt": "Bars that reached each level",
+     "avif": "/assets/products/reach-odds-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/reach-odds-pine/cover-02.webp",
@@ -7368,7 +7469,8 @@
      "src": "/assets/products/reach-odds-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Odds, base rate, verdict and scanner"
+     "alt": "Odds, base rate, verdict and scanner",
+     "avif": "/assets/products/reach-odds-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/reach-odds-pro-pine/cover-02.webp",
@@ -7490,7 +7592,8 @@
      "src": "/assets/products/sequential-countdown-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "The 9-13 count, on the chart"
+     "alt": "The 9-13 count, on the chart",
+     "avif": "/assets/products/sequential-countdown-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/sequential-countdown-pine/cover-02.webp",
@@ -7551,7 +7654,8 @@
      "src": "/assets/products/ichimoku-alignment-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Ichimoku with a five-fact score"
+     "alt": "Ichimoku with a five-fact score",
+     "avif": "/assets/products/ichimoku-alignment-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/ichimoku-alignment-pine/cover-02.webp",
@@ -7612,7 +7716,8 @@
      "src": "/assets/products/ichimoku-alignment-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "A 24-cell five-fact scanner"
+     "alt": "A 24-cell five-fact scanner",
+     "avif": "/assets/products/ichimoku-alignment-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/ichimoku-alignment-pro-pine/cover-02.webp",
@@ -7673,7 +7778,8 @@
      "src": "/assets/products/oscillator-zone-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Zones, entries and exits marked"
+     "alt": "Zones, entries and exits marked",
+     "avif": "/assets/products/oscillator-zone-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/oscillator-zone-pine/cover-02.webp",
@@ -7734,7 +7840,8 @@
      "src": "/assets/products/oscillator-zone-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Zones for 6 symbols x 4 timeframes"
+     "alt": "Zones for 6 symbols x 4 timeframes",
+     "avif": "/assets/products/oscillator-zone-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/oscillator-zone-pro-pine/cover-02.webp",
@@ -7795,7 +7902,8 @@
      "src": "/assets/products/squeeze-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Squeeze dots, momentum and arrows"
+     "alt": "Squeeze dots, momentum and arrows",
+     "avif": "/assets/products/squeeze-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/squeeze-pine/cover-02.webp",
@@ -7856,7 +7964,8 @@
      "src": "/assets/products/squeeze-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "A 24-cell squeeze scanner"
+     "alt": "A 24-cell squeeze scanner",
+     "avif": "/assets/products/squeeze-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/squeeze-pro-pine/cover-02.webp",
@@ -7917,7 +8026,8 @@
      "src": "/assets/products/weis-wave-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Volume of each wave"
+     "alt": "Volume of each wave",
+     "avif": "/assets/products/weis-wave-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/weis-wave-pine/cover-02.webp",
@@ -7978,7 +8088,8 @@
      "src": "/assets/products/weis-wave-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Waves, flags and a scanner"
+     "alt": "Waves, flags and a scanner",
+     "avif": "/assets/products/weis-wave-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/weis-wave-pro-pine/cover-02.webp",
@@ -8039,7 +8150,8 @@
      "src": "/assets/products/zigzag-swing-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Swing tags HH, HL, LH, LL"
+     "alt": "Swing tags HH, HL, LH, LL",
+     "avif": "/assets/products/zigzag-swing-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/zigzag-swing-pine/cover-02.webp",
@@ -8100,7 +8212,8 @@
      "src": "/assets/products/zigzag-swing-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Swings, OTE pocket and a scanner"
+     "alt": "Swings, OTE pocket and a scanner",
+     "avif": "/assets/products/zigzag-swing-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/zigzag-swing-pro-pine/cover-02.webp",
@@ -8161,7 +8274,8 @@
      "src": "/assets/products/anchored-vwap-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "One anchored VWAP from the last swing"
+     "alt": "One anchored VWAP from the last swing",
+     "avif": "/assets/products/anchored-vwap-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/anchored-vwap-pine/cover-02.webp",
@@ -8222,7 +8336,8 @@
      "src": "/assets/products/anchored-vwap-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Anchored VWAP lines and a scanner"
+     "alt": "Anchored VWAP lines and a scanner",
+     "avif": "/assets/products/anchored-vwap-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/anchored-vwap-pro-pine/cover-02.webp",
@@ -8283,7 +8398,8 @@
      "src": "/assets/products/connors-rsi-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "The Connors RSI with dots and arrows"
+     "alt": "The Connors RSI with dots and arrows",
+     "avif": "/assets/products/connors-rsi-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/connors-rsi-pine/cover-02.webp",
@@ -8344,7 +8460,8 @@
      "src": "/assets/products/connors-rsi-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "A scanner, parts and notes on the chart"
+     "alt": "A scanner, parts and notes on the chart",
+     "avif": "/assets/products/connors-rsi-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/connors-rsi-pro-pine/cover-02.webp",
@@ -8405,7 +8522,8 @@
      "src": "/assets/products/vix-fix-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Vix Fix with BUY marks"
+     "alt": "Vix Fix with BUY marks",
+     "avif": "/assets/products/vix-fix-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/vix-fix-pine/cover-02.webp",
@@ -8466,7 +8584,8 @@
      "src": "/assets/products/vix-fix-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "A scanner table on the chart"
+     "alt": "A scanner table on the chart",
+     "avif": "/assets/products/vix-fix-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/vix-fix-pro-pine/cover-02.webp",
@@ -8527,7 +8646,8 @@
      "src": "/assets/products/wavetrend-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "WaveTrend with dots and arrows"
+     "alt": "WaveTrend with dots and arrows",
+     "avif": "/assets/products/wavetrend-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/wavetrend-pine/cover-02.webp",
@@ -8588,7 +8708,8 @@
      "src": "/assets/products/wavetrend-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "A scanner and divergences on the chart"
+     "alt": "A scanner and divergences on the chart",
+     "avif": "/assets/products/wavetrend-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/wavetrend-pro-pine/cover-02.webp",
@@ -8649,7 +8770,8 @@
      "src": "/assets/products/touch-strength-zones-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Zones with touch counts"
+     "alt": "Zones with touch counts",
+     "avif": "/assets/products/touch-strength-zones-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/touch-strength-zones-pine/cover-02.webp",
@@ -8710,7 +8832,8 @@
      "src": "/assets/products/touch-strength-zones-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Zones plus a scanner table"
+     "alt": "Zones plus a scanner table",
+     "avif": "/assets/products/touch-strength-zones-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/touch-strength-zones-pro-pine/cover-02.webp",
@@ -8771,7 +8894,8 @@
      "src": "/assets/products/breakout-atlas-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Read the rules. Test them yourself."
+     "alt": "Read the rules. Test them yourself.",
+     "avif": "/assets/products/breakout-atlas-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/breakout-atlas-pro-pine/cover-02.webp",
@@ -8832,7 +8956,8 @@
      "src": "/assets/products/chandelier-exit-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "The stop for the side you are on"
+     "alt": "The stop for the side you are on",
+     "avif": "/assets/products/chandelier-exit-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/chandelier-exit-pine/cover-02.webp",
@@ -8893,7 +9018,8 @@
      "src": "/assets/products/chandelier-exit-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Higher-timeframe stop and R levels"
+     "alt": "Higher-timeframe stop and R levels",
+     "avif": "/assets/products/chandelier-exit-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/chandelier-exit-pro-pine/cover-02.webp",
@@ -8954,7 +9080,8 @@
      "src": "/assets/products/qqe-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "QQE with tags on price"
+     "alt": "QQE with tags on price",
+     "avif": "/assets/products/qqe-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/qqe-pine/cover-02.webp",
@@ -9015,7 +9142,8 @@
      "src": "/assets/products/qqe-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Filters, divergences and a scanner"
+     "alt": "Filters, divergences and a scanner",
+     "avif": "/assets/products/qqe-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/qqe-pro-pine/cover-02.webp",
@@ -9076,7 +9204,8 @@
      "src": "/assets/products/supertrend-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "SuperTrend with closed-bar marks"
+     "alt": "SuperTrend with closed-bar marks",
+     "avif": "/assets/products/supertrend-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/supertrend-pine/cover-02.webp",
@@ -9137,7 +9266,8 @@
      "src": "/assets/products/supertrend-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Adaptive line and flip levels"
+     "alt": "Adaptive line and flip levels",
+     "avif": "/assets/products/supertrend-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/supertrend-pro-pine/cover-02.webp",
@@ -9198,7 +9328,8 @@
      "src": "/assets/products/trendline-break-targets-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Auto trend lines and break targets"
+     "alt": "Auto trend lines and break targets",
+     "avif": "/assets/products/trendline-break-targets-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/trendline-break-targets-pine/cover-02.webp",
@@ -9259,7 +9390,8 @@
      "src": "/assets/products/trendline-break-targets-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Breaks, higher timeframe and a plan"
+     "alt": "Breaks, higher timeframe and a plan",
+     "avif": "/assets/products/trendline-break-targets-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/trendline-break-targets-pro-pine/cover-02.webp",
@@ -9381,7 +9513,8 @@
      "src": "/assets/products/character-band-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Arrows with a score, stop and targets"
+     "alt": "Arrows with a score, stop and targets",
+     "avif": "/assets/products/character-band-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/character-band-pro-pine/cover-02.webp",
@@ -9503,7 +9636,8 @@
      "src": "/assets/products/displacement-order-blocks-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Strength bars and higher timeframes"
+     "alt": "Strength bars and higher timeframes",
+     "avif": "/assets/products/displacement-order-blocks-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/displacement-order-blocks-pro-pine/cover-02.webp",
@@ -9564,7 +9698,8 @@
      "src": "/assets/products/gold-breakout-sentinel-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Yesterday's high and low, in code"
+     "alt": "Yesterday's high and low, in code",
+     "avif": "/assets/products/gold-breakout-sentinel-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/gold-breakout-sentinel-pro-pine/cover-02.webp",
@@ -9625,7 +9760,8 @@
      "src": "/assets/products/gold-trend-sentinel-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "A gold trend rule you can read"
+     "alt": "A gold trend rule you can read",
+     "avif": "/assets/products/gold-trend-sentinel-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/gold-trend-sentinel-pro-pine/cover-02.webp",
@@ -9686,7 +9822,8 @@
      "src": "/assets/products/macd-multi-timeframe-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "MACD with cross dots"
+     "alt": "MACD with cross dots",
+     "avif": "/assets/products/macd-multi-timeframe-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/macd-multi-timeframe-pine/cover-02.webp",
@@ -9747,7 +9884,8 @@
      "src": "/assets/products/macd-multi-timeframe-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Crosses, divergences and a panel"
+     "alt": "Crosses, divergences and a panel",
+     "avif": "/assets/products/macd-multi-timeframe-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/macd-multi-timeframe-pro-pine/cover-02.webp",
@@ -9808,7 +9946,8 @@
      "src": "/assets/products/prior-day-breakout-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Yesterday's range. Test it yourself."
+     "alt": "Yesterday's range. Test it yourself.",
+     "avif": "/assets/products/prior-day-breakout-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/prior-day-breakout-pro-pine/cover-02.webp",
@@ -9869,7 +10008,8 @@
      "src": "/assets/products/signal-trader-pro-pine/cover-01.webp",
      "w": 1200,
      "h": 675,
-     "alt": "Read the rules. Test them yourself."
+     "alt": "Read the rules. Test them yourself.",
+     "avif": "/assets/products/signal-trader-pro-pine/cover-01.avif"
     },
     {
      "src": "/assets/products/signal-trader-pro-pine/cover-02.webp",
