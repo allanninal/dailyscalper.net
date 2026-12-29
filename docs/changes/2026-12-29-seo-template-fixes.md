@@ -77,6 +77,20 @@ the generated text said so. Pine wording is unchanged: Gumroad does deliver a fi
 - Left alone: copied listing text about indicators the reader supplies (Indicator Arrow Trader, Repaint and Signal
   Scorecard), where the MQL5\Indicators folder is correct.
 
+## Prop Rules preset counts (later on 2026-12-29)
+
+The Prop Rules pages repeated old listing text: 10 presets for the free Monitor and 22 for the paid Guard. The products have 23
+presets for 10 firms and 44 presets for 13 firms (counted in the source: list entries, rule cases and names all agree).
+
+- `scripts/import-products.py`: `fix_facts()` corrects those sentences when an old listing is imported. A refreshed listing
+  passes through unchanged.
+- `data/products.json`: the same correction for MQL5 products 201817, 202433, 201823 and 202436 only.
+- `data/catalog.json` and the pages come from the normal build. It also took over two lines the live catalogue had already
+  changed: the Kalman filter in the Smooth MA family and the extra filters in the Squeeze family.
+- Pages changed: `/tools/`, the four Prop Rules pages, and six Smooth MA and Squeeze pages.
+- Old counts left in the built Prop Rules pages: 0. Unit tests: 51 pass, 0 fail, 1 skip, the same as before.
+- The browser layout tests were not run: only text changed.
+
 ## Rollback
 
 Revert the commit and push; nothing outside this repository changed, apart from the IndexNow ping.

@@ -454,7 +454,8 @@
     "The squeeze on many symbols and timeframes in one panel",
     "How many bars each cell has been squeezing",
     "Which way the latest squeeze fired and how long ago",
-    "An alert when a squeeze fires"
+    "An alert when a squeeze fires",
+    "Width, %B, ATR rank and Path columns, with heat-map views and sorting"
    ],
    "pine_extras": [
     "A scanner of up to 6 symbols on 4 timeframes",
@@ -530,12 +531,13 @@
    "kind": "indicator",
    "logo": "smooth-ma-signals",
    "page": null,
-   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…",
+   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, a Kalman filter, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an…",
    "pro_extras": [
     "Up to three smooth lines, each on its own timeframe",
     "Three strength shades and a flat zone measured in ATR",
     "A Hull-Suite-style band and optional candle colours",
-    "Dashboard rows and a slope scanner of symbols and timeframes"
+    "Dashboard rows and a slope scanner of symbols and timeframes",
+    "A Kalman innovation band, adaptive noise and two Kalman presets"
    ]
   },
   {
@@ -710,7 +712,7 @@
    "text": "A live view of a prop-firm account's daily loss limit and max loss, measured on equity the way the firm measures them, with the firm's reset time and time zone, and warning and breach alerts. It watches only and never…",
    "pro_extras": [
     "Daily loss and max loss measured on equity the way the firm measures them",
-    "22 dated firm presets",
+    "44 dated firm presets",
     "Closes your trades at a safety buffer and keeps the account flat until the daily reset",
     "It never opens a trade"
    ]
@@ -3461,7 +3463,7 @@
    ],
    "types_source": "title.txt",
    "logo": "smooth-ma-signals",
-   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…",
+   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, a Kalman filter, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an…",
    "page": null,
    "seq": 214481,
    "detail": "https://www.dailyscalper.net/tools/smooth-ma-signals/"
@@ -3509,7 +3511,7 @@
    ],
    "types_source": "title.txt",
    "logo": "smooth-ma-signals",
-   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an alert where it…",
+   "text": "Draws one smooth moving average of your choice (Hull, TMA, McGinley Dynamic, ALMA, T3, ZLEMA, VIDYA, a Kalman filter, SMA, EMA or LWMA; Hull 55 by default), green while it rises and red while it falls, with a dot and an…",
    "page": null,
    "seq": 214482,
    "detail": "https://www.dailyscalper.net/tools/smooth-ma-signals-mt4/"
@@ -4372,7 +4374,7 @@
    "types": [],
    "types_source": "none",
    "logo": "prop-rules-guard-mt5",
-   "text": "Keeps a prop-firm account inside its rules: daily loss limit and max loss measured on equity the way the firm measures them, 22 dated firm presets, and at a safety buffer before a limit it closes your trades and keeps…",
+   "text": "Keeps a prop-firm account inside its rules: daily loss limit and max loss measured on equity the way the firm measures them, 44 dated firm presets, and at a safety buffer before a limit it closes your trades and keeps…",
    "page": null,
    "seq": 201823,
    "detail": "https://www.dailyscalper.net/tools/prop-rules-guard-mt5/"
@@ -4414,7 +4416,7 @@
    "types": [],
    "types_source": "none",
    "logo": "prop-rules-guard-mt5",
-   "text": "Keeps a prop-firm account inside its rules: daily loss limit and max loss measured on equity the way the firm measures them, 22 dated firm presets, and at a safety buffer before a limit it closes your trades and keeps…",
+   "text": "Keeps a prop-firm account inside its rules: daily loss limit and max loss measured on equity the way the firm measures them, 44 dated firm presets, and at a safety buffer before a limit it closes your trades and keeps…",
    "page": null,
    "seq": 202436,
    "detail": "https://www.dailyscalper.net/tools/prop-rules-guard-mt4/"

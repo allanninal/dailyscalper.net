@@ -125,6 +125,21 @@ def clean(src):
     return s.strip()
 
 
+# Facts the newest uploaded listing still states wrongly (29 Dec 2026: the live Prop Rules builds have 44 and 23 firm presets,
+# counted in their preset sources; the listings said 22 and 10). Applied after cleaning. A refreshed listing that no
+# longer has the old text passes through unchanged.
+_GUARD = [("There are 22 presets, checked against each firm's own rule pages on 2026-10-16. FTMO: 2-Step, 1-Step, Instant. FundedNext Stellar: 2-Step, 1-Step, Lite, Instant. FundingPips: 2-Step, 2-Step Pro, 1-Step, Zero. E8: One, Signature. Alpha Capital: Pro 6%, 8%, 10%. Blue Guardian: 2-Step, 1-Step, Instant. Funded Trading Plus: 2-Step Classic. Instant Funding: Two-Phase, One-Phase Pro.",
+           "There are 44 presets for 13 firms, checked against each firm's own rule pages on 2026-11-17. FTMO: 2-Step, 1-Step, Instant. FundedNext Stellar: 2-Step, 1-Step, Lite, Instant. FundingPips: 2-Step, 2-Step Pro, 1-Step, 1-Step Flex 2% and 3%, Zero. E8: One, Pro, Signature. Alpha Capital: Pro 6%, 8%, 10%, One 6, Three, Swing. Blue Guardian: 2-Step, 1-Step, Instant, 1-Step Nano, 2-Step Nano. Funded Trading Plus: 2-Step Classic, 1-Step Express, Instant. Instant Funding: Two-Phase, One-Phase Pro, Pro, Lite, Evolve. BrightFunded: 1-Step Daily, 2-Step, Instant. Aqua Funded: 1-Step, 2-Step. Fintokei: ProTrader. FXIFY: 1-Phase, 2-Phase Classic. Blueberry Funded: 1-Step."),
+          ("one of the 22 presets", "one of the 44 presets")]
+_MONITOR = [("one of 10 firm presets", "one of 23 presets for 10 firms"), ("one of the 10 presets", "one of the 23 presets")]
+LISTING_FIXES = {201817: _MONITOR, 202433: _MONITOR, 201823: _GUARD, 202436: _GUARD}
+
+
+def fix_facts(pid, h):
+    for old, new in LISTING_FIXES.get(pid, []): h = h.replace(old, new)
+    return h
+
+
 FREE_EA = re.compile(r"\b(?:the |a )?free (?:edition|demo|version|EA|Signal Trader|Indicator Arrow Trader|Gold (?:Breakout|Trend) Sentinel|Prior Day Breakout)\b|the free edition", re.I)
 FREE_HEAD = re.compile(r"<p><b>(?:What is the free edition\?|Free and Pro:?)</b>.*?</p>\s*", re.S)
 SENT = re.compile(r"(?<=[.?!])\s+(?=[A-Z<])")
@@ -266,6 +281,7 @@ for pid in catalogue:
     desc = clean((newest["dir"] / "listing-description.html").read_text(errors="ignore"))
     if pid in REMOVED_FREE_EAS.values(): desc = strip_free_ea(desc)
     desc = fix_free_ea_wording(desc)
+    desc = fix_facts(pid, desc)
     shots = {}
     for b in bl:  # oldest first, newer copies overwrite by file name
         sd = b["dir"] / "screenshots"
