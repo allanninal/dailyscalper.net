@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T05:26:47.405Z",
- "feedAt": "2026-12-30T05:15",
+ "generatedAt": "2026-12-30T06:50:09.954Z",
+ "feedAt": "2026-12-30T06:35",
  "setups": [
   {
    "id": "884170384769932_122164772721083453",
@@ -4077,66 +4077,6 @@
    "video": null
   },
   {
-   "id": "884170384769932_122161442037083453",
-   "folder": "2026-11-30-daily-london",
-   "key": "gbpusd",
-   "kind": "daily",
-   "session": "london",
-   "sym": "GBPUSD",
-   "title": "GBP/USD",
-   "side": "sell",
-   "tf": "M15",
-   "digits": 2,
-   "entry": [
-    1.3093,
-    1.3097
-   ],
-   "sl": 1.3105,
-   "tp1": 1.3079,
-   "tp2": 1.3072,
-   "from_utc": "2026-11-27T12:00",
-   "to_utc": "2026-11-30T21:00",
-   "posted_utc": "2026-11-30T06:03",
-   "state": "cancelled",
-   "result_r": null,
-   "usd": null,
-   "exit": null,
-   "how": "tp1_first",
-   "closed_utc": "2026-11-30T06:15",
-   "fb_url": "https://www.facebook.com/884170384769932_122161442037083453",
-   "video": null
-  },
-  {
-   "id": "884170384769932_122161441995083453",
-   "folder": "2026-11-30-daily-london",
-   "key": "eurusd",
-   "kind": "daily",
-   "session": "london",
-   "sym": "EURUSD",
-   "title": "EUR/USD",
-   "side": "sell",
-   "tf": "M15",
-   "digits": 2,
-   "entry": [
-    1.093,
-    1.0934
-   ],
-   "sl": 1.0942,
-   "tp1": 1.0917,
-   "tp2": 1.09034,
-   "from_utc": "2026-11-27T12:00",
-   "to_utc": "2026-11-30T21:00",
-   "posted_utc": "2026-11-30T06:00",
-   "state": "cancelled",
-   "result_r": null,
-   "usd": null,
-   "exit": null,
-   "how": "tp1_first",
-   "closed_utc": "2026-11-30T06:00",
-   "fb_url": "https://www.facebook.com/884170384769932_122161441995083453",
-   "video": null
-  },
-  {
    "id": "884170384769932_122161441275083453",
    "folder": "2026-11-30-weekly-extra",
    "key": "aapl",
@@ -4314,36 +4254,6 @@
    "how": "tp1_first",
    "closed_utc": "2026-11-30T12:00",
    "fb_url": "https://www.facebook.com/884170384769932_122161438185083453",
-   "video": null
-  },
-  {
-   "id": "884170384769932_122161429251083453",
-   "folder": "2026-11-30-daily-tokyo",
-   "key": "usdjpy",
-   "kind": "daily",
-   "session": "tokyo",
-   "sym": "USDJPY",
-   "title": "USDJPY",
-   "side": "buy",
-   "tf": "M15",
-   "digits": 3,
-   "entry": [
-    159.36,
-    159.4
-   ],
-   "sl": 159.3,
-   "tp1": 159.598,
-   "tp2": 159.658,
-   "from_utc": null,
-   "to_utc": "2026-11-30T21:00",
-   "posted_utc": "2026-11-30T02:48",
-   "state": "closed",
-   "result_r": 3.1,
-   "usd": 2.85,
-   "exit": "159.658",
-   "how": "tp2",
-   "closed_utc": "2026-11-30T06:15",
-   "fb_url": "https://www.facebook.com/884170384769932_122161429251083453",
    "video": null
   },
   {
