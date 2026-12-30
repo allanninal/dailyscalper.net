@@ -152,6 +152,17 @@ How it was done:
 - The new pages have no version line: `data/pine-versions.json` was not refreshed.
 - Unit tests: 51 pass, 0 fail, 1 skip, the same as before. The browser layout tests were not run: the page template did not change.
 
+## Four new Pine pages and Half Trend ADX Pro 1.1 (2026-12-30, evening)
+
+- New pages: Risk Position Tool Pro and Signal Scorecard Pro (49 USD each), Confluence Signal Alerts and Signal Scorecard (free).
+- Half Trend ADX Pro: text for version 1.1 (+DI and -DI filters, new scanner views), the new covers and the date 30 December.
+- Confluence Dashboard Pro: the text said there was no free Pine edition. It now names Confluence Signal Alerts.
+- All six texts are in `data/pine-own/` and were measured with `scripts/content-gates.mjs`: at most 3.5% of the 5-word runs match the
+  store text (limit 30%), at least 219 unique words (minimum 150).
+- `scripts/import-products.py`: an own text may start with `<!-- updated YYYY-MM-DD -->`; that date becomes the page's "updated" date.
+  The two changed products were imported again with `--new-pine` after their old entries were taken out. No other entry changed.
+- `data/catalog.json` was refreshed from allanninal.dev: 257 editions, 120 free, 83 for TradingView.
+
 ## Rollback
 
 Revert the commit and push; nothing outside this repository changed, apart from the IndexNow ping.

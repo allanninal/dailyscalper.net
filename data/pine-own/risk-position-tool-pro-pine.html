@@ -1,0 +1,21 @@
+<p>Most position calculators stop at the lot size. Risk Position Tool Pro carries on to the awkward part: you take half off at the first target, price turns round, and you want to know what you are left with. It works that out before the order exists.</p>
+<h2>How a plan starts</h2>
+<p>Add the script, click an entry, a stop and a target, and two tables appear. The first gives the lots. The second has a line for each exit, with the money banked so far and the final result if the stop is hit from there.</p>
+<h2>What goes into the lot size</h2>
+<ul>
+<li>Your risk: a percentage, a cash amount or a lot size you already have in mind</li>
+<li>Commission plus an allowance for spread and slippage, so the loss at the stop includes them</li>
+<li>A ceiling for a single loss, useful when a daily limit is nearly used up</li>
+<li>The margin needed at the leverage you enter</li>
+</ul>
+<p>When one of these makes the position smaller, the panel names the reason. Rounding always goes down.</p>
+<h2>Scaling out</h2>
+<p>You can close in up to three parts and move the stop to the entry after any of them. Small accounts run into a problem here: a third of 0.02 lots cannot be sold. The table skips such a step and tells you, which is better than finding out at the broker.</p>
+<h2>After the entry</h2>
+<p>The script then follows the levels on finished bars and reports which exits were reached. If one bar covers both stop and target, it assumes the stop, because a bar does not record the order of events.</p>
+<h2>Where it can be wrong</h2>
+<p>Contract size and tick value come from TradingView, not from your broker, and index CFDs are where the two differ most. Compare a few results with your broker's calculator first. The balance is whatever you typed, other open positions are unknown to it, and it cannot send an order.</p>
+<h2>Free or paid?</h2>
+<p>With one target and no costs, both editions return the same lots, so the free one is enough for that. The four exit presets in this edition are starting points; I have no evidence that one beats another.</p>
+<h2>Plan and alerts</h2>
+<p>It runs on TradingView's free Basic plan and takes one indicator slot. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>

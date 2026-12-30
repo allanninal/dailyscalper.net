@@ -1,6 +1,10 @@
+<!-- updated 2026-12-30 -->
 <p>Half Trend draws a step-shaped line that holds still while price drifts. Its weakness is a flat market, where it turns repeatedly. Half Trend ADX Pro asks how strong the trend was at each turn and shows an arrow only above the ADX level you choose.</p>
 <h2>What happens to weak turns</h2>
 <p>They remain visible as grey dots. That matters, because a filter that hides its rejects cannot be judged. You can also require a larger timeframe to be on the same side, or add an ATR channel around the line.</p>
+<h2>Version 1.1: which side is stronger</h2>
+<p>ADX measures strength and says nothing about direction. Since 30 December 2026 the script also reads +DI and -DI, the two lines that do. You can drop arrows that point against the leading one, drop arrows while ADX is falling, or mark the bars where the two lines swap places.</p>
+<p>Both filters are severe. Over 13 chart histories, 44% of the usual arrows survived the direction filter and 19% survived the rising-ADX filter. Those figures count arrows; they do not rate them. The new options start switched off, so an existing chart keeps the arrows it had.</p>
 <h2>Starting settings by timeframe</h2>
 <ul>
 <li>15 minutes: amplitude 3, ADX 30</li>
@@ -10,7 +14,7 @@
 </ul>
 <p>These come with the script as presets. They are suggestions that alter how many arrows you see, and no test shows one is better than another.</p>
 <h2>Watching other markets</h2>
-<p>The second script covers up to six symbols on four timeframes. A cell reads UP or DOWN with the age of the turn, adds "weak" when ADX was low, and a plus sign when the next timeframe matches. Its alert lists only turns that pass the ADX level.</p>
+<p>The second script covers up to six symbols on four timeframes. A cell reads UP or DOWN with the age of the turn, adds "weak" when the turn failed your filters, and a plus sign when the next timeframe matches. Version 1.1 can show the ADX value in each cell instead, or ADX with the leading DI line. Its alert lists only turns that pass the filters.</p>
 <h2>Limits</h2>
 <p>ADX itself lags, so a strong reading often arrives when part of the move is over. The line also needs 100 bars of history before the first arrow.</p>
 <h2>Plan and alerts</h2>

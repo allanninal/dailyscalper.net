@@ -23,6 +23,7 @@ Pine Script products (TradingView, sold on Gumroad) are a second source, same pa
                copy, data/pine-live/<slug>.html (a read-only copy of the live Gumroad description, refresh with --fetch-live)
   screenshots  covers/out/<slug>/cover-NN.png (up to 8), with each cover's caption from covers/specs/<slug>.json as alt text
   updated      the newer of the Gumroad created_at date and the description file's date
+               (own text: the date in its optional first line, <!-- updated YYYY-MM-DD -->, for a new version of the product)
 The site's catalogue (data/catalog.json, the allanninal.dev catalogue that scripts/catalog.mjs fetches) stays the source
 of which products are listed; ids found locally but missing from it are reported, not published.
 """
@@ -349,6 +350,8 @@ for slug, cid in tv_slugs.items():
     desc = clean(src.read_text(errors="ignore"))
     created = (pine_rows[slug].get("created_at") or "")[:10] or "0000-00-00"
     mtime = datetime.date.fromtimestamp(src.stat().st_mtime).isoformat() if src.parent.name == "src" else created
+    noted = re.search(r"<!-- updated (\d{4}-\d{2}-\d{2}) -->", src.read_text(errors="ignore")) if src.parent == OWN_DIR else None
+    if noted: mtime = noted.group(1)
     caps = spec_captions(slug)
     covers = sorted(f for f in (PINE / "covers" / "out" / slug).glob("cover-*.png"))[:MAX_SHOTS]
     d = OUT_IMG / slug; d.mkdir(exist_ok=True)

@@ -82,7 +82,14 @@
     "Up to eight checks, including EMA, ADX, MACD, RSI, SuperTrend and UT Bot",
     "A buy, sell or wait verdict when enough checks agree, with the number you choose",
     "Alerts; closed bars only, no orders"
-   ]
+   ],
+   "pine_extras": [
+    "One table of up to 20 markets",
+    "Half Trend and Range Filter checks",
+    "Your own periods, weights and number that must agree",
+    "A card and three other timeframes on the chart"
+   ],
+   "pine_pro": "tv-confluence-dashboard-pro-pine"
   },
   {
    "id": "half-trend-adx",
@@ -92,7 +99,7 @@
    "page": null,
    "text": "A Half Trend line with buy and sell arrows on the bar where the trend turns, an optional ATR channel, and an ADX filter that skips weak trends. Alerts on closed bars; starting settings for M15 to D1.",
    "pine_extras": [
-    "An ADX filter for the arrows",
+    "An ADX filter for the arrows, with +DI and -DI options",
     "A higher-timeframe filter and an ATR channel",
     "A scanner of 6 symbols on 4 timeframes",
     "A status panel and your own settings"
@@ -744,7 +751,14 @@
     "Older and newer halves compared",
     "A list of other symbols and timeframes scored in one table",
     "CSV export of every scored and changed arrow"
-   ]
+   ],
+   "pine_extras": [
+    "Your own holding time, stop, target, spread and commission",
+    "A comparison with entering on every bar",
+    "Buys against sells, older against newer signals",
+    "Live signals checked against the history after a reload"
+   ],
+   "pine_pro": "tv-signal-scorecard-pro-pine"
   },
   {
    "id": "ea-health-monitor",
@@ -786,7 +800,14 @@
     "One-click market or pending orders with checks before sending",
     "Partial close, break-even, trailing stop and close buttons",
     "It opens a trade only when you press OPEN"
-   ]
+   ],
+   "pine_extras": [
+    "Commission, spread allowance and a loss limit in the size",
+    "Up to three partial closes and a stop to break-even",
+    "A plan table and a tracker in money and R",
+    "A margin check, ATR stops and starting presets"
+   ],
+   "pine_pro": "tv-risk-position-tool-pro-pine"
   },
   {
    "id": "vitals",
@@ -1091,7 +1112,7 @@
    "text": "Three breakout entry models in one EA: pending stops beyond recent swing levels, a volatility candle much larger than the ATR, and a daily range breakout. Four built-in presets passed a Python backtest and the MT5…",
    "page": null,
    "seq": 222404,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/breakout-atlas-mt4/"
   },
   {
    "id": "212217",
@@ -6429,7 +6450,7 @@
    "text": "The highest high and lowest low of the last 20 bars with a midline, an arrow on the first close outside the channel, and one alert.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/donchian-channel-pine/"
   },
   {
    "id": "tv-half-trend-adx-pro-pine",
@@ -6449,10 +6470,10 @@
    ],
    "types_source": "MT5 twin",
    "logo": "half-trend-adx",
-   "text": "The Half Trend line with arrows only where ADX shows enough trend strength, plus a scanner of up to 6 symbols on 4 timeframes.",
+   "text": "The Half Trend line with arrows only where ADX shows enough trend strength, optional +DI and -DI filters, plus a scanner of up to 6 symbols on 4 timeframes.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/half-trend-adx-pro-pine/"
   },
   {
    "id": "tv-linear-regression-pine",
@@ -6476,7 +6497,7 @@
    "text": "The straight line that fits the last 100 closed bars, a band 2 standard deviations wide, the R2 of the fit, and one alert.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/linear-regression-pine/"
   },
   {
    "id": "tv-linear-regression-pro-pine",
@@ -6501,7 +6522,7 @@
    "text": "A regression channel whose length can follow the closest fit, with log price, an oscillator and a higher-timeframe channel, plus a scanner of up to 6 symbols on 4 timeframes.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/linear-regression-pro-pine/"
   },
   {
    "id": "tv-range-filter-pine",
@@ -6524,7 +6545,7 @@
    "text": "A line that stays flat until price moves further than its usual bar-to-bar change, with BUY and SELL arrows on closed bars and one alert.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/range-filter-pine/"
   },
   {
    "id": "tv-range-filter-pro-pine",
@@ -6549,7 +6570,7 @@
    "text": "The range filter with your own period and multiplier, a higher-timeframe filter and range bands, plus a scanner of up to 6 symbols on 4 timeframes.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/range-filter-pro-pine/"
   },
   {
    "id": "tv-session-levels-pro-pine",
@@ -6574,7 +6595,7 @@
    "text": "Session boxes, five pivot types, key-level zones and the average daily range on your chart, plus a scanner that names the level each of up to 8 symbols is nearest to.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/session-levels-pro-pine/"
   },
   {
    "id": "tv-turtle-channel-pro-pine",
@@ -6599,7 +6620,7 @@
    "text": "Both Turtle systems followed as virtual trades on closed bars, with stops and add levels in N and a statistics panel, plus a scanner of up to 10 symbols.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/turtle-channel-pro-pine/"
   },
   {
    "id": "tv-ut-bot-pine",
@@ -6622,7 +6643,7 @@
    "text": "An ATR trailing stop line on the chart with a Buy or Sell arrow on the closed bar that crosses it, and one alert.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/ut-bot-pine/"
   },
   {
    "id": "tv-ut-bot-pro-pine",
@@ -6647,7 +6668,7 @@
    "text": "The UT Bot trailing stop with an EMA filter, a higher-timeframe filter and stop and target marks, plus a scanner of up to 6 symbols on 4 timeframes.",
    "page": null,
    "seq": 217329,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/ut-bot-pro-pine/"
   },
   {
    "id": "tv-chart-patterns-pine",
@@ -6671,7 +6692,7 @@
    "text": "Triangles, wedges, head and shoulders and double tops and bottoms found from confirmed swings, with a breakout arrow, two measured targets, a stop level and one alert.",
    "page": null,
    "seq": 217353,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/chart-patterns-pine/"
   },
   {
    "id": "tv-chart-patterns-pro-pine",
@@ -6693,10 +6714,10 @@
    ],
    "types_source": "MT5 twin",
    "logo": "chart-pattern-scanner",
-   "text": "Sixteen chart pattern types from confirmed swings with breakouts, two targets, a stop level and a grade for the shape, plus a table of up to 8 symbols on 4 timeframes.",
+   "text": "Sixteen chart pattern types from confirmed swings with a breakout mark and a grade for the shape, two targets and a stop level, plus a table of up to 8 symbols on 4 timeframes.",
    "page": null,
    "seq": 217353,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/chart-patterns-pro-pine/"
   },
   {
    "id": "tv-confluence-dashboard-pro-pine",
@@ -6718,10 +6739,10 @@
    ],
    "types_source": "MT5 twin",
    "logo": "confluence-dashboard",
-   "text": "Up to eight indicator checks on up to 20 markets in one table, with a BUY, SELL or WAIT verdict when enough of them agree, and a second script with the same checks on your chart.",
+   "text": "Up to eight indicator checks on up to 20 markets in one table, with a verdict when enough of them agree, and a second script with the same checks on your chart.",
    "page": null,
    "seq": 217353,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/confluence-dashboard-pro-pine/"
   },
   {
    "id": "tv-half-trend-pine",
@@ -6744,7 +6765,7 @@
    "text": "A stepped trend line that only rises in an up trend and only falls in a down trend, with Buy and Sell arrows on closed bars and one alert.",
    "page": null,
    "seq": 217353,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/half-trend-pine/"
   },
   {
    "id": "tv-ma-ribbon-pine",
@@ -6767,7 +6788,7 @@
    "text": "A moving average ribbon with up to two clouds and a box that says whether it is aligned, compressed or tangled, with one alert.",
    "page": null,
    "seq": 217353,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/ma-ribbon-pine/"
   },
   {
    "id": "tv-ma-ribbon-pro-pine",
@@ -6792,7 +6813,7 @@
    "text": "A moving average ribbon with up to five clouds, a higher-timeframe cloud and pullback and squeeze marks, plus a table of the ribbon state on up to 8 symbols and 3 timeframes.",
    "page": null,
    "seq": 217353,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/ma-ribbon-pro-pine/"
   },
   {
    "id": "tv-session-va-profile-pine",
@@ -6816,7 +6837,7 @@
    "text": "A volume profile for each day or week with the point of control and value area, the previous session's levels carried forward, and one alert.",
    "page": null,
    "seq": 217353,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/session-va-profile-pine/"
   },
   {
    "id": "tv-session-va-profile-pro-pine",
@@ -6838,10 +6859,10 @@
    ],
    "types_source": "MT5 twin",
    "logo": "session-value-area-profile-pro",
-   "text": "A volume or time profile per session with developing levels, untouched POCs, single prints and fixed-range and composite profiles, plus a scanner of up to 8 symbols on 3 timeframes.",
+   "text": "A volume or time profile per session with developing levels and untouched POCs, plus single prints, fixed-range and composite profiles, and a scanner of up to 8 symbols on 3 timeframes.",
    "page": null,
    "seq": 217353,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/session-va-profile-pro-pine/"
   },
   {
    "id": "tv-smooth-ma-pine",
@@ -6864,7 +6885,7 @@
    "text": "One smooth moving average of your choice, green while it rises and red while it falls, with a dot on the closed bar where it turns and one alert.",
    "page": null,
    "seq": 217353,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/smooth-ma-pine/"
   },
   {
    "id": "tv-smooth-ma-pro-pine",
@@ -6889,18 +6910,104 @@
    "text": "Up to three smooth moving averages, each on its own timeframe, and a Kalman filter with its own band, plus a table of the slope on up to 8 symbols and 3 timeframes.",
    "page": null,
    "seq": 217353,
+   "detail": "https://www.dailyscalper.net/tools/smooth-ma-pro-pine/"
+  },
+  {
+   "id": "tv-confluence-signal-alerts-pine",
+   "name": "Confluence Signal Alerts for TradingView",
+   "family": "confluence-signal-alerts",
+   "family_name": "Confluence Signal Alerts",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/confluence-signal-alerts-pine",
+   "store": "Gumroad",
+   "types": [
+    "Trend"
+   ],
+   "types_source": "MT5 twin",
+   "logo": "confluence-signal-alerts",
+   "text": "Counts the votes of six common indicator checks on every closed bar and marks the bar where at least four of them start to agree, with one alert.",
+   "page": null,
+   "seq": 217376,
+   "detail": null
+  },
+  {
+   "id": "tv-risk-position-tool-pro-pine",
+   "name": "Risk Position Tool Pro for TradingView",
+   "family": "risk-position-tool",
+   "family_name": "Risk Position Tool",
+   "kind": "utility",
+   "kind_label": "Utility",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/risk-position-tool-pro-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "MT5 twin",
+   "logo": "risk-trade-manager-mt5",
+   "text": "A trade planner that sizes a position with commission and a spread allowance counted in, splits it into up to three partial closes and shows what the trade ends with if it is stopped after each step.",
+   "page": null,
+   "seq": 217376,
+   "detail": null
+  },
+  {
+   "id": "tv-signal-scorecard-pine",
+   "name": "Signal Scorecard for TradingView",
+   "family": "repaint-and-signal-scorecard",
+   "family_name": "Repaint and Signal Scorecard",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/signal-scorecard-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "MT5 twin",
+   "logo": "repaint-and-signal-scorecard",
+   "text": "Reads another indicator's arrows or crossing lines, scores each signal 10 bars later and counts the ones that vanish before their bar closes.",
+   "page": null,
+   "seq": 217376,
+   "detail": null
+  },
+  {
+   "id": "tv-signal-scorecard-pro-pine",
+   "name": "Signal Scorecard Pro for TradingView",
+   "family": "repaint-and-signal-scorecard",
+   "family_name": "Repaint and Signal Scorecard",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/signal-scorecard-pro-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "MT5 twin",
+   "logo": "repaint-and-signal-scorecard-pro",
+   "text": "Scores another indicator's signals with your own exits and costs, compares them with entering on every bar, and checks whether past signals changed after a reload.",
+   "page": null,
+   "seq": 217376,
    "detail": null
   }
  ],
  "counts": {
-  "editions": 253,
-  "free": 118,
-  "paid": 135,
+  "editions": 257,
+  "free": 120,
+  "paid": 137,
   "platform:MT5": 88,
   "platform:MT4": 86,
-  "platform:TV": 79,
+  "platform:TV": 83,
   "kind:ea": 17,
-  "kind:indicator": 221,
-  "kind:utility": 15
+  "kind:indicator": 224,
+  "kind:utility": 16
  }
 }

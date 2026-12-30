@@ -1,0 +1,18 @@
+<p>Every arrow indicator looks clever on old bars. Signal Scorecard Pro sits next to one, reads its plots and asks two blunt questions: would those entries have beaten entering at random moments, and were the arrows really there at the time?</p>
+<h2>The comparison that matters</h2>
+<p>Suppose an indicator wins 56% of the time. In a rising market, buying on any bar at all might have won 55%. The table therefore puts the same exits on every bar, with the same share of buys and sells, beside the indicator's own result. It also gives the range the win rate could plausibly sit in, which is wide when there are only thirty signals.</p>
+<h2>Set the trade up your way</h2>
+<ul>
+<li>Leave after a number of bars, or use a stop and a target measured in ATR</li>
+<li>Take off spread and commission</li>
+<li>Enter a few bars late, to see what hesitation costs</li>
+<li>Split the result into buys and sells, or into earlier and later signals</li>
+</ul>
+<h2>Catching a script that edits its past</h2>
+<p>Signals that disappear before the bar ends are counted live. Signals that move later are harder, because TradingView scripts forget everything on a reload. So this one writes each signal to Pine Logs. Copy those lines, reload, paste them back into the settings, and the table lists what stayed, what changed and what was added.</p>
+<h2>What it can and cannot read</h2>
+<p>Arrows, two lines that cross, a line passing set levels, or a plot that switches value all work. Labels, boxes and strategies do not, because Pine only shares plots between scripts. If a repainting script has already rewritten its history, the score will flatter it, so run the log check as well.</p>
+<h2>Do not tune until it shines</h2>
+<p>Change the exits often enough and something will look good. The three presets are starting settings that have not been validated, and a score covers the past only: 5,000 bars at most.</p>
+<h2>Plan and alerts</h2>
+<p>It runs on TradingView's free Basic plan, where it and the indicator you are scoring fill both slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>
