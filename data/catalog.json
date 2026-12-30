@@ -6930,10 +6930,10 @@
    ],
    "types_source": "MT5 twin",
    "logo": "confluence-signal-alerts",
-   "text": "Counts the votes of six common indicator checks on every closed bar and marks the bar where at least four of them start to agree, with one alert.",
+   "text": "Marks the closed bar where at least four of six common indicator checks start to agree, with one alert.",
    "page": null,
    "seq": 217376,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/confluence-signal-alerts-pine/"
   },
   {
    "id": "tv-risk-position-tool-pro-pine",
@@ -6954,7 +6954,7 @@
    "text": "A trade planner that sizes a position with commission and a spread allowance counted in, splits it into up to three partial closes and shows what the trade ends with if it is stopped after each step.",
    "page": null,
    "seq": 217376,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/risk-position-tool-pro-pine/"
   },
   {
    "id": "tv-signal-scorecard-pine",
@@ -6975,7 +6975,7 @@
    "text": "Reads another indicator's arrows or crossing lines, scores each signal 10 bars later and counts the ones that vanish before their bar closes.",
    "page": null,
    "seq": 217376,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/signal-scorecard-pine/"
   },
   {
    "id": "tv-signal-scorecard-pro-pine",
@@ -6996,7 +6996,7 @@
    "text": "Scores another indicator's signals with your own exits and costs, compares them with entering on every bar, and checks whether past signals changed after a reload.",
    "page": null,
    "seq": 217376,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/signal-scorecard-pro-pine/"
   }
  ],
  "counts": {
