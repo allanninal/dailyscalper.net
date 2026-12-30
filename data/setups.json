@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T05:20:09.091Z",
+ "generatedAt": "2026-12-30T05:26:47.405Z",
  "feedAt": "2026-12-30T05:15",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164772721083453",
-   "video": null
+   "video": {
+    "id": "3hED5LxoaHk",
+    "title": "EUR/JPY sell: 1 zone, 1 stop, 2 targets"
+   }
   },
   {
    "id": "884170384769932_122164478991083453",
