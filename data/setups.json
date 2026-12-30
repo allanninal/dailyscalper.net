@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-29T18:35:08.846Z",
- "feedAt": "2026-12-29T18:30",
+ "generatedAt": "2026-12-30T05:20:09.091Z",
+ "feedAt": "2026-12-30T05:15",
  "setups": [
+  {
+   "id": "884170384769932_122164772721083453",
+   "folder": "2026-12-30-daily-london",
+   "key": "eurjpy",
+   "kind": "daily",
+   "session": "london",
+   "sym": "EURJPY",
+   "title": "EUR/JPY",
+   "side": "sell",
+   "tf": "M15",
+   "digits": 3,
+   "entry": [
+    172.79,
+    172.85
+   ],
+   "sl": 173.02,
+   "tp1": 172.48,
+   "tp2": 172.252,
+   "from_utc": "2026-12-29T12:00",
+   "to_utc": "2026-12-30T21:00",
+   "posted_utc": "2026-12-30T05:11",
+   "state": "pending",
+   "result_r": null,
+   "usd": null,
+   "exit": null,
+   "how": null,
+   "closed_utc": null,
+   "fb_url": "https://www.facebook.com/884170384769932_122164772721083453",
+   "video": null
+  },
   {
    "id": "884170384769932_122164478991083453",
    "folder": "2026-12-28-weekly",
