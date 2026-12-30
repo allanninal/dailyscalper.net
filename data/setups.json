@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:35:11.082Z",
+ "generatedAt": "2026-12-30T07:57:55.271Z",
  "feedAt": "2026-12-30T07:30",
  "setups": [
   {
@@ -30,7 +30,10 @@
    "how": null,
    "closed_utc": null,
    "fb_url": "https://www.facebook.com/884170384769932_122164785957083453",
-   "video": null
+   "video": {
+    "id": "8CE0ardQSak",
+    "title": "Where I'm wrong on EUR/AUD today"
+   }
   },
   {
    "id": "884170384769932_122164772721083453",
