@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T02:40:08.712Z",
- "feedAt": "2026-12-31T02:35",
+ "generatedAt": "2026-12-31T09:40:09.718Z",
+ "feedAt": "2026-12-31T09:35",
  "setups": [
   {
    "id": "884170384769932_122164785957083453",
@@ -3807,66 +3807,6 @@
    "how": "sl",
    "closed_utc": "2026-12-01T12:30",
    "fb_url": "https://www.facebook.com/884170384769932_122161576203083453",
-   "video": null
-  },
-  {
-   "id": "884170384769932_122161547871083453",
-   "folder": "2026-12-01-daily-london",
-   "key": "gbpusd",
-   "kind": "daily",
-   "session": "london",
-   "sym": "GBPUSD",
-   "title": "GBP/USD",
-   "side": "sell",
-   "tf": "M15",
-   "digits": 5,
-   "entry": [
-    1.3063,
-    1.3067
-   ],
-   "sl": 1.3077,
-   "tp1": 1.304,
-   "tp2": 1.3029,
-   "from_utc": "2026-11-30T12:00",
-   "to_utc": "2026-12-01T21:00",
-   "posted_utc": "2026-12-01T06:03",
-   "state": "closed",
-   "result_r": -1,
-   "usd": -2.66,
-   "exit": "1.3077",
-   "how": "sl",
-   "closed_utc": "2026-12-01T08:00",
-   "fb_url": "https://www.facebook.com/884170384769932_122161547871083453",
-   "video": null
-  },
-  {
-   "id": "884170384769932_122161547829083453",
-   "folder": "2026-12-01-daily-london",
-   "key": "eurusd",
-   "kind": "daily",
-   "session": "london",
-   "sym": "EURUSD",
-   "title": "EUR/USD",
-   "side": "sell",
-   "tf": "M15",
-   "digits": 5,
-   "entry": [
-    1.0906,
-    1.091
-   ],
-   "sl": 1.092,
-   "tp1": 1.0882,
-   "tp2": 1.0863,
-   "from_utc": "2026-11-30T12:00",
-   "to_utc": "2026-12-01T21:00",
-   "posted_utc": "2026-12-01T06:00",
-   "state": "closed",
-   "result_r": -0.47,
-   "usd": -1.36,
-   "exit": "1.09136",
-   "how": "news_cut",
-   "closed_utc": "2026-12-01T09:30",
-   "fb_url": "https://www.facebook.com/884170384769932_122161547829083453",
    "video": null
   },
   {
