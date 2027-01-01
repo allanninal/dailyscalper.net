@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T18:05:09.680Z",
- "feedAt": "2026-12-31T18:00",
+ "generatedAt": "2027-01-01T03:55:09.974Z",
+ "feedAt": "2027-01-01T03:50",
  "setups": [
   {
    "id": "884170384769932_122164785957083453",
@@ -3537,36 +3537,6 @@
    "how": "tp1_first",
    "closed_utc": "2026-12-02T06:00",
    "fb_url": "https://www.facebook.com/884170384769932_122161661439083453",
-   "video": null
-  },
-  {
-   "id": "884170384769932_122161634265083453",
-   "folder": "2026-12-02-daily-tokyo",
-   "key": "usdjpy",
-   "kind": "daily",
-   "session": "tokyo",
-   "sym": "USDJPY",
-   "title": "USD/JPY",
-   "side": "buy",
-   "tf": "M15",
-   "digits": 3,
-   "entry": [
-    160.75,
-    160.8
-   ],
-   "sl": 160.66,
-   "tp1": 161,
-   "tp2": 161.12,
-   "from_utc": "2026-12-01T12:00",
-   "to_utc": "2026-12-02T21:00",
-   "posted_utc": "2026-12-02T00:00",
-   "state": "closed",
-   "result_r": -1,
-   "usd": -1.66,
-   "exit": "160.66",
-   "how": "sl",
-   "closed_utc": "2026-12-02T03:30",
-   "fb_url": "https://www.facebook.com/884170384769932_122161634265083453",
    "video": null
   },
   {
