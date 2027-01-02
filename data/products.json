@@ -11542,6 +11542,130 @@
     }
    ],
    "source": "gumroad-pine"
+  },
+  "tv-time-map-pine": {
+   "og": "/assets/products/time-map-pine/og.jpg",
+   "id": "tv-time-map-pine",
+   "slug": "time-map-pine",
+   "version": null,
+   "listed": "2027-01-02",
+   "updated": "2027-01-02",
+   "lead": "Ask someone when gold is busy and you will hear \"the London open\" or \"New York\". Time Map answers with figures from your own chart: one strip, 24 hours, and how many pips or dollars each of them has usually covered from high to low. What to do with it Check a target against the clock.",
+   "html": "<p>Ask someone when gold is busy and you will hear \"the London open\" or \"New York\". Time Map answers with figures from your own chart: one strip, 24 hours, and how many pips or dollars each of them has usually covered from high to low.</p>\n<h2>What to do with it</h2>\n<ul>\n<li>Check a target against the clock. If the hour you trade tends to cover 9 pips, a 25 pip target needs several of them</li>\n<li>See when your market goes quiet, before you sit down to wait for a move</li>\n<li>Put two symbols side by side and notice that their lively hours differ</li>\n</ul>\n<h2>Where the figures come from</h2>\n<p>The script reads finished hourly candles, even if you are looking at a 5-minute or a daily chart. It takes about three months of them, groups them by hour and averages the distance between high and low. The clock is the exchange's own, so clock changes in spring and autumn are handled. Where there is too little history for an honest average, you see the word \"few\" instead of a number.</p>\n<h2>Reading the strip</h2>\n<p>Taller bar, wider hour. The amber one is the hour you are in. Hover over any of them for the percentage, the comparison with an ordinary hour and the number of candles behind it. That last number matters: TradingView loads less history on some plans and charts.</p>\n<h2>It has no opinion on direction</h2>\n<p>That was a choice. When I compared half-year windows on 37 markets, busy hours mostly stayed busy, while hours that had tended to rise often stopped doing so. So you get size here and nothing about buying or selling. A news release can also turn a sleepy hour into the widest of the week, and no average will warn you.</p>\n<h2>When the strip is not enough</h2>\n<p>Monday at 09:00 and Friday at 09:00 are mixed together here. Time Map Pro separates them, lets you choose the clock and the period, and adds a table of eight markets. If one market and a rough picture of its day are all you need, stay with this one: there is nothing to set.</p>\n<h2>Plan and alerts</h2>\n<p>It runs on TradingView's free Basic plan and takes one indicator slot. It can alert you when one of the three widest hours begins, on charts of one hour or less, but alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/time-map-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "How far each hour moves",
+     "avif": "/assets/products/time-map-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/time-map-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "24 hours at a glance"
+    },
+    {
+     "src": "/assets/products/time-map-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Bitcoin by the hour"
+    },
+    {
+     "src": "/assets/products/time-map-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "On a light chart"
+    },
+    {
+     "src": "/assets/products/time-map-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "How it is counted"
+    },
+    {
+     "src": "/assets/products/time-map-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Point at an hour"
+    },
+    {
+     "src": "/assets/products/time-map-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "One alert"
+    },
+    {
+     "src": "/assets/products/time-map-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Know the limits"
+    }
+   ],
+   "source": "gumroad-pine"
+  },
+  "tv-time-map-pro-pine": {
+   "og": "/assets/products/time-map-pro-pine/og.jpg",
+   "id": "tv-time-map-pro-pine",
+   "slug": "time-map-pro-pine",
+   "version": null,
+   "listed": "2027-01-02",
+   "updated": "2027-01-02",
+   "lead": "An hour that is lively on Thursday can be dead on Monday. Time Map Pro lays the whole week out as a grid, weekdays down and hours across, so you can see which parts of it your market really moves in.",
+   "html": "<p>An hour that is lively on Thursday can be dead on Monday. Time Map Pro lays the whole week out as a grid, weekdays down and hours across, so you can see which parts of it your market really moves in.</p>\n<h2>The line to watch</h2>\n<p>Above the grid, one line follows the hour in progress: what it usually covers, how much of that has been used, and where it ranks among the 24. If 90% is gone after twenty minutes, this hour has already done most of what it normally does. It may still keep going, since an average is not a ceiling.</p>\n<h2>Is the spread eating the hour?</h2>\n<p>Type in your cost and a new row shows it as a share of each hour. One pip against a 16 pip hour is small. Against a 4 pip hour it is a quarter of everything on offer. It is one fixed figure, because Pine gives scripts no record of past spreads, and real spreads are often wider in the quiet hours.</p>\n<h2>Why so much of the direction view is grey</h2>\n<p>You can switch the grid to the share of hours that closed up, or to the average move. Most cells will have no colour, and that is the point. Test enough hours and weekdays and some will look bullish by accident, so a cell is coloured only when its average move survives a correction for how many were tested. Even then a few slip through by luck. In my study of 37 markets, most of the hours that passed sat around the daily rollover in New York and were about as large as the spread, which is no basis for a trade.</p>\n<h2>A second script for choosing a market</h2>\n<p>The scanner goes on the price chart and sorts up to eight symbols by what they usually do at this hour, in percent, so that bitcoin and EURUSD can share a table. Type the symbols as your data source spells them.</p>\n<h2>Settings worth a minute</h2>\n<ul>\n<li>The clock: exchange, New York, UTC, a MetaTrader server clock and others</li>\n<li>How far back to look, from 4 weeks to 52</li>\n<li>Average or median; the median shrugs off one wild news hour</li>\n<li>Shading behind the candles for busy hours, and for quiet ones if you like</li>\n</ul>\n<p>The ready-made choices for forex, stocks and crypto are recommended starting settings. I have not validated them.</p>\n<h2>Before you pay</h2>\n<p>Run the free Time Map first and look at how many candles it counted. If your plan loads little hourly history, a 52-week setting here will not fill up either. This edition is for TradingView only; versions for MetaTrader 5 and 4 are planned, without a date.</p>\n<h2>Plan and alerts</h2>\n<p>Both scripts run on TradingView's free Basic plan and together use its two indicator slots. Alerts from an indicator need a paid TradingView plan. An educational tool, not financial advice, and not affiliated with TradingView.</p>",
+   "shots": [
+    {
+     "src": "/assets/products/time-map-pro-pine/cover-01.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Every hour, every weekday",
+     "avif": "/assets/products/time-map-pro-pine/cover-01.avif"
+    },
+    {
+     "src": "/assets/products/time-map-pro-pine/cover-02.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Gold, hour by weekday"
+    },
+    {
+     "src": "/assets/products/time-map-pro-pine/cover-03.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "8 markets, this hour"
+    },
+    {
+     "src": "/assets/products/time-map-pro-pine/cover-04.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Grey means chance"
+    },
+    {
+     "src": "/assets/products/time-map-pro-pine/cover-05.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Weekdays and months"
+    },
+    {
+     "src": "/assets/products/time-map-pro-pine/cover-06.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Your cost per hour"
+    },
+    {
+     "src": "/assets/products/time-map-pro-pine/cover-07.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Light, colour-blind safe"
+    },
+    {
+     "src": "/assets/products/time-map-pro-pine/cover-08.webp",
+     "w": 1200,
+     "h": 675,
+     "alt": "Starting settings, not validated"
+    }
+   ],
+   "source": "gumroad-pine"
   }
  }
 }

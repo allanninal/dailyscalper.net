@@ -901,6 +901,22 @@
     "A scanner of 6 symbols on 4 timeframes"
    ],
    "pine_pro": "tv-linear-regression-pro-pine"
+  },
+  {
+   "id": "time-map",
+   "name": "Time Map",
+   "kind": "indicator",
+   "logo": "time-map",
+   "page": null,
+   "text": "Some hours of the day are wide and some barely move. Time Map measures each one from closed hourly bars and prints the typical range of all 24 in a strip under the chart. It measures size and leaves direction out. For…",
+   "pine_extras": [
+    "Every hour on every weekday, plus weekdays and months",
+    "Your own clock, 4 to 52 weeks, average or median",
+    "Direction with a chance check",
+    "Busy hours shaded and your cost against each hour",
+    "A scanner that ranks 8 markets"
+   ],
+   "pine_pro": "tv-time-map-pro-pine"
   }
  ],
  "editions": [
@@ -6997,17 +7013,61 @@
    "page": null,
    "seq": 217376,
    "detail": "https://www.dailyscalper.net/tools/signal-scorecard-pro-pine/"
+  },
+  {
+   "id": "tv-time-map-pine",
+   "name": "Time Map for TradingView",
+   "family": "time-map",
+   "family_name": "Time Map",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 0,
+   "free": true,
+   "url": "https://thecalmdeskco.gumroad.com/l/time-map-pine",
+   "store": "Gumroad",
+   "types": [],
+   "types_source": "missing",
+   "logo": "time-map",
+   "text": "Shows how wide each of the 24 hours has typically been over the last 12 weeks, as one strip under the chart with the current hour marked, and one alert when a busy hour starts.",
+   "page": null,
+   "seq": 217400,
+   "detail": null
+  },
+  {
+   "id": "tv-time-map-pro-pine",
+   "name": "Time Map Pro for TradingView",
+   "family": "time-map",
+   "family_name": "Time Map",
+   "kind": "indicator",
+   "kind_label": "Indicator",
+   "platform": "TV",
+   "platform_label": "TradingView",
+   "price": 49,
+   "free": false,
+   "url": "https://thecalmdeskco.gumroad.com/l/time-map-pro-pine",
+   "store": "Gumroad",
+   "types": [
+    "Multicurrency"
+   ],
+   "types_source": "tradingview.json",
+   "logo": "time-map-pro",
+   "text": "A typical-range table for every hour of the week, with the busy hours shaded on the chart and direction left grey unless it passes a chance check, plus a second script that ranks 8 markets for the hour you are in.",
+   "page": null,
+   "seq": 217400,
+   "detail": null
   }
  ],
  "counts": {
-  "editions": 257,
-  "free": 120,
-  "paid": 137,
+  "editions": 259,
+  "free": 121,
+  "paid": 138,
   "platform:MT5": 88,
   "platform:MT4": 86,
-  "platform:TV": 83,
+  "platform:TV": 85,
   "kind:ea": 17,
-  "kind:indicator": 224,
+  "kind:indicator": 226,
   "kind:utility": 16
  }
 }

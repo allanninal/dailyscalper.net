@@ -163,6 +163,16 @@ How it was done:
   The two changed products were imported again with `--new-pine` after their old entries were taken out. No other entry changed.
 - `data/catalog.json` was refreshed from allanninal.dev: 257 editions, 120 free, 83 for TradingView.
 
+## Two new Pine pages: Time Map and Time Map Pro (2027-01-02)
+
+- New pages: Time Map (free) and Time Map Pro (49 USD). There is no MetaTrader edition yet; the Pro page says one is planned.
+- Both texts are in `data/pine-own/`. Measured with `scripts/content-gates.mjs`: at most 1.2% of the 5-word runs match the store text
+  (limit 30%), at least 377 unique words (minimum 150).
+- Added with `scripts/import-products.py --new-pine`. No other entry in `data/products.json` changed.
+- `data/catalog.json` was refreshed from allanninal.dev: 259 editions, 121 free, 85 for TradingView.
+- The same commit carries the new footer year on every page. The setups job had built those pages on 1 January but commits only its
+  own files, so the 06:15 rebuild on 2 January stopped at "uncommitted changes in generated paths".
+
 ## Rollback
 
 Revert the commit and push; nothing outside this repository changed, apart from the IndexNow ping.
