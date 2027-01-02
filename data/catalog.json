@@ -7033,7 +7033,7 @@
    "text": "Shows how wide each of the 24 hours has typically been over the last 12 weeks, as one strip under the chart with the current hour marked, and one alert when a busy hour starts.",
    "page": null,
    "seq": 217400,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/time-map-pine/"
   },
   {
    "id": "tv-time-map-pro-pine",
@@ -7056,7 +7056,7 @@
    "text": "A typical-range table for every hour of the week, with the busy hours shaded on the chart and direction left grey unless it passes a chance check, plus a second script that ranks 8 markets for the hour you are in.",
    "page": null,
    "seq": 217400,
-   "detail": null
+   "detail": "https://www.dailyscalper.net/tools/time-map-pro-pine/"
   }
  ],
  "counts": {
