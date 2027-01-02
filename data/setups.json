@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02T06:20:10.517Z",
- "feedAt": "2027-01-02T06:15",
+ "generatedAt": "2027-01-02T09:20:09.330Z",
+ "feedAt": "2027-01-02T09:15",
  "setups": [
   {
    "id": "884170384769932_122164785957083453",
@@ -3177,66 +3177,6 @@
    "how": "sl_first",
    "closed_utc": "2026-12-03T09:30",
    "fb_url": "https://www.facebook.com/884170384769932_122161789707083453",
-   "video": null
-  },
-  {
-   "id": "884170384769932_122161789299083453",
-   "folder": "2026-12-03-daily-x3",
-   "key": "nzdjpy",
-   "kind": "daily",
-   "session": "x3",
-   "sym": "NZDJPY",
-   "title": "NZD/JPY",
-   "side": "sell",
-   "tf": "M15",
-   "digits": 3,
-   "entry": [
-    87.005,
-    87.04
-   ],
-   "sl": 87.15,
-   "tp1": 86.782,
-   "tp2": 86.688,
-   "from_utc": "2026-12-02T12:00",
-   "to_utc": "2026-12-03T21:00",
-   "posted_utc": "2026-12-03T09:00",
-   "state": "cancelled",
-   "result_r": null,
-   "usd": null,
-   "exit": null,
-   "how": "tp1_first",
-   "closed_utc": "2026-12-03T09:00",
-   "fb_url": "https://www.facebook.com/884170384769932_122161789299083453",
-   "video": null
-  },
-  {
-   "id": "884170384769932_122161788315083453",
-   "folder": "2026-12-03-daily-x2",
-   "key": "chfjpy",
-   "kind": "daily",
-   "session": "x2",
-   "sym": "CHFJPY",
-   "title": "CHF/JPY",
-   "side": "sell",
-   "tf": "M15",
-   "digits": 3,
-   "entry": [
-    189.33,
-    189.39
-   ],
-   "sl": 189.52,
-   "tp1": 189.049,
-   "tp2": 188.88,
-   "from_utc": "2026-12-02T12:00",
-   "to_utc": "2026-12-03T21:00",
-   "posted_utc": "2026-12-03T08:34",
-   "state": "cancelled",
-   "result_r": null,
-   "usd": null,
-   "exit": null,
-   "how": "tp1_first",
-   "closed_utc": "2026-12-03T08:45",
-   "fb_url": "https://www.facebook.com/884170384769932_122161788315083453",
    "video": null
   },
   {
